@@ -1,0 +1,130 @@
+[
+  {
+    "name": "llama_3_1_8b_all_heuristics_host.png",
+    "path": "/home/abhi/tt-metal/experiments/heuristics_per_model_20261104/plots/llama_3_1_8b_all_heuristics_host.png",
+    "bytes": 295546,
+    "pixels": [
+      3176,
+      1282
+    ],
+    "sha256": "35f6123f6e41c3e9bbe0a2404310bb5cc9a753b665c6bf777046dc83e39da354",
+    "model": "Llama-3.1-8B",
+    "sampling": "host",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1AnkGiBHR4wE0m9K-gZETnquD6q2venOH",
+      "title": "llama_3_1_8b_all_heuristics_host.png",
+      "file_name": "llama_3_1_8b_all_heuristics_host.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1AnkGiBHR4wE0m9K-gZETnquD6q2venOH/view?usp=drivesdk",
+      "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1AnkGiBHR4wE0m9K-gZETnquD6q2venOH",
+        "title": "llama_3_1_8b_all_heuristics_host.png",
+        "file_name": "llama_3_1_8b_all_heuristics_host.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1AnkGiBHR4wE0m9K-gZETnquD6q2venOH/view?usp=drivesdk",
+        "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS"
+      }
+    }
+  },
+  {
+    "name": "qwen_2_5_7b_all_heuristics_default.png",
+    "path": "/home/abhi/tt-metal/experiments/heuristics_per_model_20261104/plots/qwen_2_5_7b_all_heuristics_default.png",
+    "bytes": 304853,
+    "pixels": [
+      3176,
+      1282
+    ],
+    "sha256": "ca7e8577a9371cbde4b1b6edea27cd894eed53529d3a49d018e90144c06a0137",
+    "model": "Qwen2.5-7B",
+    "sampling": "default",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od",
+      "title": "qwen_2_5_7b_all_heuristics_default.png",
+      "file_name": "qwen_2_5_7b_all_heuristics_default.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od/view?usp=drivesdk",
+      "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od",
+        "title": "qwen_2_5_7b_all_heuristics_default.png",
+        "file_name": "qwen_2_5_7b_all_heuristics_default.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od/view?usp=drivesdk",
+        "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS"
+      }
+    }
+  },
+  {
+    "name": "phi_3_5_mini_all_heuristics_host.png",
+    "path": "/home/abhi/tt-metal/experiments/heuristics_per_model_20261104/plots/phi_3_5_mini_all_heuristics_host.png",
+    "bytes": 295240,
+    "pixels": [
+      3176,
+      1282
+    ],
+    "sha256": "d591f6250bcf5f32f953db838104ee4b877d6d0368093594bedb6106786f0d2f",
+    "model": "Phi-3.5-mini",
+    "sampling": "host",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw",
+      "title": "phi_3_5_mini_all_heuristics_host.png",
+      "file_name": "phi_3_5_mini_all_heuristics_host.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw/view?usp=drivesdk",
+      "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw",
+        "title": "phi_3_5_mini_all_heuristics_host.png",
+        "file_name": "phi_3_5_mini_all_heuristics_host.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw/view?usp=drivesdk",
+        "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS"
+      }
+    }
+  },
+  {
+    "name": "llama_3_2_1b_all_heuristics_host.png",
+    "path": "/home/abhi/tt-metal/experiments/heuristics_per_model_20261104/plots/llama_3_2_1b_all_heuristics_host.png",
+    "bytes": 292447,
+    "pixels": [
+      3176,
+      1282
+    ],
+    "sha256": "151a17c1acdbe7cb7a8f52dc278b011b55a30fd94360de4cf0cbd2c0d7cfdb7e",
+    "model": "Llama-3.2-1B",
+    "sampling": "host",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb",
+      "title": "llama_3_2_1b_all_heuristics_host.png",
+      "file_name": "llama_3_2_1b_all_heuristics_host.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb/view?usp=drivesdk",
+      "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb",
+        "title": "llama_3_2_1b_all_heuristics_host.png",
+        "file_name": "llama_3_2_1b_all_heuristics_host.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb/view?usp=drivesdk",
+        "parent_id": "1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS"
+      }
+    }
+  }
+]

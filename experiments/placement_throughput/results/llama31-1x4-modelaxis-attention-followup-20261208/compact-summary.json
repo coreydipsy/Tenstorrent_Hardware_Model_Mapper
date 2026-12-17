@@ -1,0 +1,206 @@
+{
+  "cases": {
+    "DDD": {
+      "candidate": "r_dram__a_dram__m_dram",
+      "measured_median_tpot_ms": 35.7,
+      "measured_tpot_ms_by_repetition": [
+        35.79,
+        35.27,
+        35.7
+      ],
+      "predicted_tpot_ms": 29.713404286785835,
+      "prediction_error_ms": 5.986595713214168,
+      "prediction_error_pct": 20.147794764386965,
+      "range_ms": 0.519999999999996,
+      "runs": [
+        {
+          "job_id": "rep01-DDD",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep01-DDD/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 35.79,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.713404286785835,
+          "repetition": 1,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep02-DDD",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep02-DDD/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 35.27,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.713404286785835,
+          "repetition": 2,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep03-DDD",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep03-DDD/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 35.7,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.713404286785835,
+          "repetition": 3,
+          "status": "passed"
+        }
+      ],
+      "successful_repetitions": 3
+    },
+    "IDI": {
+      "candidate": "r_l1__a_dram__m_l1",
+      "measured_median_tpot_ms": 34.48,
+      "measured_tpot_ms_by_repetition": [
+        34.48,
+        34.11,
+        34.75
+      ],
+      "predicted_tpot_ms": 29.591408160470046,
+      "prediction_error_ms": 4.888591839529951,
+      "prediction_error_pct": 16.520308236160325,
+      "range_ms": 0.6400000000000006,
+      "runs": [
+        {
+          "job_id": "rep01-IDI",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep01-IDI/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 34.48,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.591408160470046,
+          "repetition": 1,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep02-IDI",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep02-IDI/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 34.11,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.591408160470046,
+          "repetition": 2,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep03-IDI",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep03-IDI/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-record-matches; no S program required",
+          "measured_tpot_ms": 34.75,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.591408160470046,
+          "repetition": 3,
+          "status": "passed"
+        }
+      ],
+      "successful_repetitions": 3
+    },
+    "IDS": {
+      "candidate": "r_l1__a_dram__m_auto",
+      "measured_median_tpot_ms": 33.83,
+      "measured_tpot_ms_by_repetition": [
+        33.76,
+        35.45,
+        33.83
+      ],
+      "predicted_tpot_ms": 29.204763425967123,
+      "prediction_error_ms": 4.625236574032876,
+      "prediction_error_pct": 15.83726773119618,
+      "range_ms": 1.6900000000000048,
+      "runs": [
+        {
+          "job_id": "rep01-IDS",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep01-IDS/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-grid-program-and-active-core-count-match-for-32-layers; zero fallback",
+          "measured_tpot_ms": 33.76,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.204763425967123,
+          "repetition": 1,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep02-IDS",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep02-IDS/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-grid-program-and-active-core-count-match-for-32-layers; zero fallback",
+          "measured_tpot_ms": 35.45,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.204763425967123,
+          "repetition": 2,
+          "status": "passed"
+        },
+        {
+          "job_id": "rep03-IDS",
+          "log": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/runs/rep03-IDS/attempt-01/queue-runner.log",
+          "mapping_status": "pinned-plan-grid-program-and-active-core-count-match-for-32-layers; zero fallback",
+          "measured_tpot_ms": 33.83,
+          "numerical_status": "not measured by performance runner; no admission inferred",
+          "predicted_tpot_ms": 29.204763425967123,
+          "repetition": 3,
+          "status": "passed"
+        }
+      ],
+      "successful_repetitions": 3
+    }
+  },
+  "frozen_prediction_file": "/home/corey/tt-metal-mapper/docs/data-placement/results/llama31-1x4-modelaxis-attention-followup-predictions-20261208.json",
+  "frozen_prediction_sha256": "75a130ecb83ef2f3726a5291bb0da6f9892a987e109ef5ad32a592dec0a9d0f4",
+  "measured_median_order_fastest_first": [
+    "IDS",
+    "IDI",
+    "DDD"
+  ],
+  "median_improvement_vs_DDD_pct": {
+    "DDD": 0.0,
+    "IDI": 3.4173669467787278,
+    "IDS": 5.238095238095251
+  },
+  "median_ranking_matches": true,
+  "numerical_status": "not measured by performance runner; no admission inferred",
+  "paired_IDS_minus_IDI_mean_ms": -0.09999999999999905,
+  "paired_IDS_minus_IDI_median_ms": -0.7199999999999989,
+  "paired_IDS_minus_IDI_ms": [
+    {
+      "ids_minus_idi_ms": -0.7199999999999989,
+      "repetition": 1
+    },
+    {
+      "ids_minus_idi_ms": 1.3400000000000034,
+      "repetition": 2
+    },
+    {
+      "ids_minus_idi_ms": -0.9200000000000017,
+      "repetition": 3
+    }
+  ],
+  "predicted_order_fastest_first": [
+    "IDS",
+    "IDI",
+    "DDD"
+  ],
+  "queue_identity_sha256": "f70c5572a574e03cdc41c2daf7d81d49b68c5f55f75ce75c1ecf2ac8940641bd",
+  "schema": "llama31_attention_partition_compact_summary_v1",
+  "source_commit": "9e4e321215c14aaaa366ac08fe0b16a54b55f6b2",
+  "source_set_sha256": "8d0e6fc6bc5795f2022e6aae654d1e3b2d82d10333ef4209a568415f2736368a",
+  "status": "complete",
+  "workload": {
+    "attention_weight_placement": {
+      "intermediate_axis": null,
+      "model_axis": 1
+    },
+    "batch": 1,
+    "checkpoint": "/home/corey/models/Llama-3.1-8B-Instruct",
+    "checkpoint_config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+    "dp": 1,
+    "max_seq_len": 1024,
+    "mesh": [
+      1,
+      4
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": null,
+      "model_axis": 1
+    },
+    "model": "Llama-3.1-8B",
+    "prompt_length": 128,
+    "prompt_sha256": "0c9e76faf63a4d80fea3a73062617c69c36ab0905dadcef0b666de59065e34da",
+    "requested_generation_length": 128,
+    "timed_decode_steps": 127
+  }
+}

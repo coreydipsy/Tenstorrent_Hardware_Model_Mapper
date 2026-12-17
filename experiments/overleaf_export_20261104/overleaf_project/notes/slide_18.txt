@@ -1,0 +1,14 @@
+Max-TP heuristic: choose the largest feasible mesh
+
+Max-TP heuristic: choose the largest feasible mesh
+
+Enumerate the same chip meshes and tensor placements as Auto-Shard
+Apply the same legality and memory checks; keep DP disabled
+Choose the feasible mesh with the most TP chips
+Break size ties using communication bytes ÷ nominal link bandwidth
+Use no calibrated performance parameters; run the same execution backend
+Test Llama 8B, Qwen 7B, Phi 3.5 mini and Llama 1B across seven workloads
+All 168 comparison entries succeeded: 105 fresh runs and 63 reused baselines
+
+SPEAKER NOTES
+Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch × printed TTFT + (D−1) × printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.Ordering: (-TP chips, communication seconds, replicas, shape). The first three models contribute 126 entries including 63 reused analytical; Llama-1B contributes 42 fresh entries.

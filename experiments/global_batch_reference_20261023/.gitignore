@@ -1,0 +1,7 @@
+/logs/
+/runner.log
+/status.json
+/producer.json
+/measurements.csv
+/REFERENCE.md
+__pycache__/

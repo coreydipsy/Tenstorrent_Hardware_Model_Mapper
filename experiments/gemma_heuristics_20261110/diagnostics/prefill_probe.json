@@ -1,0 +1,82 @@
+{
+  "runs": [
+    {
+      "id": "gemma_very_long_fullprefill_probe_r1",
+      "model": "gemma",
+      "case": {
+        "name": "very_long",
+        "prompt_tokens": 16384,
+        "decode_steps": 128,
+        "batch": 1
+      },
+      "variant": "auto",
+      "repeat": 1,
+      "cwd": "/tmp/tt-metal-gemma-prefill-probe",
+      "command": [
+        "/home/abhi/miniforge3/envs/metalium/bin/python",
+        "-m",
+        "pytest",
+        "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+        "-k",
+        "performance and batch-1 and not ci",
+        "-s",
+        "-v",
+        "--input_prompts",
+        "/home/abhi/tt-metal/experiments/gemma_memory_first_20261026/generated/prompts/gemma/16384.json",
+        "--instruct",
+        "0",
+        "--mode",
+        "full",
+        "--data_parallel",
+        "1",
+        "--batch_size",
+        "1",
+        "--max_seq_len",
+        "32768",
+        "--max_generated_tokens",
+        "128",
+        "--repeat_batches",
+        "1",
+        "--stop_at_eos",
+        "0",
+        "--enable_trace",
+        "--page_params",
+        "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 512}"
+      ],
+      "environment": {
+        "HF_MODEL": "google/gemma-3-27b-it",
+        "MESH_DEVICE": "AUTO",
+        "AUTO_DP": "0",
+        "AUTO_SHARD_OPTIMIZED": "0",
+        "FORCE_HOST_SAMPLING": "1",
+        "TT_CACHE_PATH": "/home/abhi/tt-metal/experiments/gemma_memory_first_20261026/generated/cache/analytical/gemma",
+        "PYTHONPATH": "/tmp/tt-metal-gemma-prefill-probe",
+        "PYTHONUNBUFFERED": "1",
+        "TOKENIZERS_PARALLELISM": "false",
+        "LOGURU_LEVEL": "INFO",
+        "AUTO_SHARD_OBJECTIVE": "analytical",
+        "MAX_PREFILL_CHUNK_SIZE": "16"
+      },
+      "unset_environment": [
+        "AUTO_SHARD_*",
+        "FORCE_*",
+        "MAX_PREFILL_CHUNK_SIZE",
+        "TT_MESH_GRAPH_DESC_PATH",
+        "TT_CACHE_PATH",
+        "MESH_DEVICE",
+        "AUTO_DP",
+        "CI",
+        "PYTEST_ADDOPTS"
+      ],
+      "expected": {
+        "data_parallel": 1,
+        "prepared_min_tokens": 16384,
+        "prepared_max_tokens": 16384,
+        "pytest_passed": 1,
+        "timed_decode_steps": 127
+      },
+      "source_id": "gemma_very_long_auto_r1",
+      "objective": "analytical"
+    }
+  ]
+}

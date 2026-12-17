@@ -1,0 +1,370 @@
+[
+  {
+    "number": 1,
+    "id": 256,
+    "texts": [
+      "10/28 updates",
+      "DP + Qwen default sampling\nlong-context runs\nmemory-first + max-TP heuristics"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 2,
+    "id": 257,
+    "texts": [
+      "DP Sweeps"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 3,
+    "id": 258,
+    "texts": [],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 4,
+    "id": 259,
+    "texts": [],
+    "tables": [],
+    "notes": "HOST SAMPLING = TRUE (slows down 1x2 on Qwen models)"
+  },
+  {
+    "number": 5,
+    "id": 260,
+    "texts": [],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 6,
+    "id": 261,
+    "texts": [
+      "Qwen: Default Sampling"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 7,
+    "id": 262,
+    "texts": [
+      "Qwen ranking: account for the actual sampling path",
+      "Leave FORCE_HOST_SAMPLING unset; normal rules may still use host fallback\nUse actual prompt lengths for ranking: 71\u2013109 tokens instead of the 824-token proxy\nMatch runtime MLP padding and the reported mesh-axis bandwidth weights\nCharge a calibrated 3 ms per extra replica per decode step on the host path\nWithin 1% predicted cost, prefer fewer chips, then fewer replicas\nDP complete: 126/126 successful runs after the G32 retry; validation passed\nLong context complete: 105/105 runs; AUTO misses the best mesh at 16K"
+    ],
+    "tables": [],
+    "notes": "Qwen2.5-7B revised-ranking DP under default sampling: FORCE_HOST_SAMPLING unset in ranking and execution. Normal vocabulary/mesh constraints permit host fallback; not device-only sampling. 42 supported plans, 8 global batches, 3 successful repetitions per plan, 126/126 total. The previously failed G32 1x2/DP2 r1 succeeded on retry on 2026-10-27 at 16:53 UTC with 909.09 aggregate decode tok/s. Its other repeats are 879.09 and 887.66, so the new median is 887.66 tok/s, 92.1239% of the G32 best 963.55 tok/s. The other 125 successful observations are unchanged. All retry attempts remain in the audit logs; retries are not extra independent samples. Validation now passes complete coverage and AUTO within 1% of the fastest median decode throughput at every batch. AUTO maximum gap is 0.1884% at G16. G128 has only one supported candidate. DP uses short question prompts, performance precision, trace, 1024 cache limit, 200 generation steps. Ranking uses actual prompt lengths 71\u2013109 instead of the earlier 824-token proxy. The 3 ms per-extra-replica host-path constant was calibrated from repetition 1 of the earlier default-policy DP sweep; it is a lumped synchronization/readback residual, not an isolated CPU argmax measurement. Repeats 2/3 of that earlier sweep are retrospective checks. This is not pooled with the earlier sweep or forced-host data. Sources: experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv; experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json.\nQwen2.5-7B default-sampling long-context suite: FORCE_HOST_SAMPLING unset in ranking and execution; host fallback is allowed. 105/105 successful fresh-process runs = 7 workloads \u00d7 (AUTO + 4 forced meshes) \u00d7 3 repetitions. DP disabled, full layers, performance precision, trace, exact-token prompts, fixed output lengths with EOS disabled. Sources and prompts were frozen; the seven fixtures match the earlier host-forced long-context suite, but these measurements remain separate and are not a controlled sampling-only ablation. All forced meshes use the Auto-Shard execution backend and live placement selection; this is not a comparison with stock implementation. Timed-phase proxy per sample = B \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms; medians are taken after per-run summation. Compilation and first decode iteration excluded; not full request latency. Min\u2013max whiskers are observed ranges, not confidence intervals. Selection ratios use forced-mesh medians for both numerator and denominator: median(selected mesh forced run) / minimum forced-mesh median. Separate AUTO executions are not a fifth heatmap row, avoiding run-to-run timing variation in the selection metric. AUTO chooses 1x2 in short/medium/short_long_output and 2x2 in long/very_long/long_short_output/batch4, consistently across all three repetitions. Fastest forced mesh: 1x2 for five cases, 1x4 for very_long and long_short_output. Exact winner 3/7 workloads; within 1% of best selected-mesh cost 5/7. At 16K/128 selected cost is 8.475% above best; at 16K/32 it is 48.486% above best. Separate actual AUTO medians are 8.548% and 48.831% above best forced medians, respectively. DP validation passed before these runs launched; complete queue finished at 2026-10-27 21:54 UTC. Source: experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv."
+  },
+  {
+    "number": 8,
+    "id": 263,
+    "texts": [
+      "Revised Qwen AUTO stays within 0.19% of the best",
+      "Default-policy DP complete \u00b7 126/126 successful runs \u00b7 all 42 plans have 3/3 repeats",
+      "AUTO: 1\u00d72 / DP1 at G1\u201332; 1\u00d72 / DP2 at G64; 1\u00d71 / DP4 at G128. Validation passed.",
+      "* / green border = AUTO. Grey = unsupported. G32 / 1\u00d72 / DP2 retry: 909.09 tok/s; new median: 887.66 tok/s (92.1%).\nSource: qwen_sampling_ranking_20261026/generated/dp/results.csv. G128 has only one supported candidate."
+    ],
+    "tables": [],
+    "notes": "Qwen2.5-7B revised-ranking DP under default sampling: FORCE_HOST_SAMPLING unset in ranking and execution. Normal vocabulary/mesh constraints permit host fallback; not device-only sampling. 42 supported plans, 8 global batches, 3 successful repetitions per plan, 126/126 total. The previously failed G32 1x2/DP2 r1 succeeded on retry on 2026-10-27 at 16:53 UTC with 909.09 aggregate decode tok/s. Its other repeats are 879.09 and 887.66, so the new median is 887.66 tok/s, 92.1239% of the G32 best 963.55 tok/s. The other 125 successful observations are unchanged. All retry attempts remain in the audit logs; retries are not extra independent samples. Validation now passes complete coverage and AUTO within 1% of the fastest median decode throughput at every batch. AUTO maximum gap is 0.1884% at G16. G128 has only one supported candidate. DP uses short question prompts, performance precision, trace, 1024 cache limit, 200 generation steps. Ranking uses actual prompt lengths 71\u2013109 instead of the earlier 824-token proxy. The 3 ms per-extra-replica host-path constant was calibrated from repetition 1 of the earlier default-policy DP sweep; it is a lumped synchronization/readback residual, not an isolated CPU argmax measurement. Repeats 2/3 of that earlier sweep are retrospective checks. This is not pooled with the earlier sweep or forced-host data. Sources: experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv; experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json.\n[\n  {\n    \"batch\": 1,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 33.87,\n    \"best_complete_tok_s\": 33.87,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 4,\n    \"total_plans\": 4\n  },\n  {\n    \"batch\": 2,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 67.61,\n    \"best_complete_tok_s\": 67.61,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 6,\n    \"total_plans\": 6\n  },\n  {\n    \"batch\": 4,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 134.4,\n    \"best_complete_tok_s\": 134.4,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 7,\n    \"total_plans\": 7\n  },\n  {\n    \"batch\": 8,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 267.18,\n    \"best_complete_tok_s\": 267.18,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 7,\n    \"total_plans\": 7\n  },\n  {\n    \"batch\": 16,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 519.25,\n    \"best_complete_tok_s\": 520.23,\n    \"auto_pct_best\": 99.81162178267304,\n    \"complete_plans\": 7,\n    \"total_plans\": 7\n  },\n  {\n    \"batch\": 32,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 1,\n    \"auto_tok_s\": 963.55,\n    \"best_complete_tok_s\": 963.55,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 7,\n    \"total_plans\": 7\n  },\n  {\n    \"batch\": 64,\n    \"auto_shape\": \"1x2\",\n    \"auto_dp\": 2,\n    \"auto_tok_s\": 1504.85,\n    \"best_complete_tok_s\": 1504.85,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 3,\n    \"total_plans\": 3\n  },\n  {\n    \"batch\": 128,\n    \"auto_shape\": \"1x1\",\n    \"auto_dp\": 4,\n    \"auto_tok_s\": 1830.96,\n    \"best_complete_tok_s\": 1830.96,\n    \"auto_pct_best\": 100.0,\n    \"complete_plans\": 1,\n    \"total_plans\": 1\n  }\n]"
+  },
+  {
+    "number": 9,
+    "id": 264,
+    "texts": [
+      "Qwen default sampling: long-context selection gaps",
+      "105/105 successful runs \u00b7 7 workloads \u00d7 5 configurations \u00d7 3 repeats \u00b7 default sampling, DP disabled",
+      "Selected mesh is within 1% of best in 5/7 workloads; both 16K cases favor 1\u00d74, while AUTO selects 2\u00d72.",
+      "Each column: forced-mesh median timed-phase cost / fastest forced-mesh median. Green border = AUTO choice; 1.00\u00d7 is best.\nS = prompt tokens; D = requested decode steps; B = batch. Proxy = B \u00d7 TTFT + (D\u22121) \u00d7 TPOT. Full results and sources in notes."
+    ],
+    "tables": [],
+    "notes": "Qwen2.5-7B default-sampling long-context suite: FORCE_HOST_SAMPLING unset in ranking and execution; host fallback is allowed. 105/105 successful fresh-process runs = 7 workloads \u00d7 (AUTO + 4 forced meshes) \u00d7 3 repetitions. DP disabled, full layers, performance precision, trace, exact-token prompts, fixed output lengths with EOS disabled. Sources and prompts were frozen; the seven fixtures match the earlier host-forced long-context suite, but these measurements remain separate and are not a controlled sampling-only ablation. All forced meshes use the Auto-Shard execution backend and live placement selection; this is not a comparison with stock implementation. Timed-phase proxy per sample = B \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms; medians are taken after per-run summation. Compilation and first decode iteration excluded; not full request latency. Min\u2013max whiskers are observed ranges, not confidence intervals. Selection ratios use forced-mesh medians for both numerator and denominator: median(selected mesh forced run) / minimum forced-mesh median. Separate AUTO executions are not a fifth heatmap row, avoiding run-to-run timing variation in the selection metric. AUTO chooses 1x2 in short/medium/short_long_output and 2x2 in long/very_long/long_short_output/batch4, consistently across all three repetitions. Fastest forced mesh: 1x2 for five cases, 1x4 for very_long and long_short_output. Exact winner 3/7 workloads; within 1% of best selected-mesh cost 5/7. At 16K/128 selected cost is 8.475% above best; at 16K/32 it is 48.486% above best. Separate actual AUTO medians are 8.548% and 48.831% above best forced medians, respectively. DP validation passed before these runs launched; complete queue finished at 2026-10-27 21:54 UTC. Source: experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv.\n[\n  {\n    \"case\": \"short\",\n    \"S\": 128,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 3773.14,\n    \"best_forced_ms\": 3773.14,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 3791.78\n  },\n  {\n    \"case\": \"medium\",\n    \"S\": 2048,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 4195.5,\n    \"best_forced_ms\": 4195.5,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 4200.33\n  },\n  {\n    \"case\": \"long\",\n    \"S\": 8192,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 5612.5,\n    \"best_forced_ms\": 5609.58,\n    \"selected_over_best\": 1.0005205380794997,\n    \"actual_auto_ms\": 5563.74\n  },\n  {\n    \"case\": \"very_long\",\n    \"S\": 16384,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x4\",\n    \"selected_forced_ms\": 7852.65,\n    \"best_forced_ms\": 7239.110000000001,\n    \"selected_over_best\": 1.0847535125174226,\n    \"actual_auto_ms\": 7857.94\n  },\n  {\n    \"case\": \"short_long_output\",\n    \"S\": 128,\n    \"D\": 512,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 15216.11,\n    \"best_forced_ms\": 15216.11,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 15124.35\n  },\n  {\n    \"case\": \"long_short_output\",\n    \"S\": 16384,\n    \"D\": 32,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x4\",\n    \"selected_forced_ms\": 4784.96,\n    \"best_forced_ms\": 3222.49,\n    \"selected_over_best\": 1.48486418887258,\n    \"actual_auto_ms\": 4796.05\n  },\n  {\n    \"case\": \"batch4\",\n    \"S\": 2048,\n    \"D\": 128,\n    \"B\": 4,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 5431.07,\n    \"best_forced_ms\": 5386.9,\n    \"selected_over_best\": 1.00819952106035,\n    \"actual_auto_ms\": 5412.23\n  }\n]"
+  },
+  {
+    "number": 10,
+    "id": 265,
+    "texts": [
+      "Long context: AUTO misses the 1\u00d74 winner at 16K",
+      "Default sampling \u00b7 selected-mesh and best-mesh costs use matched forced-run medians",
+      "At 16K / 32 output steps, 1\u00d74 takes 3.222 s versus 4.785 s for the selected 2\u00d72 mesh.",
+      "S / D / B = prompt tokens / requested decode steps / batch. Extra cost = selected / best \u2212 1.\nThese are forced-mesh medians, not the timings of separate AUTO executions. Three successful repeats per cell."
+    ],
+    "tables": [
+      [
+        [
+          "S / D / B",
+          "AUTO\nmesh",
+          "Fastest\nmesh",
+          "Selected\ncost (s)",
+          "Best\ncost (s)",
+          "Extra\ncost"
+        ],
+        [
+          "128 / 128 / 1",
+          "1\u00d72",
+          "1\u00d72",
+          "3.773",
+          "3.773",
+          "0.00%"
+        ],
+        [
+          "2,048 / 128 / 1",
+          "1\u00d72",
+          "1\u00d72",
+          "4.196",
+          "4.196",
+          "0.00%"
+        ],
+        [
+          "8,192 / 128 / 1",
+          "2\u00d72",
+          "1\u00d72",
+          "5.612",
+          "5.610",
+          "0.05%"
+        ],
+        [
+          "16,384 / 128 / 1",
+          "2\u00d72",
+          "1\u00d74",
+          "7.853",
+          "7.239",
+          "8.48%"
+        ],
+        [
+          "128 / 512 / 1",
+          "1\u00d72",
+          "1\u00d72",
+          "15.216",
+          "15.216",
+          "0.00%"
+        ],
+        [
+          "16,384 / 32 / 1",
+          "2\u00d72",
+          "1\u00d74",
+          "4.785",
+          "3.222",
+          "48.49%"
+        ],
+        [
+          "2,048 / 128 / 4",
+          "2\u00d72",
+          "1\u00d72",
+          "5.431",
+          "5.387",
+          "0.82%"
+        ]
+      ]
+    ],
+    "notes": "Qwen2.5-7B default-sampling long-context suite: FORCE_HOST_SAMPLING unset in ranking and execution; host fallback is allowed. 105/105 successful fresh-process runs = 7 workloads \u00d7 (AUTO + 4 forced meshes) \u00d7 3 repetitions. DP disabled, full layers, performance precision, trace, exact-token prompts, fixed output lengths with EOS disabled. Sources and prompts were frozen; the seven fixtures match the earlier host-forced long-context suite, but these measurements remain separate and are not a controlled sampling-only ablation. All forced meshes use the Auto-Shard execution backend and live placement selection; this is not a comparison with stock implementation. Timed-phase proxy per sample = B \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms; medians are taken after per-run summation. Compilation and first decode iteration excluded; not full request latency. Min\u2013max whiskers are observed ranges, not confidence intervals. Selection ratios use forced-mesh medians for both numerator and denominator: median(selected mesh forced run) / minimum forced-mesh median. Separate AUTO executions are not a fifth heatmap row, avoiding run-to-run timing variation in the selection metric. AUTO chooses 1x2 in short/medium/short_long_output and 2x2 in long/very_long/long_short_output/batch4, consistently across all three repetitions. Fastest forced mesh: 1x2 for five cases, 1x4 for very_long and long_short_output. Exact winner 3/7 workloads; within 1% of best selected-mesh cost 5/7. At 16K/128 selected cost is 8.475% above best; at 16K/32 it is 48.486% above best. Separate actual AUTO medians are 8.548% and 48.831% above best forced medians, respectively. DP validation passed before these runs launched; complete queue finished at 2026-10-27 21:54 UTC. Source: experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv.\n[\n  {\n    \"case\": \"short\",\n    \"S\": 128,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 3773.14,\n    \"best_forced_ms\": 3773.14,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 3791.78\n  },\n  {\n    \"case\": \"medium\",\n    \"S\": 2048,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 4195.5,\n    \"best_forced_ms\": 4195.5,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 4200.33\n  },\n  {\n    \"case\": \"long\",\n    \"S\": 8192,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 5612.5,\n    \"best_forced_ms\": 5609.58,\n    \"selected_over_best\": 1.0005205380794997,\n    \"actual_auto_ms\": 5563.74\n  },\n  {\n    \"case\": \"very_long\",\n    \"S\": 16384,\n    \"D\": 128,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x4\",\n    \"selected_forced_ms\": 7852.65,\n    \"best_forced_ms\": 7239.110000000001,\n    \"selected_over_best\": 1.0847535125174226,\n    \"actual_auto_ms\": 7857.94\n  },\n  {\n    \"case\": \"short_long_output\",\n    \"S\": 128,\n    \"D\": 512,\n    \"B\": 1,\n    \"auto_mesh\": \"1x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 15216.11,\n    \"best_forced_ms\": 15216.11,\n    \"selected_over_best\": 1.0,\n    \"actual_auto_ms\": 15124.35\n  },\n  {\n    \"case\": \"long_short_output\",\n    \"S\": 16384,\n    \"D\": 32,\n    \"B\": 1,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x4\",\n    \"selected_forced_ms\": 4784.96,\n    \"best_forced_ms\": 3222.49,\n    \"selected_over_best\": 1.48486418887258,\n    \"actual_auto_ms\": 4796.05\n  },\n  {\n    \"case\": \"batch4\",\n    \"S\": 2048,\n    \"D\": 128,\n    \"B\": 4,\n    \"auto_mesh\": \"2x2\",\n    \"best_mesh\": \"1x2\",\n    \"selected_forced_ms\": 5431.07,\n    \"best_forced_ms\": 5386.9,\n    \"selected_over_best\": 1.00819952106035,\n    \"actual_auto_ms\": 5412.23\n  }\n]"
+  },
+  {
+    "number": 11,
+    "id": 266,
+    "texts": [
+      "Qwen default sampling: prefill versus decode",
+      "Batch 1 \u00b7 128 requested decode steps \u00b7 default sampling \u00b7 medians and observed min\u2013max of three repeats",
+      "At 16K, 1\u00d74 has faster prefill but slower decode than 2\u00d72; its lower combined cost makes it the winner.",
+      "AUTO uses 1\u00d72 at 128 and 2K tokens, then 2\u00d72 at 8K and 16K. All five curves are separate measured executions.\nProxy = TTFT + 127 \u00d7 TPOT. Compilation and first decode iteration excluded. Default policy allows host fallback."
+    ],
+    "tables": [],
+    "notes": "Qwen2.5-7B default-sampling long-context suite: FORCE_HOST_SAMPLING unset in ranking and execution; host fallback is allowed. 105/105 successful fresh-process runs = 7 workloads \u00d7 (AUTO + 4 forced meshes) \u00d7 3 repetitions. DP disabled, full layers, performance precision, trace, exact-token prompts, fixed output lengths with EOS disabled. Sources and prompts were frozen; the seven fixtures match the earlier host-forced long-context suite, but these measurements remain separate and are not a controlled sampling-only ablation. All forced meshes use the Auto-Shard execution backend and live placement selection; this is not a comparison with stock implementation. Timed-phase proxy per sample = B \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms; medians are taken after per-run summation. Compilation and first decode iteration excluded; not full request latency. Min\u2013max whiskers are observed ranges, not confidence intervals. Selection ratios use forced-mesh medians for both numerator and denominator: median(selected mesh forced run) / minimum forced-mesh median. Separate AUTO executions are not a fifth heatmap row, avoiding run-to-run timing variation in the selection metric. AUTO chooses 1x2 in short/medium/short_long_output and 2x2 in long/very_long/long_short_output/batch4, consistently across all three repetitions. Fastest forced mesh: 1x2 for five cases, 1x4 for very_long and long_short_output. Exact winner 3/7 workloads; within 1% of best selected-mesh cost 5/7. At 16K/128 selected cost is 8.475% above best; at 16K/32 it is 48.486% above best. Separate actual AUTO medians are 8.548% and 48.831% above best forced medians, respectively. DP validation passed before these runs launched; complete queue finished at 2026-10-27 21:54 UTC. Source: experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv.\n,,timed_phase_proxy_ms,timed_phase_proxy_ms,timed_phase_proxy_ms,ttft_ms,ttft_ms,ttft_ms,decode_ms,decode_ms,decode_ms\n,,median,min,max,median,min,max,median,min,max\ncase,variant,,,,,,,,,\nbatch4,1x1,7542.4,7534.51,7555.719999999999,627.03,626.55,628.55,39.64,39.53,39.76\nbatch4,1x2,5386.9,5369.1,5391.76,376.44,376.39,377.08,30.54,30.42,30.6\nbatch4,1x4,5989.21,5988.25,5989.82,193.33,193.09,193.8,41.07,41.06,41.07\nbatch4,2x2,5431.07,5419.18,5433.38,369.91,369.39,370.92,31.1,31.02,31.13\nbatch4,auto,5412.23,5409.56,5438.91,368.49,368.14,368.81,31.01,31.0,31.21\nlong,1x1,7972.76,7939.05,8008.22,2872.44,2869.21,2885.04,40.16,39.92,40.34\nlong,1x2,5609.58,5594.64,5638.63,1691.93,1687.82,1692.74,30.88,30.73,31.07\nlong,1x4,6081.35,6080.34,6087.67,850.48,848.95,851.46,41.2,41.18,41.23\nlong,2x2,5612.5,5568.51,5717.82,1646.75,1643.75,1648.74,31.25,30.88,32.04\nlong,auto,5563.74,5560.72,5687.24,1644.52,1642.77,1644.83,30.86,30.85,31.83\nlong_short_output,1x1,8089.660000000001,8085.710000000001,8109.519999999999,6815.56,6812.85,6825.19,41.1,41.06,41.43\nlong_short_output,1x2,4869.95,4867.65,4877.21,3891.9,3889.91,3893.58,31.55,31.54,31.73\nlong_short_output,1x4,3222.49,3217.69,3225.77,1925.76,1920.96,1927.49,41.83,41.83,41.88\nlong_short_output,2x2,4784.96,4784.67,4796.29,3809.08,3803.52,3810.49,31.65,31.48,31.8\nlong_short_output,auto,4796.05,4787.77,4830.83,3807.15,3803.21,3811.24,31.9,31.76,32.89\nmedium,1x1,5574.25,5557.75,5603.36,621.15,618.72,621.25,39.0,38.89,39.23\nmedium,1x2,4195.5,4170.58,4196.52,384.23,382.71,384.71,30.01,29.81,30.03\nmedium,1x4,5391.17,5389.73,5393.24,217.99,217.19,218.29,40.74,40.72,40.75\nmedium,2x2,4347.1,4314.04,4425.8,379.58,377.04,379.62,31.24,31.0,31.86\nmedium,auto,4200.33,4196.64,4266.95,382.83,382.02,383.98,30.05,30.03,30.59\nshort,1x1,4898.16,4867.69,4941.52,67.09,67.08,67.26,38.04,37.8,38.38\nshort,1x2,3773.14,3769.36,3826.44,46.99,44.42,53.27,29.36,29.31,29.71\nshort,1x4,5149.35,5148.59,5151.56,55.89,55.38,57.59,40.11,40.1,40.11\nshort,2x2,3885.19,3823.77,4097.22,53.54,51.06,54.41,30.19,29.68,31.84\nshort,auto,3791.78,3789.55,3816.77,44.32,44.01,44.87,29.51,29.49,29.7\nshort_long_output,1x1,19414.51,19393.93,19449.8,67.91,67.57,68.05,37.86,37.82,37.93\nshort_long_output,1x2,15216.11,15154.94,15246.78,44.53,44.52,44.67,29.69,29.57,29.75\nshort_long_output,1x4,20597.1,20595.64,20602.77,55.46,54.9,58.55,40.2,40.19,40.21\nshort_long_output,2x2,15290.77,15289.26,15408.54,52.75,51.24,52.99,29.82,29.82,30.05\nshort_long_output,auto,15124.35,15011.73,15379.73,44.62,44.54,44.74,29.51,29.29,30.01\nvery_long,1x1,12077.14,12022.08,12095.58,6802.22,6799.02,6810.0,41.56,41.04,41.68\nvery_long,1x2,7873.37,7852.96,7879.620000000001,3890.55,3888.02,3894.46,31.33,31.22,31.41\nvery_long,1x4,7239.110000000001,7238.389999999999,7244.219999999999,1924.19,1920.9,1925.43,41.87,41.84,41.89\nvery_long,2x2,7852.65,7789.8,7874.969999999999,3807.7,3803.27,3810.97,31.85,31.39,32.0\nvery_long,auto,7857.94,7831.32,7880.51,3804.1,3803.81,3807.96,31.92,31.68,32.1\n"
+  },
+  {
+    "number": 12,
+    "id": 267,
+    "texts": [
+      "Long-Context Runs"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 13,
+    "id": 268,
+    "texts": [],
+    "tables": [],
+    "notes": "Each chip stores 2*layers*(KV_heads/head_shards)*head_dim*token_slots*1.0625 bytes. AUTO has four head shards in all executed logs. Llama: 32 layers, 8 KV heads, head_dim 128; Qwen: 28 layers, 4 KV heads, head_dim 128. BFLOAT8_B includes block exponent overhead at 1.0625 bytes/element. Populated payload is a conceptual token-occupancy size, not incremental physical allocation. The paged cache reserves batch*next_power_of_two(S+D) tokens upfront. Orange steps show this policy for D=128, and markers are the four actual prompt lengths. No hardware memory measurements or new hardware runs were performed for these plots."
+  },
+  {
+    "number": 14,
+    "id": 269,
+    "texts": [],
+    "tables": [],
+    "notes": "Metric: prefill_s. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck."
+  },
+  {
+    "number": 15,
+    "id": 270,
+    "texts": [],
+    "tables": [],
+    "notes": "Metric: decode_ms. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck."
+  },
+  {
+    "number": 16,
+    "id": 271,
+    "texts": [],
+    "tables": [],
+    "notes": "Each column represents one model/S/D/B workload, and each row represents a forced mesh. Cell values are median timed-phase cost divided by the smallest forced-mesh median in that column. All forced-mesh medians use three successful runs. AUTO is an annotation of the selected mesh, not another timing row. Consequently this directly evaluates selection and does not confound it with timing differences between separate AUTO and forced runs on the same mesh. 1.00x is fastest; 2.00x means twice as slow. All 42 selections chose the fastest measured mesh in their workload. Layer-placement optimality and the isolated contribution of the context-cost correction require different experiments."
+  },
+  {
+    "number": 17,
+    "id": 272,
+    "texts": [
+      "Heuristic Baseline: \u201cMemory First\u201d"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 18,
+    "id": 273,
+    "texts": [
+      "Memory-first heuristic: choose the fewest chips",
+      "Try the same chip meshes and tensor placements as Auto-Shard\nReject plans that are illegal or do not fit in device memory\nChoose the feasible plan that uses the fewest chips\nAmong equally sized plans, minimize communication bytes \u00f7 nominal link bandwidth\nUse no calibrated performance parameters\nIn these tests, every model fits on 1 chip, so the heuristic always chooses 1 chip\nAuto-Shard estimates runtime, chooses 4 chips and completes the same work sooner"
+    ],
+    "tables": [],
+    "notes": "The ordering is lexicographic: active chip count first, nominal collective volume/link bandwidth second. Shares Auto-Shard enumerators, legality checks and execution backend. This experiment uses DP=1. Memory feasibility inherits Auto-Shard limitations. Nominal bandwidths are uncalibrated repository cable-class assumptions."
+  },
+  {
+    "number": 19,
+    "id": 274,
+    "texts": [],
+    "tables": [],
+    "notes": "Memory-first uses Auto-Shard candidates, legality and execution, selecting active chip count first and nominal collective bytes/bandwidth second. No calibrated performance constants. All models fit on one active chip for these cases. DP=1, full layers, performance precision, reference backend, host sampling, trace, fixed generation. Three successful repeats per selector/case. 42 matching Llama/Qwen Auto-Shard observations reused from the completed long-context suite; 84 runs measured fresh. Reuse introduces temporal separation. Latest outcome per run ID only; earlier setup failures remain in the JSONL audit log. Timed proxy = batch * printed TTFT + (D-1) * printed decode ms; excludes compilation and the first decode iteration, not full user-visible latency. Whiskers are observed min-max, not confidence intervals.\nSource: experiments/memory_first_20261025/generated/results.jsonl\nRevised: each cell reports 100*(1 - median Auto-Shard time / median heuristic time). The comparison measures latency under different selected chip counts, not fixed-resource efficiency. Explanation of compute/communication tradeoff is an interpretation of the measured result."
+  },
+  {
+    "number": 20,
+    "id": 275,
+    "texts": [],
+    "tables": [],
+    "notes": "Memory-first uses Auto-Shard candidates, legality and execution, selecting active chip count first and nominal collective bytes/bandwidth second. No calibrated performance constants. All models fit on one active chip for these cases. DP=1, full layers, performance precision, reference backend, host sampling, trace, fixed generation. Three successful repeats per selector/case. 42 matching Llama/Qwen Auto-Shard observations reused from the completed long-context suite; 84 runs measured fresh. Reuse introduces temporal separation. Latest outcome per run ID only; earlier setup failures remain in the JSONL audit log. Timed proxy = batch * printed TTFT + (D-1) * printed decode ms; excludes compilation and the first decode iteration, not full user-visible latency. Whiskers are observed min-max, not confidence intervals.\nSource: experiments/memory_first_20261025/generated/results.jsonl"
+  },
+  {
+    "number": 21,
+    "id": 276,
+    "texts": [],
+    "tables": [],
+    "notes": "Memory-first uses Auto-Shard candidates, legality and execution, selecting active chip count first and nominal collective bytes/bandwidth second. No calibrated performance constants. All models fit on one active chip for these cases. DP=1, full layers, performance precision, reference backend, host sampling, trace, fixed generation. Three successful repeats per selector/case. 42 matching Llama/Qwen Auto-Shard observations reused from the completed long-context suite; 84 runs measured fresh. Reuse introduces temporal separation. Latest outcome per run ID only; earlier setup failures remain in the JSONL audit log. Timed proxy = batch * printed TTFT + (D-1) * printed decode ms; excludes compilation and the first decode iteration, not full user-visible latency. Whiskers are observed min-max, not confidence intervals.\nSource: experiments/memory_first_20261025/generated/results.jsonl"
+  },
+  {
+    "number": 22,
+    "id": 277,
+    "texts": [],
+    "tables": [],
+    "notes": "Memory-first uses Auto-Shard candidates, legality and execution, selecting active chip count first and nominal collective bytes/bandwidth second. No calibrated performance constants. All models fit on one active chip for these cases. DP=1, full layers, performance precision, reference backend, host sampling, trace, fixed generation. Three successful repeats per selector/case. 42 matching Llama/Qwen Auto-Shard observations reused from the completed long-context suite; 84 runs measured fresh. Reuse introduces temporal separation. Latest outcome per run ID only; earlier setup failures remain in the JSONL audit log. Timed proxy = batch * printed TTFT + (D-1) * printed decode ms; excludes compilation and the first decode iteration, not full user-visible latency. Whiskers are observed min-max, not confidence intervals.\nSource: experiments/memory_first_20261025/generated/results.jsonl"
+  },
+  {
+    "number": 23,
+    "id": 278,
+    "texts": [
+      "Heuristic Baseline: Max-TP"
+    ],
+    "tables": [],
+    "notes": ""
+  },
+  {
+    "number": 24,
+    "id": 279,
+    "texts": [
+      "Max-TP heuristic: choose the largest feasible mesh",
+      "Enumerate the same chip meshes and tensor placements as Auto-Shard\nApply the same legality and memory checks; keep DP disabled\nChoose the feasible mesh with the most TP chips\nBreak size ties using communication bytes \u00f7 nominal link bandwidth\nUse no calibrated performance parameters; run the same execution backend\nTest Llama 8B, Qwen 7B, Phi 3.5 mini and Llama 1B across seven workloads\nAll 168 comparison entries succeeded: 105 fresh runs and 63 reused baselines"
+    ],
+    "tables": [],
+    "notes": "Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.Ordering: (-TP chips, communication seconds, replicas, shape). The first three models contribute 126 entries including 63 reused analytical; Llama-1B contributes 42 fresh entries."
+  },
+  {
+    "number": 25,
+    "id": 280,
+    "texts": [
+      "Which meshes do AUTO and the heuristics choose?",
+      "Qwen2.5-7B and Llama-3.2-1B \u00b7 heuristic suites use host sampling and DP=1",
+      "Llama 1B was not included in the memory-first suite; no mesh choice is inferred.",
+      "Qwen\u2019s AUTO choice is the same in both suites. Llama 1B AUTO choices come from the max-TP suite.\nEvery reported choice is consistent across 3 successful repeats per workload. Mesh shape counts TP chips; DP is disabled."
+    ],
+    "tables": [
+      [
+        [
+          "Model",
+          "Workload: prompt \u2192 decode tokens",
+          "AUTO",
+          "Memory-first",
+          "Max-TP"
+        ],
+        [
+          "Qwen2.5-7B",
+          "All 7 tested workloads",
+          "1\u00d74\n4 chips",
+          "1\u00d71\n1 chip",
+          "2\u00d72\n4 chips"
+        ],
+        [
+          "Llama-3.2-1B",
+          "128 \u2192 128, 128 \u2192 512,\n2048 \u2192 128; all batch 1",
+          "1\u00d71\n1 chip",
+          "Not tested",
+          "2\u00d72\n4 chips"
+        ],
+        [
+          "Llama-3.2-1B",
+          "8192 \u2192 128, 16384 \u2192 128,\n16384 \u2192 32; all batch 1\n2048 \u2192 128; batch 4",
+          "1\u00d74\n4 chips",
+          "Not tested",
+          "2\u00d72\n4 chips"
+        ]
+      ]
+    ],
+    "notes": "Measured mesh selections from canonical CSVs. All seven cases: short 128/128/B1; medium 2048/128/B1; long 8192/128/B1; very_long 16384/128/B1; short_long_output 128/512/B1; long_short_output 16384/32/B1; batch4 2048/128/B4. There are no Llama-3.2-1B memory-first measurements. Do not treat Not tested as a predicted mesh.\n[\n  {\n    \"source\": \"experiments/memory_first_20261025/generated/results.csv\",\n    \"sha256\": \"7a2ef11d888124a033aad23d6bdde1e637b2099beb9b06c2c43dac94481a4962\",\n    \"selections\": [\n      {\n        \"model\": \"qwen\",\n        \"case\": \"batch4\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"batch4\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"medium\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"medium\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"very_long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"very_long\",\n        \"objective\": \"memory_first\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      }\n    ]\n  },\n  {\n    \"source\": \"experiments/max_tp_20261026/generated/results.csv\",\n    \"sha256\": \"e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc\",\n    \"selections\": [\n      {\n        \"model\": \"qwen\",\n        \"case\": \"batch4\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"batch4\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"medium\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"medium\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"very_long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"qwen\",\n        \"case\": \"very_long\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      }\n    ]\n  },\n  {\n    \"source\": \"experiments/max_tp_20261026/llama1b/generated/results.csv\",\n    \"sha256\": \"b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08\",\n    \"selections\": [\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"batch4\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"batch4\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"long\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"long_short_output\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"medium\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"medium\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"short\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"short\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x1\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"short_long_output\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"very_long\",\n        \"objective\": \"analytical\",\n        \"selected_mesh\": \"1x4\",\n        \"successful_repeats\": 3\n      },\n      {\n        \"model\": \"llama1b\",\n        \"case\": \"very_long\",\n        \"objective\": \"max_tp\",\n        \"selected_mesh\": \"2x2\",\n        \"successful_repeats\": 3\n      }\n    ]\n  }\n]"
+  },
+  {
+    "number": 26,
+    "id": 281,
+    "texts": [
+      "Auto-Shard uses less time than max-TP in all 28 cases",
+      "Cells show % less median timed-phase cost: 100 \u00d7 (1 \u2212 AUTO / max-TP) \u00b7 larger means more time saved",
+      "Max-TP picks 2\u00d72 throughout. AUTO picks 1\u00d74, except Llama 1B short/medium/long-output cases: 1\u00d71.",
+      "First four cases: B=1, D=128; final three vary output length or batch. Proxy = B \u00d7 TTFT + (D\u22121) \u00d7 TPOT.\nThree successful repeats per selector/case. 63 analytical results reused; compilation and first decode iteration excluded."
+    ],
+    "tables": [],
+    "notes": "Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.\nExact max-TP/AUTO ratios: [[1.0929987135935415, 1.13205363356139, 1.2079118605742052, 1.330779947593392, 1.095725367328191, 1.5510726682979572, 1.2088389671683053], [1.1824819302883511, 1.2249224039634103, 1.3539141375395096, 1.5059067231129992, 1.162083931928697, 1.8311623445954506, 1.3427819610136265], [1.0820723918709947, 1.1352094659417973, 1.2941376228290133, 1.4441281750939934, 1.0976360301797479, 1.5838564613906647, 1.2396766653681341], [1.12016549976574, 1.1161107539937625, 1.1215751873891249, 1.205285089584238, 1.0996705634925201, 1.4021946564885495, 1.0980410190379841]]"
+  },
+  {
+    "number": 27,
+    "id": 282,
+    "texts": [
+      "Max-TP: the time gap widens with longer prompts",
+      "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+      "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+      "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes."
+    ],
+    "tables": [],
+    "notes": "Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.\nPlotted metric: timed_phase_proxy_ms. Raw units are milliseconds.\nmodel,case,objective,count,median,min,max\nllama,long,analytical,3,4988.46,4938.280000000001,4992.94\nllama,long,max_tp,3,6025.62,6015.7300000000005,6026.780000000001\nllama,medium,analytical,3,4181.71,4161.27,4187.54\nllama,medium,max_tp,3,4733.92,4659.59,4735.15\nllama,short,analytical,3,3894.57,3888.7,3926.05\nllama,short,max_tp,3,4256.759999999999,4245.370000000001,4286.94\nllama,very_long,analytical,3,6323.629999999999,6286.65,6376.46\nllama,very_long,max_tp,3,8415.36,8412.76,8486.05\nllama1b,long,analytical,3,1877.11,1861.96,1892.17\nllama1b,long,max_tp,3,2105.32,2094.17,2502.53\nllama1b,medium,analytical,3,1680.12,1651.78,1699.64\nllama1b,medium,max_tp,3,1875.2,1768.0400000000002,2032.32\nllama1b,short,analytical,3,1515.41,1512.78,1531.63\nllama1b,short,max_tp,3,1697.51,1669.63,1843.83\nllama1b,very_long,analytical,3,2234.21,2234.04,2237.84\nllama1b,very_long,max_tp,3,2692.86,2683.3900000000003,2693.35\nphi,long,analytical,3,3680.93,3680.24,3693.79\nphi,long,max_tp,3,4763.63,4757.9,4773.81\nphi,medium,analytical,3,2970.65,2958.36,2986.84\nphi,medium,max_tp,3,3372.3100000000004,3360.75,3394.94\nphi,short,analytical,3,2735.39,2733.81,2742.88\nphi,short,max_tp,3,2959.8900000000003,2954.42,3011.99\nphi,very_long,analytical,3,4883.32,4860.93,4886.24\nphi,very_long,max_tp,3,7052.139999999999,7051.4,7080.049999999999\nqwen,long,analytical,3,4236.31,4236.22,4238.49\nqwen,long,max_tp,3,5735.6,5719.32,5736.9400000000005\nqwen,medium,analytical,3,3534.33,3530.41,3704.69\nqwen,medium,max_tp,3,4329.28,4322.93,4361.31\nqwen,short,analytical,3,3272.05,3269.4100000000003,3306.78\nqwen,short,max_tp,3,3869.14,3816.11,4126.17\nqwen,very_long,analytical,3,5411.63,5402.6900000000005,5416.4400000000005\nqwen,very_long,max_tp,3,8149.41,8136.16,8159.75\n"
+  },
+  {
+    "number": 28,
+    "id": 283,
+    "texts": [
+      "Prefill: longer prompts favor the analytical mesh choice",
+      "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+      "Llama 1B exception: max-TP has faster prefill at 128 and 2K tokens; AUTO still wins on total timed-phase cost.",
+      "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes."
+    ],
+    "tables": [],
+    "notes": "Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.\nPlotted metric: ttft_ms. Raw units are milliseconds.\nmodel,case,objective,count,median,min,max\nllama,long,analytical,3,920.05,920.0,920.65\nllama,long,max_tp,3,1566.92,1562.84,1567.81\nllama,medium,analytical,3,220.06,218.04,220.46\nllama,medium,max_tp,3,340.95,339.05,342.26\nllama,short,analytical,3,48.74,46.47,49.49\nllama,short,max_tp,3,59.41,59.11,60.72\nllama,very_long,analytical,3,2151.17,2149.14,2152.8\nllama,very_long,max_tp,3,3764.56,3762.08,3766.73\nllama1b,long,analytical,3,219.58,218.58,222.3\nllama1b,long,max_tp,3,350.18,349.19,352.42\nllama1b,medium,analytical,3,97.7,93.09,98.57\nllama1b,medium,max_tp,3,76.52,76.4,83.23\nllama1b,short,analytical,3,20.53,20.33,20.62\nllama1b,short,max_tp,3,18.84,18.57,19.9\nllama1b,very_long,analytical,3,524.62,524.61,524.79\nllama1b,very_long,max_tp,3,878.72,878.52,879.3\nphi,long,analytical,3,687.54,686.85,690.24\nphi,long,max_tp,3,1139.07,1139.05,1143.48\nphi,medium,analytical,3,166.49,165.63,167.44\nphi,medium,max_tp,3,245.44,245.34,245.57\nphi,short,analytical,3,38.87,36.51,40.45\nphi,short,max_tp,3,49.05,48.66,51.62\nphi,very_long,analytical,3,1624.5,1621.16,1624.88\nphi,very_long,max_tp,3,2779.12,2776.02,2779.86\nqwen,long,analytical,3,831.08,830.08,831.44\nqwen,long,max_tp,3,1775.74,1772.16,1775.81\nqwen,medium,analytical,3,201.74,199.31,202.03\nqwen,medium,max_tp,3,401.45,401.17,402.44\nqwen,short,analytical,3,37.36,37.26,40.34\nqwen,short,max_tp,3,50.74,48.02,51.52\nqwen,very_long,analytical,3,1908.92,1903.62,1910.24\nqwen,very_long,max_tp,3,4073.43,4072.89,4073.98\n"
+  },
+  {
+    "number": 29,
+    "id": 284,
+    "texts": [
+      "Auto-Shard also lowers steady-state decode time",
+      "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+      "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+      "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes."
+    ],
+    "tables": [],
+    "notes": "Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch \u00d7 printed TTFT + (D\u22121) \u00d7 printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.\nPlotted metric: decode_ms. Raw units are milliseconds.\nmodel,case,objective,count,median,min,max\nllama,long,analytical,3,32.03,31.64,32.07\nllama,long,max_tp,3,35.11,35.03,35.14\nllama,medium,analytical,3,31.21,31.03,31.24\nllama,medium,max_tp,3,34.58,34.02,34.6\nllama,short,analytical,3,30.3,30.23,30.53\nllama,short,max_tp,3,33.05,32.95,33.29\nllama,very_long,analytical,3,32.87,32.55,33.27\nllama,very_long,max_tp,3,36.64,36.6,37.16\nllama1b,long,analytical,3,13.03,12.94,13.17\nllama1b,long,max_tp,3,13.82,13.74,16.93\nllama1b,medium,analytical,3,12.46,12.23,12.65\nllama1b,medium,max_tp,3,14.11,13.32,15.4\nllama1b,short,analytical,3,11.77,11.75,11.9\nllama1b,short,max_tp,3,13.22,12.99,14.37\nllama1b,very_long,analytical,3,13.46,13.46,13.49\nllama1b,very_long,max_tp,3,14.28,14.21,14.29\nphi,long,analytical,3,23.57,23.57,23.65\nphi,long,max_tp,3,28.54,28.46,28.62\nphi,medium,analytical,3,22.08,21.99,22.2\nphi,medium,max_tp,3,24.62,24.53,24.8\nphi,short,analytical,3,21.22,21.22,21.31\nphi,short,max_tp,3,22.92,22.88,23.31\nphi,very_long,analytical,3,25.66,25.51,25.68\nphi,very_long,max_tp,3,33.64,33.64,33.89\nqwen,long,analytical,3,26.82,26.81,26.83\nqwen,long,max_tp,3,31.18,31.08,31.19\nqwen,medium,analytical,3,26.26,26.21,27.58\nqwen,medium,max_tp,3,30.93,30.87,31.18\nqwen,short,analytical,3,25.47,25.45,25.72\nqwen,short,max_tp,3,30.06,29.67,32.09\nqwen,very_long,analytical,3,27.57,27.51,27.66\nqwen,very_long,max_tp,3,32.09,31.99,32.18\n"
+  }
+]

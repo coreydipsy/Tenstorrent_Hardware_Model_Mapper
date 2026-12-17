@@ -1,0 +1,9 @@
+{
+  "eligible": [
+    "dram",
+    "attention_wo_w2",
+    "attention_wo_w4",
+    "attention_wo_w8"
+  ],
+  "rejected": {}
+}

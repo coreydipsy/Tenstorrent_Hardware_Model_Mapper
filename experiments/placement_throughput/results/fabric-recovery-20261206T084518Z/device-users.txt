@@ -1,0 +1,3 @@
+=== /dev/tenstorrent/0 ===
+=== /dev/tenstorrent/1 ===
+=== /dev/tenstorrent/by-id ===

@@ -1,0 +1,45 @@
+{
+  "completed_cells": [
+    {
+      "candidate": "r_auto__a_auto__m_auto",
+      "model": "Qwen2.5-1.5B",
+      "status": "complete"
+    },
+    {
+      "candidate": "r_auto__a_auto__m_dram",
+      "model": "Qwen2.5-1.5B",
+      "status": "complete"
+    },
+    {
+      "candidate": "r_auto__a_auto__m_l1",
+      "model": "Qwen2.5-1.5B",
+      "status": "partial_or_blocked"
+    },
+    {
+      "candidate": "r_auto__a_auto__m_l1",
+      "model": "Qwen2.5-1.5B",
+      "status": "complete"
+    },
+    {
+      "candidate": "r_auto__a_dram__m_auto",
+      "model": "Qwen2.5-1.5B",
+      "status": "complete"
+    },
+    {
+      "candidate": "r_auto__a_dram__m_dram",
+      "model": "Qwen2.5-1.5B",
+      "status": "complete"
+    }
+  ],
+  "failed_cells": [],
+  "full_queue_archive": "unified-27way-current-s-queue-20261208-full.json.gz",
+  "full_queue_archive_sha256": "e790c3b171ab4472aa7afef990d78f5bbc5a5c588bb5b5ed1a2ff37a0da99a40",
+  "full_queue_uncompressed_sha256": "bfc3e519111c040984482ecaaebc59d96f5989a07ec89069c8beb745ac36e3c0",
+  "prediction_sha256": "7947b0c8f57a1eb07ed733c345dd422670fd1948df988e1df8d3fa4304079ee1",
+  "recovery_note": "No experiment worker was alive during the 2026-12-08 recovery audit. The top-level queue had been marked complete although r_auto__a_auto__m_l1 still had two P=2048 timing rows in stale running state; preserve original JSON byte-for-byte in unified-27way-current-s-queue-20261208-original.json.gz. Resumed run completed the two stale repetitions successfully; current-S summary is authoritative for their final status.",
+  "required_candidate_count": 3,
+  "schema": "unified_27way_missing_current_s_plan_v1",
+  "source_commit": "1d3c8a8de73c48a875421c26e98af1da4a6525d6",
+  "status": "complete",
+  "unfinished_runs": []
+}

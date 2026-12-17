@@ -1,0 +1,47 @@
+{
+  "schema": "shape_driven_ranking_summary_v1",
+  "regret_target": 0.05,
+  "studies": [
+    {
+      "model": "Llama-3.2-1B",
+      "mesh": [1, 1],
+      "study_directory": "/tmp/ranking-llama32-n150-20261206-v4",
+      "contexts": [128, 2048],
+      "predicted_choice": [
+        "r_dram__a_dram__m_dram",
+        "r_dram__a_dram__m_dram"
+      ],
+      "measured_best": [
+        "r_dram__a_dram__m_dram",
+        "r_auto__a_dram__m_dram"
+      ],
+      "regret": [0.0, 0.006373586937018505],
+      "passed_target": true
+    },
+    {
+      "model": "Phi-3.5-mini-instruct",
+      "mesh": [1, 1],
+      "study_directory": "/tmp/ranking-phi35-n150-20261206-v1",
+      "contexts": [128, 2048],
+      "predicted_choice": [
+        "r_dram__a_dram__m_dram",
+        "r_dram__a_dram__m_dram"
+      ],
+      "measured_best": [
+        "r_auto__a_dram__m_dram",
+        "r_auto__a_dram__m_dram"
+      ],
+      "regret": [0.0000979731660568487, 0.0013400694155956128],
+      "passed_target": true
+    },
+    {
+      "model": "Llama-3.2-1B",
+      "mesh": [2, 2],
+      "study_directory": "/tmp/ranking-llama32-2x2-20261206-v2",
+      "status": "blocked_hardware",
+      "failure_stage": "baseline_record",
+      "failure": "ETH core e1-6 heartbeat failure during topology discovery (post code 2040000)",
+      "passed_target": null
+    }
+  ]
+}

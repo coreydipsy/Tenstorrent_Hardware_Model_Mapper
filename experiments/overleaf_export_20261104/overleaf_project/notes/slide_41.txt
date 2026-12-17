@@ -1,0 +1,14 @@
+Qwen default sampling: AUTO and both heuristics
+
+Qwen default sampling: AUTO and both heuristics
+
+All seven workloads complete · cells show % less median timed-phase cost with AUTO
+
+Both heuristics are now measured under default sampling: memory-first uses 1×1; max-TP uses 2×2.
+
+42 fresh heuristic runs + 21 AUTO observations from the phase-calibrated sweep; three repeats per selector/case.
+AUTO and heuristic backend versions differ; this is not a controlled selector-only ablation. Details in notes.
+
+SPEAKER NOTES
+Qwen2.5-7B, default sampling (FORCE_HOST_SAMPLING unset), DP disabled, full model, performance precision, trace, seven S/D/B workloads and three successful repeats. New follow-ups contain 21 memory-first and 21 max-TP runs. These two heuristics use the same frozen implementation, candidate legality, workload and default sampling policy. The 21 AUTO observations come from the separately completed phase-calibrated long-context sweep. AUTO uses newer prefill calibration and padding-aware ranking; heuristic backend is the prior frozen max-TP implementation. Thus AUTO-versus-heuristic timing is a versioned empirical comparison, not a controlled selector-only ablation. No forced-host result is substituted for a default-sampling observation. Memory-first chooses1x1; max-TP chooses2x2 throughout. AUTO chooses1x4 for the two16K cases,1x2 otherwise. Use actual AUTO execution medians here, not forced-mesh proxies used in the selection table. Percent less time =100*(1-median(AUTO)/median(heuristic)). Timed proxy B*TTFT+(D-1)*decode excludes compilation and first decode iteration. Whiskers are observed min–max, not confidence intervals. The interrupted disk-full attempt remains in the audit; resumption preserved40successes and finished63/63. Sources: experiments/heuristic_followups_20261028/generated/results.csv; experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv.
+Savings: [[22.51073839230927, 24.403219671142807, 29.5433427676554, 39.831203006893844, 21.851699099412546, 60.10571366000141, 28.442586568973628], [1.6275742444425423, 1.49653979238753, 3.072037196558497, 10.936183144495615, 1.635211626323474, 36.31335895805105, 3.3448706614217727]]

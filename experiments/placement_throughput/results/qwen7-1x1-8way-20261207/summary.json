@@ -1,0 +1,226 @@
+{
+  "analytical_predictions_preserved": true,
+  "candidate_repetitions": {
+    "r_dram__a_dram__m_dram": 6,
+    "r_dram__a_dram__m_l1": 6,
+    "r_dram__a_l1__m_dram": 6,
+    "r_dram__a_l1__m_l1": 6,
+    "r_l1__a_dram__m_dram": 6,
+    "r_l1__a_dram__m_l1": 6,
+    "r_l1__a_l1__m_dram": 6,
+    "r_l1__a_l1__m_l1": 6
+  },
+  "candidate_space": "8 independent DRAM/L1 interleaved residency combinations",
+  "completed_runs": 48,
+  "extended_summary": "experiments/placement_throughput/block_hardware_results/qwen7-1x1-27way-20261207/summary.json",
+  "measured_winner": "r_l1__a_l1__m_l1",
+  "median_decode_ms": {
+    "r_dram__a_dram__m_dram": 38.805,
+    "r_dram__a_dram__m_l1": 37.870000000000005,
+    "r_dram__a_l1__m_dram": 38.545,
+    "r_dram__a_l1__m_l1": 37.875,
+    "r_l1__a_dram__m_dram": 38.55,
+    "r_l1__a_dram__m_l1": 37.71,
+    "r_l1__a_l1__m_dram": 38.5,
+    "r_l1__a_l1__m_l1": 37.485
+  },
+  "min_median_decode_ms": 37.485,
+  "prediction_source": "ranked predictions artifact (analytical cost model, unchanged)",
+  "ranking_metrics": {
+    "all_dram_baseline_candidate": "r_dram__a_dram__m_dram",
+    "all_dram_baseline_median_ms": 38.805,
+    "improvement_vs_all_dram": {
+      "r_dram__a_dram__m_dram": 0.0,
+      "r_dram__a_dram__m_l1": 0.024094833140059148,
+      "r_dram__a_l1__m_dram": 0.006700167504187554,
+      "r_dram__a_l1__m_l1": 0.023965983764978733,
+      "r_l1__a_dram__m_dram": 0.0065713181291071395,
+      "r_l1__a_dram__m_l1": 0.02821801314263623,
+      "r_l1__a_l1__m_dram": 0.007859811879912375,
+      "r_l1__a_l1__m_l1": 0.03401623502126015
+    },
+    "measured_ranked_candidates": [
+      "r_l1__a_l1__m_l1",
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_l1",
+      "r_dram__a_l1__m_l1",
+      "r_l1__a_l1__m_dram",
+      "r_dram__a_l1__m_dram",
+      "r_l1__a_dram__m_dram",
+      "r_dram__a_dram__m_dram"
+    ],
+    "measured_top1": "r_l1__a_l1__m_l1",
+    "measured_top3": [
+      "r_l1__a_l1__m_l1",
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_l1"
+    ],
+    "performance_spread_fraction": 0.03521408563425377,
+    "performance_spread_ms": 1.3200000000000003,
+    "predicted_ranked_candidates": [
+      "r_l1__a_dram__m_l1",
+      "r_l1__a_l1__m_l1",
+      "r_dram__a_dram__m_dram",
+      "r_dram__a_dram__m_l1",
+      "r_l1__a_dram__m_dram",
+      "r_dram__a_l1__m_l1",
+      "r_l1__a_l1__m_dram",
+      "r_dram__a_l1__m_dram"
+    ],
+    "predicted_top1": "r_l1__a_dram__m_l1",
+    "predicted_top3": [
+      "r_l1__a_dram__m_l1",
+      "r_l1__a_l1__m_l1",
+      "r_dram__a_dram__m_dram"
+    ],
+    "predicted_tpot_ms": {
+      "r_dram__a_dram__m_dram": 0.0,
+      "r_dram__a_dram__m_l1": 0.0,
+      "r_dram__a_l1__m_dram": 0.13521111578947367,
+      "r_dram__a_l1__m_l1": 0.06760555789473684,
+      "r_l1__a_dram__m_dram": 0.0,
+      "r_l1__a_dram__m_l1": -0.06760555789473684,
+      "r_l1__a_l1__m_dram": 0.06760555789473684,
+      "r_l1__a_l1__m_l1": -0.06760555789473684
+    },
+    "spearman_rank_correlation": 0.5188745216627708,
+    "top1_selection_accuracy": false,
+    "top3_overlap_count": 2,
+    "top3_selection_accuracy": true
+  },
+  "ranking_status": "complete",
+  "regret_vs_measured_winner": {
+    "r_dram__a_dram__m_dram": 0.03521408563425377,
+    "r_dram__a_dram__m_l1": 0.010270774976657515,
+    "r_dram__a_l1__m_dram": 0.028277977857809944,
+    "r_dram__a_l1__m_l1": 0.010404161664665956,
+    "r_l1__a_dram__m_dram": 0.028411364545818163,
+    "r_l1__a_dram__m_l1": 0.006002400960384291,
+    "r_l1__a_l1__m_dram": 0.027077497665733086,
+    "r_l1__a_l1__m_l1": 0.0
+  },
+  "study": "experiments/placement_throughput/results/qwen7-1x1-8way-20261207",
+  "timing_source": "last Average speed line per completed decoder invocation",
+  "timing_variability": {
+    "r_dram__a_dram__m_dram": {
+      "coefficient_of_variation": 0.015206610030804164,
+      "max_ms": 39.53,
+      "mean_ms": 38.765,
+      "min_ms": 37.92,
+      "stdev_ms": 0.5894842378441234,
+      "values_ms": [
+        38.28,
+        38.41,
+        39.25,
+        37.92,
+        39.2,
+        39.53
+      ]
+    },
+    "r_dram__a_dram__m_l1": {
+      "coefficient_of_variation": 0.01865270692691179,
+      "max_ms": 38.81,
+      "mean_ms": 37.90833333333333,
+      "min_ms": 37.09,
+      "stdev_ms": 0.7070930317543477,
+      "values_ms": [
+        37.36,
+        37.2,
+        38.61,
+        38.81,
+        38.38,
+        37.09
+      ]
+    },
+    "r_dram__a_l1__m_dram": {
+      "coefficient_of_variation": 0.01744528278912959,
+      "max_ms": 39.36,
+      "mean_ms": 38.531666666666666,
+      "min_ms": 37.68,
+      "stdev_ms": 0.6721958213364784,
+      "values_ms": [
+        37.91,
+        39.15,
+        39.06,
+        37.68,
+        38.03,
+        39.36
+      ]
+    },
+    "r_dram__a_l1__m_l1": {
+      "coefficient_of_variation": 0.01954079186848125,
+      "max_ms": 38.69,
+      "mean_ms": 37.815,
+      "min_ms": 36.88,
+      "stdev_ms": 0.7389350445066184,
+      "values_ms": [
+        38.69,
+        36.88,
+        38.45,
+        38.48,
+        37.09,
+        37.3
+      ]
+    },
+    "r_l1__a_dram__m_dram": {
+      "coefficient_of_variation": 0.019387884590210513,
+      "max_ms": 39.62,
+      "mean_ms": 38.655,
+      "min_ms": 37.77,
+      "stdev_ms": 0.7494386788345874,
+      "values_ms": [
+        37.77,
+        39.47,
+        37.97,
+        39.05,
+        38.05,
+        39.62
+      ]
+    },
+    "r_l1__a_dram__m_l1": {
+      "coefficient_of_variation": 0.019444370769323243,
+      "max_ms": 38.63,
+      "mean_ms": 37.70166666666667,
+      "min_ms": 36.9,
+      "stdev_ms": 0.7330851852881018,
+      "values_ms": [
+        38.63,
+        38.35,
+        36.9,
+        36.91,
+        38.29,
+        37.13
+      ]
+    },
+    "r_l1__a_l1__m_dram": {
+      "coefficient_of_variation": 0.01437990540514962,
+      "max_ms": 39.37,
+      "mean_ms": 38.52166666666667,
+      "min_ms": 37.81,
+      "stdev_ms": 0.553937922715372,
+      "values_ms": [
+        38.91,
+        38.16,
+        39.37,
+        38.84,
+        37.81,
+        38.04
+      ]
+    },
+    "r_l1__a_l1__m_l1": {
+      "coefficient_of_variation": 0.02158665071706392,
+      "max_ms": 38.59,
+      "mean_ms": 37.60166666666667,
+      "min_ms": 36.74,
+      "stdev_ms": 0.8116940447127985,
+      "values_ms": [
+        38.12,
+        38.49,
+        36.82,
+        36.85,
+        36.74,
+        38.59
+      ]
+    }
+  }
+}

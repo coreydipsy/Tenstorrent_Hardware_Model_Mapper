@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "suite": "dp",
+  "path_base": "repository_root",
+  "guide": "experiments/DP_RESULTS.md",
+  "experiments": [
+    {
+      "experiment_id": "dp_fixed_micro_historical",
+      "stage": "fixed_micro_batch",
+      "description": "Historical DP/TP comparisons at fixed micro batch and varying global concurrency",
+      "measured_results_markdown": "models/tt_transformers/tt/auto_shard/results.md",
+      "canonical_csv": null,
+      "selection_mode": "mixed_historical",
+      "planned_runs": null
+    },
+    {
+      "experiment_id": "dp_fixed_global_20261022",
+      "stage": "fixed_global_batch",
+      "description": "Forced DP/TP comparisons at global batches 4 and 8",
+      "directory": "experiments/global_batch_20261022",
+      "canonical_csv": "experiments/global_batch_20261022/results.csv",
+      "manifest": "experiments/global_batch_20261022/manifest.json",
+      "summary": "experiments/global_batch_20261022/SUMMARY.md",
+      "selection_mode": "forced",
+      "planned_runs": 54
+    },
+    {
+      "experiment_id": "dp_auto_global_20261023",
+      "stage": "automatic_global_batch",
+      "description": "Measured automatic selections at global batches 1 through 128",
+      "directory": "experiments/global_batch_auto_20261023",
+      "canonical_csv": "experiments/global_batch_auto_20261023/measurements.csv",
+      "manifest": "experiments/global_batch_auto_20261023/manifest.json",
+      "predictions_csv": "experiments/global_batch_auto_20261023/predictions.csv",
+      "summary": "experiments/global_batch_auto_20261023/MEASUREMENTS.md",
+      "selection_mode": "automatic",
+      "planned_runs": 72
+    },
+    {
+      "experiment_id": "dp_reference_global_20261023",
+      "stage": "measured_best_reference",
+      "description": "Alternative DP/TP plans; reuses auto-pick measurements without duplicating them",
+      "directory": "experiments/global_batch_reference_20261023",
+      "canonical_csv": "experiments/global_batch_reference_20261023/measurements.csv",
+      "manifest": "experiments/global_batch_reference_20261023/manifest.json",
+      "summary": "experiments/global_batch_reference_20261023/REFERENCE.md",
+      "selection_mode": "forced_alternative",
+      "planned_runs": 306,
+      "reuses_experiment_id": "dp_auto_global_20261023"
+    },
+    {
+      "experiment_id": "dp_qwen_default_auto_20261026",
+      "stage": "qwen_default_sampling_auto",
+      "description": "Qwen DP/TP with FORCE_HOST_SAMPLING unset; separate from forced-host results",
+      "directory": "experiments/qwen_default_sampling_20261026/auto",
+      "canonical_csv": "experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+      "manifest": "experiments/qwen_default_sampling_20261026/manifest.json",
+      "summary": "experiments/qwen_default_sampling_20261026/SUMMARY.md",
+      "selection_mode": "automatic_default_sampling",
+      "sampling_policy": "default",
+      "planned_runs": 24
+    },
+    {
+      "experiment_id": "dp_qwen_default_reference_20261026",
+      "stage": "qwen_default_sampling_reference",
+      "description": "Qwen DP/TP with FORCE_HOST_SAMPLING unset; separate from forced-host results",
+      "directory": "experiments/qwen_default_sampling_20261026/reference",
+      "canonical_csv": "experiments/qwen_default_sampling_20261026/reference/measurements.csv",
+      "manifest": "experiments/qwen_default_sampling_20261026/manifest.json",
+      "summary": "experiments/qwen_default_sampling_20261026/SUMMARY.md",
+      "selection_mode": "forced_alternative_default_sampling",
+      "sampling_policy": "default",
+      "planned_runs": 102
+    }
+  ]
+}

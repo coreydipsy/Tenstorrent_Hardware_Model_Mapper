@@ -1,0 +1,3 @@
+=== /sys/class/tenstorrent/tenstorrent!0 ===
+card=asic_id=serial=arc_version=eth_version=fw_bundle_version=m3_app_version=m3_bootloader_version=tt_flash_version==== /sys/class/tenstorrent/tenstorrent!1 ===
+card=asic_id=serial=arc_version=eth_version=fw_bundle_version=m3_app_version=m3_bootloader_version=tt_flash_version=

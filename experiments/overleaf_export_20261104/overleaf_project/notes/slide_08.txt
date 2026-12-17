@@ -1,0 +1,6 @@
+Prefill time versus prompt length
+
+
+
+SPEAKER NOTES
+Metric: prefill_s. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck.

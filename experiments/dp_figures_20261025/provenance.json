@@ -1,0 +1,54 @@
+{
+  "sources": {
+    "fixed_global": {
+      "source": "experiments/global_batch_20261022/results.csv",
+      "snapshot": "data/fixed_global.csv",
+      "sha256": "7ec78e324d40c68aa3ee93cd9965b04b61d4d01a5cdf5390253ebddf5254af46"
+    },
+    "automatic": {
+      "source": "experiments/global_batch_auto_20261023/measurements.csv",
+      "snapshot": "data/automatic.csv",
+      "sha256": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a"
+    },
+    "reference": {
+      "source": "experiments/global_batch_reference_20261023/measurements.csv",
+      "snapshot": "data/reference.csv",
+      "sha256": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c"
+    },
+    "candidates": {
+      "source": "experiments/global_batch_reference_20261023/candidates.json",
+      "snapshot": "data/candidates.json",
+      "sha256": "6fbb3fcce61b694af12ff5602218c30be1560a1c2900b3a3134c73a4635952e9"
+    }
+  },
+  "slides": [
+    {
+      "name": "01_matched_global_batch",
+      "description": "Separate initial experiment at global batches 4 and 8. Bars compare TP4/DP1, TP2/DP2, TP1/DP4 on four chips."
+    },
+    {
+      "name": "02_auto_throughput",
+      "description": "Aggregate decode throughput (tok/s) for auto-selected plans. Missing Qwen global batch 64 is not interpolated. Latency excludes prefill."
+    },
+    {
+      "name": "03_auto_latency",
+      "description": "Decode iteration latency (ms) for auto-selected plans. Missing Qwen global batch 64 is not interpolated. Latency excludes prefill."
+    },
+    {
+      "name": "04_llama_candidate_comparison",
+      "description": "All supported candidates for Llama-3.1-8B; percentages normalize decode throughput within each global batch. Auto-selection is marked with an asterisk. Grey cells are unsupported; amber is missing measured data."
+    },
+    {
+      "name": "05_qwen_candidate_comparison",
+      "description": "All supported candidates for Qwen2.5-7B; percentages normalize decode throughput within each global batch. Auto-selection is marked with an asterisk. Grey cells are unsupported; amber is missing measured data."
+    },
+    {
+      "name": "06_phi_candidate_comparison",
+      "description": "All supported candidates for Phi-3.5-mini; percentages normalize decode throughput within each global batch. Auto-selection is marked with an asterisk. Grey cells are unsupported; amber is missing measured data."
+    }
+  ],
+  "method": "Successful samples only; median and observed min\u2013max, not confidence intervals. Earlier sweep kept separate.",
+  "auto_successful": 69,
+  "reference_successful": 306,
+  "unmeasured": "Qwen G64 TP2/DP2"
+}

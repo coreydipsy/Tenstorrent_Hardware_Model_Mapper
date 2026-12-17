@@ -1,0 +1,4 @@
+status=aborted_pre_device
+reason=runner_model_identity_mismatch
+detail=The invocation used model=Llama-3.1-8B, while the admitted identity is Llama-3.1-8B-Instruct. The first rejected candidate failed pinning before device/model construction; no placement kernel ran.
+replacement=llama31-1x4-residency-repeats-20261207-v2

@@ -1,0 +1,40 @@
+Running main() from gmock_main.cc
+Note: Google Test filter = PhysicalDiscovery.PrintHostTopology
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PhysicalDiscovery
+[ RUN      ] PhysicalDiscovery.PrintHostTopology
+2026-12-08 13:15:03.483 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:228)
+2026-12-08 13:15:03.483 | info     |             UMD | Cluster constructor started. (cluster.cpp:335)
+2026-12-08 13:15:03.483 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-08 13:15:03.483 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-08 13:15:03.484 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-08 13:15:03.501 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-08 13:15:03.649 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1}/[0, 1] and remote chip ids {2, 3} (cluster.cpp:168)
+2026-12-08 13:15:03.649 | info     |             UMD | IOMMU: disabled (cluster.cpp:142)
+2026-12-08 13:15:03.649 | info     |             UMD | KMD version: 2.4.1 (cluster.cpp:145)
+2026-12-08 13:15:03.649 | info     |             UMD | Cluster constructor completed. (cluster.cpp:507)
+2026-12-08 13:15:03.651 | info     |             UMD | Starting devices in cluster (cluster.cpp:999)
+2026-12-08 13:15:03.662 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1007)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-08 13:15:03.694 | info     |            Test | === Host Topology === (test_physical_system_descriptor.cpp:234)
+2026-12-08 13:15:03.694 | info     |            Test | boromir.cps.tum.de: {} (test_physical_system_descriptor.cpp:245)
+2026-12-08 13:15:03.694 | info     |            Test | === End Host Topology === (test_physical_system_descriptor.cpp:247)
+[       OK ] PhysicalDiscovery.PrintHostTopology (211 ms)
+[----------] 1 test from PhysicalDiscovery (211 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (211 ms total)
+[  PASSED  ] 1 test.
+2026-12-08 13:15:03.694 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:512)
+2026-12-08 13:15:03.694 | info     |             UMD | Closing devices in cluster (cluster.cpp:1012)
+2026-12-08 13:15:03.727 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1021)
+2026-12-08 13:15:03.727 | info     |             UMD | Cluster destructor started. (cluster.cpp:729)
+2026-12-08 13:15:03.727 | info     |             UMD | Cluster destructor completed. (cluster.cpp:732)

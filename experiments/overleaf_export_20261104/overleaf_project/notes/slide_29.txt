@@ -1,0 +1,44 @@
+Activation residency: DRAM or L1
+
+Activation residency: DRAM or L1
+
+03
+
+During decode, each activation role can now choose where intermediate tensors live.
+
+Residual
+
+Hidden state + adds
+
+DRAM
+
+or
+
+L1
+
+Attention
+
+Attention + input norm
+
+DRAM
+
+or
+
+L1
+
+MLP
+
+MLP + input norm
+
+DRAM
+
+or
+
+L1
+
+All 8 combinations are supported.
+
+Defaults to DRAM. Layout changes are decode-only; prefill, weights and KV cache retain existing placement.
+
+SPEAKER NOTES
+ActivationResidency is immutable and resolves a shared default plus independent role overrides. Env vars: AUTO_SHARD_ACT_MEM (default dram), AUTO_SHARD_RESIDUAL_MEM, AUTO_SHARD_ATTENTION_MEM, AUTO_SHARD_MLP_MEM. Explicit policy/mapping takes precedence over environment. role settings freeze at model construction / trace capture. Decoder applies memory conversions at module boundaries before residual additions. The implementation does not change prefill, KV cache, weights, or final LM head memory policy. Source: docs/data-placement/README.md and act_layout.py.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

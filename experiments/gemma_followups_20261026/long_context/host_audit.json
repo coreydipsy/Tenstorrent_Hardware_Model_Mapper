@@ -1,0 +1,401 @@
+[
+  {
+    "id": "gemma_short_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_short_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_short_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_short_2x2_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_short_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_short_long_output_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_short_long_output_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_short_long_output_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_short_long_output_2x2_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_short_long_output_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_medium_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_medium_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_medium_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_medium_2x2_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_medium_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_long_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_long_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_long_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_long_2x2_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_long_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_very_long_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_very_long_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_very_long_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_very_long_2x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(2, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_very_long_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_long_short_output_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_long_short_output_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_long_short_output_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_long_short_output_2x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(2, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_long_short_output_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_batch4_auto_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_batch4_1x1_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 1)] has a legal sharding"
+  },
+  {
+    "id": "gemma_batch4_1x2_r1",
+    "status": "infeasible",
+    "reason": "no candidate mesh can run this model: none of [(1, 2)] has a legal sharding"
+  },
+  {
+    "id": "gemma_batch4_2x2_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  },
+  {
+    "id": "gemma_batch4_1x4_r1",
+    "status": "feasible",
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": null
+    }
+  }
+]

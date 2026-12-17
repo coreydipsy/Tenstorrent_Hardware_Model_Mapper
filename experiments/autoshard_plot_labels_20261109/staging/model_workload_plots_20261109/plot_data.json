@@ -1,0 +1,2354 @@
+[
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 3894.57,
+    "run_ids": [
+      "llama_short_analytical_r1",
+      "llama_short_analytical_r2",
+      "llama_short_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 15588.24,
+    "run_ids": [
+      "llama_short_long_output_analytical_r1",
+      "llama_short_long_output_analytical_r2",
+      "llama_short_long_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 4181.71,
+    "run_ids": [
+      "llama_medium_analytical_r1",
+      "llama_medium_analytical_r2",
+      "llama_medium_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 4988.46,
+    "run_ids": [
+      "llama_long_analytical_r1",
+      "llama_long_analytical_r2",
+      "llama_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 6323.629999999999,
+    "run_ids": [
+      "llama_very_long_analytical_r1",
+      "llama_very_long_analytical_r2",
+      "llama_very_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 3163.14,
+    "run_ids": [
+      "llama_long_short_output_analytical_r1",
+      "llama_long_short_output_analytical_r2",
+      "llama_long_short_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 4818.21,
+    "run_ids": [
+      "llama_batch4_analytical_r1",
+      "llama_batch4_analytical_r2",
+      "llama_batch4_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2591146134233044,
+    "median_ms": 4903.709999999999,
+    "run_ids": [
+      "llama_short_memory_first_r1",
+      "llama_short_memory_first_r2",
+      "llama_short_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2598029027010105,
+    "median_ms": 19638.11,
+    "run_ids": [
+      "llama_short_long_output_memory_first_r1",
+      "llama_short_long_output_memory_first_r2",
+      "llama_short_long_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.355065272340741,
+    "median_ms": 5666.49,
+    "run_ids": [
+      "llama_medium_memory_first_r1",
+      "llama_medium_memory_first_r2",
+      "llama_medium_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.680338220613175,
+    "median_ms": 8382.3,
+    "run_ids": [
+      "llama_long_memory_first_r1",
+      "llama_long_memory_first_r2",
+      "llama_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 2.0780864788104303,
+    "median_ms": 13141.05,
+    "run_ids": [
+      "llama_very_long_memory_first_r1",
+      "llama_very_long_memory_first_r2",
+      "llama_very_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 2.8145039422851976,
+    "median_ms": 8902.67,
+    "run_ids": [
+      "llama_long_short_output_memory_first_r1",
+      "llama_long_short_output_memory_first_r2",
+      "llama_long_short_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.648176397458807,
+    "median_ms": 7941.259999999999,
+    "run_ids": [
+      "llama_batch4_memory_first_r1",
+      "llama_batch4_memory_first_r2",
+      "llama_batch4_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0929987135935415,
+    "median_ms": 4256.759999999999,
+    "run_ids": [
+      "llama_short_max_tp_r1",
+      "llama_short_max_tp_r2",
+      "llama_short_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.095725367328191,
+    "median_ms": 17080.43,
+    "run_ids": [
+      "llama_short_long_output_max_tp_r1",
+      "llama_short_long_output_max_tp_r2",
+      "llama_short_long_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.13205363356139,
+    "median_ms": 4733.92,
+    "run_ids": [
+      "llama_medium_max_tp_r1",
+      "llama_medium_max_tp_r2",
+      "llama_medium_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.2079118605742052,
+    "median_ms": 6025.62,
+    "run_ids": [
+      "llama_long_max_tp_r1",
+      "llama_long_max_tp_r2",
+      "llama_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.3307799475933921,
+    "median_ms": 8415.36,
+    "run_ids": [
+      "llama_very_long_max_tp_r1",
+      "llama_very_long_max_tp_r2",
+      "llama_very_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.5510726682979572,
+    "median_ms": 4906.26,
+    "run_ids": [
+      "llama_long_short_output_max_tp_r1",
+      "llama_long_short_output_max_tp_r2",
+      "llama_long_short_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.208838967168305,
+    "median_ms": 5824.44,
+    "run_ids": [
+      "llama_batch4_max_tp_r1",
+      "llama_batch4_max_tp_r2",
+      "llama_batch4_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.008796863325091,
+    "median_ms": 3928.83,
+    "run_ids": [
+      "llama_host_short_max_tp_1x4_r1",
+      "llama_host_short_max_tp_1x4_r2",
+      "llama_host_short_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0011842260575923,
+    "median_ms": 15606.7,
+    "run_ids": [
+      "llama_host_short_long_output_max_tp_1x4_r1",
+      "llama_host_short_long_output_max_tp_1x4_r2",
+      "llama_host_short_long_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.000550014228629,
+    "median_ms": 4184.01,
+    "run_ids": [
+      "llama_host_medium_max_tp_1x4_r1",
+      "llama_host_medium_max_tp_1x4_r2",
+      "llama_host_medium_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0022331541197083,
+    "median_ms": 4999.599999999999,
+    "run_ids": [
+      "llama_host_long_max_tp_1x4_r1",
+      "llama_host_long_max_tp_1x4_r2",
+      "llama_host_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9926640236699491,
+    "median_ms": 6277.24,
+    "run_ids": [
+      "llama_host_very_long_max_tp_1x4_r1",
+      "llama_host_very_long_max_tp_1x4_r2",
+      "llama_host_very_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0016059991021582,
+    "median_ms": 3168.2200000000003,
+    "run_ids": [
+      "llama_host_long_short_output_max_tp_1x4_r1",
+      "llama_host_long_short_output_max_tp_1x4_r2",
+      "llama_host_long_short_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0060624173707664,
+    "median_ms": 4847.42,
+    "run_ids": [
+      "llama_host_batch4_max_tp_1x4_r1",
+      "llama_host_batch4_max_tp_1x4_r2",
+      "llama_host_batch4_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2544311695514523,
+    "median_ms": 4885.469999999999,
+    "run_ids": [
+      "llama_host_short_workload_size_r1",
+      "llama_host_short_workload_size_r2",
+      "llama_host_short_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2570957337069484,
+    "median_ms": 19595.91,
+    "run_ids": [
+      "llama_host_short_long_output_workload_size_r1",
+      "llama_host_short_long_output_workload_size_r2",
+      "llama_host_short_long_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "workload_size",
+    "mesh": "1x2",
+    "relative_to_auto": 1.082870404690904,
+    "median_ms": 4528.25,
+    "run_ids": [
+      "llama_host_medium_workload_size_r1",
+      "llama_host_medium_workload_size_r2",
+      "llama_host_medium_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9958664597891935,
+    "median_ms": 4967.84,
+    "run_ids": [
+      "llama_host_long_workload_size_r1",
+      "llama_host_long_workload_size_r2",
+      "llama_host_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9918211533565374,
+    "median_ms": 6271.91,
+    "run_ids": [
+      "llama_host_very_long_workload_size_r1",
+      "llama_host_very_long_workload_size_r2",
+      "llama_host_very_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9985141346889483,
+    "median_ms": 3158.44,
+    "run_ids": [
+      "llama_host_long_short_output_workload_size_r1",
+      "llama_host_long_short_output_workload_size_r2",
+      "llama_host_long_short_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0089908908079972,
+    "median_ms": 4861.53,
+    "run_ids": [
+      "llama_host_batch4_workload_size_r1",
+      "llama_host_batch4_workload_size_r2",
+      "llama_host_batch4_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2557714972384626,
+    "median_ms": 4890.69,
+    "run_ids": [
+      "llama_host_short_model_workload_r1",
+      "llama_host_short_model_workload_r2",
+      "llama_host_short_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2587585256578038,
+    "median_ms": 19621.83,
+    "run_ids": [
+      "llama_host_short_long_output_model_workload_r1",
+      "llama_host_short_long_output_model_workload_r2",
+      "llama_host_short_long_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "model_workload",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0850345911122483,
+    "median_ms": 4537.3,
+    "run_ids": [
+      "llama_host_medium_model_workload_r1",
+      "llama_host_medium_model_workload_r2",
+      "llama_host_medium_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9975202767988518,
+    "median_ms": 4976.09,
+    "run_ids": [
+      "llama_host_long_model_workload_r1",
+      "llama_host_long_model_workload_r2",
+      "llama_host_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.993084668141558,
+    "median_ms": 6279.9,
+    "run_ids": [
+      "llama_host_very_long_model_workload_r1",
+      "llama_host_very_long_model_workload_r2",
+      "llama_host_very_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9985836858311677,
+    "median_ms": 3158.66,
+    "run_ids": [
+      "llama_host_long_short_output_model_workload_r1",
+      "llama_host_long_short_output_model_workload_r2",
+      "llama_host_long_short_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.029021151008362,
+    "median_ms": 4958.04,
+    "run_ids": [
+      "llama_host_batch4_model_workload_r1",
+      "llama_host_batch4_model_workload_r2",
+      "llama_host_batch4_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "AUTO",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0,
+    "median_ms": 3788.45,
+    "run_ids": [
+      "qwen_phase_short_auto_r1",
+      "qwen_phase_short_auto_r2",
+      "qwen_phase_short_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "AUTO",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0,
+    "median_ms": 15139.6,
+    "run_ids": [
+      "qwen_phase_short_long_output_auto_r1",
+      "qwen_phase_short_long_output_auto_r2",
+      "qwen_phase_short_long_output_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "AUTO",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0,
+    "median_ms": 4213.1900000000005,
+    "run_ids": [
+      "qwen_phase_medium_auto_r1",
+      "qwen_phase_medium_auto_r2",
+      "qwen_phase_medium_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "AUTO",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0,
+    "median_ms": 5603.58,
+    "run_ids": [
+      "qwen_phase_long_auto_r1",
+      "qwen_phase_long_auto_r2",
+      "qwen_phase_long_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 7238.92,
+    "run_ids": [
+      "qwen_phase_very_long_auto_r1",
+      "qwen_phase_very_long_auto_r2",
+      "qwen_phase_very_long_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 3224.34,
+    "run_ids": [
+      "qwen_phase_long_short_output_auto_r1",
+      "qwen_phase_long_short_output_auto_r2",
+      "qwen_phase_long_short_output_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "AUTO",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0,
+    "median_ms": 5400.76,
+    "run_ids": [
+      "qwen_phase_batch4_auto_r1",
+      "qwen_phase_batch4_auto_r2",
+      "qwen_phase_batch4_auto_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2905013923900277,
+    "median_ms": 4889.0,
+    "run_ids": [
+      "qwen_default_short_memory_first_r1",
+      "qwen_default_short_memory_first_r2",
+      "qwen_default_short_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2796183518719122,
+    "median_ms": 19372.910000000003,
+    "run_ids": [
+      "qwen_default_short_long_output_memory_first_r1",
+      "qwen_default_short_long_output_memory_first_r2",
+      "qwen_default_short_long_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.3228076588048483,
+    "median_ms": 5573.24,
+    "run_ids": [
+      "qwen_default_medium_memory_first_r1",
+      "qwen_default_medium_memory_first_r2",
+      "qwen_default_medium_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.4193122967817002,
+    "median_ms": 7953.23,
+    "run_ids": [
+      "qwen_default_long_memory_first_r1",
+      "qwen_default_long_memory_first_r2",
+      "qwen_default_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.6619910152343167,
+    "median_ms": 12031.02,
+    "run_ids": [
+      "qwen_default_very_long_memory_first_r1",
+      "qwen_default_very_long_memory_first_r2",
+      "qwen_default_very_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 2.5066246115484097,
+    "median_ms": 8082.21,
+    "run_ids": [
+      "qwen_default_long_short_output_memory_first_r1",
+      "qwen_default_long_short_output_memory_first_r2",
+      "qwen_default_long_short_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.397479243662003,
+    "median_ms": 7547.45,
+    "run_ids": [
+      "qwen_default_batch4_memory_first_r1",
+      "qwen_default_batch4_memory_first_r2",
+      "qwen_default_batch4_memory_first_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0165450250102286,
+    "median_ms": 3851.13,
+    "run_ids": [
+      "qwen_default_short_max_tp_r1",
+      "qwen_default_short_max_tp_r2",
+      "qwen_default_short_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0166239530766996,
+    "median_ms": 15391.28,
+    "run_ids": [
+      "qwen_default_short_long_output_max_tp_r1",
+      "qwen_default_short_long_output_max_tp_r2",
+      "qwen_default_short_long_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0151927636778781,
+    "median_ms": 4277.2,
+    "run_ids": [
+      "qwen_default_medium_max_tp_r1",
+      "qwen_default_medium_max_tp_r2",
+      "qwen_default_medium_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0316940241774009,
+    "median_ms": 5781.18,
+    "run_ids": [
+      "qwen_default_long_max_tp_r1",
+      "qwen_default_long_max_tp_r2",
+      "qwen_default_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.1227904162499378,
+    "median_ms": 8127.79,
+    "run_ids": [
+      "qwen_default_very_long_max_tp_r1",
+      "qwen_default_very_long_max_tp_r2",
+      "qwen_default_very_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.5701880074681949,
+    "median_ms": 5062.82,
+    "run_ids": [
+      "qwen_default_long_short_output_max_tp_r1",
+      "qwen_default_long_short_output_max_tp_r2",
+      "qwen_default_long_short_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0346062406031744,
+    "median_ms": 5587.66,
+    "run_ids": [
+      "qwen_default_batch4_max_tp_r1",
+      "qwen_default_batch4_max_tp_r2",
+      "qwen_default_batch4_max_tp_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.3610764296744051,
+    "median_ms": 5156.37,
+    "run_ids": [
+      "qwen_default_short_max_tp_1x4_r1",
+      "qwen_default_short_max_tp_1x4_r2",
+      "qwen_default_short_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.3601640730270284,
+    "median_ms": 20592.34,
+    "run_ids": [
+      "qwen_default_short_long_output_max_tp_1x4_r1",
+      "qwen_default_short_long_output_max_tp_1x4_r2",
+      "qwen_default_short_long_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.279291937937762,
+    "median_ms": 5389.900000000001,
+    "run_ids": [
+      "qwen_default_medium_max_tp_1x4_r1",
+      "qwen_default_medium_max_tp_1x4_r2",
+      "qwen_default_medium_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0852151660188665,
+    "median_ms": 6081.09,
+    "run_ids": [
+      "qwen_default_long_max_tp_1x4_r1",
+      "qwen_default_long_max_tp_1x4_r2",
+      "qwen_default_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9988451315942155,
+    "median_ms": 7230.559999999999,
+    "run_ids": [
+      "qwen_default_very_long_max_tp_1x4_r1",
+      "qwen_default_very_long_max_tp_1x4_r2",
+      "qwen_default_very_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9997022646495096,
+    "median_ms": 3223.38,
+    "run_ids": [
+      "qwen_default_long_short_output_max_tp_1x4_r1",
+      "qwen_default_long_short_output_max_tp_1x4_r2",
+      "qwen_default_long_short_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.1095419903865382,
+    "median_ms": 5992.370000000001,
+    "run_ids": [
+      "qwen_default_batch4_max_tp_1x4_r1",
+      "qwen_default_batch4_max_tp_1x4_r2",
+      "qwen_default_batch4_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2922699256952053,
+    "median_ms": 4895.7,
+    "run_ids": [
+      "qwen_default_short_workload_size_r1",
+      "qwen_default_short_workload_size_r2",
+      "qwen_default_short_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2782187111944834,
+    "median_ms": 19351.72,
+    "run_ids": [
+      "qwen_default_short_long_output_workload_size_r1",
+      "qwen_default_short_long_output_workload_size_r2",
+      "qwen_default_short_long_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "workload_size",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0062873974351974,
+    "median_ms": 4239.679999999999,
+    "run_ids": [
+      "qwen_default_medium_workload_size_r1",
+      "qwen_default_medium_workload_size_r2",
+      "qwen_default_medium_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0850295703817916,
+    "median_ms": 6080.05,
+    "run_ids": [
+      "qwen_default_long_workload_size_r1",
+      "qwen_default_long_workload_size_r2",
+      "qwen_default_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0001906361722466,
+    "median_ms": 7240.299999999999,
+    "run_ids": [
+      "qwen_default_very_long_workload_size_r1",
+      "qwen_default_very_long_workload_size_r2",
+      "qwen_default_very_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.998368658392105,
+    "median_ms": 3219.08,
+    "run_ids": [
+      "qwen_default_long_short_output_workload_size_r1",
+      "qwen_default_long_short_output_workload_size_r2",
+      "qwen_default_long_short_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.1090642798420962,
+    "median_ms": 5989.79,
+    "run_ids": [
+      "qwen_default_batch4_workload_size_r1",
+      "qwen_default_batch4_workload_size_r2",
+      "qwen_default_batch4_workload_size_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2845358919874883,
+    "median_ms": 4866.4,
+    "run_ids": [
+      "qwen_default_short_model_workload_r1",
+      "qwen_default_short_model_workload_r2",
+      "qwen_default_short_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2840193928505377,
+    "median_ms": 19439.54,
+    "run_ids": [
+      "qwen_default_short_long_output_model_workload_r1",
+      "qwen_default_short_long_output_model_workload_r2",
+      "qwen_default_short_long_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "selector": "model_workload",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0077969424592765,
+    "median_ms": 4246.04,
+    "run_ids": [
+      "qwen_default_medium_model_workload_r1",
+      "qwen_default_medium_model_workload_r2",
+      "qwen_default_medium_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0849242805492203,
+    "median_ms": 6079.46,
+    "run_ids": [
+      "qwen_default_long_model_workload_r1",
+      "qwen_default_long_model_workload_r2",
+      "qwen_default_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0008647698828002,
+    "median_ms": 7245.18,
+    "run_ids": [
+      "qwen_default_very_long_model_workload_r1",
+      "qwen_default_very_long_model_workload_r2",
+      "qwen_default_very_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9983903682614116,
+    "median_ms": 3219.15,
+    "run_ids": [
+      "qwen_default_long_short_output_model_workload_r1",
+      "qwen_default_long_short_output_model_workload_r2",
+      "qwen_default_long_short_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.1094864426488125,
+    "median_ms": 5992.070000000001,
+    "run_ids": [
+      "qwen_default_batch4_model_workload_r1",
+      "qwen_default_batch4_model_workload_r2",
+      "qwen_default_batch4_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 2735.39,
+    "run_ids": [
+      "phi_short_analytical_r1",
+      "phi_short_analytical_r2",
+      "phi_short_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 10866.89,
+    "run_ids": [
+      "phi_short_long_output_analytical_r1",
+      "phi_short_long_output_analytical_r2",
+      "phi_short_long_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 2970.65,
+    "run_ids": [
+      "phi_medium_analytical_r1",
+      "phi_medium_analytical_r2",
+      "phi_medium_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 3680.93,
+    "run_ids": [
+      "phi_long_analytical_r1",
+      "phi_long_analytical_r2",
+      "phi_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 4883.32,
+    "run_ids": [
+      "phi_very_long_analytical_r1",
+      "phi_very_long_analytical_r2",
+      "phi_very_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 2414.96,
+    "run_ids": [
+      "phi_long_short_output_analytical_r1",
+      "phi_long_short_output_analytical_r2",
+      "phi_long_short_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 3593.8,
+    "run_ids": [
+      "phi_batch4_analytical_r1",
+      "phi_batch4_analytical_r2",
+      "phi_batch4_analytical_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.1875783709087187,
+    "median_ms": 3248.49,
+    "run_ids": [
+      "phi_short_memory_first_r1",
+      "phi_short_memory_first_r2",
+      "phi_short_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2001032494117452,
+    "median_ms": 13041.39,
+    "run_ids": [
+      "phi_short_long_output_memory_first_r1",
+      "phi_short_long_output_memory_first_r2",
+      "phi_short_long_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2686785720296905,
+    "median_ms": 3768.8,
+    "run_ids": [
+      "phi_medium_memory_first_r1",
+      "phi_medium_memory_first_r2",
+      "phi_medium_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.6094981431323063,
+    "median_ms": 5924.45,
+    "run_ids": [
+      "phi_long_memory_first_r1",
+      "phi_long_memory_first_r2",
+      "phi_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.9940286526379594,
+    "median_ms": 9737.48,
+    "run_ids": [
+      "phi_very_long_memory_first_r1",
+      "phi_very_long_memory_first_r2",
+      "phi_very_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 2.383128499022758,
+    "median_ms": 5755.16,
+    "run_ids": [
+      "phi_long_short_output_memory_first_r1",
+      "phi_long_short_output_memory_first_r2",
+      "phi_long_short_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.7612026267460625,
+    "median_ms": 6329.41,
+    "run_ids": [
+      "phi_batch4_memory_first_r1",
+      "phi_batch4_memory_first_r2",
+      "phi_batch4_memory_first_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.082072391870995,
+    "median_ms": 2959.8900000000003,
+    "run_ids": [
+      "phi_short_max_tp_r1",
+      "phi_short_max_tp_r2",
+      "phi_short_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.0976360301797479,
+    "median_ms": 11927.89,
+    "run_ids": [
+      "phi_short_long_output_max_tp_r1",
+      "phi_short_long_output_max_tp_r2",
+      "phi_short_long_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.1352094659417973,
+    "median_ms": 3372.3100000000004,
+    "run_ids": [
+      "phi_medium_max_tp_r1",
+      "phi_medium_max_tp_r2",
+      "phi_medium_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.2941376228290133,
+    "median_ms": 4763.63,
+    "run_ids": [
+      "phi_long_max_tp_r1",
+      "phi_long_max_tp_r2",
+      "phi_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.4441281750939934,
+    "median_ms": 7052.139999999999,
+    "run_ids": [
+      "phi_very_long_max_tp_r1",
+      "phi_very_long_max_tp_r2",
+      "phi_very_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.5838564613906647,
+    "median_ms": 3824.95,
+    "run_ids": [
+      "phi_long_short_output_max_tp_r1",
+      "phi_long_short_output_max_tp_r2",
+      "phi_long_short_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.2396766653681341,
+    "median_ms": 4455.150000000001,
+    "run_ids": [
+      "phi_batch4_max_tp_r1",
+      "phi_batch4_max_tp_r2",
+      "phi_batch4_max_tp_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9977443801432339,
+    "median_ms": 2729.2200000000003,
+    "run_ids": [
+      "phi_host_short_max_tp_1x4_r1",
+      "phi_host_short_max_tp_1x4_r2",
+      "phi_host_short_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0066302318326588,
+    "median_ms": 10938.94,
+    "run_ids": [
+      "phi_host_short_long_output_max_tp_1x4_r1",
+      "phi_host_short_long_output_max_tp_1x4_r2",
+      "phi_host_short_long_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9998417854678269,
+    "median_ms": 2970.18,
+    "run_ids": [
+      "phi_host_medium_max_tp_1x4_r1",
+      "phi_host_medium_max_tp_1x4_r2",
+      "phi_host_medium_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.00095356336578,
+    "median_ms": 3684.44,
+    "run_ids": [
+      "phi_host_long_max_tp_1x4_r1",
+      "phi_host_long_max_tp_1x4_r2",
+      "phi_host_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9977064783794631,
+    "median_ms": 4872.12,
+    "run_ids": [
+      "phi_host_very_long_max_tp_1x4_r1",
+      "phi_host_very_long_max_tp_1x4_r2",
+      "phi_host_very_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0027950773511776,
+    "median_ms": 2421.71,
+    "run_ids": [
+      "phi_host_long_short_output_max_tp_1x4_r1",
+      "phi_host_long_short_output_max_tp_1x4_r2",
+      "phi_host_long_short_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.003742556625299,
+    "median_ms": 3607.25,
+    "run_ids": [
+      "phi_host_batch4_max_tp_1x4_r1",
+      "phi_host_batch4_max_tp_1x4_r2",
+      "phi_host_batch4_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.1884521037219558,
+    "median_ms": 3250.88,
+    "run_ids": [
+      "phi_host_short_workload_size_r1",
+      "phi_host_short_workload_size_r2",
+      "phi_host_short_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 1.1982140244356942,
+    "median_ms": 13020.86,
+    "run_ids": [
+      "phi_host_short_long_output_workload_size_r1",
+      "phi_host_short_long_output_workload_size_r2",
+      "phi_host_short_long_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "workload_size",
+    "mesh": "1x2",
+    "relative_to_auto": 1.115183545688654,
+    "median_ms": 3312.82,
+    "run_ids": [
+      "phi_host_medium_workload_size_r1",
+      "phi_host_medium_workload_size_r2",
+      "phi_host_medium_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.000073351028137,
+    "median_ms": 3681.2,
+    "run_ids": [
+      "phi_host_long_workload_size_r1",
+      "phi_host_long_workload_size_r2",
+      "phi_host_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9991808851355225,
+    "median_ms": 4879.32,
+    "run_ids": [
+      "phi_host_very_long_workload_size_r1",
+      "phi_host_very_long_workload_size_r2",
+      "phi_host_very_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0009689601484084,
+    "median_ms": 2417.3,
+    "run_ids": [
+      "phi_host_long_short_output_workload_size_r1",
+      "phi_host_long_short_output_workload_size_r2",
+      "phi_host_long_short_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9979325505036453,
+    "median_ms": 3586.3700000000003,
+    "run_ids": [
+      "phi_host_batch4_workload_size_r1",
+      "phi_host_batch4_workload_size_r2",
+      "phi_host_batch4_workload_size_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.1885325310102033,
+    "median_ms": 3251.1,
+    "run_ids": [
+      "phi_host_short_model_workload_r1",
+      "phi_host_short_model_workload_r2",
+      "phi_host_short_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.197343490179803,
+    "median_ms": 13011.4,
+    "run_ids": [
+      "phi_host_short_long_output_model_workload_r1",
+      "phi_host_short_long_output_model_workload_r2",
+      "phi_host_short_long_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.2690656926935182,
+    "median_ms": 3769.95,
+    "run_ids": [
+      "phi_host_medium_model_workload_r1",
+      "phi_host_medium_model_workload_r2",
+      "phi_host_medium_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.001700657170878,
+    "median_ms": 3687.19,
+    "run_ids": [
+      "phi_host_long_model_workload_r1",
+      "phi_host_long_model_workload_r2",
+      "phi_host_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9998320814527821,
+    "median_ms": 4882.5,
+    "run_ids": [
+      "phi_host_very_long_model_workload_r1",
+      "phi_host_very_long_model_workload_r2",
+      "phi_host_very_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0005962831682513,
+    "median_ms": 2416.4,
+    "run_ids": [
+      "phi_host_long_short_output_model_workload_r1",
+      "phi_host_long_short_output_model_workload_r2",
+      "phi_host_long_short_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9984278479603762,
+    "median_ms": 3588.15,
+    "run_ids": [
+      "phi_host_batch4_model_workload_r1",
+      "phi_host_batch4_model_workload_r2",
+      "phi_host_batch4_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "AUTO",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0,
+    "median_ms": 1515.41,
+    "run_ids": [
+      "llama1b_short_analytical_r1",
+      "llama1b_short_analytical_r2",
+      "llama1b_short_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "AUTO",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0,
+    "median_ms": 6086.15,
+    "run_ids": [
+      "llama1b_short_long_output_analytical_r1",
+      "llama1b_short_long_output_analytical_r2",
+      "llama1b_short_long_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "AUTO",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0,
+    "median_ms": 1680.12,
+    "run_ids": [
+      "llama1b_medium_analytical_r1",
+      "llama1b_medium_analytical_r2",
+      "llama1b_medium_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 1877.11,
+    "run_ids": [
+      "llama1b_long_analytical_r1",
+      "llama1b_long_analytical_r2",
+      "llama1b_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 2234.21,
+    "run_ids": [
+      "llama1b_very_long_analytical_r1",
+      "llama1b_very_long_analytical_r2",
+      "llama1b_very_long_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 943.2,
+    "run_ids": [
+      "llama1b_long_short_output_analytical_r1",
+      "llama1b_long_short_output_analytical_r2",
+      "llama1b_long_short_output_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "AUTO",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0,
+    "median_ms": 1848.41,
+    "run_ids": [
+      "llama1b_batch4_analytical_r1",
+      "llama1b_batch4_analytical_r2",
+      "llama1b_batch4_analytical_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 0.9972680660679287,
+    "median_ms": 1511.27,
+    "run_ids": [
+      "llama1b_host_short_memory_first_r1",
+      "llama1b_host_short_memory_first_r2",
+      "llama1b_host_short_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 0.9966399119311881,
+    "median_ms": 6065.7,
+    "run_ids": [
+      "llama1b_host_short_long_output_memory_first_r1",
+      "llama1b_host_short_long_output_memory_first_r2",
+      "llama1b_host_short_long_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 0.995369378377735,
+    "median_ms": 1672.34,
+    "run_ids": [
+      "llama1b_host_medium_memory_first_r1",
+      "llama1b_host_medium_memory_first_r2",
+      "llama1b_host_medium_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.1355008497104593,
+    "median_ms": 2131.46,
+    "run_ids": [
+      "llama1b_host_long_memory_first_r1",
+      "llama1b_host_long_memory_first_r2",
+      "llama1b_host_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.3919237672376368,
+    "median_ms": 3109.8500000000004,
+    "run_ids": [
+      "llama1b_host_very_long_memory_first_r1",
+      "llama1b_host_very_long_memory_first_r2",
+      "llama1b_host_very_long_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.887945292620865,
+    "median_ms": 1780.71,
+    "run_ids": [
+      "llama1b_host_long_short_output_memory_first_r1",
+      "llama1b_host_long_short_output_memory_first_r2",
+      "llama1b_host_long_short_output_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "memory_first",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0999886388842302,
+    "median_ms": 2033.23,
+    "run_ids": [
+      "llama1b_host_batch4_memory_first_r1",
+      "llama1b_host_batch4_memory_first_r2",
+      "llama1b_host_batch4_memory_first_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.12016549976574,
+    "median_ms": 1697.51,
+    "run_ids": [
+      "llama1b_short_max_tp_r1",
+      "llama1b_short_max_tp_r2",
+      "llama1b_short_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.09967056349252,
+    "median_ms": 6692.76,
+    "run_ids": [
+      "llama1b_short_long_output_max_tp_r1",
+      "llama1b_short_long_output_max_tp_r2",
+      "llama1b_short_long_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.1161107539937625,
+    "median_ms": 1875.2,
+    "run_ids": [
+      "llama1b_medium_max_tp_r1",
+      "llama1b_medium_max_tp_r2",
+      "llama1b_medium_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.1215751873891249,
+    "median_ms": 2105.32,
+    "run_ids": [
+      "llama1b_long_max_tp_r1",
+      "llama1b_long_max_tp_r2",
+      "llama1b_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.205285089584238,
+    "median_ms": 2692.86,
+    "run_ids": [
+      "llama1b_very_long_max_tp_r1",
+      "llama1b_very_long_max_tp_r2",
+      "llama1b_very_long_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.4021946564885495,
+    "median_ms": 1322.55,
+    "run_ids": [
+      "llama1b_long_short_output_max_tp_r1",
+      "llama1b_long_short_output_max_tp_r2",
+      "llama1b_long_short_output_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_2x2",
+    "mesh": "2x2",
+    "relative_to_auto": 1.098041019037984,
+    "median_ms": 2029.63,
+    "run_ids": [
+      "llama1b_batch4_max_tp_r1",
+      "llama1b_batch4_max_tp_r2",
+      "llama1b_batch4_max_tp_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.1557466296249859,
+    "median_ms": 1751.43,
+    "run_ids": [
+      "llama1b_host_short_max_tp_1x4_r1",
+      "llama1b_host_short_max_tp_1x4_r2",
+      "llama1b_host_short_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.074349136974935,
+    "median_ms": 6538.65,
+    "run_ids": [
+      "llama1b_host_short_long_output_max_tp_1x4_r1",
+      "llama1b_host_short_long_output_max_tp_1x4_r2",
+      "llama1b_host_short_long_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0496928790800657,
+    "median_ms": 1763.61,
+    "run_ids": [
+      "llama1b_host_medium_max_tp_1x4_r1",
+      "llama1b_host_medium_max_tp_1x4_r2",
+      "llama1b_host_medium_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0125139176713138,
+    "median_ms": 1900.6,
+    "run_ids": [
+      "llama1b_host_long_max_tp_1x4_r1",
+      "llama1b_host_long_max_tp_1x4_r2",
+      "llama1b_host_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0255660837611504,
+    "median_ms": 2291.33,
+    "run_ids": [
+      "llama1b_host_very_long_max_tp_1x4_r1",
+      "llama1b_host_very_long_max_tp_1x4_r2",
+      "llama1b_host_very_long_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0009117896522475,
+    "median_ms": 944.06,
+    "run_ids": [
+      "llama1b_host_long_short_output_max_tp_1x4_r1",
+      "llama1b_host_long_short_output_max_tp_1x4_r2",
+      "llama1b_host_long_short_output_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "max_tp_1x4",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9993345632191992,
+    "median_ms": 1847.18,
+    "run_ids": [
+      "llama1b_host_batch4_max_tp_1x4_r1",
+      "llama1b_host_batch4_max_tp_1x4_r2",
+      "llama1b_host_batch4_max_tp_1x4_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 0.9974660322948904,
+    "median_ms": 1511.57,
+    "run_ids": [
+      "llama1b_host_short_workload_size_r1",
+      "llama1b_host_short_workload_size_r2",
+      "llama1b_host_short_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "workload_size",
+    "mesh": "1x1",
+    "relative_to_auto": 0.998343780550923,
+    "median_ms": 6076.07,
+    "run_ids": [
+      "llama1b_host_short_long_output_workload_size_r1",
+      "llama1b_host_short_long_output_workload_size_r2",
+      "llama1b_host_short_long_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "workload_size",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0691914863224055,
+    "median_ms": 1796.37,
+    "run_ids": [
+      "llama1b_host_medium_workload_size_r1",
+      "llama1b_host_medium_workload_size_r2",
+      "llama1b_host_medium_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0041340145223243,
+    "median_ms": 1884.87,
+    "run_ids": [
+      "llama1b_host_long_workload_size_r1",
+      "llama1b_host_long_workload_size_r2",
+      "llama1b_host_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9961686681198276,
+    "median_ms": 2225.65,
+    "run_ids": [
+      "llama1b_host_very_long_workload_size_r1",
+      "llama1b_host_very_long_workload_size_r2",
+      "llama1b_host_very_long_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0019083969465647,
+    "median_ms": 945.0,
+    "run_ids": [
+      "llama1b_host_long_short_output_workload_size_r1",
+      "llama1b_host_long_short_output_workload_size_r2",
+      "llama1b_host_long_short_output_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "workload_size",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9898128661931064,
+    "median_ms": 1829.58,
+    "run_ids": [
+      "llama1b_host_batch4_workload_size_r1",
+      "llama1b_host_batch4_workload_size_r2",
+      "llama1b_host_batch4_workload_size_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0015243399476048,
+    "median_ms": 1517.72,
+    "run_ids": [
+      "llama1b_host_short_model_workload_r1",
+      "llama1b_host_short_model_workload_r2",
+      "llama1b_host_short_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 1.0193176310146808,
+    "median_ms": 6203.719999999999,
+    "run_ids": [
+      "llama1b_host_short_long_output_model_workload_r1",
+      "llama1b_host_short_long_output_model_workload_r2",
+      "llama1b_host_short_long_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "selector": "model_workload",
+    "mesh": "1x1",
+    "relative_to_auto": 0.9819953336666428,
+    "median_ms": 1649.87,
+    "run_ids": [
+      "llama1b_host_medium_model_workload_r1",
+      "llama1b_host_medium_model_workload_r2",
+      "llama1b_host_medium_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "selector": "model_workload",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0524316635679316,
+    "median_ms": 1975.53,
+    "run_ids": [
+      "llama1b_host_long_model_workload_r1",
+      "llama1b_host_long_model_workload_r2",
+      "llama1b_host_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 0.9968937566298602,
+    "median_ms": 2227.27,
+    "run_ids": [
+      "llama1b_host_very_long_model_workload_r1",
+      "llama1b_host_very_long_model_workload_r2",
+      "llama1b_host_very_long_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "selector": "model_workload",
+    "mesh": "1x4",
+    "relative_to_auto": 1.0023536895674299,
+    "median_ms": 945.42,
+    "run_ids": [
+      "llama1b_host_long_short_output_model_workload_r1",
+      "llama1b_host_long_short_output_model_workload_r2",
+      "llama1b_host_long_short_output_model_workload_r3"
+    ]
+  },
+  {
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "selector": "model_workload",
+    "mesh": "1x2",
+    "relative_to_auto": 1.0291169167013812,
+    "median_ms": 1902.23,
+    "run_ids": [
+      "llama1b_host_batch4_model_workload_r1",
+      "llama1b_host_batch4_model_workload_r2",
+      "llama1b_host_batch4_model_workload_r3"
+    ]
+  }
+]

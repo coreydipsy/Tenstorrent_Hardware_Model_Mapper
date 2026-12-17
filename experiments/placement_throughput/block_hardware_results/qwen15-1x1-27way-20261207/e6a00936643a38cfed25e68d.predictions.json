@@ -1,0 +1,436 @@
+[
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": -0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": -0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.11589524210526317,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.11589524210526317,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_l1__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.11589524210526317,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.03863174736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_auto__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.07726349473684209,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_wo_w4__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.11589524210526317,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_wo_w8__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.11589524210526317,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_l1_qkv_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0772634947368421,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 2048,
+    "layers": 28,
+    "local_candidate": "r_dram__a_l1_bf16__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Qwen2.5-1.5B",
+    "predicted_tpot_ms_over_timed_iterations": 1.425975058863158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 2048
+  }
+]

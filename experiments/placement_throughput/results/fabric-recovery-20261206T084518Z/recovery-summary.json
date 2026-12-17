@@ -1,0 +1,62 @@
+{
+  "reset": {
+    "command": "flock -w 30 /tmp/tt-metal-mapper-hw.lock timeout 180s /usr/local/bin/tt-smi --reset 0 1",
+    "exit_code": 0,
+    "cards": ["010001451182209e", "0100014511822005"]
+  },
+  "post_reset_health": {
+    "physical_topology": "passed",
+    "system_health": "passed",
+    "intermesh_links": "passed_not_supported_for_n300",
+    "full_mesh_connectivity": "skipped_not_supported_for_n300_2x2",
+    "telemetry": "returned"
+  },
+  "gemma_paper_baseline": {
+    "checkpoint": "/home/corey/models/gemma-3-27b-it",
+    "mesh": [2, 2],
+    "batch": 1,
+    "max_seq_len": 1024,
+    "decode_steps": 200,
+    "attention": {"intermediate_axis": 0, "model_axis": 1},
+    "mlp": {"intermediate_axis": 1, "model_axis": 0},
+    "local": "r_dram__a_dram__m_dram",
+    "status": "passed",
+    "average_decode_ms": 107.71,
+    "tokens_per_second": 9.28
+  },
+  "gemma_paper_l1_candidate": {
+    "candidate": "r_l1__a_dram__m_l1",
+    "mesh": [2, 2],
+    "attention": {"intermediate_axis": 0, "model_axis": 1},
+    "mlp": {"intermediate_axis": 1, "model_axis": 0},
+    "residual_memory": "l1",
+    "attention_memory": "dram",
+    "mlp_memory": "l1",
+    "decode_steps": 200,
+    "status": "passed",
+    "average_decode_ms": 103.48,
+    "tokens_per_second": 9.66,
+    "selector_rank_before_pin": 33
+  },
+  "gemma_paper_all_l1_candidate": {
+    "candidate": "r_l1__a_l1__m_l1",
+    "mesh": [2, 2],
+    "attention": {"intermediate_axis": 0, "model_axis": 1},
+    "mlp": {"intermediate_axis": 1, "model_axis": 0},
+    "residual_memory": "l1",
+    "attention_memory": "l1",
+    "attention_qkv_memory": "dram_staged_kernel",
+    "mlp_memory": "l1",
+    "decode_steps": 200,
+    "status": "passed",
+    "average_decode_ms": 103.86,
+    "tokens_per_second": 9.63
+  },
+  "notes": [
+    "First post-reset launch hit a transient UMD heartbeat before allocation.",
+    "Independent stock probes passed afterward; second matched launch passed.",
+    "The focused Gemma L1 target was not eligible in the current joint profile set and therefore did not open hardware.",
+    "No placement eligibility or numerical threshold was changed.",
+    "No reboot, power-cycle, or firmware action was performed."
+  ]
+}

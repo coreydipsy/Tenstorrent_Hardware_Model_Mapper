@@ -1,0 +1,758 @@
+[
+  {
+    "model": "llama",
+    "global_batch": 1,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 33.2,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 1,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 31.17,
+    "percent_of_best": 93.88554216867469,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 1,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 30.41,
+    "percent_of_best": 91.59638554216866,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 1,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 26.4,
+    "percent_of_best": 79.51807228915662,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 65.86,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 62.1,
+    "percent_of_best": 94.29092013361677,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 56.99,
+    "percent_of_best": 86.53203765563316,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 60.0,
+    "percent_of_best": 91.10233829334953,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 48.57,
+    "percent_of_best": 73.74734284846645,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 2,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 52.81,
+    "percent_of_best": 80.18524142119648,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 132.21,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 123.51,
+    "percent_of_best": 93.4195597912412,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 112.64,
+    "percent_of_best": 85.19779139248166,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 81.4,
+    "percent_of_best": 61.56871643597307,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 121.47,
+    "percent_of_best": 91.87656001815293,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 97.34,
+    "percent_of_best": 73.62529309431964,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 104.13,
+    "percent_of_best": 78.76106194690264,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 257.16,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 237.23,
+    "percent_of_best": 92.24996111370352,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 223.99,
+    "percent_of_best": 87.10141546119146,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 161.84,
+    "percent_of_best": 62.933582205630735,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 239.06,
+    "percent_of_best": 92.9615803390885,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 191.78,
+    "percent_of_best": 74.57613936848654,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 205.24,
+    "percent_of_best": 79.81023487323067,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 514.33,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 474.29,
+    "percent_of_best": 92.21511480955806,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 434.65,
+    "percent_of_best": 84.50800069993971,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 322.96,
+    "percent_of_best": 62.792370656971194,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 470.67,
+    "percent_of_best": 91.51128652810452,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 370.56,
+    "percent_of_best": 72.0471292749791,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 398.23,
+    "percent_of_best": 77.42694379095133,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 932.9,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 874.34,
+    "percent_of_best": 93.72279987136885,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 834.84,
+    "percent_of_best": 89.48869117804695,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 619.12,
+    "percent_of_best": 66.36509808125201,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 889.08,
+    "percent_of_best": 95.30281916604139,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 699.42,
+    "percent_of_best": 74.97266588058741,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 733.48,
+    "percent_of_best": 78.62364669310752,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 64,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 1470.85,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "llama",
+    "global_batch": 64,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 1151.67,
+    "percent_of_best": 78.29962266716525,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 64,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 1276.43,
+    "percent_of_best": 86.78179284087435,
+    "auto_selected": false
+  },
+  {
+    "model": "llama",
+    "global_batch": 128,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 2002.97,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 24.93,
+    "percent_of_best": 73.60496014171834,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 33.61,
+    "percent_of_best": 99.23235901978153,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 33.87,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 26.48,
+    "percent_of_best": 78.18128136994392,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 49.89,
+    "percent_of_best": 73.79085934033426,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 66.7,
+    "percent_of_best": 98.65404525957699,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 62.22,
+    "percent_of_best": 92.02780653749446,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 67.61,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 48.34,
+    "percent_of_best": 71.49829906818519,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 53.04,
+    "percent_of_best": 78.44993344179855,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 99.54,
+    "percent_of_best": 74.0625,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 133.3,
+    "percent_of_best": 99.18154761904762,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 123.32,
+    "percent_of_best": 91.75595238095238,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 81.03,
+    "percent_of_best": 60.29017857142856,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 134.4,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 95.21,
+    "percent_of_best": 70.84077380952381,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 104.75,
+    "percent_of_best": 77.93898809523809,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 198.93,
+    "percent_of_best": 74.455423310128,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 263.15,
+    "percent_of_best": 98.49165356688374,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 245.45,
+    "percent_of_best": 91.8669062055543,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 159.17,
+    "percent_of_best": 59.57406991541282,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 267.18,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 190.0,
+    "percent_of_best": 71.11310726850813,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 206.4,
+    "percent_of_best": 77.2512912643162,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 398.0,
+    "percent_of_best": 76.50462295523134,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 520.23,
+    "percent_of_best": 100.0,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 473.06,
+    "percent_of_best": 90.93285662110989,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 312.61,
+    "percent_of_best": 60.090729100590124,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 519.25,
+    "percent_of_best": 99.81162178267304,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 368.99,
+    "percent_of_best": 70.92824327701209,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 404.3,
+    "percent_of_best": 77.7156257809046,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x4",
+    "dp": 1,
+    "median_decode_tok_s": 790.24,
+    "percent_of_best": 82.01338799232008,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "2x2",
+    "dp": 1,
+    "median_decode_tok_s": 949.65,
+    "percent_of_best": 98.5574178817913,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 887.66,
+    "percent_of_best": 92.12391676612526,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 597.57,
+    "percent_of_best": 62.01753930776815,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x2",
+    "dp": 1,
+    "median_decode_tok_s": 963.55,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 691.16,
+    "percent_of_best": 71.73057962741944,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "mesh": "1x1",
+    "dp": 1,
+    "median_decode_tok_s": 754.55,
+    "percent_of_best": 78.30937678376836,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "mesh": "1x2",
+    "dp": 2,
+    "median_decode_tok_s": 1504.85,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 1078.22,
+    "percent_of_best": 71.64966607967573,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "mesh": "1x1",
+    "dp": 2,
+    "median_decode_tok_s": 1230.61,
+    "percent_of_best": 81.77625676977772,
+    "auto_selected": false
+  },
+  {
+    "model": "qwen",
+    "global_batch": 128,
+    "mesh": "1x1",
+    "dp": 4,
+    "median_decode_tok_s": 1830.96,
+    "percent_of_best": 100.0,
+    "auto_selected": true
+  }
+]

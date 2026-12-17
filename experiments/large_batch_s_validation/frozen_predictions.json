@@ -1,0 +1,58 @@
+{
+  "model": "Llama-3.2-1B-Instruct",
+  "batch_size": 64,
+  "prompt_len": 128,
+  "gen_len": 32,
+  "max_seq_len": 1024,
+  "page_params": {
+    "page_block_size": 64,
+    "page_max_num_blocks_per_dp": 256
+  },
+  "configs": {
+    "DDD": {
+      "mesh": [
+        1,
+        1
+      ],
+      "attention_sharding": "(None,None)",
+      "mlp_sharding": "(None,None)",
+      "local_name": "r_dram__a_dram__m_dram",
+      "local_code": "DDD",
+      "predicted_total_ms": 698.833,
+      "predicted_analytical_ms": 698.833,
+      "local_correction_ms": 0.0,
+      "mlp_core_grid": null
+    },
+    "Best_DI": {
+      "mesh": [
+        1,
+        1
+      ],
+      "attention_sharding": "(None,None)",
+      "mlp_sharding": "(None,None)",
+      "local_name": "r_l1__a_l1__m_l1",
+      "local_code": "III",
+      "predicted_total_ms": 686.661,
+      "predicted_analytical_ms": 698.833,
+      "local_correction_ms": -12.171,
+      "mlp_core_grid": null
+    },
+    "Best_S": {
+      "mesh": [
+        1,
+        1
+      ],
+      "attention_sharding": "(None,None)",
+      "mlp_sharding": "(None,None)",
+      "local_name": "r_l1__a_l1__m_auto",
+      "local_code": "IIS",
+      "predicted_total_ms": 689.009,
+      "predicted_analytical_ms": 698.833,
+      "local_correction_ms": -9.824,
+      "mlp_core_grid": [
+        8,
+        8
+      ]
+    }
+  }
+}

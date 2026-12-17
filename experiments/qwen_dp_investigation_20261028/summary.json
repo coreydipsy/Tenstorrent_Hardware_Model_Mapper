@@ -1,0 +1,126 @@
+{
+  "cpu_only": true,
+  "hardware_launched": false,
+  "frozen_source_changed": false,
+  "source_sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+  "total_runs": 126,
+  "all_runs_passed": true,
+  "decisions": [
+    {
+      "global_batch": 1,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "1x2",
+        1
+      ],
+      "selected_tok_s": 33.87,
+      "best_tok_s": 33.87,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 2,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "1x2",
+        1
+      ],
+      "selected_tok_s": 67.61,
+      "best_tok_s": 67.61,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 4,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "1x2",
+        1
+      ],
+      "selected_tok_s": 134.4,
+      "best_tok_s": 134.4,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 8,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "1x2",
+        1
+      ],
+      "selected_tok_s": 267.18,
+      "best_tok_s": 267.18,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 16,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "2x2",
+        1
+      ],
+      "selected_tok_s": 519.25,
+      "best_tok_s": 520.23,
+      "gap_fraction": 0.0018837821732695659
+    },
+    {
+      "global_batch": 32,
+      "selected": [
+        "1x2",
+        1
+      ],
+      "best": [
+        "1x2",
+        1
+      ],
+      "selected_tok_s": 963.55,
+      "best_tok_s": 963.55,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 64,
+      "selected": [
+        "1x2",
+        2
+      ],
+      "best": [
+        "1x2",
+        2
+      ],
+      "selected_tok_s": 1504.85,
+      "best_tok_s": 1504.85,
+      "gap_fraction": 0.0
+    },
+    {
+      "global_batch": 128,
+      "selected": [
+        "1x1",
+        4
+      ],
+      "best": [
+        "1x1",
+        4
+      ],
+      "selected_tok_s": 1830.96,
+      "best_tok_s": 1830.96,
+      "gap_fraction": 0.0
+    }
+  ],
+  "baseline_reproduced": true,
+  "parameter_scan_count": 125,
+  "target_matching_scans": [],
+  "frozen_runtime_hashes_verified": 271
+}

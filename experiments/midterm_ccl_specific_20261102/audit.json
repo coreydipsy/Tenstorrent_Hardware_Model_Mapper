@@ -1,0 +1,16 @@
+{
+  "slide_count": 10,
+  "updated_slide_id": 265,
+  "updated_slide_number": 3,
+  "all_other_slides_and_notes_unchanged": true,
+  "content": [
+    "Problem",
+    "Link counts and topology are hardcoded per model / mesh.",
+    "Collective calls and axes are also manually placed.",
+    "Solution",
+    "Derive collective calls and axes from the chosen sharding.",
+    "Choose usable link counts and ring / linear topology automatically."
+  ],
+  "source_sha256": "e4f595e732b6bddd9cf96e2db963e16f185655b27d8edd8a2af3d2d42e2ebce6",
+  "output_sha256": "b17639ba433920bd7210a5384cf3e92cbd67a6cec2caee9a4c3865ac00984a81"
+}

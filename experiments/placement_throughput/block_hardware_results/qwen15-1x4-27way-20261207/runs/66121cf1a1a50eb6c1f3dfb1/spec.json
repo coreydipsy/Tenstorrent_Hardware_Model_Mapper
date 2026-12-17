@@ -1,0 +1,22 @@
+{
+  "candidate": null,
+  "checkpoint": "/home/corey/models/Qwen2.5-1.5B",
+  "device": 0,
+  "device_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "manual_capability_study": true,
+  "max_seq_len": 4096,
+  "mesh_shape": [
+    1,
+    4
+  ],
+  "mode": "probe",
+  "prompt_length": null,
+  "repetition": 0,
+  "seed": 4821,
+  "shape_driven_candidates": true
+}

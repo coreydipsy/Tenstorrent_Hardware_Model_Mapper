@@ -1,0 +1,23 @@
+{
+  "status": "parked_by_user_priority",
+  "checkpoint": "All 156 development timings, frozen fit, and first held-out 256-token comparison (13 manual + one automatic)",
+  "first_context_passed_processes": 14,
+  "automatic_run_id": "cad4791d8c753466ab454bb6",
+  "automatic_decision": {
+    "candidate": "r_l1__a_dram__m_l1",
+    "estimated_tpot_ms": 37.1227406515313,
+    "feature_mb": 10.247417952755905
+  },
+  "automatic_tpot_ms": 37.26307086614173,
+  "freeze": {
+    "admission_sha256": "a878c91c1adb18374312c117f2165983e09c2f73f6527d7a84e09cccd9723db2",
+    "profile_sha256": "09922d1fd7b135d462c7d8729d7e30fdefa6b3c7745255ddbb0854078d75e368",
+    "study_manifest_sha256": "95aaf1609308e643fcc9a83d5d6cb46fbea8b759f342000f70265f0cc7a6e844"
+  },
+  "validated_profile_created": false,
+  "extra_child_allowed_to_finish": [
+    "1261301"
+  ],
+  "remaining_studies": "Remaining expanded Qwen7B validation and Qwen1.5B expanded study are intentionally deferred.",
+  "resume": "Existing unchanged-source resume can reuse completed results and retry any intentionally interrupted controller state. Do not fit against these held-out measurements."
+}

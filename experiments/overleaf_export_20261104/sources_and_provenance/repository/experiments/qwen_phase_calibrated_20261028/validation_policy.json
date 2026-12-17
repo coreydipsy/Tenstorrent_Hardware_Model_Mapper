@@ -1,0 +1,14 @@
+{
+  "requirement": "AUTO selects the fastest measured forced-mesh median in all seven setups",
+  "primary_runs": 105,
+  "primary_repeats_per_case_variant": 3,
+  "near_tie_report": "Report exact winners separately from one-percent tolerance; tolerance alone does not satisfy the requested goal.",
+  "stability_followup": {
+    "trigger": "AUTO is not the lowest median and selected/best observed ranges overlap with excess cost <= 1%",
+    "extra_repeats": 6,
+    "candidates": "AUTO and all four forced meshes for each triggered workload",
+    "aggregation": "Retain all original successful runs and aggregate all nine repetitions at the same frozen code version",
+    "limit": "At most one fixed-size stability followup per workload; do not stop early or repeat until the desired winner appears"
+  },
+  "other_misses": "Investigate phase estimates and actual placement behavior; revised code requires a new frozen validation run, not mixed-version results."
+}

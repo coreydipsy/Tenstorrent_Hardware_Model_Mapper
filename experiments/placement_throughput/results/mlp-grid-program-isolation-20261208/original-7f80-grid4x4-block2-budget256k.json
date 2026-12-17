@@ -1,0 +1,80 @@
+{
+  "status": "failed",
+  "harness_sha256": "db811acf5cff89b0f946534c03d643c8bcbdfd3fc9a8f440ac316988d860f16a",
+  "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+  "captures": {
+    "status": "complete",
+    "layers": [
+      0,
+      13,
+      27
+    ],
+    "positions": [
+      128,
+      143,
+      191
+    ],
+    "samples": [
+      "layer0-pos128",
+      "layer0-pos143",
+      "layer0-pos191",
+      "layer13-pos128",
+      "layer13-pos143",
+      "layer13-pos191",
+      "layer27-pos128",
+      "layer27-pos143",
+      "layer27-pos191"
+    ],
+    "decode_trace": false,
+    "scope": "real normalized MLP inputs and outputs from full-model DRAM baseline; not throughput",
+    "harness_sha256": "555da94ddc7b08e0fd56e0f7035ef706b67ac2c888a00bd1e2fd993eb3fd3bae",
+    "samples_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6"
+  },
+  "capture_path": "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/real-mlp-inputs-attempt1",
+  "thresholds": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01
+  },
+  "timing_replays": 1,
+  "timing_repeats": 3,
+  "candidate_config": {
+    "grid": [
+      4,
+      4
+    ],
+    "in0_block_w": 2,
+    "out_subblock_w": 2,
+    "budget_bytes": 262144
+  },
+  "scope": "nine captured DRAM-baseline inputs; isolated reference MLP, three real layers, fixed performance precision",
+  "results": [
+    {
+      "sample": "layer0-pos128",
+      "layer": 0,
+      "position": 128,
+      "candidate": "dram",
+      "pcc": 0.9999998807907104,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.26889029145240784,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.058413996361196,
+        1.0557189816609025,
+        1.058334019035101
+      ],
+      "median_trace_ms": 1.058334019035101
+    }
+  ],
+  "l1_unreserved_bytes": 1465568,
+  "error": "RuntimeError('TT_FATAL @ /home/abhi/tt-metal/ttnn/cpp/ttnn/operations/matmul/device/matmul_device_operation.cpp:156: program_config.out_block_w % program_config.out_subblock_w == 0\\ninfo:\\nout_block_w (37) must be divisible by out_subblock_w (2)\\nbacktrace:\\n --- /home/abhi/tt-metal/build_Release/ttnn/_ttnncpp.so(+0x3cd318) [0x7410283cd318]\\n --- ttnn::prim::MatmulDeviceOperation::validate_on_program_cache_miss(ttnn::prim::MatmulParams const&, ttnn::prim::MatmulInputs const&)\\n --- /home/abhi/tt-metal/build_Release/ttnn/_ttnncpp.so(_ZN4ttnn16device_operation6detail30create_and_cache_mesh_workloadITkNS0_22DeviceOperationConceptENS0_26MeshDeviceOperationAdapterINS_4prim21MatmulDeviceOperationEEEEEvRKNT_22operation_attributes_tERKNS7_13tensor_args_tERNS7_21tensor_return_value_tEPN2tt8tt_metal11distributed10MeshDeviceERNSH_13program_cache6detail12ProgramCacheEm+0x2b) [0x74102923556b]\\n --- /home/abhi/tt-metal/build_Release/ttnn/_ttnncpp.so(_ZN4ttnn16device_operation6detail6launchITkNS0_22DeviceOperationConceptENS_4prim21MatmulDeviceOperationEEENT_21tensor_return_value_tERKNS5_22operation_attributes_tERKNS5_13tensor_args_tE+0x4ea) [0x74102922ca2a]\\n --- ttnn::prim::matmul(tt::tt_metal::Tensor const&, tt::tt_metal::Tensor const&, std::optional<tt::tt_metal::Tensor> const&, std::optional<tt::tt_metal::Tensor> const&, ttnn::prim::MatmulParams const&)\\n --- /home/abhi/tt-metal/build_Release/ttnn/_ttnncpp.so(+0x11bcbb1) [0x7410291bcbb1]\\n --- /home/abhi/tt-metal/build_Release/ttnn/_ttnncpp.so(_ZN4ttnn10operations6matmul6linearERKN2tt8tt_metal6TensorES6_RKSt8optionalIS5_EbbRKS7_IKNS3_12MemoryConfigEES7_IKNS3_8DataTypeEERKS7_IKSt7variantIJNS1_28MatmulMultiCoreProgramConfigENS1_33MatmulMultiCoreReuseProgramConfigENS1_42MatmulMultiCoreReuseMultiCastProgramConfigENS1_44MatmulMultiCoreReuseMultiCast1DProgramConfigENS1_53MatmulMultiCoreReuseMultiCastDRAMShardedProgramConfigENS1_60MatmulMultiCoreReuseMultiCastBatchedDRAMShardedProgramConfigEEEERKS7_IKSJ_IJNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEENS0_5unary19BasicUnaryWithParamIJfEEEEEES7_IKNS_19ComputeKernelConfigEES7_IKNS_5types8CoreGridEERKS7_IKNS3_4TileEES7_IS4_ERKS7_IKNS3_12experimental20GlobalCircularBufferEERKS7_IN4ttsl10StrongTypeIhNS3_14SubDeviceIdTagEEEE+0x2e6) [0x7410291be2a6]\\n --- /home/abhi/tt-metal/ttnn/ttnn/_ttnn.so(+0x29f4c0) [0x741029e9f4c0]\\n --- /home/abhi/tt-metal/ttnn/ttnn/_ttnn.so(+0x29f184) [0x741029e9f184]\\n --- /home/abhi/tt-metal/ttnn/ttnn/_ttnn.so(+0x5015c5) [0x74102a1015c5]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_FastCallDictTstate+0xe0) [0x582cb8eaa4f0]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_Call_Prepend+0x67) [0x582cb8ee1797]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2e8dd7) [0x582cb8fb4dd7]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(PyObject_Call+0xbe) [0x582cb8ee39ee]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyEval_EvalFrameDefault+0x449a) [0x582cb8eb797a]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyFunction_Vectorcall+0x165) [0x582cb8ed9755]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_FastCallDictTstate+0xe0) [0x582cb8eaa4f0]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_Call_Prepend+0x67) [0x582cb8ee1797]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2e8dd7) [0x582cb8fb4dd7]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_MakeTpCall+0x24b) [0x582cb8ea572b]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyEval_EvalFrameDefault+0x665) [0x582cb8eb3b45]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x22cf39) [0x582cb8ef8f39]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyEval_EvalFrameDefault+0x449a) [0x582cb8eb797a]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyFunction_Vectorcall+0x165) [0x582cb8ed9755]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_FastCallDictTstate+0x65) [0x582cb8eaa475]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_Call_Prepend+0x67) [0x582cb8ee1797]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2e8dd7) [0x582cb8fb4dd7]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyObject_MakeTpCall+0x24b) [0x582cb8ea572b]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyEval_EvalFrameDefault+0x665) [0x582cb8eb3b45]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2a41d5) [0x582cb8f701d5]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(PyEval_EvalCode+0x9d) [0x582cb8f6f91d]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2c148a) [0x582cb8f8d48a]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2bd193) [0x582cb8f89193]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x2d2a40) [0x582cb8f9ea40]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyRun_SimpleFileObject+0x1ba) [0x582cb8f9e3ca]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(_PyRun_AnyFileObject+0x44) [0x582cb8f9e1a4]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(Py_RunMain+0x271) [0x582cb8f984e1]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(Py_BytesMain+0x37) [0x582cb8f5f7e7]\\n --- /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x741097629d90]\\n --- /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x741097629e40]\\n --- /home/abhi/miniforge3/envs/metalium/bin/python(+0x293659) [0x582cb8f5f659]\\n')"
+}

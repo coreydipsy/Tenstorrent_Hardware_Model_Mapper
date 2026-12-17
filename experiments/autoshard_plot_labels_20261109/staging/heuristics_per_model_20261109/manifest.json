@@ -1,0 +1,68 @@
+{
+  "files": [
+    {
+      "name": "llama_3_1_8b_all_heuristics_host.png",
+      "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/staging/heuristics_per_model_20261109/plots/llama_3_1_8b_all_heuristics_host.png",
+      "bytes": 349819,
+      "pixels": [
+        3186,
+        1511
+      ],
+      "sha256": "cb1cf237f359a5cd4df55d7c3d0c3a6cddc8b0516bc18389fbb618dc21fa7dc9",
+      "model": "Llama-3.1-8B",
+      "sampling": "host"
+    },
+    {
+      "name": "qwen_2_5_7b_all_heuristics_default.png",
+      "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/staging/heuristics_per_model_20261109/plots/qwen_2_5_7b_all_heuristics_default.png",
+      "bytes": 353920,
+      "pixels": [
+        3186,
+        1511
+      ],
+      "sha256": "0cd5f2b3d4b8f9d36172538fb2448551136ca956efc139175b19087c107c9551",
+      "model": "Qwen2.5-7B",
+      "sampling": "default"
+    },
+    {
+      "name": "phi_3_5_mini_all_heuristics_host.png",
+      "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/staging/heuristics_per_model_20261109/plots/phi_3_5_mini_all_heuristics_host.png",
+      "bytes": 344603,
+      "pixels": [
+        3186,
+        1511
+      ],
+      "sha256": "99a1e28ca115337e8d5f70de3005bebede0cfd7e4875988bb8ec0a0efd9b841c",
+      "model": "Phi-3.5-mini",
+      "sampling": "host"
+    },
+    {
+      "name": "llama_3_2_1b_all_heuristics_host.png",
+      "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/staging/heuristics_per_model_20261109/plots/llama_3_2_1b_all_heuristics_host.png",
+      "bytes": 346030,
+      "pixels": [
+        3186,
+        1511
+      ],
+      "sha256": "f212bd47c366c3330425ee333390737e645859c1740ca82117afc33d64b1cf50",
+      "model": "Llama-3.2-1B",
+      "sampling": "host"
+    }
+  ],
+  "source_hashes": {
+    "memory": "e080bdcb237a00d7e33391773b73b1ec47f9c1de475a1249082b47b55131a12f",
+    "max_tp": "cf441f0457021a979a7bab1a1105445f45a9c2444d58790c9739a23eb5ac9918",
+    "fresh": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f",
+    "existing_memory": "5ad72ec2d8fb3bf1ed6709c334ec259f7eba844ea37971ba707e2ec0541bc658",
+    "existing_max_tp": "f0655e62f450ae86c1605cdb0cdd962e2063664fc4ce2a94aebf925bd530b284",
+    "workload_size": "91bf0987196e897b47b4089eea0bc1fa222d6d905aa49ccac454c6f5ff8387ec",
+    "workload_summary": "8b5a2dc159c6d382dac62f8fc954ec8825dc6dcebc881b271c3e8f883046b133",
+    "workload_manifest": "28b749fedd0aaed9c46395eb83b736ddac4a4376a38640def1231f865671c5e9",
+    "workload_status": "73d3155f8eac0077d5c3bdd757bc231ff48d329a751855ce359c858ec7cc4a3a",
+    "previous_plot": "1dd79775591507a350a5508fd2da25694c209b64b9931922d59b9c2df2267820"
+  },
+  "method": "Median timed-phase cost / matched AUTO median; B*TTFT+(D-1)*decode_ms; 3 observations per cell.",
+  "sampling": "Qwen default; all other models host, matching prior four-model heatmaps.",
+  "caveat": "Historical baselines and implementations remain separate in provenance; reused observations are not additional samples.",
+  "validation": "Original 112 cells unchanged; 28 added cells match completed workload-size results and historical AUTO ratios."
+}

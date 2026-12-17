@@ -1,0 +1,680 @@
+[
+  {
+    "slide": 18,
+    "id": 273,
+    "shapes": [
+      {
+        "index": 0,
+        "type": 17,
+        "name": "Google Shape;193;p40",
+        "geometry": [
+          0.867,
+          0.413,
+          11.7,
+          0.5
+        ],
+        "text": "Max-TP heuristic: choose the largest feasible mesh",
+        "paragraphs": [
+          {
+            "text": "Max-TP heuristic: choose the largest feasible mesh",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Max-TP heuristic: choose the largest feasible mesh",
+                "size": 24.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "type": 17,
+        "name": "Google Shape;194;p40",
+        "geometry": [
+          1.05,
+          1.45,
+          11.2,
+          5.332
+        ],
+        "text": "Enumerate the same chip meshes and tensor placements as Auto-Shard\nApply the same legality and memory checks; keep DP disabled\nChoose the feasible mesh with the most TP chips\nBreak size ties using communication bytes \u00f7 nominal link bandwidth\nUse no calibrated performance parameters; run the same execution backend\nTest Llama 8B, Qwen 7B, Phi 3.5 mini and Llama 1B across seven workloads\nAll 168 comparison entries succeeded: 105 fresh runs and 63 reused baselines",
+        "paragraphs": [
+          {
+            "text": "Enumerate the same chip meshes and tensor placements as Auto-Shard",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Enumerate the same chip meshes and tensor placements as Auto-Shard",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Apply the same legality and memory checks; keep DP disabled",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Apply the same legality and memory checks; keep DP disabled",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Choose the feasible mesh with the most TP chips",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Choose the feasible mesh with the most TP chips",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Break size ties using communication bytes \u00f7 nominal link bandwidth",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Break size ties using communication bytes \u00f7 nominal link bandwidth",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Use no calibrated performance parameters; run the same execution backend",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Use no calibrated performance parameters; run the same execution backend",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Test Llama 8B, Qwen 7B, Phi 3.5 mini and Llama 1B across seven workloads",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Test Llama 8B, Qwen 7B, Phi 3.5 mini and Llama 1B across seven workloads",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "All 168 comparison entries succeeded: 105 fresh runs and 63 reused baselines",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "All 168 comparison entries succeeded: 105 fresh runs and 63 reused baselines",
+                "size": 20.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 19,
+    "id": 274,
+    "shapes": [
+      {
+        "index": 0,
+        "type": 13,
+        "name": "Google Shape;199;p23",
+        "geometry": [
+          0.002,
+          0.0,
+          13.329,
+          7.499
+        ],
+        "image": "experiments/max_tp_1x4_slides_20261104/source-19-0.png"
+      },
+      {
+        "index": 1,
+        "type": 17,
+        "name": "Google Shape;200;p23",
+        "geometry": [
+          0.867,
+          0.34,
+          11.9,
+          0.48
+        ],
+        "text": "Max-TP versus AUTO: mesh choices across all models",
+        "paragraphs": [
+          {
+            "text": "Max-TP versus AUTO: mesh choices across all models",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Max-TP versus AUTO: mesh choices across all models",
+                "size": 23.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "type": 17,
+        "name": "Google Shape;201;p23",
+        "geometry": [
+          0.867,
+          0.83,
+          11.9,
+          0.35
+        ],
+        "text": "Each cell: chosen mesh, then median time / AUTO median \u00b7 lower is faster \u00b7 green border = AUTO",
+        "paragraphs": [
+          {
+            "text": "Each cell: chosen mesh, then median time / AUTO median \u00b7 lower is faster \u00b7 green border = AUTO",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Each cell: chosen mesh, then median time / AUTO median \u00b7 lower is faster \u00b7 green border = AUTO",
+                "size": 12.5,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "type": 17,
+        "name": "Google Shape;202;p23",
+        "geometry": [
+          0.65,
+          6.1,
+          12.1,
+          0.35
+        ],
+        "text": "Max-TP selects 2\u00d72 in all 28 cases; AUTO has lower recorded median time throughout.",
+        "paragraphs": [
+          {
+            "text": "Max-TP selects 2\u00d72 in all 28 cases; AUTO has lower recorded median time throughout.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Max-TP selects 2\u00d72 in all 28 cases; AUTO has lower recorded median time throughout.",
+                "size": 13.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "type": 17,
+        "name": "Google Shape;203;p23",
+        "geometry": [
+          0.867,
+          6.65,
+          11.8,
+          0.68
+        ],
+        "text": "Sampling note: Qwen uses default sampling (host fallback allowed); all other models use forced host sampling.\nQwen AUTO uses the newer calibrated backend; heuristic runs use the prior backend. Three repeats per cell; ratios rounded.\nDP disabled. Timed proxy = B \u00d7 TTFT + (D\u22121) \u00d7 decode ms; excludes compilation and first decode. S / D / B = prompt / decode / batch.",
+        "paragraphs": [
+          {
+            "text": "Sampling note: Qwen uses default sampling (host fallback allowed); all other models use forced host sampling.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Sampling note: Qwen uses default sampling (host fallback allowed); all other models use forced host sampling.",
+                "size": 9.8,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "Qwen AUTO uses the newer calibrated backend; heuristic runs use the prior backend. Three repeats per cell; ratios rounded.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Qwen AUTO uses the newer calibrated backend; heuristic runs use the prior backend. Three repeats per cell; ratios rounded.",
+                "size": 9.8,
+                "font": "Verdana"
+              }
+            ]
+          },
+          {
+            "text": "DP disabled. Timed proxy = B \u00d7 TTFT + (D\u22121) \u00d7 decode ms; excludes compilation and first decode. S / D / B = prompt / decode / batch.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "DP disabled. Timed proxy = B \u00d7 TTFT + (D\u22121) \u00d7 decode ms; excludes compilation and first decode. S / D / B = prompt / decode / batch.",
+                "size": 9.8,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 21,
+    "id": 276,
+    "shapes": [
+      {
+        "index": 0,
+        "type": 17,
+        "name": "Google Shape;217;p43",
+        "geometry": [
+          0.867,
+          0.413,
+          11.7,
+          0.5
+        ],
+        "text": "Prefill: longer prompts favor the analytical mesh choice",
+        "paragraphs": [
+          {
+            "text": "Prefill: longer prompts favor the analytical mesh choice",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Prefill: longer prompts favor the analytical mesh choice",
+                "size": 24.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "type": 17,
+        "name": "Google Shape;218;p43",
+        "geometry": [
+          0.867,
+          1.0,
+          11.7,
+          0.4
+        ],
+        "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+        "paragraphs": [
+          {
+            "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+                "size": 13.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "type": 13,
+        "name": "Google Shape;219;p43",
+        "geometry": [
+          0.717,
+          1.52,
+          11.9,
+          4.595
+        ],
+        "image": "experiments/max_tp_1x4_slides_20261104/source-21-2.png"
+      },
+      {
+        "index": 3,
+        "type": 17,
+        "name": "Google Shape;220;p43",
+        "geometry": [
+          0.867,
+          6.32,
+          11.7,
+          0.47
+        ],
+        "text": "Llama 1B exception: max-TP has faster prefill at 128 and 2K tokens; AUTO still wins on total timed-phase cost.",
+        "paragraphs": [
+          {
+            "text": "Llama 1B exception: max-TP has faster prefill at 128 and 2K tokens; AUTO still wins on total timed-phase cost.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Llama 1B exception: max-TP has faster prefill at 128 and 2K tokens; AUTO still wins on total timed-phase cost.",
+                "size": 14.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "type": 17,
+        "name": "Google Shape;221;p43",
+        "geometry": [
+          0.867,
+          6.93,
+          11.7,
+          0.48
+        ],
+        "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+        "paragraphs": [
+          {
+            "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          },
+          {
+            "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 22,
+    "id": 277,
+    "shapes": [
+      {
+        "index": 0,
+        "type": 17,
+        "name": "Google Shape;226;p44",
+        "geometry": [
+          0.867,
+          0.413,
+          11.7,
+          0.5
+        ],
+        "text": "Auto-Shard also lowers steady-state decode time",
+        "paragraphs": [
+          {
+            "text": "Auto-Shard also lowers steady-state decode time",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Auto-Shard also lowers steady-state decode time",
+                "size": 24.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "type": 17,
+        "name": "Google Shape;227;p44",
+        "geometry": [
+          0.867,
+          1.0,
+          11.7,
+          0.4
+        ],
+        "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+        "paragraphs": [
+          {
+            "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+                "size": 13.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "type": 13,
+        "name": "Google Shape;228;p44",
+        "geometry": [
+          0.717,
+          1.52,
+          11.9,
+          4.595
+        ],
+        "image": "experiments/max_tp_1x4_slides_20261104/source-22-2.png"
+      },
+      {
+        "index": 3,
+        "type": 17,
+        "name": "Google Shape;229;p44",
+        "geometry": [
+          0.867,
+          6.32,
+          11.7,
+          0.47
+        ],
+        "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+        "paragraphs": [
+          {
+            "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+                "size": 14.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "type": 17,
+        "name": "Google Shape;230;p44",
+        "geometry": [
+          0.867,
+          6.93,
+          11.7,
+          0.48
+        ],
+        "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+        "paragraphs": [
+          {
+            "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          },
+          {
+            "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 42,
+    "id": 297,
+    "shapes": [
+      {
+        "index": 0,
+        "type": 17,
+        "name": "Google Shape;538;p42",
+        "geometry": [
+          0.867,
+          0.413,
+          11.7,
+          0.5
+        ],
+        "text": "Max-TP: the time gap widens with longer prompts",
+        "paragraphs": [
+          {
+            "text": "Max-TP: the time gap widens with longer prompts",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Max-TP: the time gap widens with longer prompts",
+                "size": 24.0,
+                "font": "Verdana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "type": 17,
+        "name": "Google Shape;539;p42",
+        "geometry": [
+          0.867,
+          1.0,
+          11.7,
+          0.4
+        ],
+        "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+        "paragraphs": [
+          {
+            "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Batch 1 \u00b7 128 requested decode steps \u00b7 host sampling \u00b7 DP disabled \u00b7 three repeats per point",
+                "size": 13.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "type": 13,
+        "name": "Google Shape;540;p42",
+        "geometry": [
+          0.717,
+          1.52,
+          11.9,
+          4.595
+        ],
+        "image": "experiments/max_tp_1x4_slides_20261104/source-42-2.png"
+      },
+      {
+        "index": 3,
+        "type": 17,
+        "name": "Google Shape;541;p42",
+        "geometry": [
+          0.867,
+          6.32,
+          11.7,
+          0.47
+        ],
+        "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+        "paragraphs": [
+          {
+            "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Mesh shape matters: 2\u00d72 and 1\u00d74 both use four chips; Llama 1B also benefits from using fewer chips at short prompts.",
+                "size": 14.0,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "index": 4,
+        "type": 17,
+        "name": "Google Shape;542;p42",
+        "geometry": [
+          0.867,
+          6.93,
+          11.7,
+          0.48
+        ],
+        "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.\nAUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+        "paragraphs": [
+          {
+            "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "Points: medians; whiskers: observed min\u2013max, not confidence intervals. 63 analytical observations reused across the full suite.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          },
+          {
+            "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+            "size": null,
+            "font": null,
+            "runs": [
+              {
+                "text": "AUTO uses 1\u00d74; Llama 1B uses 1\u00d71 at 128 and 2K tokens, then 1\u00d74 at 8K and 16K. Exact data and sources are in notes.",
+                "size": 10.5,
+                "font": "Arial"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

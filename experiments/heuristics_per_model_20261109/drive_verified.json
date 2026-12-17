@@ -1,0 +1,37 @@
+{
+  "folder": "https://drive.google.com/drive/folders/1PowHLHt3QhmVDPAy9fVbB6U9rPvs7NgS",
+  "verified": [
+    {
+      "id": "1AnkGiBHR4wE0m9K-gZETnquD6q2venOH",
+      "name": "llama_3_1_8b_all_heuristics_host.png",
+      "size": 343586,
+      "url": "https://drive.google.com/file/d/1AnkGiBHR4wE0m9K-gZETnquD6q2venOH/view?usp=drivesdk",
+      "modified": "2026-11-09T18:11:34.406Z",
+      "sha256": "92189624ab25e4dde68952bb3238df6137ae2d36fa372667894a4afbbf4fc47d"
+    },
+    {
+      "id": "1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od",
+      "name": "qwen_2_5_7b_all_heuristics_default.png",
+      "size": 347297,
+      "url": "https://drive.google.com/file/d/1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od/view?usp=drivesdk",
+      "modified": "2026-11-09T18:11:45.899Z",
+      "sha256": "55578ffb9b7633e71017df6a78eacc57653cd7a6bc7f46f1758d5fc3e90eaeb8"
+    },
+    {
+      "id": "1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw",
+      "name": "phi_3_5_mini_all_heuristics_host.png",
+      "size": 337794,
+      "url": "https://drive.google.com/file/d/1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw/view?usp=drivesdk",
+      "modified": "2026-11-09T18:11:51.013Z",
+      "sha256": "f97ac939f638b8e1801a5964de73cdd6f62889c9aab5c39e3a25e725598dd864"
+    },
+    {
+      "id": "1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb",
+      "name": "llama_3_2_1b_all_heuristics_host.png",
+      "size": 339353,
+      "url": "https://drive.google.com/file/d/1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb/view?usp=drivesdk",
+      "modified": "2026-11-09T18:11:59.322Z",
+      "sha256": "fee61a77baf7b60efc1aa5eed35ba39bc0e6a38a8208c7767f948c840357f3cd"
+    }
+  ]
+}

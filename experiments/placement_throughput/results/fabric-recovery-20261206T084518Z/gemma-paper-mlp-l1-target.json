@@ -1,0 +1,7 @@
+{
+  "mesh": [2, 2],
+  "dp": 1,
+  "attention": {"intermediate_axis": 0, "model_axis": 1},
+  "mlp": {"intermediate_axis": 1, "model_axis": 0},
+  "local": "r_dram__a_dram__m_l1"
+}

@@ -1,0 +1,25 @@
+{
+  "weights_excluded_from_repository": true,
+  "models": [
+    {
+      "name": "Qwen2.5-14B-Instruct",
+      "path": "/home/corey/models/Qwen2.5-14B-Instruct",
+      "architecture": "Qwen2ForCausalLM",
+      "hidden_size": 5120,
+      "layers": 48,
+      "weight_shards": 8,
+      "weight_bytes": 29540134000,
+      "all_indexed_files_present": true
+    },
+    {
+      "name": "Qwen3-8B",
+      "path": "/home/corey/models/Qwen3-8B",
+      "architecture": "Qwen3ForCausalLM",
+      "hidden_size": 4096,
+      "layers": 36,
+      "weight_shards": 5,
+      "weight_bytes": 16381516776,
+      "all_indexed_files_present": true
+    }
+  ]
+}

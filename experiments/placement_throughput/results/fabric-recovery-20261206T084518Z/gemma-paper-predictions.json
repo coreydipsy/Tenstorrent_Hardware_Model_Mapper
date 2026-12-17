@@ -1,0 +1,230 @@
+[
+  {
+    "analytical_dram_baseline_seconds": 15.737408237763228,
+    "attention_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": null
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 1,
+      "model_axis": 0
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 15.737408237763228,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 15.59097985881608,
+    "predicted_tpot_ms_over_timed_iterations": 78.34663245636222,
+    "qkv_size": 8192,
+    "selected_for_run": false,
+    "selector_rank": 1,
+    "timed_decode_steps": 199
+  },
+  {
+    "analytical_dram_baseline_seconds": 15.754031603602053,
+    "attention_weight_placement": {
+      "intermediate_axis": 1,
+      "model_axis": null
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 1,
+      "model_axis": 0
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 15.754031603602053,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 15.60106537650488,
+    "predicted_tpot_ms_over_timed_iterations": 78.39731344977326,
+    "qkv_size": 8192,
+    "selected_for_run": false,
+    "selector_rank": 2,
+    "timed_decode_steps": 199
+  },
+  {
+    "analytical_dram_baseline_seconds": 15.803901701118523,
+    "attention_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": null
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": 1
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 15.803901701118523,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 15.631321929571275,
+    "predicted_tpot_ms_over_timed_iterations": 78.54935643000641,
+    "qkv_size": 8192,
+    "selected_for_run": false,
+    "selector_rank": 3,
+    "timed_decode_steps": 199
+  },
+  {
+    "analytical_dram_baseline_seconds": 15.820525066957348,
+    "attention_weight_placement": {
+      "intermediate_axis": 1,
+      "model_axis": null
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": 1
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 15.820525066957348,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 15.641407447260075,
+    "predicted_tpot_ms_over_timed_iterations": 78.60003742341746,
+    "qkv_size": 8192,
+    "selected_for_run": false,
+    "selector_rank": 4,
+    "timed_decode_steps": 199
+  },
+  {
+    "analytical_dram_baseline_seconds": 16.36966320130183,
+    "attention_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": 1
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 1,
+      "model_axis": 0
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 16.36966320130183,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 16.20907383810384,
+    "predicted_tpot_ms_over_timed_iterations": 81.4526323522806,
+    "qkv_size": 8192,
+    "selected_for_run": true,
+    "selector_rank": 5,
+    "timed_decode_steps": 199
+  },
+  {
+    "analytical_dram_baseline_seconds": 16.436156664657126,
+    "attention_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": 1
+    },
+    "dp": 1,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "local_correction_seconds": 0.0,
+    "local_cost_terms_timed_decode": {
+      "attention_kernel_seconds": 0.0,
+      "direct_qkv_kernel_seconds": 0.0,
+      "dram_bytes_delta": 0,
+      "dram_transfer_seconds": 0.0,
+      "launch_sync_seconds": 0.0,
+      "local_layout_bytes": 0,
+      "local_transfer_seconds": 0.0,
+      "qkv_flops": 0,
+      "total_seconds": 0.0
+    },
+    "mesh": [
+      2,
+      2
+    ],
+    "mlp_weight_placement": {
+      "intermediate_axis": 0,
+      "model_axis": 1
+    },
+    "model_dim": 5376,
+    "model_layers": 62,
+    "predicted_complete_plan_seconds": 16.436156664657126,
+    "predicted_timed_decode_seconds_excluding_prefill_and_iteration_zero": 16.249415908859035,
+    "predicted_tpot_ms_over_timed_iterations": 81.6553563259248,
+    "qkv_size": 8192,
+    "selected_for_run": false,
+    "selector_rank": 6,
+    "timed_decode_steps": 199
+  }
+]

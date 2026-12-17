@@ -1,0 +1,340 @@
+{
+  "schema": "llama31_attention_partition_followup_queue_v1",
+  "model": "Llama-3.1-8B",
+  "checkpoint": "/home/corey/models/Llama-3.1-8B-Instruct",
+  "checkpoint_config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+  "mesh": [
+    1,
+    4
+  ],
+  "batch": 1,
+  "dp": 1,
+  "attention_weight_placement": {
+    "intermediate_axis": null,
+    "model_axis": 1
+  },
+  "mlp_weight_placement": {
+    "intermediate_axis": null,
+    "model_axis": 1
+  },
+  "prompt": "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_hardware_results/llama31-1x4-27way-20261207-postreset-v2/prompts/128.json",
+  "prompt_sha256": "0c9e76faf63a4d80fea3a73062617c69c36ab0905dadcef0b666de59065e34da",
+  "prompt_length": 128,
+  "requested_generation_length": 128,
+  "max_seq_len": 1024,
+  "timed_decode_steps": 127,
+  "frozen_prediction_file": "/home/corey/tt-metal-mapper/docs/data-placement/results/llama31-1x4-modelaxis-attention-followup-predictions-20261208.json",
+  "frozen_prediction_sha256": "75a130ecb83ef2f3726a5291bb0da6f9892a987e109ef5ad32a592dec0a9d0f4",
+  "source_commit": "9e4e321215c14aaaa366ac08fe0b16a54b55f6b2",
+  "source_set_sha256": "8d0e6fc6bc5795f2022e6aae654d1e3b2d82d10333ef4209a568415f2736368a",
+  "queue_script_sha256": "dcd78231f0ced73f22c0e27d543a04186c70c2f2203e7a620342d7149ce13cbd",
+  "repeat_runner_sha256": "350c1d996fbc64cbbff0acfdcdae9768c60dab491c22693d6900f06038997b6f",
+  "benchmark_script_sha256": "2f13d3b277af2e87cbbf5d104c2ea525386fe4f8f25fef732d088b071b273e6f",
+  "numerical_status": "not measured by performance runner; no admission inferred",
+  "job_order": [
+    {
+      "job_id": "rep01-IDI",
+      "repetition": 1,
+      "policy": "IDI",
+      "candidate": "r_l1__a_dram__m_l1",
+      "predicted_tpot_ms": 29.591408160470046,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_l1"
+      },
+      "expected_execution_mapping": null
+    },
+    {
+      "job_id": "rep01-IDS",
+      "repetition": 1,
+      "policy": "IDS",
+      "candidate": "r_l1__a_dram__m_auto",
+      "predicted_tpot_ms": 29.204763425967123,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_auto"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      }
+    },
+    {
+      "job_id": "rep01-DDD",
+      "repetition": 1,
+      "policy": "DDD",
+      "candidate": "r_dram__a_dram__m_dram",
+      "predicted_tpot_ms": 29.713404286785835,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_dram__a_dram__m_dram"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      }
+    },
+    {
+      "job_id": "rep02-IDS",
+      "repetition": 2,
+      "policy": "IDS",
+      "candidate": "r_l1__a_dram__m_auto",
+      "predicted_tpot_ms": 29.204763425967123,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_auto"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      }
+    },
+    {
+      "job_id": "rep02-IDI",
+      "repetition": 2,
+      "policy": "IDI",
+      "candidate": "r_l1__a_dram__m_l1",
+      "predicted_tpot_ms": 29.591408160470046,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_l1"
+      },
+      "expected_execution_mapping": null
+    },
+    {
+      "job_id": "rep02-DDD",
+      "repetition": 2,
+      "policy": "DDD",
+      "candidate": "r_dram__a_dram__m_dram",
+      "predicted_tpot_ms": 29.713404286785835,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_dram__a_dram__m_dram"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      }
+    },
+    {
+      "job_id": "rep03-DDD",
+      "repetition": 3,
+      "policy": "DDD",
+      "candidate": "r_dram__a_dram__m_dram",
+      "predicted_tpot_ms": 29.713404286785835,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_dram__a_dram__m_dram"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      }
+    },
+    {
+      "job_id": "rep03-IDI",
+      "repetition": 3,
+      "policy": "IDI",
+      "candidate": "r_l1__a_dram__m_l1",
+      "predicted_tpot_ms": 29.591408160470046,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_l1"
+      },
+      "expected_execution_mapping": null
+    },
+    {
+      "job_id": "rep03-IDS",
+      "repetition": 3,
+      "policy": "IDS",
+      "candidate": "r_l1__a_dram__m_auto",
+      "predicted_tpot_ms": 29.204763425967123,
+      "target": {
+        "mesh": [
+          1,
+          4
+        ],
+        "dp": 1,
+        "attention": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        },
+        "local": "r_l1__a_dram__m_auto"
+      },
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      }
+    }
+  ],
+  "queue_identity_sha256": "f70c5572a574e03cdc41c2daf7d81d49b68c5f55f75ce75c1ecf2ac8940641bd"
+}

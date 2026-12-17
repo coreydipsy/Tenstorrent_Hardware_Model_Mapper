@@ -1,0 +1,15 @@
+{
+  "schema": "l1_elementwise_service_probe_failure_v1",
+  "status": "failed",
+  "scope": "single-chip TTNN add effective traffic rate, not decoder cost fit",
+  "source_commit": "6d4c63faa4f68fee99b7f19d3d1de33649cee7a5",
+  "runtime_root": "/home/abhi/tt-metal",
+  "repetitions_requested": 3,
+  "trace_iterations_requested": 10,
+  "timing_rows_collected": 0,
+  "failure_stage": "TTNN logical 1x1 mesh open / fabric topology mapping",
+  "error_first_line": "RuntimeError: TT_FATAL @ /home/abhi/tt-metal/tt_metal/fabric/topology_mapper.cpp:518: mapping_result.success",
+  "classification": "infrastructure_topology_failure_not_placement_result",
+  "model_parameters_changed": false,
+  "full_local_failure_artifact": "experiments/placement_throughput/results/l1-elementwise-service-probe-20261208.json"
+}

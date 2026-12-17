@@ -1,0 +1,245 @@
+{
+  "runs": [
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_dram",
+      "elapsed_seconds": 40.27389568800572,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_dram__a_dram__m_dram-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_dram__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_dram",
+      "elapsed_seconds": 23.302061224007048,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_dram__a_l1__m_dram-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_dram__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_dram",
+      "elapsed_seconds": 24.265698887989856,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_l1__a_l1__m_dram-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_l1__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_l1",
+      "elapsed_seconds": 22.3099407160189,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_dram__a_l1__m_l1-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_dram__a_l1__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_l1",
+      "elapsed_seconds": 21.748659381992184,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_dram__a_dram__m_l1-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_dram__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_l1",
+      "elapsed_seconds": 22.803933902992867,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_l1__a_dram__m_l1-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_l1__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_dram",
+      "elapsed_seconds": 21.652187250030693,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_l1__a_l1__m_dram-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_l1__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_l1",
+      "elapsed_seconds": 22.351967561000492,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_l1__a_dram__m_l1-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_l1__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_l1",
+      "elapsed_seconds": 21.90135892899707,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_dram__a_dram__m_l1-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_dram__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_l1",
+      "elapsed_seconds": 21.811976602009963,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_l1__a_dram__m_l1-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_l1__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_dram",
+      "elapsed_seconds": 21.757408745994326,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_l1__a_l1__m_dram-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_l1__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_dram",
+      "elapsed_seconds": 21.951721297984477,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_l1__a_dram__m_dram-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_l1__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_l1",
+      "elapsed_seconds": 22.257506750000175,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_l1__a_l1__m_l1-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_l1__a_l1__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_l1",
+      "elapsed_seconds": 21.70887205802137,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_l1__a_l1__m_l1-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_l1__a_l1__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_dram",
+      "elapsed_seconds": 20.60113199299667,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_dram__a_dram__m_dram-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_dram__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_l1__m_l1",
+      "elapsed_seconds": 21.65067227400141,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_l1__a_l1__m_l1-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_l1__a_l1__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_dram",
+      "elapsed_seconds": 21.75617287599016,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_l1__a_dram__m_dram-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_l1__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_l1",
+      "elapsed_seconds": 22.00329891795991,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_dram__a_l1__m_l1-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_dram__a_l1__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_l1",
+      "elapsed_seconds": 21.754306335991714,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_dram__a_dram__m_l1-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_dram__a_dram__m_l1",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_dram",
+      "elapsed_seconds": 24.970388912013732,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_dram__a_l1__m_dram-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_dram__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_l1__a_dram__m_dram",
+      "elapsed_seconds": 22.00587017298676,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_l1__a_dram__m_dram-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_l1__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_dram__m_dram",
+      "elapsed_seconds": 20.751960068999324,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep02-r_dram__a_dram__m_dram-attempt1.log",
+      "repetition": 2,
+      "run_id": "rep02-r_dram__a_dram__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_dram",
+      "elapsed_seconds": 21.955945227993652,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep01-r_dram__a_l1__m_dram-attempt1.log",
+      "repetition": 1,
+      "run_id": "rep01-r_dram__a_l1__m_dram",
+      "status": "passed"
+    },
+    {
+      "attempt": 1,
+      "candidate": "r_dram__a_l1__m_l1",
+      "elapsed_seconds": 21.905179046967532,
+      "exit_code": 0,
+      "log": "experiments/placement_throughput/results/llama32-1x4-residency-repeats-20261207-v1/rep03-r_dram__a_l1__m_l1-attempt1.log",
+      "repetition": 3,
+      "run_id": "rep03-r_dram__a_l1__m_l1",
+      "status": "passed"
+    }
+  ],
+  "status": "passed"
+}

@@ -1,0 +1,4 @@
+status=aborted_pre_device
+reason=duplicate_baseline_plan
+detail=After the strict Gemma profile was exposed, the analytical DRAM baseline and a local baseline candidate shared the same visible name. Pinning rejected the duplicate before device/model construction. The joint selector now suppresses the duplicate local baseline; no placement kernel ran.
+replacement=gemma3-1x4-residency-repeats-20261207-v4

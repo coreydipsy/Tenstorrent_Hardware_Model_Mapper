@@ -1,0 +1,10 @@
+10/28 updates
+
+10/28 updates
+
+DP + Qwen default sampling
+long-context runs
+memory-first + max-TP heuristics
+
+SPEAKER NOTES
+

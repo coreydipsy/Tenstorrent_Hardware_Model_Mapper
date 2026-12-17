@@ -1,0 +1,13 @@
+Qwen default sampling: heuristic timing comparison
+
+Qwen default sampling: heuristic timing comparison
+
+Batch 1 · 128 requested decode steps · default policy · medians and observed min–max of three repeats
+
+At 16K, AUTO selects 1×4: faster prefill offsets its slower default-policy decode.
+
+Proxy = TTFT + 127 × TPOT; compilation and first decode iteration excluded. Default policy allows host fallback.
+AUTO uses the phase-calibrated backend; both heuristics share the prior frozen backend. Versions are not pooled.
+
+SPEAKER NOTES
+Qwen2.5-7B, default sampling (FORCE_HOST_SAMPLING unset), DP disabled, full model, performance precision, trace, seven S/D/B workloads and three successful repeats. New follow-ups contain 21 memory-first and 21 max-TP runs. These two heuristics use the same frozen implementation, candidate legality, workload and default sampling policy. The 21 AUTO observations come from the separately completed phase-calibrated long-context sweep. AUTO uses newer prefill calibration and padding-aware ranking; heuristic backend is the prior frozen max-TP implementation. Thus AUTO-versus-heuristic timing is a versioned empirical comparison, not a controlled selector-only ablation. No forced-host result is substituted for a default-sampling observation. Memory-first chooses1x1; max-TP chooses2x2 throughout. AUTO chooses1x4 for the two16K cases,1x2 otherwise. Use actual AUTO execution medians here, not forced-mesh proxies used in the selection table. Percent less time =100*(1-median(AUTO)/median(heuristic)). Timed proxy B*TTFT+(D-1)*decode excludes compilation and first decode iteration. Whiskers are observed min–max, not confidence intervals. The interrupted disk-full attempt remains in the audit; resumption preserved40successes and finished63/63. Sources: experiments/heuristic_followups_20261028/generated/results.csv; experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv.

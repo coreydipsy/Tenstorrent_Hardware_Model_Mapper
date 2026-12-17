@@ -1,0 +1,57 @@
+{
+  "scope": "Experimental attention projection capability; hardware acceptance pending",
+  "status": "blocked_shared_hardware_lock",
+  "hardware_runs": 0,
+  "hardware_admitted_plans": [],
+  "measured_tpot_ms": null,
+  "cpu_tests_passed": 117,
+  "original_source_commit": "64958bcc9317018669274cb56e01dcb76cddf879",
+  "sources": {
+    "execution": {
+      "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "73c91859f01a4d9c389674ac9bcd0f2e8bf75f7ae7904ce9bdf4870183119f65",
+      "models/tt_transformers/tt/auto_shard/act_layout.py": "fbae234d59d317202ade6de3d2ecc9ab252f6b2e4d03560d695b839e52f01973",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "8644a9c963ce9179b20c19139a27992037aca894e38c94411afa842edf019567",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "ae28d7e39f8b9e5b57b712fafd81f7e9c18503a9852effbfbb9458da199be66e",
+      "models/tt_transformers/tt/auto_shard/attention_local_layout.py": "ac0f7c37b1a3e86b203ea727438e13ea33ed4c607dbaed06c989c3e7a8d5850e",
+      "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+      "models/tt_transformers/tt/auto_shard/cost_model/block_execution.py": "1432d60957542854ad12fef04638122d6d725aea410dbc79233c13ac48409b98",
+      "models/tt_transformers/tt/auto_shard/cost_model/context.py": "acf58aa069724234cd251232fcdda9c608b4e66860645c34addacf9007ffed7b",
+      "models/tt_transformers/tt/auto_shard/cost_model/cost_models.py": "8e6c343775e9ef9f5d950d4bca266d814b7d45d1e4aa4eb00b7839d64e5b54b9",
+      "models/tt_transformers/tt/auto_shard/cost_model/memory_first.py": "e8b9db6baea7789a95ad844ae8d71e4e622179e838144a4b288c4179a29e5e87",
+      "models/tt_transformers/tt/auto_shard/cost_model/mesh_selection.py": "a21eee8f4e3106199877ab7707805af41e7d7dce5b30a9c188a36f56d78689d8",
+      "models/tt_transformers/tt/auto_shard/cost_model/mlp_execution.py": "c746ff45f98d15267d30a640bf05e220111a7a4bfb8d545cb77ac0c65c661c0c",
+      "models/tt_transformers/tt/auto_shard/cost_model/sharding.py": "73bb7486eec58680217075a75dd75f60c9c9443e143311d46a037243d7124d52",
+      "models/tt_transformers/tt/auto_shard/cost_model/workload.py": "36f9e351793b221e75574fe8a28a65db960f825b6d26d30c1b93fece3065452c",
+      "models/tt_transformers/tt/auto_shard/cost_model/workload_config.py": "3417efc59b5b6c3a649d327b0de414a38b54153b59219df21c8cd7fe8975f40d",
+      "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+      "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+      "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+      "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+      "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+      "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+      "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "a0daf2b3e38a5e214df7c5def071facf1070b2784f425b4041afb97bc4e39f71",
+      "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+      "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+      "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc",
+      "models/tt_transformers/tt/common.py": "de99ea26c695e81d65f6715fcc999aff0caf3e20dce4b6354caea6f2628d271a",
+      "models/tt_transformers/tt/generator.py": "3f517e8d0fe346912872ae1a581e6fbda20faf9ea32a2bbb23ea64e5f74f641b",
+      "models/tt_transformers/tt/model.py": "0817e7bee933f93581b7540189dcc128a3ea47090ddf84194512a9d8075e7d7d",
+      "models/tt_transformers/tt/model_config.py": "965011c0ef6574dbcc2facc8bdb7f43cef5fe90b6e655e9368c57d61d8825e8b"
+    },
+    "measurement": {
+      "experiments/placement_throughput/block_placement.py": "f44c8f227f870ed8e40e7dfa9f342bb696342d119217e4d7cfde806c16f20bd3",
+      "experiments/placement_throughput/block_placement_python.py": "d78c2de014e156c327f127a638a080305df85706f8ffbcbca1ff2bfb7eadc848",
+      "experiments/placement_throughput/block_placement_model.py": "0d7600d50cde1898bc4b28cf97528004cb854b712196fef28b3e5cba395bac03"
+    },
+    "capability_runner": "dd759948292cf4dac533ded0efc6d5b2ac9cb5e5366d0ea008bd21e9a1bb1ba4"
+  },
+  "notes": [
+    "No fitted coefficients or historical calibration fingerprints changed.",
+    "Historical execution is preserved in a detached baseline worktree.",
+    "Four fresh manual studies prepared; no probe or model execution opened a device.",
+    "Converted weights are excluded from this publication."
+  ],
+  "queue_safety_tests_passed": 5
+}

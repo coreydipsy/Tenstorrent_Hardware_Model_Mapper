@@ -1,0 +1,223 @@
+{
+  "source_commit": "82527b4901a7941dd7cb96c96ab8d99a5c391339",
+  "source_root": "/home/corey/tt-metal-mapper",
+  "checkpoint": "/home/corey/models/Qwen2.5-1.5B",
+  "model": "Qwen2.5-1.5B",
+  "mesh": [
+    1,
+    1
+  ],
+  "layer": 0,
+  "grid": [
+    2,
+    4
+  ],
+  "budget_bytes": 262144,
+  "input_shape": [
+    1,
+    1,
+    32,
+    1536
+  ],
+  "input_dtype": "bfloat16",
+  "input_sha256": "2e32dfac5215de4700e59dd9055b4bd42822a60549f479a730d6a766396063c5",
+  "gate": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05
+  },
+  "results": {
+    "dram": {
+      "output_sha256": "91168186157f5a03a81ffd60b1d6933da72c7bf8e57b44110470e875a6ff93fd",
+      "output_shape": [
+        1,
+        1,
+        32,
+        1536
+      ],
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_calls": [
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            1536
+          ],
+          "weight_shape": [
+            1,
+            1,
+            1536,
+            8960
+          ],
+          "input_dtype": "DataType.BFLOAT16",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "program_config": "None",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4d3b0>"
+        },
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            1536
+          ],
+          "weight_shape": [
+            1,
+            1,
+            1536,
+            8960
+          ],
+          "input_dtype": "DataType.BFLOAT16",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "program_config": "None",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4d3b0>"
+        },
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            8960
+          ],
+          "weight_shape": [
+            1,
+            1,
+            8960,
+            1536
+          ],
+          "input_dtype": "DataType.BFLOAT8_B",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+          "program_config": "None",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4ca80>"
+        }
+      ],
+      "layout_plan": null
+    },
+    "width_sharded": {
+      "output_sha256": "020a52351fc0f71b3fbbdcb3e732e40477d4e1302a23e7244b4209e30775b162",
+      "output_shape": [
+        1,
+        1,
+        32,
+        1536
+      ],
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_calls": [
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            1536
+          ],
+          "weight_shape": [
+            1,
+            1,
+            1536,
+            8960
+          ],
+          "input_dtype": "DataType.BFLOAT16",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 192], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 192],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 1120], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 1120],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "program_config": "MatmulMultiCoreReuseMultiCast1DProgramConfig(compute_with_storage_grid_size=2-4,in0_block_w=1,out_subblock_h=1,out_subblock_w=1,out_block_h=1,out_block_w=35,per_core_M=1,per_core_N=35,fuse_batch=1,fused_activation=std::nullopt,mcast_in0=1,gather_in0=0,hop_cores={},num_global_cb_receivers=1,untilize_out=0,allowed_worker_cores=std::nullopt)",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4d3b0>"
+        },
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            1536
+          ],
+          "weight_shape": [
+            1,
+            1,
+            1536,
+            8960
+          ],
+          "input_dtype": "DataType.BFLOAT16",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 192], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 192],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 1120], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 1120],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "program_config": "MatmulMultiCoreReuseMultiCast1DProgramConfig(compute_with_storage_grid_size=2-4,in0_block_w=1,out_subblock_h=1,out_subblock_w=1,out_block_h=1,out_block_w=35,per_core_M=1,per_core_N=35,fuse_batch=1,fused_activation=std::nullopt,mcast_in0=1,gather_in0=0,hop_cores={},num_global_cb_receivers=1,untilize_out=0,allowed_worker_cores=std::nullopt)",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4d3b0>"
+        },
+        {
+          "input_shape": [
+            1,
+            1,
+            32,
+            8960
+          ],
+          "weight_shape": [
+            1,
+            1,
+            8960,
+            1536
+          ],
+          "input_dtype": "DataType.BFLOAT8_B",
+          "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 1120], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 1120],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "output_dtype": "DataType.BFLOAT8_B",
+          "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}], shape=[32, 192], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 192],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":1,\"y\":3}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)",
+          "program_config": "MatmulMultiCoreReuseMultiCast1DProgramConfig(compute_with_storage_grid_size=2-4,in0_block_w=1,out_subblock_h=1,out_subblock_w=1,out_block_h=1,out_block_w=6,per_core_M=1,per_core_N=6,fuse_batch=1,fused_activation=std::nullopt,mcast_in0=1,gather_in0=0,hop_cores={},num_global_cb_receivers=1,untilize_out=0,allowed_worker_cores=std::nullopt)",
+          "compute_kernel_config": "<ttnn._ttnn.operations.core.WormholeComputeKernelConfig object at 0x765a45c4ca80>"
+        }
+      ],
+      "layout_plan": {
+        "grid": [
+          2,
+          4
+        ],
+        "input_width": 1536,
+        "hidden_width": 8960,
+        "output_width": 1536,
+        "result_width": 1536,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 152320,
+        "tensor_budget_bytes": 262144,
+        "stages": [
+          [
+            "input_conversion",
+            24576
+          ],
+          [
+            "gate_up",
+            88448
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            51136
+          ],
+          [
+            "output_staging",
+            19584
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "vs_dram": {
+        "exact": false,
+        "pcc": 0.9995150566101074,
+        "nrmse": 0.03125190734863281
+      }
+    }
+  }
+}

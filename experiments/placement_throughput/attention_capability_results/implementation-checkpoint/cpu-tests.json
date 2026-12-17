@@ -1,0 +1,33 @@
+[
+  {
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "models/tt_transformers/tt/auto_shard/tests/residency",
+      "-p",
+      "test_*.py"
+    ],
+    "exit_code": 0,
+    "tests": 77
+  },
+  {
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "-m",
+      "unittest",
+      "experiments.placement_throughput.test_decode_capability_study",
+      "experiments.placement_throughput.test_block_placement",
+      "experiments.placement_throughput.test_attention_stage_diagnostic",
+      "experiments.placement_throughput.test_mlp_stage_analysis",
+      "experiments.placement_throughput.test_mlp_accuracy",
+      "experiments.placement_throughput.test_unseen_shapes",
+      "experiments.placement_throughput.test_checkpoint_files",
+      "experiments.placement_throughput.test_mlp_contexts"
+    ],
+    "exit_code": 0,
+    "tests": 40
+  }
+]

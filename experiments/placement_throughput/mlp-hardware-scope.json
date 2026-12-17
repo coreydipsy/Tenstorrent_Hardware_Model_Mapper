@@ -1,0 +1,12 @@
+{
+  "worker_grid": [
+    8,
+    8
+  ],
+  "l1_unreserved": 1465568,
+  "runtime_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b",
+  "arch": "wormhole_b0",
+  "device_ids": [
+    0
+  ]
+}

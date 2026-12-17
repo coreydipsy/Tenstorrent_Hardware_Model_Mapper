@@ -1,0 +1,99 @@
+diff --git a/experiments/placement_throughput/block_placement_python.py b/experiments/placement_throughput/block_placement_python.py
+index 331f93124d..c6c804941d 100644
+--- a/experiments/placement_throughput/block_placement_python.py
++++ b/experiments/placement_throughput/block_placement_python.py
+@@ -94,7 +94,19 @@ def snapshot_copy(tensor, runtime):
+     return runtime.clone(tensor, memory_config=runtime.DRAM_MEMORY_CONFIG)
+ 
+ 
++def open_study_mesh(original, device, *args, **kwargs):
++    """Pin the demo fixture to the same physical chip as the standalone probe."""
++    requested = kwargs.get("physical_device_ids")
++    if requested is not None and list(requested) != [device]:
++        raise ValueError(f"Conflicting study device request: {requested}")
++    return original(*args, **dict(kwargs, physical_device_ids=[device]))
++
++
+ def probe(spec):
++    # Match the model path's topology setup before opening the first mesh.
++    # Boromir requires the existing explicit descriptor instead of discovery.
++    from models.tt_transformers.tt.auto_shard import utils as _topology_setup
++
+     import ttnn
+     from models.tt_transformers.tt.model_config import ModelArgs, DecodersPrecision
+     from models.tt_transformers.tt.common import PagedAttentionConfig
+@@ -174,7 +186,7 @@ def execute(spec, result_path):
+             ):
+                 raise RuntimeError("Decoder components did not receive one shared frozen placement policy")
+         if list(mesh.get_device_ids()) != [spec["device"]]:
+-            raise RuntimeError("Demo opened a different physical device than the study requested")
++            raise RuntimeError(f"Demo opened physical devices {list(mesh.get_device_ids())}, expected {[spec['device']]}")
+         report["identity"] = model.runtime_context(args, mesh, kw.get("paged_attention_config"))
+         report["policy"] = model.canonical(__import__("dataclasses").asdict(self.residency))
+         report["feature_mb"] = model.history_feature(args.auto_shard_workload, args.n_kv_heads, args.head_dim)
+@@ -310,6 +322,10 @@ def execute(spec, result_path):
+         return value
+ 
+     with ExitStack() as stack:
++        open_original = ttnn.open_mesh_device
++        stack.enter_context(
++            patch.object(ttnn, "open_mesh_device", lambda *a, **kw: open_study_mesh(open_original, spec["device"], *a, **kw))
++        )
+         stack.enter_context(patch.object(production.Transformer, "__init__", init_hook))
+         stack.enter_context(patch.object(Generator, "decode_forward", decode_hook))
+         stack.enter_context(patch.object(BenchmarkProfiler, "get_duration", duration_hook))
+@@ -365,6 +381,11 @@ def execute(spec, result_path):
+     if mode == "record":
+         report["trajectory"] = dict(tokens=positions, page_table=report["page_table"], seed=spec["seed"])
+     if correctness:
++        # Preserve evidence even when a coverage, numerical or exact-trace gate rejects it.
++        path = Path(spec["tensor_output"])
++        path.parent.mkdir(parents=True, exist_ok=True)
++        torch.save(snapshots, path)
++        report["tensor_sha256"] = model.file_sha(path)
+         expected_keys = {f"hidden/{pos}/{layer}" for pos in wanted for layer in range(models[0].args.n_layers)}
+         expected_keys |= {
+             f"cache/{pos}/{layer}/{kind}"
+@@ -384,10 +405,6 @@ def execute(spec, result_path):
+         if spec.get("eager_reference"):
+             eager = torch.load(spec["eager_reference"], weights_only=True)
+             report["trace_metrics"] = compare_snapshots(snapshots, eager, exact=True)
+-        path = Path(spec["tensor_output"])
+-        path.parent.mkdir(parents=True, exist_ok=True)
+-        torch.save(snapshots, path)
+-        report["tensor_sha256"] = model.file_sha(path)
+     if mode in ("timing", "automatic", "smoke"):
+         if set(durations) != set(range(1, 128)):
+             raise ValueError("Did not observe exactly 127 timed decode iterations")
+@@ -411,7 +428,10 @@ def main():
+     except BaseException as error:
+         # Pytest normally catches test exceptions; preserve the real cause in the log too.
+         traceback.print_exc()
+-        save(output, dict(status=failure_kind(error), reason=f"{type(error).__name__}: {error}"))
++        failure = dict(status=failure_kind(error), reason=f"{type(error).__name__}: {error}")
++        if spec.get("tensor_output") and Path(spec["tensor_output"]).exists():
++            failure.update(tensor_output=spec["tensor_output"], tensor_sha256=model.file_sha(spec["tensor_output"]))
++        save(output, failure)
+         raise SystemExit(2)
+ 
+ 
+diff --git a/experiments/placement_throughput/test_block_placement.py b/experiments/placement_throughput/test_block_placement.py
+index 19340bc7fc..5e00c8d6ac 100644
+--- a/experiments/placement_throughput/test_block_placement.py
++++ b/experiments/placement_throughput/test_block_placement.py
+@@ -17,6 +17,15 @@ from models.tt_transformers.tt.auto_shard.tests.residency.test_block_execution i
+ 
+ 
+ class BlockStudyTests(unittest.TestCase):
++    def test_study_mesh_pins_device_without_changing_other_parameters(self):
++        from unittest.mock import Mock
++
++        original = Mock(return_value="mesh")
++        self.assertEqual(worker.open_study_mesh(original, 0, mesh_shape="1x1", trace_region_size=42), "mesh")
++        original.assert_called_once_with(mesh_shape="1x1", trace_region_size=42, physical_device_ids=[0])
++        with self.assertRaisesRegex(ValueError, "Conflicting"):
++            worker.open_study_mesh(original, 0, physical_device_ids=[1])
++
+     def test_nonnegative_fitting_on_artificial_data(self):
+         points = [(x, 2 + 0.3 * x) for x in (1, 3, 5, 8)]
+         terms, diagnostics = fitting.fit_candidate(points)

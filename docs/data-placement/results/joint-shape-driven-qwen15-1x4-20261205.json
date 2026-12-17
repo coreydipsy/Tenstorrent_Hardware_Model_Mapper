@@ -1,0 +1,2797 @@
+{
+  "attention": {
+    "0": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "1": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "10": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "11": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "12": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "13": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "14": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "15": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "16": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "17": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "18": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "19": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "2": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "20": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "21": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "22": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "23": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "24": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "25": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "26": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "27": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "3": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "4": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "5": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "6": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "7": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "8": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "9": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "grid": [
+          1,
+          4
+        ],
+        "head_width": 1536,
+        "input_width": 384,
+        "out_subblock_w": 1,
+        "output_block_w": 1,
+        "output_width": 384,
+        "qkv_block_w": 1,
+        "qkv_width": 2048,
+        "stages": [
+          [
+            "qkv",
+            47104
+          ],
+          [
+            "head_staging",
+            82944
+          ],
+          [
+            "output_projection",
+            55680
+          ],
+          [
+            "output_staging",
+            9792
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 82944,
+        "workspace_reserve_bytes": 1048576
+      }
+    }
+  },
+  "mlp": {
+    "0": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "1": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "10": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "11": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "12": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "13": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "14": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "15": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "16": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "17": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "18": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "19": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "2": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "20": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "21": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "22": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "23": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "24": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "25": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "26": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "27": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "3": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "4": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "5": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "6": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "7": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "8": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    },
+    "9": {
+      "memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "placement": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "policy": "l1,residual_layout=width_sharded,residual_core_grid=auto,attention_layout=width_sharded,attention_core_grid=auto,mlp_layout=width_sharded,mlp_core_grid=auto,attention_l1_tensor_budget_bytes=262144,attention_blocks=(1,1,1),attention_qkv_memory=dram,mlp_l1_tensor_budget_bytes=262144",
+      "projection_plan": {
+        "down_block_w": 1,
+        "gate_block_w": 1,
+        "grid": [
+          1,
+          2
+        ],
+        "hidden_width": 2240,
+        "input_width": 1536,
+        "optimized": false,
+        "out_subblock_w": 1,
+        "output_width": 1536,
+        "result_width": 384,
+        "stages": [
+          [
+            "input_conversion",
+            98304
+          ],
+          [
+            "gate_up",
+            125312
+          ],
+          [
+            "product",
+            114240
+          ],
+          [
+            "down",
+            90304
+          ],
+          [
+            "output_staging",
+            78336
+          ],
+          [
+            "collective_staging",
+            152320
+          ]
+        ],
+        "tensor_budget_bytes": 262144,
+        "tensor_peak_bytes_per_core": 152320,
+        "workspace_reserve_bytes": 1048576
+      }
+    }
+  },
+  "qkv": {
+    "0": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "1": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "10": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "11": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "12": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "13": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "14": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "15": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "16": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "17": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "18": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "19": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "2": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "20": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "21": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "22": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "23": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "24": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "25": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "26": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "27": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "3": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "4": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "5": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "6": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "7": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "8": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    },
+    "9": {
+      "input_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)",
+      "program_config": null,
+      "requested_output_memory": "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::DRAM,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+    }
+  },
+  "selected": {
+    "attention": {
+      "intermediate_axis": null,
+      "model_axis": 1
+    },
+    "dp": 1,
+    "local": "r_auto__a_auto__m_auto",
+    "mesh": [
+      1,
+      4
+    ],
+    "mlp": {
+      "intermediate_axis": 1,
+      "model_axis": null
+    },
+    "profile": null
+  }
+}

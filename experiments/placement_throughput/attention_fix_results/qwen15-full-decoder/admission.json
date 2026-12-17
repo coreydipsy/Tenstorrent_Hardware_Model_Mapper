@@ -1,0 +1,7 @@
+{
+  "eligible": [
+    "dram",
+    "attention_l1_qkv_dram"
+  ],
+  "rejected": {}
+}

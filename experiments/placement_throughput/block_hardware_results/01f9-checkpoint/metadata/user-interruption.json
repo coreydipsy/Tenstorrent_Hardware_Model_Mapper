@@ -1,0 +1,6 @@
+{
+  "reason": "User interrupted the assistant turn, then explicitly requested continue.",
+  "observed": "Driver/session no longer present, no active Python process or device owners. Study state had 30 completed development timings and one running interrupted child.",
+  "resume": "Unchanged execution/measurement sources and manifest. Resume existing stage; reuse passing hashed results and retry only interrupted running child under hardware lock.",
+  "driver_change": "Generated orchestration-only journal now appends prior state and stage logs instead of overwriting them; not an execution or measurement source."
+}

@@ -1,0 +1,15 @@
+{
+  "source_sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a",
+  "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/results.jsonl",
+  "successful_entries": 126,
+  "reused": 42,
+  "plots": [
+    "14_memory_first_overview",
+    "15_memory_first_timed_phase",
+    "16_memory_first_prefill",
+    "17_memory_first_decode"
+  ],
+  "preserved_slides": 14,
+  "total_slides": 18,
+  "notes": "Memory-first uses Auto-Shard candidates, legality and execution, selecting active chip count first and nominal collective bytes/bandwidth second. No calibrated performance constants. All models fit on one active chip for these cases. DP=1, full layers, performance precision, reference backend, host sampling, trace, fixed generation. Three successful repeats per selector/case. 42 matching Llama/Qwen Auto-Shard observations reused from the completed long-context suite; 84 runs measured fresh. Reuse introduces temporal separation. Latest outcome per run ID only; earlier setup failures remain in the JSONL audit log. Timed proxy = batch * printed TTFT + (D-1) * printed decode ms; excludes compilation and the first decode iteration, not full user-visible latency. Whiskers are observed min-max, not confidence intervals."
+}

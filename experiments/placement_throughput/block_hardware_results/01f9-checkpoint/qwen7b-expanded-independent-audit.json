@@ -1,0 +1,27 @@
+{
+  "audit_passed": true,
+  "study": "qwen7b-expanded",
+  "passed_runs": 231,
+  "verified_snapshots": 69,
+  "missing_snapshots": 0,
+  "validation_complete": false,
+  "unused_interrupted_runs": [
+    "f6cfdabf17cd186364dbf000"
+  ],
+  "development_cases": 156,
+  "heldout": [
+    {
+      "prompt_length": 256,
+      "selected": "r_l1__a_dram__m_l1",
+      "measured_best": "r_l1__a_dram__m_l1",
+      "automatic_gap": 0.0020435088896135767,
+      "manual_plan_regret": 0.0,
+      "worst_candidate_error": 0.007121593127421222
+    }
+  ],
+  "freeze": {
+    "admission_sha256": "a878c91c1adb18374312c117f2165983e09c2f73f6527d7a84e09cccd9723db2",
+    "profile_sha256": "09922d1fd7b135d462c7d8729d7e30fdefa6b3c7745255ddbb0854078d75e368",
+    "study_manifest_sha256": "95aaf1609308e643fcc9a83d5d6cb46fbea8b759f342000f70265f0cc7a6e844"
+  }
+}

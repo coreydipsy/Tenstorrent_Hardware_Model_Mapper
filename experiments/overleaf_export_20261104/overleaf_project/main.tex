@@ -1,0 +1,191 @@
+\documentclass{article}
+\usepackage[a4paper,landscape,margin=14mm]{geometry}
+\usepackage{graphicx}
+\usepackage[T1]{fontenc}
+\pagestyle{empty}
+\begin{document}
+\section*{Slide 1: 10/28 updates}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_01.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 2: DP Sweeps}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_02.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 3: Llama DP candidates at matched global batches}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_03.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 4: Qwen AUTO stays within 0.19\% of the best}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_04.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 5: Phi DP candidates at matched global batches}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_05.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 6: Long-Context Runs}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_06.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 7: KV cache populated tokens versus reserved capacity}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_07.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 8: Prefill time versus prompt length}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_08.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 9: Decode latency versus prompt history}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_09.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 10: Original mesh selection comparison}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_10.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 11: Mesh selection with Qwen default sampling}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_11.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 12: Heuristic Baseline: "Memory First"}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_12.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 13: Memory-first heuristic: choose the fewest chips}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_13.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 14: Memory-first versus AUTO: mesh choices across all models}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_14.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 15: Memory-first versus AUTO: prefill}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_15.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 16: Memory-first versus AUTO: steady-state decode}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_16.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 17: Heuristic Baseline: Max-TP}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_17.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 18: Max-TP heuristic: choose the largest feasible mesh}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_18.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 19: Max-TP versus AUTO: mesh choices across all models}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_19.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 20: Max-TP 1x4 rerun: mesh choices versus AUTO}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_20.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 21: Max-TP topology change: all 105 reruns passed}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_21.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 22: Meshes chosen by AUTO and both heuristics}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_22.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 23: Prefill: longer prompts favor the analytical mesh choice}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_23.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 24: Prefill: new 1x4 max-TP alongside previous 2x2}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_24.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 25: Auto-Shard also lowers steady-state decode time}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_25.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 26: Decode: new 1x4 max-TP alongside previous 2x2}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_26.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 27: Data Residency}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_27.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 28: New Data Placement Features}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_28.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 29: Activation residency: DRAM or L1}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_29.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 30: Local layouts: which core holds which tiles?}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_30.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 31: Early result: L1 interleaved helps Qwen7B}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_31.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 32: Why is core-sharded MLP slower?}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_32.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 33: Cost model: choose a local MLP plan}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_33.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 34: Takeaways and next steps}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_34.pdf}\end{center}
+{\small Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 35: Qwen: Default Sampling}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_35.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 36: Qwen ranking: account for the actual sampling path}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_36.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 37: Qwen AUTO stays within 0.19\% of the best}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_37.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 38: Qwen default sampling: calibrated mesh selection}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_38.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 39: Long context: calibrated AUTO selections}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_39.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 40: Qwen default sampling: prefill versus decode}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_40.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 41: Qwen default sampling: AUTO and both heuristics}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_41.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 42: Qwen default sampling: heuristic timing comparison}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_42.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 43: Memory-first comparison now includes Llama 1B}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_43.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 44: Memory-first versus AUTO across prompt lengths}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_44.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 45: Auto-Shard uses less time than max-TP in all 28 cases}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_45.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\section*{Slide 46: Max-TP: the time gap widens with longer prompts}
+\begin{center}\includegraphics[width=\linewidth,height=.76\textheight,keepaspectratio]{slides_pdf/slide_46.pdf}\end{center}
+{\small Hidden appendix slide in the original presentation. Figure and data mapping: \texttt{slide\_index.csv}.}
+\clearpage
+\end{document}

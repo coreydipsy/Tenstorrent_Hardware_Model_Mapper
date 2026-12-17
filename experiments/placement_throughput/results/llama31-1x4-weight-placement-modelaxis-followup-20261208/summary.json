@@ -1,0 +1,24 @@
+{
+  "IDS_minus_IDI_median_ms": -1.8299999999999983,
+  "failed_jobs": 0,
+  "numerical_status": "separate-validation-pending",
+  "paired_round_differences": [
+    {
+      "ids_minus_idi_ms": -1.8299999999999983,
+      "repetition": 4
+    },
+    {
+      "ids_minus_idi_ms": -0.17999999999999972,
+      "repetition": 5
+    }
+  ],
+  "parent_queue_identity_sha256": "fd31096d99fcf4d3c89efdb55181f0848ebbce2dedb0c42a185ca10ba8959c05",
+  "policy_medians_ms": {
+    "IDI": 36.35,
+    "IDS": 34.52
+  },
+  "queue_identity_sha256": "4e5f920dd2dbaa75988797a9a23c4151fcb5744435378accced08f73f16cdb78",
+  "schema": "llama31_modelaxis_idi_ids_followup_summary_v1",
+  "status": "complete",
+  "successful_jobs": 4
+}

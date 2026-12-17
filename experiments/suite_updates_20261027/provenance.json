@@ -1,0 +1,66 @@
+{
+  "drive_id": "1N_FEPkIa-1KL41UT7GrZeWHj2f6sSQZV",
+  "original_slides": 22,
+  "output_slides": 33,
+  "new_slide_numbers": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "modified_original_slides": [
+    1
+  ],
+  "preserved_original_slide_count": 21,
+  "input_sha256": "90800ff14d675179e5c868c08f4408c7f5c54af686ae64acf4c4c053cf0164c2",
+  "output_sha256": "7fa5ec7e7df247ce29f3d228ffb208ed1561b5fd6f7dcc9d6eb7f0d155e2a64e",
+  "sources": {
+    "max_tp": {
+      "source": "experiments/max_tp_20261026/generated/results.csv",
+      "snapshot": "data/max_tp.csv",
+      "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc"
+    },
+    "max_tp_llama1b": {
+      "source": "experiments/max_tp_20261026/llama1b/generated/results.csv",
+      "snapshot": "data/max_tp_llama1b.csv",
+      "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08"
+    },
+    "qwen_original_auto": {
+      "source": "experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+      "snapshot": "data/qwen_original_auto.csv",
+      "sha256": "bd826c8a5f7ec7f131e5c88748fb24ade3c9a7df6aa557e3658a1e4a71887f32"
+    },
+    "qwen_original_reference": {
+      "source": "experiments/qwen_default_sampling_20261026/reference/measurements.csv",
+      "snapshot": "data/qwen_original_reference.csv",
+      "sha256": "f15c53e0a41fb86f2744a36cde0b825da1a11007ad9ebeb6771515050318c3e3"
+    },
+    "qwen_revised": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+      "snapshot": "data/qwen_revised.csv",
+      "sha256": "10f78bc64a2ff9f5b4a87a42534adf6765b693ff737a70399bef27418dd7885a"
+    },
+    "qwen_validation": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+      "snapshot": "data/qwen_validation.json",
+      "sha256": "875519e119f4455d4c1f285049eee6e61a30e613fcedaeadf78613984fb2dd22"
+    },
+    "qwen_queue": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/status.json",
+      "snapshot": "data/qwen_queue.json",
+      "sha256": "c97bbd8692688af957d1fc0c3146339530c63ea63f8ebc10385c473984103eb1"
+    },
+    "qwen_long_context": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/long_context/status.json",
+      "snapshot": "data/qwen_long_context.json",
+      "sha256": "e66857cfa7ea684f643c944f7a01f0096fefce7248a72502875d8a1c28103727"
+    }
+  }
+}

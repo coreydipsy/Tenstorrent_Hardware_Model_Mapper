@@ -1,0 +1,3002 @@
+[
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/drive-verified.pptx",
+    "destination": "overleaf_project/presentation/tt_mapper_workshop.pptx",
+    "sha256": "050bfc1911d1055262e7c4beca104d90a3601fc8a63b60779f273fa5a3f4c5b9",
+    "bytes": 3819242
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/qa-all-slides.pdf",
+    "destination": "overleaf_project/presentation/all_46_slides.pdf",
+    "sha256": "0beb30a09128e18db604ef56cecb9b24bbea06463c44543ec4335de07e2e4d8a",
+    "bytes": 3873489
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-01.png",
+    "destination": "overleaf_project/slides_png/slide_01.png",
+    "sha256": "73a69a9b2a2d809e2afaf44263daa6476334439859f5c853c46eb0ae1ff0d213",
+    "bytes": 20034
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-02.png",
+    "destination": "overleaf_project/slides_png/slide_02.png",
+    "sha256": "6ebf7856df15928e3fa0e7ebe62fb9fa3887a05362a1cd60398e0285ba0de5e3",
+    "bytes": 5731
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-03.png",
+    "destination": "overleaf_project/slides_png/slide_03.png",
+    "sha256": "812f9f28544ed245b1c6697a0639a559d9177a6d43e2261c6a0087fe50390a77",
+    "bytes": 75464
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-04.png",
+    "destination": "overleaf_project/slides_png/slide_04.png",
+    "sha256": "be63a5d6f93d6ab6b04665f91eaae4e9503f170c0cd00a9db6685ed11729493b",
+    "bytes": 74785
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-05.png",
+    "destination": "overleaf_project/slides_png/slide_05.png",
+    "sha256": "df7fbb2a79c11854d4c45b18fdcc2d3e0a4e2e8f6833eab4713a0d51b1c07a42",
+    "bytes": 75168
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-06.png",
+    "destination": "overleaf_project/slides_png/slide_06.png",
+    "sha256": "d8b503f32bc492436fd7572618da6cd5ac7fa9a6d92f0681966c9e7a68aaa7bb",
+    "bytes": 6900
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-07.png",
+    "destination": "overleaf_project/slides_png/slide_07.png",
+    "sha256": "d86491f7e43f6b7e3aadb56417d1971f765ea4617f98c7532a6f5fbaf0896115",
+    "bytes": 76136
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-08.png",
+    "destination": "overleaf_project/slides_png/slide_08.png",
+    "sha256": "9234276e0748f99ed6c7343190c11a5a5154a141a601fef8e558cccb5aa68e32",
+    "bytes": 64570
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-09.png",
+    "destination": "overleaf_project/slides_png/slide_09.png",
+    "sha256": "0b0d15d2a1f9e5bff5043e85203321e2324f2e1d1eb203c0705a36b5c648ddcf",
+    "bytes": 62571
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-10.png",
+    "destination": "overleaf_project/slides_png/slide_10.png",
+    "sha256": "1b5cc46bc678a8c4605b665f2f7dcec13ab454066604d0f0423bba122e32c5e3",
+    "bytes": 100281
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-11.png",
+    "destination": "overleaf_project/slides_png/slide_11.png",
+    "sha256": "9f0a2d7c880663042fde643533bfdd2c206559083553828d93fdf87b9d50ac53",
+    "bytes": 93174
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-12.png",
+    "destination": "overleaf_project/slides_png/slide_12.png",
+    "sha256": "2209313c88501bbb489dcf1033f37c218b679b8c9d1dd1337388375e58efc63d",
+    "bytes": 9619
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-13.png",
+    "destination": "overleaf_project/slides_png/slide_13.png",
+    "sha256": "6154f4a4c9e7e9b9f487b14f6d1e243c8709b91c400d708f86836f6a75ed9836",
+    "bytes": 54167
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-14.png",
+    "destination": "overleaf_project/slides_png/slide_14.png",
+    "sha256": "96ce406fe0a6fdd4f191afb7958e88c9152875e321e9ce9a052ed1c4e1d29946",
+    "bytes": 102807
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-15.png",
+    "destination": "overleaf_project/slides_png/slide_15.png",
+    "sha256": "b1b27363a5dc08e19b0d2cfa6811b156ce99c36e77a818dee90b9564d465b900",
+    "bytes": 77899
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-16.png",
+    "destination": "overleaf_project/slides_png/slide_16.png",
+    "sha256": "4a8431a4924f7451e871f3466c8ba9391cf16e3a6b1b5600a4e3368cc7abf14f",
+    "bytes": 60824
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-17.png",
+    "destination": "overleaf_project/slides_png/slide_17.png",
+    "sha256": "8424f4d341fe8fd1a32fcb29fd5af46de00b2c4b24ab33ca1894720b07969e53",
+    "bytes": 8416
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-18.png",
+    "destination": "overleaf_project/slides_png/slide_18.png",
+    "sha256": "8a5ff3b0fadecc7cd891a079ebf2a791ec7047a744b2de7c670441b47910594d",
+    "bytes": 56013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-19.png",
+    "destination": "overleaf_project/slides_png/slide_19.png",
+    "sha256": "6fd9c58f78101a49a27ba9f6358348f90dca65ded9af14e09ef7f43a68b44185",
+    "bytes": 99944
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-20.png",
+    "destination": "overleaf_project/slides_png/slide_20.png",
+    "sha256": "2c142362a26820e02023acf5efe59a2c943a8d7bb9c0a4bb25662b2239f49e19",
+    "bytes": 135830
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-21.png",
+    "destination": "overleaf_project/slides_png/slide_21.png",
+    "sha256": "fd1641e4a9af5ca3c67a179605f730b684bc0bf038380b274e67154a45daabf9",
+    "bytes": 105789
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-22.png",
+    "destination": "overleaf_project/slides_png/slide_22.png",
+    "sha256": "5a4489fad0c08398897d9b86e37d0c04f35b79432bfb41ee1e4688cf8a841c56",
+    "bytes": 53977
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-23.png",
+    "destination": "overleaf_project/slides_png/slide_23.png",
+    "sha256": "a7418890d6305dd9f030817150fcdbd015e022db161d3b9bc8bff85e387fb231",
+    "bytes": 85120
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-24.png",
+    "destination": "overleaf_project/slides_png/slide_24.png",
+    "sha256": "5c1de1dd4375814ea574fda771414c916ae08dd4777cd26f02f32c2c170083a1",
+    "bytes": 82259
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-25.png",
+    "destination": "overleaf_project/slides_png/slide_25.png",
+    "sha256": "bd6607b1929bab3e467799be249eb9769cafb02cd11afd3b20b375283112e1b5",
+    "bytes": 76154
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-26.png",
+    "destination": "overleaf_project/slides_png/slide_26.png",
+    "sha256": "7ba71e70b5486caebae154bfd98436626a185fbf839d1c98779c393dddb1dffe",
+    "bytes": 76279
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-27.png",
+    "destination": "overleaf_project/slides_png/slide_27.png",
+    "sha256": "26c3cfb713bd25fff1c0603f5ca35b24bc7cb0581e13379898e7cff5c1c7cbfd",
+    "bytes": 6415
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-28.png",
+    "destination": "overleaf_project/slides_png/slide_28.png",
+    "sha256": "e4f2613b79e14d5a2746ec940281c10a20995a5ed7ac9cc231e78d2e2c8e8c76",
+    "bytes": 42106
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-29.png",
+    "destination": "overleaf_project/slides_png/slide_29.png",
+    "sha256": "bef24015d39f88ba556183dc582c9f680ca838d5162e24e20556722b9a28e6c3",
+    "bytes": 33263
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-30.png",
+    "destination": "overleaf_project/slides_png/slide_30.png",
+    "sha256": "b3500d237cd458476297cc7ddaf8c6d0cb1367fe07b5590b78939dced605ad78",
+    "bytes": 39089
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-31.png",
+    "destination": "overleaf_project/slides_png/slide_31.png",
+    "sha256": "77aa0cc8696938672ac1ec4379a37e58f42c02e7362a8e8c1c9afd0feb437492",
+    "bytes": 38924
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-32.png",
+    "destination": "overleaf_project/slides_png/slide_32.png",
+    "sha256": "72d7cd00e7a701b21cf83308a52fb14eb1162db2958c019b3d8d977e20594d3a",
+    "bytes": 60555
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-33.png",
+    "destination": "overleaf_project/slides_png/slide_33.png",
+    "sha256": "be2dd77ad3e5dd7db321f73485600c6615c9ebc6e7613447519b18164eb31e4a",
+    "bytes": 40398
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-34.png",
+    "destination": "overleaf_project/slides_png/slide_34.png",
+    "sha256": "ecbc70823c8d9ab16d4230e4cde9801c5cccc084c635abda23fb36fa5da29dd5",
+    "bytes": 44641
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-35.png",
+    "destination": "overleaf_project/slides_png/slide_35.png",
+    "sha256": "92d21a96f2c211a71e2f1022fe7248e49ca07a3ab75064a4f1da8c9dcd94c0e9",
+    "bytes": 9022
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-36.png",
+    "destination": "overleaf_project/slides_png/slide_36.png",
+    "sha256": "00852d1c8c7b46ee7f6dd3be26e1c40058e1198ad13fcdb3da991cbe986826da",
+    "bytes": 63793
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-37.png",
+    "destination": "overleaf_project/slides_png/slide_37.png",
+    "sha256": "71c727107451ae53a31de3f0d05084f884e6471de451d882cd4d145b778d4c3f",
+    "bytes": 74902
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-38.png",
+    "destination": "overleaf_project/slides_png/slide_38.png",
+    "sha256": "d86e54e981382d4fc4e123ce7169dd04eb64120a512e12ca27d73aee6ed706d2",
+    "bytes": 65637
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-39.png",
+    "destination": "overleaf_project/slides_png/slide_39.png",
+    "sha256": "3975ca95a651b322555350d3c0b2b6564c9cde17f7251a284dcdc6efc9f3c1a1",
+    "bytes": 53844
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-40.png",
+    "destination": "overleaf_project/slides_png/slide_40.png",
+    "sha256": "293b38c02adb2991cc597eb1c0d44d66a0777945436f3e27b46f7f5fd2c55692",
+    "bytes": 89534
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-41.png",
+    "destination": "overleaf_project/slides_png/slide_41.png",
+    "sha256": "81e1c707a4b91fe52de22c16eccd175eb34c4d82eb4a9c2b6d3a2da90f57c974",
+    "bytes": 64937
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-42.png",
+    "destination": "overleaf_project/slides_png/slide_42.png",
+    "sha256": "965dd83b94adac008bf52c0b22cf6708f4c8e2619e633848ae405a573b303851",
+    "bytes": 80066
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-43.png",
+    "destination": "overleaf_project/slides_png/slide_43.png",
+    "sha256": "97b746bdb114000627954b88c4a7fd879c13df1742c532b641c1b504e83a9fb5",
+    "bytes": 65951
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-44.png",
+    "destination": "overleaf_project/slides_png/slide_44.png",
+    "sha256": "0ca5d621d636576ae61b0122eb2a8a68949f340b75cfc4e753ba281ad96a6056",
+    "bytes": 77146
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-45.png",
+    "destination": "overleaf_project/slides_png/slide_45.png",
+    "sha256": "98f53924e0c0c8d6a03de1e6a1ecbd76665bafa0443a3e0a4025e36f6c17d64d",
+    "bytes": 67158
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render-output/slide-46.png",
+    "destination": "overleaf_project/slides_png/slide_46.png",
+    "sha256": "a062383ec20ab5624495dee510d559a3e891344a1b1183e694fe68920930f41d",
+    "bytes": 63430
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_01.pdf",
+    "destination": "overleaf_project/figures/slide_01_10_28_updates.pdf",
+    "sha256": "cf583a0c89bd0b7a6241242de0169443bb425d8cb5d8206821c321de0591c6b1",
+    "bytes": 3810025
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_01.png",
+    "destination": "overleaf_project/figures_png/slide_01_10_28_updates.png",
+    "sha256": "73a69a9b2a2d809e2afaf44263daa6476334439859f5c853c46eb0ae1ff0d213",
+    "bytes": 20034
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/plots/04_llama_candidate_comparison.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+    "sha256": "27e88be5515eca8def19a6a8de1957aca2bc0c7c00d7372ac8a57cefba5e80f0",
+    "bytes": 78975
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/plots/04_llama_candidate_comparison.png",
+    "destination": "overleaf_project/figures_png/slide_03_llama_dp_candidates_at_matched_global_batches.png",
+    "sha256": "f3c2c0968c7514047769fed279ff78daee2625c7fbfd95d174ebcecadfb0152e",
+    "bytes": 300425
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/plots/dp_complete.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "sha256": "5ee4c7449c07ee221977f5dca9e993e55b1f90f1ec042142f810721c8a5547e1",
+    "bytes": 61532
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/plots/dp_complete.png",
+    "destination": "overleaf_project/figures_png/slide_04_qwen_auto_stays_within_0_19_of_the_best.png",
+    "sha256": "2b76a93ee579c2b7f1ac62b434b0b2dd3f922f173b9a962766888ae725e439ec",
+    "bytes": 212432
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/plots/06_phi_candidate_comparison.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+    "sha256": "f19baaa2f86e6d0e80e1871a8301c978cb0f431bdfa8a3b7caec5dd01144139a",
+    "bytes": 78426
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/plots/06_phi_candidate_comparison.png",
+    "destination": "overleaf_project/figures_png/slide_05_phi_dp_candidates_at_matched_global_batches.png",
+    "sha256": "4ac8a1ba30c79264f3c955c321272a0a206ea5c72909f3ca4e20bc2c078e0909",
+    "bytes": 304591
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/12_kv_content_and_capacity.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+    "sha256": "c8e1173130362b7c966609cc7d66d3ba3bf5033787ba2efdec9f92075f8c2374",
+    "bytes": 77757
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/12_kv_content_and_capacity.png",
+    "destination": "overleaf_project/figures_png/slide_07_kv_cache_populated_tokens_versus_reserved_capacity.png",
+    "sha256": "fa75fa340b9db8c5bba3fca1703d1e9374b8a2b7c1874ebcb923ec8d81650f60",
+    "bytes": 327151
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/12_kv_content_and_capacity.svg",
+    "destination": "overleaf_project/figures_svg/slide_07_kv_cache_populated_tokens_versus_reserved_capacity.svg",
+    "sha256": "ef17a6609e225ab77a23d8a2d501d5862a0ab080b40b6820e35ce4e6e51ae4c8",
+    "bytes": 23331
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/08_long_context_prefill.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_08_prefill_time_versus_prompt_length.pdf",
+    "sha256": "9d7e10788ce2eb6be6aef65eefd4211398a0e142e7ce3715ef974223cc106ef8",
+    "bytes": 105604
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/08_long_context_prefill.png",
+    "destination": "overleaf_project/figures_png/slide_08_prefill_time_versus_prompt_length.png",
+    "sha256": "3eca2fbdcd635f30cb56e836a105e941db11a00f310b2925af775869bd75ca35",
+    "bytes": 292145
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/08_long_context_prefill.svg",
+    "destination": "overleaf_project/figures_svg/slide_08_prefill_time_versus_prompt_length.svg",
+    "sha256": "95fd02ea27bcb6a8cdcf897b842c856035857405b4a0b6116b838212b700b642",
+    "bytes": 44975
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/09_long_context_decode.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_09_decode_latency_versus_prompt_history.pdf",
+    "sha256": "47819bc2781e3ec69537f63d6aa982b3bc6353ad554d9b57934df19c59d453c4",
+    "bytes": 78571
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/09_long_context_decode.png",
+    "destination": "overleaf_project/figures_png/slide_09_decode_latency_versus_prompt_history.png",
+    "sha256": "056690f5f7cd0f38a8523e0a34a67ecbd8221271090c4cd3cd03de210b4e90ff",
+    "bytes": 252541
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/09_long_context_decode.svg",
+    "destination": "overleaf_project/figures_svg/slide_09_decode_latency_versus_prompt_history.svg",
+    "sha256": "6190b6686b47051ae6957d92708db5e91052bf0ea515cda3763af334a8187f82",
+    "bytes": 41897
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/10_mesh_selection_comparison.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_10_original_mesh_selection_comparison.pdf",
+    "sha256": "02720af4d945df1b8aa7bdf9a641fadedf3baabc1b9f9ec106e429304c090534",
+    "bytes": 118574
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/10_mesh_selection_comparison.png",
+    "destination": "overleaf_project/figures_png/slide_10_original_mesh_selection_comparison.png",
+    "sha256": "8e4ecb02041720d573ec2dec45fd36cd456afb6408f6ca495abcc3860d2c973b",
+    "bytes": 299785
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/plots/10_mesh_selection_comparison.svg",
+    "destination": "overleaf_project/figures_svg/slide_10_original_mesh_selection_comparison.svg",
+    "sha256": "22b7c9b4cd4b512fdab9e998e3f784c8f43c0458a329ad67806c12e05a67cf6c",
+    "bytes": 51650
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/heatmap.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+    "sha256": "cfd59f2c2299729e1e56b1f17d9c25042fd7665c2b5f4575c77c137850ded725",
+    "bytes": 62746
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/heatmap.png",
+    "destination": "overleaf_project/figures_png/slide_11_mesh_selection_with_qwen_default_sampling.png",
+    "sha256": "2d13abb0f3ece5976bcb8580e52c69adfb0ffa5f71feabebcb9fcda952c3f1db",
+    "bytes": 282294
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_13.pdf",
+    "destination": "overleaf_project/figures/slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+    "sha256": "af0f2b854a4ab0eaccacd786a50cea98abdf64d4ba6f26b046860dfc3fa53b18",
+    "bytes": 3810734
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_13.png",
+    "destination": "overleaf_project/figures_png/slide_13_memory_first_heuristic_choose_the_fewest_chips.png",
+    "sha256": "6154f4a4c9e7e9b9f487b14f6d1e243c8709b91c400d708f86836f6a75ed9836",
+    "bytes": 54167
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory_first.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+    "sha256": "9b8ca46e5f1bebb2f9af90e87e4bb7eb8a14765f04211b343b4c690e484e9208",
+    "bytes": 74791
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory_first.png",
+    "destination": "overleaf_project/figures_png/slide_14_memory_first_versus_auto_mesh_choices_across_all_models.png",
+    "sha256": "05bd46be9a3f13f96c147eeeef95cec531b9cd3949861c5130c8cc07c7591ab1",
+    "bytes": 232351
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_prefill.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_15_memory_first_versus_auto_prefill.pdf",
+    "sha256": "1089de2732e363007b93c3bd484729e6cf2850c36cd5c506bb15c4c6f141e045",
+    "bytes": 61333
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_prefill.png",
+    "destination": "overleaf_project/figures_png/slide_15_memory_first_versus_auto_prefill.png",
+    "sha256": "6ce8fa77ba4cb9a7a360868eb11e5c0df85f5335b0a9dddbcf06981483f3aaca",
+    "bytes": 173231
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_decode.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+    "sha256": "7ca987376fe75d85e8d06d61eab86c768accc96305e0315155e6e01e669d8ce6",
+    "bytes": 61640
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_decode.png",
+    "destination": "overleaf_project/figures_png/slide_16_memory_first_versus_auto_steady_state_decode.png",
+    "sha256": "59c4dcf5efdf1183eed16ad1a7d5aa5d6e09d7f703366ecdf351ef2dfd561f8b",
+    "bytes": 151776
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_18.pdf",
+    "destination": "overleaf_project/figures/slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+    "sha256": "f97460990d0f3946f8afa69d8605e9d59f9fa24998bf8c2ae45ea3b25a803f8a",
+    "bytes": 3810790
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_18.png",
+    "destination": "overleaf_project/figures_png/slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.png",
+    "sha256": "8a5ff3b0fadecc7cd891a079ebf2a791ec7047a744b2de7c670441b47910594d",
+    "bytes": 56013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+    "sha256": "ae862bafd8f71d5d01d3e62235fd86fd25454aa19afded126ffd83cc01be5fc2",
+    "bytes": 47471
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp.png",
+    "destination": "overleaf_project/figures_png/slide_19_max_tp_versus_auto_mesh_choices_across_all_models.png",
+    "sha256": "e66b841c2c2b4fa009bbaa32b2326c856c7dc646c3c7c9494ae59ea674cc95d9",
+    "bytes": 208119
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/mesh_vs_auto.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+    "sha256": "e11b5a388d18b52a2979813f65eba82817ec69f6c1e32b30e17081dab3953397",
+    "bytes": 47181
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/mesh_vs_auto.png",
+    "destination": "overleaf_project/figures_png/slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.png",
+    "sha256": "df0983cd5f2ecaf8e18ebf110f86a8e13ab911ea3def2170fd51de8a1c60ce2e",
+    "bytes": 320649
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/all_runs.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+    "sha256": "79b35c63bff9ddc57108ff4efaa7a65cbe249ecb9925484154502b6fa287cbb9",
+    "bytes": 41244
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/all_runs.png",
+    "destination": "overleaf_project/figures_png/slide_21_max_tp_topology_change_all_105_reruns_passed.png",
+    "sha256": "70ecaa8d9c8ec598de109f1d60990c0739c1b6a921aebf5da3fd0facc45107e3",
+    "bytes": 232166
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_22.pdf",
+    "destination": "overleaf_project/figures/slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+    "sha256": "15fa0bf3ad5157fdae6351e95b8e28fa943660c893ac6152e1db47fa05df0154",
+    "bytes": 3811804
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_22.png",
+    "destination": "overleaf_project/figures_png/slide_22_meshes_chosen_by_auto_and_both_heuristics.png",
+    "sha256": "5a4489fad0c08398897d9b86e37d0c04f35b79432bfb41ee1e4688cf8a841c56",
+    "bytes": 53977
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_prefill.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+    "sha256": "7ef423caa38db55f34d226255a4de430967de9906c8debb703ebcc00403d9f8d",
+    "bytes": 61354
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_prefill.png",
+    "destination": "overleaf_project/figures_png/slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.png",
+    "sha256": "689216efb17c875bc56d46ba32810d734315fcd32e0eb9bc51b68f5762b75240",
+    "bytes": 194130
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/prefill.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "sha256": "a9ebdae1274de808b56f1ac916f37a52c7792bb96763709574026be0ad53a049",
+    "bytes": 63797
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/prefill.png",
+    "destination": "overleaf_project/figures_png/slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.png",
+    "sha256": "598152bdfd2ecd43660fca345586c835e4398da82c768cb35e1fc837ca4aa32a",
+    "bytes": 221720
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_decode.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+    "sha256": "a2c6162a8ebb41a9a5ca6889a3ebd9260c208521c763c98277b2f4d7d2653d3d",
+    "bytes": 35073
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_decode.png",
+    "destination": "overleaf_project/figures_png/slide_25_auto_shard_also_lowers_steady_state_decode_time.png",
+    "sha256": "564caf1bec2a592fc47f77c96a353dd07d07dd2b83deedf08bafecb83d6cfccb",
+    "bytes": 149353
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/decode.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "sha256": "980ab3243932f75bbf602993ae10d3af79923312a6a1f4efc2f8f55a8b183d2c",
+    "bytes": 37646
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/decode.png",
+    "destination": "overleaf_project/figures_png/slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.png",
+    "sha256": "9f1d3425a4c103602e1c727fe0fd7afad8c61f89807b44fcf97484c61601ff83",
+    "bytes": 178974
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_28.pdf",
+    "destination": "overleaf_project/figures/slide_28_new_data_placement_features.pdf",
+    "sha256": "8720c01be9c995efc53b89445fb10f2f763d1f2aa4887699be0d9878bbf570e6",
+    "bytes": 3810760
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_28.png",
+    "destination": "overleaf_project/figures_png/slide_28_new_data_placement_features.png",
+    "sha256": "e4f2613b79e14d5a2746ec940281c10a20995a5ed7ac9cc231e78d2e2c8e8c76",
+    "bytes": 42106
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_29.pdf",
+    "destination": "overleaf_project/figures/slide_29_activation_residency_dram_or_l1.pdf",
+    "sha256": "41f49a4f654c114a33a719782321c4a96123984a588279143229ff50bd6e1a9d",
+    "bytes": 3811181
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_29.png",
+    "destination": "overleaf_project/figures_png/slide_29_activation_residency_dram_or_l1.png",
+    "sha256": "bef24015d39f88ba556183dc582c9f680ca838d5162e24e20556722b9a28e6c3",
+    "bytes": 33263
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_30.pdf",
+    "destination": "overleaf_project/figures/slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+    "sha256": "cd0bcd699a66b73ea135dfc37324beb7d02d89d4622de1bbdd7bdd7ec4a90e0e",
+    "bytes": 3811079
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_30.png",
+    "destination": "overleaf_project/figures_png/slide_30_local_layouts_which_core_holds_which_tiles.png",
+    "sha256": "b3500d237cd458476297cc7ddaf8c6d0cb1367fe07b5590b78939dced605ad78",
+    "bytes": 39089
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_31.pdf",
+    "destination": "overleaf_project/figures/slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+    "sha256": "bdbf8ec9cf527d0c1ecec1aad635ceefa0a929be04d59ac3f6429392c69e9d9b",
+    "bytes": 3811364
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_31.png",
+    "destination": "overleaf_project/figures_png/slide_31_early_result_l1_interleaved_helps_qwen7b.png",
+    "sha256": "77aa0cc8696938672ac1ec4379a37e58f42c02e7362a8e8c1c9afd0feb437492",
+    "bytes": 38924
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_32.pdf",
+    "destination": "overleaf_project/figures/slide_32_why_is_core_sharded_mlp_slower.pdf",
+    "sha256": "e3c70493865199d065f2c7a0b68fea9cd0597bd577750059d4ca6dd139d36939",
+    "bytes": 3811705
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_32.png",
+    "destination": "overleaf_project/figures_png/slide_32_why_is_core_sharded_mlp_slower.png",
+    "sha256": "72d7cd00e7a701b21cf83308a52fb14eb1162db2958c019b3d8d977e20594d3a",
+    "bytes": 60555
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_33.pdf",
+    "destination": "overleaf_project/figures/slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+    "sha256": "637c4b4fa7b9e40de68f3f1dd791c100d36bd3d28274dc1a7bd3d576c3209dd8",
+    "bytes": 3811164
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_33.png",
+    "destination": "overleaf_project/figures_png/slide_33_cost_model_choose_a_local_mlp_plan.png",
+    "sha256": "be2dd77ad3e5dd7db321f73485600c6615c9ebc6e7613447519b18164eb31e4a",
+    "bytes": 40398
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_34.pdf",
+    "destination": "overleaf_project/figures/slide_34_takeaways_and_next_steps.pdf",
+    "sha256": "a08261a4ae7ea0b4fd06d459e5727bde214589ee23038436b20ed5874a1d4ddc",
+    "bytes": 3811033
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_34.png",
+    "destination": "overleaf_project/figures_png/slide_34_takeaways_and_next_steps.png",
+    "sha256": "ecbc70823c8d9ab16d4230e4cde9801c5cccc084c635abda23fb36fa5da29dd5",
+    "bytes": 44641
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_36.pdf",
+    "destination": "overleaf_project/figures/slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+    "sha256": "51688d0c802548d6501f8fcceff42e609ab62854464927f34737a31af1b3ff3b",
+    "bytes": 3810886
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_36.png",
+    "destination": "overleaf_project/figures_png/slide_36_qwen_ranking_account_for_the_actual_sampling_path.png",
+    "sha256": "00852d1c8c7b46ee7f6dd3be26e1c40058e1198ad13fcdb3da991cbe986826da",
+    "bytes": 63793
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/plots/dp_complete.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "sha256": "5ee4c7449c07ee221977f5dca9e993e55b1f90f1ec042142f810721c8a5547e1",
+    "bytes": 61532
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/plots/dp_complete.png",
+    "destination": "overleaf_project/figures_png/slide_37_qwen_auto_stays_within_0_19_of_the_best.png",
+    "sha256": "2b76a93ee579c2b7f1ac62b434b0b2dd3f922f173b9a962766888ae725e439ec",
+    "bytes": 212432
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/lc_selection.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+    "sha256": "41f0b3ca16002797c212eaac12857ae2347d5ec33339feffbc51b1e3b15a8abb",
+    "bytes": 43888
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/lc_selection.png",
+    "destination": "overleaf_project/figures_png/slide_38_qwen_default_sampling_calibrated_mesh_selection.png",
+    "sha256": "5bb9ec84472fee8182efd4a7090734c7c25c1ad8ce811daeb7c05451d712dd31",
+    "bytes": 152885
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_pdf/slide_39.pdf",
+    "destination": "overleaf_project/figures/slide_39_long_context_calibrated_auto_selections.pdf",
+    "sha256": "4328abb18df0a3b6c2c6468c97cd9ddc6e60197f69c1cc6139074031ffde4912",
+    "bytes": 3811966
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slides_png/slide_39.png",
+    "destination": "overleaf_project/figures_png/slide_39_long_context_calibrated_auto_selections.png",
+    "sha256": "3975ca95a651b322555350d3c0b2b6564c9cde17f7251a284dcdc6efc9f3c1a1",
+    "bytes": 53844
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/lc_timing.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+    "sha256": "0771a968c2f876c62049a276546ef4fae804c0e6739266bd389161b70b875da0",
+    "bytes": 64099
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/lc_timing.png",
+    "destination": "overleaf_project/figures_png/slide_40_qwen_default_sampling_prefill_versus_decode.png",
+    "sha256": "e2fe044fdadf9d162289b6833d5da5357731a230fb39a450b9424352cc91ef78",
+    "bytes": 184635
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/qwen_default_heuristics.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+    "sha256": "20fbc374bd12bfe5811d933e7d1dce4ce4aff003b7e0774991aa5868e1a98a4a",
+    "bytes": 61799
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/qwen_default_heuristics.png",
+    "destination": "overleaf_project/figures_png/slide_41_qwen_default_sampling_auto_and_both_heuristics.png",
+    "sha256": "77ab0e57e9b0f70722e1046179d0088ebfa38cf723955a8da9cfb4cbc43a0d90",
+    "bytes": 118510
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/qwen_default_heuristic_timing.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+    "sha256": "325234dc188b9a295ce1d4cb8d61f8182ca33beedb39275c623cb62cb441cf50",
+    "bytes": 61363
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/qwen_default_heuristic_timing.png",
+    "destination": "overleaf_project/figures_png/slide_42_qwen_default_sampling_heuristic_timing_comparison.png",
+    "sha256": "a0eb8ae5e67d3ccc22fc642cd1df94ab9aa57759a1fb9a712fd4392d8a4bb0db",
+    "bytes": 161747
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_all_four.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+    "sha256": "36fa0c36564feb6933e779073c8b031acdc9e9249fa1c115ad22dc98caccd554",
+    "bytes": 22701
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_all_four.png",
+    "destination": "overleaf_project/figures_png/slide_43_memory_first_comparison_now_includes_llama_1b.png",
+    "sha256": "670b95942b3636dcf4c0b763062419c5d05edd50b8cdfd51f6bd53ee074194f6",
+    "bytes": 177239
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_timed.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+    "sha256": "301b9559a11b89fdfe0f71fc9f0bfc846ff9f8e233ba399eb6da00fddd88612a",
+    "bytes": 61442
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/plots/memory_timed.png",
+    "destination": "overleaf_project/figures_png/slide_44_memory_first_versus_auto_across_prompt_lengths.png",
+    "sha256": "ddcbf40b97aeb459baedaeb89750ea6dafd6a012f8144e339ecae126c53d6ff7",
+    "bytes": 165647
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_savings.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+    "sha256": "76baa2415185723723bde40880421e629c3b168080d823634e55977b4ecacda9",
+    "bytes": 22277
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_savings.png",
+    "destination": "overleaf_project/figures_png/slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.png",
+    "sha256": "81a9cfdfe6eb8158b6e6109a4167ea40693b1c2c36af8663b79df104412aeba7",
+    "bytes": 176096
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_timed.pdf",
+    "destination": "sources_and_provenance/original_figures/slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+    "sha256": "88187d62261483c1f03bcbaae8a3c664df12c67cf0e113bb6597ee0a0e90358f",
+    "bytes": 34919
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/plots/max_tp_timed.png",
+    "destination": "overleaf_project/figures_png/slide_46_max_tp_the_time_gap_widens_with_longer_prompts.png",
+    "sha256": "5e779c1f0267d3e2ed738c63120f7efa885dd810fd83a5b9d88881145ed3e2a2",
+    "bytes": 166473
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_20261022/results.csv",
+    "destination": "overleaf_project/data/dp_fixed_global.csv",
+    "sha256": "7ec78e324d40c68aa3ee93cd9965b04b61d4d01a5cdf5390253ebddf5254af46",
+    "bytes": 4828
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/measurements.csv",
+    "destination": "overleaf_project/data/dp_auto.csv",
+    "sha256": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a",
+    "bytes": 5994
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/measurements.csv",
+    "destination": "overleaf_project/data/dp_reference.csv",
+    "sha256": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c",
+    "bytes": 27434
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+    "destination": "overleaf_project/data/qwen_original_default_auto.csv",
+    "sha256": "bd826c8a5f7ec7f131e5c88748fb24ade3c9a7df6aa557e3658a1e4a71887f32",
+    "bytes": 2933
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/reference/measurements.csv",
+    "destination": "overleaf_project/data/qwen_original_default_reference.csv",
+    "sha256": "f15c53e0a41fb86f2744a36cde0b825da1a11007ad9ebeb6771515050318c3e3",
+    "bytes": 12873
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+    "destination": "overleaf_project/data/qwen_revised_dp.csv",
+    "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+    "bytes": 58888
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+    "destination": "overleaf_project/data/qwen_revised_dp_validation.json",
+    "sha256": "1e8e73c88dfa9e300b536ecb4b81fd5636a15406dee325f5e6f9c51fd69de16e",
+    "bytes": 82
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/results.csv",
+    "destination": "overleaf_project/data/long_context_original.csv",
+    "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe",
+    "bytes": 90759
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv",
+    "destination": "overleaf_project/data/qwen_revised_long_context.csv",
+    "sha256": "95c6d389774b90d05b3d51627d0df8a8ec27a20a9de5087bc38d95e2928365b4",
+    "bytes": 52590
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv",
+    "destination": "overleaf_project/data/qwen_phase_calibrated.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/validation.json",
+    "destination": "overleaf_project/data/qwen_phase_validation.json",
+    "sha256": "d72c661ae32fc73bf7201662619fe02cc74b4f0ad56801a0434d208ea300e9a0",
+    "bytes": 6411
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/results.csv",
+    "destination": "overleaf_project/data/memory_first_original.csv",
+    "sha256": "7a2ef11d888124a033aad23d6bdde1e637b2099beb9b06c2c43dac94481a4962",
+    "bytes": 53677
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/results.csv",
+    "destination": "overleaf_project/data/max_tp_2x2_and_auto.csv",
+    "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+    "bytes": 69250
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/results.csv",
+    "destination": "overleaf_project/data/llama1b_max_tp_2x2_and_auto.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/results.csv",
+    "destination": "overleaf_project/data/heuristic_followups.csv",
+    "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14",
+    "bytes": 47919
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/results.csv",
+    "destination": "overleaf_project/data/max_tp_1x4.csv",
+    "sha256": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f",
+    "bytes": 72960
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/previous_results.json",
+    "destination": "overleaf_project/data/max_tp_1x4_previous_matched.json",
+    "sha256": "e154923c4665b1648ad5717cb1511beb24bb0e7461cb83dde4790afac710e69a",
+    "bytes": 153245
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/plot_data.json",
+    "destination": "overleaf_project/data/max_tp_1x4_plotted_values.json",
+    "sha256": "f0655e62f450ae86c1605cdb0cdd962e2063664fc4ce2a94aebf925bd530b284",
+    "bytes": 60107
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/summary.json",
+    "destination": "overleaf_project/data/max_tp_1x4_summary.json",
+    "sha256": "cfd5aa0fb59618d34d7704e342daf901e00056a0b3e44ef08011f380df11216b",
+    "bytes": 17440
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp_comparison.csv",
+    "destination": "overleaf_project/data/max_tp_vs_auto_plot_input.csv",
+    "sha256": "cf441f0457021a979a7bab1a1105445f45a9c2444d58790c9739a23eb5ac9918",
+    "bytes": 101602
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory_first_comparison.csv",
+    "destination": "overleaf_project/data/memory_first_vs_auto_plot_input.csv",
+    "sha256": "e080bdcb237a00d7e33391773b73b1ec47f9c1de475a1249082b47b55131a12f",
+    "bytes": 94139
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/plot_data.json",
+    "destination": "overleaf_project/data/heuristic_mesh_plotted_values.json",
+    "sha256": "5ad72ec2d8fb3bf1ed6709c334ec259f7eba844ea37971ba707e2ec0541bc658",
+    "bytes": 46279
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/plot_data.json",
+    "destination": "overleaf_project/data/default_sampling_mesh_plotted_values.json",
+    "sha256": "222c1829b78277fc84da8d40478ffe138ed349852893605c054b55c8e2022263",
+    "bytes": 9668
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_cache_sizes.csv",
+    "destination": "overleaf_project/data/kv_cache_sizes.csv",
+    "sha256": "580f0de85a8c38ed470bb85012506a092bd7c6cd8c0ccea7b9daf71b3e7e6024",
+    "bytes": 6100
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_model_details.json",
+    "destination": "overleaf_project/data/kv_cache_model_details.json",
+    "sha256": "2a4186030b052490c6ee90d1102ccfdf670537667b523f9aa2ad4d5f4a6497cc",
+    "bytes": 728
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/summary.csv",
+    "destination": "overleaf_project/data/long_context_summary.csv",
+    "sha256": "257ca0dbcdcaa24719f9d4afeb72dbc0a8ccb885e42f2d77839993c540ce4786",
+    "bytes": 22270
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/mesh_comparisons.csv",
+    "destination": "overleaf_project/data/long_context_mesh_comparisons.csv",
+    "sha256": "80e96d7fe133c698d364631070404c925ed91c78c58251e7c42dd9a4dcf5568d",
+    "bytes": 2405
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/candidate_plot_values.csv",
+    "destination": "overleaf_project/data/dp_candidate_plot_values.csv",
+    "sha256": "a48b88b2a4a067a0ac0bd0a22e5a3cfceb27ad073142b62dc9ea14a0e2d9d9d3",
+    "bytes": 5295
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/qwen-results.json",
+    "destination": "overleaf_project/data/data_placement_qwen-results.json",
+    "sha256": "543eb30d318cadd49b669d698fa4d39963f782f36a0cba82354028a947cad2b1",
+    "bytes": 17314
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-study-results.json",
+    "destination": "overleaf_project/data/data_placement_mlp-study-results.json",
+    "sha256": "c2442720200cf45505153d31f971bf88b0cb95480387e5b00569ce1069cdb8f7",
+    "bytes": 115515
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-stage-profile-results.json",
+    "destination": "overleaf_project/data/data_placement_mlp-stage-profile-results.json",
+    "sha256": "9e6c84194b5ed94b717a11e5e66054ad80eb02e4bc4634f4895394d44efee4b4",
+    "bytes": 664508
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-accuracy-refinement-results.json",
+    "destination": "overleaf_project/data/data_placement_mlp-accuracy-refinement-results.json",
+    "sha256": "7794ee84e6cf359f673a44450fa2c5223110be95765adddca95a3e314d4bb5a1",
+    "bytes": 824154
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-context-calibration-results.json",
+    "destination": "overleaf_project/data/data_placement_mlp-context-calibration-results.json",
+    "sha256": "60605aaf5667871f4971da47c377be3518b6e542160ba98a5dc21833618c26a9",
+    "bytes": 936456
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-context-calibration-audit.json",
+    "destination": "overleaf_project/data/data_placement_mlp-context-calibration-audit.json",
+    "sha256": "519e673bb322952ff3e8a23ca2ce947736921823ebcf8408c81294bca53b0a5c",
+    "bytes": 7124
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/make_deck.py",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/make_deck.py",
+    "sha256": "2a125e3ddb4605569dcc070014b28dc387f65b983844876f7987fbeb32557ac5",
+    "bytes": 13277
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/provenance.json",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/provenance.json",
+    "sha256": "e3f7ec84821ee43ec53bff13df3898636bab4f8b887ffd9d9703d95a4bab768c",
+    "bytes": 2640
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/candidate_plot_values.csv",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/candidate_plot_values.csv",
+    "sha256": "a48b88b2a4a067a0ac0bd0a22e5a3cfceb27ad073142b62dc9ea14a0e2d9d9d3",
+    "bytes": 5295
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/reference.csv",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/reference.csv",
+    "sha256": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c",
+    "bytes": 27434
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/fixed_global.csv",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/fixed_global.csv",
+    "sha256": "7ec78e324d40c68aa3ee93cd9965b04b61d4d01a5cdf5390253ebddf5254af46",
+    "bytes": 4828
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/automatic.csv",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/automatic.csv",
+    "sha256": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a",
+    "bytes": 5994
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/candidates.json",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/candidates.json",
+    "sha256": "6fbb3fcce61b694af12ff5602218c30be1560a1c2900b3a3134c73a4635952e9",
+    "bytes": 89378
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/provenance.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/provenance.json",
+    "sha256": "73fb4e0f0eeda3829b5b704cf9d8dd90be6dd69b848597ce981637f92542c0eb",
+    "bytes": 8971
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/update_drive_deck.py",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/update_drive_deck.py",
+    "sha256": "85b156c041cb12689bec0e8d53889711f021fbbe8a0c9116bd8c8b5048e0ceff",
+    "bytes": 5237
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/make_figures.py",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/make_figures.py",
+    "sha256": "877072f7f4ca4aaa633345d3519c9fed6f555f2123d428903a26d3f96f0d8eff",
+    "bytes": 43017
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_model_details.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_model_details.json",
+    "sha256": "2a4186030b052490c6ee90d1102ccfdf670537667b523f9aa2ad4d5f4a6497cc",
+    "bytes": 728
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/mesh_selection_heatmap.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/mesh_selection_heatmap.json",
+    "sha256": "113efdaf515aedb0e12ac10801f9f3df0e282c4ab064b0dc108f3929a1a5fd98",
+    "bytes": 10432
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources.json",
+    "sha256": "a5901429bbf7907418490427d90187019aa61e5b973c113fc94184899fb6c93f",
+    "bytes": 1370
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/mesh_comparisons.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/mesh_comparisons.json",
+    "sha256": "1c7d40e0067f96daad898838196c0781ebc2f4abf54bba692915ad60be00e27b",
+    "bytes": 6244
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/execution.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/execution.json",
+    "sha256": "25cf062da03957e6aa6e0a761304a39a020ae547e3bb9917021c529abc867bb3",
+    "bytes": 265
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/summary.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/summary.json",
+    "sha256": "a5dcd71d6f4c593874c189036b7eacd76fe3f6c70de802bb8632ddf1d845f293",
+    "bytes": 63930
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_cache_sizes.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_cache_sizes.csv",
+    "sha256": "580f0de85a8c38ed470bb85012506a092bd7c6cd8c0ccea7b9daf71b3e7e6024",
+    "bytes": 6100
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/mesh_comparisons.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/mesh_comparisons.csv",
+    "sha256": "80e96d7fe133c698d364631070404c925ed91c78c58251e7c42dd9a4dcf5568d",
+    "bytes": 2405
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.csv",
+    "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe",
+    "bytes": 90759
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_cache_sizes.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_cache_sizes.json",
+    "sha256": "1b880f6e0d212c362e940a475d77e2c5afe7f1e795c271c70a7fea31203463b9",
+    "bytes": 31499
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/summary.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/summary.csv",
+    "sha256": "257ca0dbcdcaa24719f9d4afeb72dbc0a8ccb885e42f2d77839993c540ce4786",
+    "bytes": 22270
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources/llama_hf_config.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources/llama_hf_config.json",
+    "sha256": "54acfad3cffe057640904ca8a1e83525e6551c70c7a04c641f5a9eda0bbf64bd",
+    "bytes": 826
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources/qwen_hf_config.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources/qwen_hf_config.json",
+    "sha256": "267ce68584c5f24c3b267d934db2de68dd21d1ca677fb78ed809eb60067f7642",
+    "bytes": 686
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources/model_config.py",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources/model_config.py",
+    "sha256": "bd627c38263086d992257243b51732ad3120f63dae9c86c07116f181390e2a88",
+    "bytes": 216297
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources/attention.py",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources/attention.py",
+    "sha256": "b311b6eb8f486601f502d76b60b89273f57209ae728ed7a8be99d19a2f7b4b7c",
+    "bytes": 53522
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_sources/dtype_sizes.py",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_sources/dtype_sizes.py",
+    "sha256": "786737d2d2b1e313a60c9074576570cc78defdfded257eb2383f83707a80851c",
+    "bytes": 23334
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/provenance.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/provenance.json",
+    "sha256": "5f68718a4c70d5aeaed206a4db0aaaad72e56c9d3b4e2b51c68b6c60de26e509",
+    "bytes": 2452
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/analysis.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/analysis.json",
+    "sha256": "c7cce87452df07a612cf49a1616a2d562f116c6a9d7bc4878abbcbe98e70e2a4",
+    "bytes": 5528
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/slide-plan.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/slide-plan.json",
+    "sha256": "377d04461459bd91207f081e5aafbb0d3c1f21dc7164e51b9a91b49710e0fc7e",
+    "bytes": 2093
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/build_updates.py",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/build_updates.py",
+    "sha256": "4de9445ab46da62dd54e2bd4f71e0ae78e104b60c82f4ddb77b5deb4e29bbbc1",
+    "bytes": 23850
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/qa.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/qa.json",
+    "sha256": "389bb83cd012a4825503ecd4ce04a6948f219277b0ca8e4732203b016c9d4c1a",
+    "bytes": 518
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_original_auto.csv",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_original_auto.csv",
+    "sha256": "bd826c8a5f7ec7f131e5c88748fb24ade3c9a7df6aa557e3658a1e4a71887f32",
+    "bytes": 2933
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_long_context.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_long_context.json",
+    "sha256": "e66857cfa7ea684f643c944f7a01f0096fefce7248a72502875d8a1c28103727",
+    "bytes": 60
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/max_tp.csv",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/max_tp.csv",
+    "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+    "bytes": 69250
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/max_tp_llama1b.csv",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/max_tp_llama1b.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_queue.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_queue.json",
+    "sha256": "c97bbd8692688af957d1fc0c3146339530c63ea63f8ebc10385c473984103eb1",
+    "bytes": 155
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_validation.json",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_validation.json",
+    "sha256": "875519e119f4455d4c1f285049eee6e61a30e613fcedaeadf78613984fb2dd22",
+    "bytes": 180
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_original_reference.csv",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_original_reference.csv",
+    "sha256": "f15c53e0a41fb86f2744a36cde0b825da1a11007ad9ebeb6771515050318c3e3",
+    "bytes": 12873
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/suite_updates_20261027/data/qwen_revised.csv",
+    "destination": "sources_and_provenance/repository/experiments/suite_updates_20261027/data/qwen_revised.csv",
+    "sha256": "10f78bc64a2ff9f5b4a87a42534adf6765b693ff737a70399bef27418dd7885a",
+    "bytes": 58980
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/update_deck.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/update_deck.py",
+    "sha256": "4dd86ebbb7d213f0e84a8376fb4505870a5920d1c9cae2744e70957f912fc3dc",
+    "bytes": 20633
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/audit.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/audit.json",
+    "sha256": "49cd0603da6d888bc78923e645a0f7c865bab29432acf0d831f0e9c4098a3de2",
+    "bytes": 2591
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/analysis.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/analysis.json",
+    "sha256": "865289cac2c6cb27bd2b02d0161f58e9ede3d19433545750a05e6d43a48fb534",
+    "bytes": 3841
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/dp.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/dp.csv",
+    "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+    "bytes": 58888
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/queue_status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/queue_status.json",
+    "sha256": "dc3f65e63fb5fc1d4b999044759bd26fb1618e505f223a925a9902dd6b65052b",
+    "bytes": 91
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/dp_status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/dp_status.json",
+    "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/lc_status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/lc_status.json",
+    "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/lc.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/lc.csv",
+    "sha256": "95c6d389774b90d05b3d51627d0df8a8ec27a20a9de5087bc38d95e2928365b4",
+    "bytes": 52590
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_updates_20261028/data/dp_validation.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_updates_20261028/data/dp_validation.json",
+    "sha256": "1e8e73c88dfa9e300b536ecb4b81fd5636a15406dee325f5e6f9c51fd69de16e",
+    "bytes": 82
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/audit.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/audit.json",
+    "sha256": "c3062421d1853ea9b3d01a0260d239a2d52d0bae6ff5a71684db381611dcbe52",
+    "bytes": 4917
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/analysis.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/analysis.json",
+    "sha256": "333bdab3562402a2aa4dd27d170fd51d6a6e7053abe7da2d41b821340d0e65bf",
+    "bytes": 10193
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/build_deck.py",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/build_deck.py",
+    "sha256": "0a1000594051be7539d3ce8ed7a5dd2bf3f54938294f1f79e9f078890edbbe89",
+    "bytes": 16391
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/followups_fragment.py",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/followups_fragment.py",
+    "sha256": "76b1623af434d2fcf7ee792a96f9b81c4f2d8bd9951dc211913287a7166afb0d",
+    "bytes": 16907
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/structural-check.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/structural-check.json",
+    "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "bytes": 3
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/qa.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/qa.json",
+    "sha256": "9bd8c40856b531d1f94cee8eb2e3a1139b59330243b29b9a140fedf6793eb907",
+    "bytes": 441
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/llama1b_max_auto.csv",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/llama1b_max_auto.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/calibration.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/calibration.json",
+    "sha256": "0c83f8ec67e7cc95283661b3c658e39dd83df111894d9f8194dedb14bab59385",
+    "bytes": 9565
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/lc_status.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/lc_status.json",
+    "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/lc.csv",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/lc.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/followups.csv",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/followups.csv",
+    "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14",
+    "bytes": 47919
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/memory_original.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/memory_original.jsonl",
+    "sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a",
+    "bytes": 117210
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/validation.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/validation.json",
+    "sha256": "d72c661ae32fc73bf7201662619fe02cc74b4f0ad56801a0434d208ea300e9a0",
+    "bytes": 6411
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/dp_current.csv",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/dp_current.csv",
+    "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+    "bytes": 58888
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/followup_status.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/followup_status.json",
+    "sha256": "422044138c3c3b7a5028655f0e64a4700698a186ffd5dbcacc6c27771584c4d8",
+    "bytes": 144
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/results_slides_20261028/data/dp_current_status.json",
+    "destination": "sources_and_provenance/repository/experiments/results_slides_20261028/data/dp_current_status.json",
+    "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/llama_host.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/llama_host.csv",
+    "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe",
+    "bytes": 90759
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/audit.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/audit.json",
+    "sha256": "161a410b62f6d7bd3ee52f537d09dd9b674fd80930a3d50563de8c31bbe71812",
+    "bytes": 911
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/qwen_default.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/qwen_default.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/build.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/build.py",
+    "sha256": "c0703a1a68892e113a271eeace39e27eb6678bb9a55335281c6a2b202c1a0104",
+    "bytes": 9642
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/plot_data.json",
+    "sha256": "222c1829b78277fc84da8d40478ffe138ed349852893605c054b55c8e2022263",
+    "bytes": 9668
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp_comparison.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/max_tp_comparison.csv",
+    "sha256": "cf441f0457021a979a7bab1a1105445f45a9c2444d58790c9739a23eb5ac9918",
+    "bytes": 101602
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/qwen_auto.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/qwen_auto.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/audit.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/audit.json",
+    "sha256": "1454b760e48da79a14065e026e39d53d430b03237a068dafc39349bf8abd71e6",
+    "bytes": 1647
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/max_tp.csv",
+    "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+    "bytes": 69250
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/followups.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/followups.csv",
+    "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14",
+    "bytes": 47919
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/memory.jsonl",
+    "sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a",
+    "bytes": 117210
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/build.py",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/build.py",
+    "sha256": "78c683239a79e0e5de9b3a28a1366668253f4d9ebfd4b5378d52be5358d83dec",
+    "bytes": 11800
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/llama1b.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/llama1b.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory_first_comparison.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/memory_first_comparison.csv",
+    "sha256": "e080bdcb237a00d7e33391773b73b1ec47f9c1de475a1249082b47b55131a12f",
+    "bytes": 94139
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/plot_data.json",
+    "sha256": "5ad72ec2d8fb3bf1ed6709c334ec259f7eba844ea37971ba707e2ec0541bc658",
+    "bytes": 46279
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/structural_qa.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/structural_qa.json",
+    "sha256": "ee78ed2a4a51b26fd160413376acd2711fd56bdab9826979fb5c73df230723ba",
+    "bytes": 43
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/fresh.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/fresh.csv",
+    "sha256": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f",
+    "bytes": 72960
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/qwen_auto.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/qwen_auto.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/audit.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/audit.json",
+    "sha256": "21c08fffecfbb5e3570937e0c7013f07410b3c0acf385810f8eb2c084d66e0c7",
+    "bytes": 3836
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/status.json",
+    "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/main.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/main.csv",
+    "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+    "bytes": 69250
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/render_qa.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/render_qa.json",
+    "sha256": "b38a6e908777fe5b00949e1d9d7b100aa603f449ba69a252f8df1f5ea78d1bf1",
+    "bytes": 143
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/build.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/build.py",
+    "sha256": "02a426a2823cb38e30290cb3d45f7972907f48729fd7e17df988345e35aaaf24",
+    "bytes": 18210
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/prior.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/prior.json",
+    "sha256": "e154923c4665b1648ad5717cb1511beb24bb0e7461cb83dde4790afac710e69a",
+    "bytes": 153245
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/llama1b.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/llama1b.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/plot_data.json",
+    "sha256": "f0655e62f450ae86c1605cdb0cdd962e2063664fc4ce2a94aebf925bd530b284",
+    "bytes": 60107
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_20261022/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_20261022/results.csv",
+    "sha256": "7ec78e324d40c68aa3ee93cd9965b04b61d4d01a5cdf5390253ebddf5254af46",
+    "bytes": 4828
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_20261022/README.md",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_20261022/README.md",
+    "sha256": "fca68e64a180b8dcfa26f0feded13261d1a2ee8360f96f3f7131bdac98d65e5a",
+    "bytes": 2487
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_20261022/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_20261022/manifest.json",
+    "sha256": "fa01e97aab63bf0e8e01886f28cb786e045e424d74edcf1ce528ee3875b22ee4",
+    "bytes": 55596
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_20261022/status.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_20261022/status.json",
+    "sha256": "28dbb773a37a075fbacf4558b4e25377233025a7d6510618c905c1f8a50adc1b",
+    "bytes": 38
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/measurements.csv",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_auto_20261023/measurements.csv",
+    "sha256": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a",
+    "bytes": 5994
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_auto_20261023/manifest.json",
+    "sha256": "0ab7a10154d59815aa8210ba301463aace1c326384c950641eda1d77526f27e7",
+    "bytes": 78087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/status.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_auto_20261023/status.json",
+    "sha256": "85c05b7aa5e63281dbc11177228dc80a69d2196d78b74f0a9e2cb3efb731f116",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/measurements.csv",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_reference_20261023/measurements.csv",
+    "sha256": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c",
+    "bytes": 27434
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/README.md",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_reference_20261023/README.md",
+    "sha256": "3c4753a13ec4ceac388b8768d98035644dffe14c3e9406c2f5562b63d0df5a11",
+    "bytes": 3534
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_reference_20261023/manifest.json",
+    "sha256": "6492557a6f8e42b5707e4f646e55491b8f41b0ee33d5c919e039c8b1312725cf",
+    "bytes": 399501
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/status.json",
+    "destination": "sources_and_provenance/repository/experiments/global_batch_reference_20261023/status.json",
+    "sha256": "c8702e86a415e381816978f805c092edd2d452b0e0f40d04ef9f4dbaf34aa3de",
+    "bytes": 54
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+    "sha256": "bd826c8a5f7ec7f131e5c88748fb24ade3c9a7df6aa557e3658a1e4a71887f32",
+    "bytes": 2933
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/reference/measurements.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_sampling_20261026/reference/measurements.csv",
+    "sha256": "f15c53e0a41fb86f2744a36cde0b825da1a11007ad9ebeb6771515050318c3e3",
+    "bytes": 12873
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+    "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+    "bytes": 58888
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/manifest.json",
+    "sha256": "86e8454e9c1d29aff36d0b04a258da38a76f0f47083be9e76ea2eaaf6cb1a979",
+    "bytes": 268820
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+    "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/attempts.jsonl",
+    "sha256": "836669a8cd8fb81e4007f5da671e10c4b37256a7570e0a923da05f387d204e36",
+    "bytes": 109985
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/results.jsonl",
+    "sha256": "163f4bba6fe1ebb4f1c6c21c9729fe9311dcd4a1a207ebda36dd33d580fbd58d",
+    "bytes": 106263
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+    "sha256": "1e8e73c88dfa9e300b536ecb4b81fd5636a15406dee325f5e6f9c51fd69de16e",
+    "bytes": 82
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/manifest.json",
+    "sha256": "86e8454e9c1d29aff36d0b04a258da38a76f0f47083be9e76ea2eaaf6cb1a979",
+    "bytes": 268820
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+    "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/attempts.jsonl",
+    "sha256": "836669a8cd8fb81e4007f5da671e10c4b37256a7570e0a923da05f387d204e36",
+    "bytes": 109985
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/dp/results.jsonl",
+    "sha256": "163f4bba6fe1ebb4f1c6c21c9729fe9311dcd4a1a207ebda36dd33d580fbd58d",
+    "bytes": 106263
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_archive_20261028/generated/results.csv",
+    "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe",
+    "bytes": 90759
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_archive_20261028/generated/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_archive_20261028/generated/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_archive_20261028/generated/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_archive_20261028/generated/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv",
+    "sha256": "95c6d389774b90d05b3d51627d0df8a8ec27a20a9de5087bc38d95e2928365b4",
+    "bytes": 52590
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/long_context/manifest.json",
+    "sha256": "ddcd6d87d6b2645d33a511cc941fcd99a6959add63961e3a75b3f3a23b352f68",
+    "bytes": 227774
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/long_context/status.json",
+    "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/long_context/attempts.jsonl",
+    "sha256": "9e58a8799156155a51a1cc9cb674afa68c0555a8b8e09d2860a20fd9415c9b66",
+    "bytes": 95205
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.jsonl",
+    "sha256": "a2b6cde8482f2a1df5daa53fcef99f241bc45f03a77a86f433d719d2e351f2c1",
+    "bytes": 91293
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv",
+    "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b",
+    "bytes": 52087
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/manifest.json",
+    "sha256": "906f3d9c1e21ba62e4c299d4675313706da92f6db42d8f59f296a987ec23662e",
+    "bytes": 228509
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/status.json",
+    "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/attempts.jsonl",
+    "sha256": "f14f8b9b18962b14b696f60660340d87173c31b7373a172e56b2259017bb8f8a",
+    "bytes": 90790
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.jsonl",
+    "sha256": "f14f8b9b18962b14b696f60660340d87173c31b7373a172e56b2259017bb8f8a",
+    "bytes": 90790
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/validation.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/validation.json",
+    "sha256": "d72c661ae32fc73bf7201662619fe02cc74b4f0ad56801a0434d208ea300e9a0",
+    "bytes": 6411
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/manifest.json",
+    "sha256": "906f3d9c1e21ba62e4c299d4675313706da92f6db42d8f59f296a987ec23662e",
+    "bytes": 228509
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/status.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/status.json",
+    "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/attempts.jsonl",
+    "sha256": "f14f8b9b18962b14b696f60660340d87173c31b7373a172e56b2259017bb8f8a",
+    "bytes": 90790
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.jsonl",
+    "sha256": "f14f8b9b18962b14b696f60660340d87173c31b7373a172e56b2259017bb8f8a",
+    "bytes": 90790
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/generated/results.csv",
+    "sha256": "7a2ef11d888124a033aad23d6bdde1e637b2099beb9b06c2c43dac94481a4962",
+    "bytes": 53677
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/generated/manifest.json",
+    "sha256": "ffd17893a792f1867a9cf11c58b60ed62a5439a505dcdab75a02bf68ae8b2b9f",
+    "bytes": 277432
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/generated/status.json",
+    "sha256": "96d8982d8ffb8bfe0650679022094a052da581e3d7a2f36293c911de6da43528",
+    "bytes": 95
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/generated/source_hashes.json",
+    "sha256": "8f716701509846f5b0bbbdb9592f8ce3e2cbd5a17ebb7f7ffcbe784d7610769f",
+    "bytes": 27590
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/generated/results.jsonl",
+    "sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a",
+    "bytes": 117210
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/results.csv",
+    "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+    "bytes": 69250
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/manifest.json",
+    "sha256": "abce4fde10214408acfbad6d28d0470414dcc680c7df9dc48dbc05d0f69f3f1e",
+    "bytes": 273600
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/status.json",
+    "sha256": "61dfa82cf9185ada8ba74b5ed565044ed013610df0da02ccb751d0379e329af4",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/source_hashes.json",
+    "sha256": "526cedfb77853e2e3814e2f42c6939310c15e176970dbf056307aae31e4c698d",
+    "bytes": 31514
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/attempts.jsonl",
+    "sha256": "1ced623f0c95e90b8833ca1d9b7b93294690a497d6965c99b0c9294e06296355",
+    "bytes": 73979
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/generated/results.jsonl",
+    "sha256": "473f13e9d4161d8bba20332db1a482540653c5de635f4138629eb914f0c36562",
+    "bytes": 123987
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/results.csv",
+    "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+    "bytes": 29103
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/manifest.json",
+    "sha256": "29bd910be468b0054a38837804fd4929fca070e5b2d9f104ec30b3c43dedd9f3",
+    "bytes": 92675
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/status.json",
+    "sha256": "9259dd85297e731bb7ba81b4d8e6d2a988fdb5202a2337d2d224479b86f884a4",
+    "bytes": 144
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/source_hashes.json",
+    "sha256": "0496cc4ba535fcde1a6d7cfcb0516457e429d53831daabddd170a548858860cd",
+    "bytes": 30631
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/attempts.jsonl",
+    "sha256": "5335743315bcf906d01a296ddcf1eab7e88a3211f280f798727b1e5c50b456e1",
+    "bytes": 50720
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/llama1b/generated/results.jsonl",
+    "sha256": "901622ee3f60fa9d07892bad68340a46c46b822aca116a9ea4296e7b56f1ddb9",
+    "bytes": 48350
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/results.csv",
+    "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14",
+    "bytes": 47919
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/manifest.json",
+    "sha256": "f56886ff452af6dd7a01db681b4e658ce33236ebda0106758d2efbdcf4bb09f8",
+    "bytes": 147814
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/status.json",
+    "sha256": "422044138c3c3b7a5028655f0e64a4700698a186ffd5dbcacc6c27771584c4d8",
+    "bytes": 144
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/source_hashes.json",
+    "sha256": "198df6c33e3568d8f7495454f2348782b92739207c10360927a81c7199c0add5",
+    "bytes": 514462
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/attempts.jsonl",
+    "sha256": "5b43de1154dfa789d81ce218d23ed5653e0f144111062183193a833fbba236f8",
+    "bytes": 80490
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/generated/results.jsonl",
+    "sha256": "5509f7e9abd0709596af4869f45b032715153f8d40671cf33f62a7798b3aca19",
+    "bytes": 79072
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/results.csv",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/results.csv",
+    "sha256": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f",
+    "bytes": 72960
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "sha256": "7fa4b76417ee50549d94d682914c244c2ebd621cb96ba26cf878fd57983c1837",
+    "bytes": 243638
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/status.json",
+    "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "sha256": "b74365f59725f847ef7d58fe141c771c70141945f201ec727eff3d63ffb55689",
+    "bytes": 488493
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/previous_results.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/previous_results.json",
+    "sha256": "e154923c4665b1648ad5717cb1511beb24bb0e7461cb83dde4790afac710e69a",
+    "bytes": 153245
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "sha256": "7fa4b76417ee50549d94d682914c244c2ebd621cb96ba26cf878fd57983c1837",
+    "bytes": 243638
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/status.json",
+    "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "sha256": "b74365f59725f847ef7d58fe141c771c70141945f201ec727eff3d63ffb55689",
+    "bytes": 488493
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/plot_data.json",
+    "sha256": "f0655e62f450ae86c1605cdb0cdd962e2063664fc4ce2a94aebf925bd530b284",
+    "bytes": 60107
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_slides_20261104/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_slides_20261104/status.json",
+    "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/summary.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/summary.json",
+    "sha256": "cfd5aa0fb59618d34d7704e342daf901e00056a0b3e44ef08011f380df11216b",
+    "bytes": 17440
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/manifest.json",
+    "sha256": "7fa4b76417ee50549d94d682914c244c2ebd621cb96ba26cf878fd57983c1837",
+    "bytes": 243638
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/status.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/status.json",
+    "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922",
+    "bytes": 147
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/source_hashes.json",
+    "sha256": "b74365f59725f847ef7d58fe141c771c70141945f201ec727eff3d63ffb55689",
+    "bytes": 488493
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/attempts.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/generated/results.jsonl",
+    "sha256": "1965ed58a8854f8f4c582154543c0ca8c7518ead8de587e7ca537f60a522c352",
+    "bytes": 123859
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/max_tp_comparison.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/max_tp_comparison.csv",
+    "sha256": "cf441f0457021a979a7bab1a1105445f45a9c2444d58790c9739a23eb5ac9918",
+    "bytes": 101602
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/memory_first_comparison.csv",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/memory_first_comparison.csv",
+    "sha256": "e080bdcb237a00d7e33391773b73b1ec47f9c1de475a1249082b47b55131a12f",
+    "bytes": 94139
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_mesh_slides_20261028/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_mesh_slides_20261028/plot_data.json",
+    "sha256": "5ad72ec2d8fb3bf1ed6709c334ec259f7eba844ea37971ba707e2ec0541bc658",
+    "bytes": 46279
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_default_slide19_20261028/plot_data.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_default_slide19_20261028/plot_data.json",
+    "sha256": "222c1829b78277fc84da8d40478ffe138ed349852893605c054b55c8e2022263",
+    "bytes": 9668
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_cache_sizes.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_cache_sizes.csv",
+    "sha256": "580f0de85a8c38ed470bb85012506a092bd7c6cd8c0ccea7b9daf71b3e7e6024",
+    "bytes": 6100
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/kv_model_details.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/kv_model_details.json",
+    "sha256": "2a4186030b052490c6ee90d1102ccfdf670537667b523f9aa2ad4d5f4a6497cc",
+    "bytes": 728
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/summary.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/summary.csv",
+    "sha256": "257ca0dbcdcaa24719f9d4afeb72dbc0a8ccb885e42f2d77839993c540ce4786",
+    "bytes": 22270
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/mesh_comparisons.csv",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/mesh_comparisons.csv",
+    "sha256": "80e96d7fe133c698d364631070404c925ed91c78c58251e7c42dd9a4dcf5568d",
+    "bytes": 2405
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/manifest.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/manifest.json",
+    "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772",
+    "bytes": 439755
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/status.json",
+    "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b",
+    "bytes": 77
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/attempts.jsonl",
+    "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f",
+    "bytes": 170013
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/results.jsonl",
+    "destination": "sources_and_provenance/repository/experiments/long_context_figures_20261026/data/results.jsonl",
+    "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a",
+    "bytes": 163435
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/dp_figures_20261025/data/candidate_plot_values.csv",
+    "destination": "sources_and_provenance/repository/experiments/dp_figures_20261025/data/candidate_plot_values.csv",
+    "sha256": "a48b88b2a4a067a0ac0bd0a22e5a3cfceb27ad073142b62dc9ea14a0e2d9d9d3",
+    "bytes": 5295
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/audit.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/audit.py",
+    "sha256": "2e7a42318d103e7519529178bb84f7b8c3c1ab3552c56e9db483b96888907704",
+    "bytes": 2292
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/queue_llama1b.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/queue_llama1b.py",
+    "sha256": "e3c4321ca9cc257af3d40a7dfbdaf6717dffc5f6ce27af873cb6f72dea78fa50",
+    "bytes": 1512
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/wait_for_llama1b.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/wait_for_llama1b.py",
+    "sha256": "66df35327a970f77f14c3604a59f006de504e00c053f9aa486c08b7d4490a40d",
+    "bytes": 2770
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/COMPARISON.md",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/COMPARISON.md",
+    "sha256": "081df01da64d8ee4bfd7817a10f3c0c89d4a12847293b94824d7a092787ddd57",
+    "bytes": 1497
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/README.md",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/README.md",
+    "sha256": "f1833bdd93b0d72cd917dff461b7dfb38c92e1ea2c1a20c9b269a070691f9268",
+    "bytes": 4743
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_20261026/run.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_20261026/run.py",
+    "sha256": "79370399ed725d04327e1459b2b348e047d73cd1448e9b4487f11e26dbbad0df",
+    "bytes": 10318
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/validation.py",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/validation.py",
+    "sha256": "22451512e5d27e06f4efbbd0c4df0b8460c8f41be3352ae9272ce6ff786a9a1e",
+    "bytes": 4975
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/workloads.py",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/workloads.py",
+    "sha256": "c5d21cdd2004871359a5b6a9aafe778acaf8b3283179bacbcc8462c0ab8e70a4",
+    "bytes": 6783
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/COMPARISON.md",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/COMPARISON.md",
+    "sha256": "3c68cdc388d67e7923ddb1b3ccbf0488f3f2333ec5558fa852527eba853784cd",
+    "bytes": 1498
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/README.md",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/README.md",
+    "sha256": "83ba62caef2df027a8a40d2d63bebeb233f5ea0fe6cd7e03dfd5784d6a09d962",
+    "bytes": 6511
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/memory_first_20261025/run.py",
+    "destination": "sources_and_provenance/repository/experiments/memory_first_20261025/run.py",
+    "sha256": "fa9cdc619f43e8a96c6e651350a22a1b194f6003849fa54cc024460d07fb22a8",
+    "bytes": 14890
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/audit.py",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/audit.py",
+    "sha256": "dcbd9ec49098f620249d29aaba11101e889dc3ce260246fca05eeff8ed4edef1",
+    "bytes": 2778
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/README.md",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/README.md",
+    "sha256": "fca05ec5f23cb3f688c582e126e1bf734125a9d07306cbffc7d2360980811e62",
+    "bytes": 4841
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/run.py",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/run.py",
+    "sha256": "078afc98d1935fdac3bac5c7b886cc417f51d0305a12c053a9010c7fa381e363",
+    "bytes": 12263
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/RESULTS.md",
+    "destination": "sources_and_provenance/repository/experiments/heuristic_followups_20261028/RESULTS.md",
+    "sha256": "611fc0b7582e7e0eb02f1d9b0f5a9b0f7eec960eb284fb8903b1da699befbe53",
+    "bytes": 2203
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/audit.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/audit.py",
+    "sha256": "35c0989320dc75d972910748865ab30f017bde5958b952f09a2bea2d5c73d486",
+    "bytes": 2805
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/test_run.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/test_run.py",
+    "sha256": "bb2739bbfd3a1dfbca922a51f0959613be1b2204fc42528f6c28fe85ff1894b0",
+    "bytes": 4344
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/COMPARISON.md",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/COMPARISON.md",
+    "sha256": "284d5d7edf2a58552951dd76e402910a3fbfcb6e429d2359c037f7617b9bbf64",
+    "bytes": 2366
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/README.md",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/README.md",
+    "sha256": "d502611c4ec785191559ae6a02d756b64ce4c9f32dcc9f48f7cd44fdf41f169a",
+    "bytes": 3291
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/max_tp_1x4_20261102/run.py",
+    "destination": "sources_and_provenance/repository/experiments/max_tp_1x4_20261102/run.py",
+    "sha256": "512499c7a116addd48da8ff55f23ad878cbb1a93a08096f869a84e69ae148ca6",
+    "bytes": 16254
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/analyze.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/analyze.py",
+    "sha256": "fd903cdfc401d0d0bab79c77e558350a44e7f637d312b2f29ec85b7f2d01f898",
+    "bytes": 2901
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/calibrate.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/calibrate.py",
+    "sha256": "8a2683ef1be020600b897c18013ae23a7ba6017171058d0f1f9e9f63030ce0a3",
+    "bytes": 4551
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/update_deck.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/update_deck.py",
+    "sha256": "04dd49e08ec7aa9212ba2aa825266ad2743fbbbfae5fb96deff597d6e26d982d",
+    "bytes": 15746
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/calibration.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/calibration.json",
+    "sha256": "0c83f8ec67e7cc95283661b3c658e39dd83df111894d9f8194dedb14bab59385",
+    "bytes": 9565
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/audit.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/audit.py",
+    "sha256": "c396e99101607340ff41c0fc8df2955db83f3465515372e5a2df6df9bc3fbac9",
+    "bytes": 4571
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/README.md",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/README.md",
+    "sha256": "de657a2a7980107616b170495ff707787690d5aedb8c5adcc2e71efbcbe5b62c",
+    "bytes": 1185
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/validation_policy.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/validation_policy.json",
+    "sha256": "d27c08cf7fed5f317b059e3b1d2548be7ad6f02476a8ecbd11cda235c3710610",
+    "bytes": 961
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/run.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/run.py",
+    "sha256": "a8a67798e0a7c6b73fb3667327181e5c129657c7eb56cf2cb40b76e10ad9d3a3",
+    "bytes": 9267
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/cost-model.patch",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/cost-model.patch",
+    "sha256": "0687359d519165f94b764f137cd3767e755a7409c910bebf247e9bdbab5ce5cb",
+    "bytes": 10240
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/preflight.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/preflight.py",
+    "sha256": "a038bd945cdd5061eb9ebdeb7b800b06d4c72ec8662d363b5f93aab1fed977df",
+    "bytes": 1773
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/progress.json",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/progress.json",
+    "sha256": "163533a7620944dcf604ae595baa8c07db08383094d87bc483ee4e9743d024b9",
+    "bytes": 1374
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/diagnose.py",
+    "destination": "sources_and_provenance/repository/experiments/qwen_phase_calibrated_20261028/diagnose.py",
+    "sha256": "26d1d50468e3d6931429f4e47bcb3c7d61320bfa599936257d3cdfe572e968b0",
+    "bytes": 2922
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/PROVENANCE.json",
+    "destination": "sources_and_provenance/data_placement_branch/PROVENANCE.json",
+    "sha256": "612be766123507e9b10c95cf490f9586ad47fd81ec55524cab32c01ecf3fb616",
+    "bytes": 24242
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/block-selector-handoff.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/block-selector-handoff.md",
+    "sha256": "d88c9234ed0071e05a4b31d7c328df2601c2644640e8c7de6901f28289866b63",
+    "bytes": 12575
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/long-term-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/long-term-plan.md",
+    "sha256": "b73b89f0ba405803c85ee96336f16092bde7fc4aea69a94ee0e4b00067e31e92",
+    "bytes": 4930
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/attention-core-layout-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/attention-core-layout-plan.md",
+    "sha256": "d666be2abec80421b8cb6ace78c9eaab12fba03c9d0906b88ee3209bc26c2480",
+    "bytes": 9357
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-context-calibration-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-context-calibration-plan.md",
+    "sha256": "7f1ca4845af9bbb2566f25a646f2ff71ff373c96d0ca0b5cf9ba709299168bd3",
+    "bytes": 4599
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-bounded-refinement-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-bounded-refinement-plan.md",
+    "sha256": "6d786cb9c7c7c4a762185b26bb52217dcb4fa0a4045b0659da80e17cd3a34cd3",
+    "bytes": 2137
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/unseen-shapes-validation-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/unseen-shapes-validation-plan.md",
+    "sha256": "671f8bcb21db06ade9124cad91491fd318e27a8e8ef87ac8e7b94811e996b626",
+    "bytes": 3687
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-cost-model-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-cost-model-plan.md",
+    "sha256": "c1afff57bd15734db8d83eb17266802bd8ffcd10848677d03e903b4581bd6257",
+    "bytes": 4372
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/verification.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/verification.md",
+    "sha256": "d784712a80d96fc0b85945de9e1ceaca956d7a6175f919049389ff36048d83bb",
+    "bytes": 10462
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-core-layout-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-core-layout-plan.md",
+    "sha256": "131fad5093e3f9a25d2549b95c220d72c8b621a60696de11a5ea21a13698a0b9",
+    "bytes": 8776
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/tt-machine-agent-prompt.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/tt-machine-agent-prompt.md",
+    "sha256": "939348764b84734ee664be9dbf23639b089cdaf156e0f2b745ded807493c81a2",
+    "bytes": 5422
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/README.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/README.md",
+    "sha256": "c0cecf2a56fa8ea8ebac90236bb664aa954880f75abf75ee21b00d42d7c8d2ba",
+    "bytes": 13132
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/file-change-guide.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/file-change-guide.md",
+    "sha256": "5e0c7ac4a56b0546fdd1fb9d7eaa7ff486bf506bc3656488308d91c4a3134096",
+    "bytes": 24014
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-stage-profiling-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-stage-profiling-plan.md",
+    "sha256": "3d89efe2d83e81ec71eaf7f0c35c79feaa2888375e552c5cd3b42e11901fd038",
+    "bytes": 3812
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/short-term-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/short-term-plan.md",
+    "sha256": "958ca8c77621c76240980810137ebfa3a0d6bea457aae3dbb7e4a63ff55801d9",
+    "bytes": 5894
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/granular-activation-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/granular-activation-plan.md",
+    "sha256": "2d5f6b032242513a7196747542a53e5141c1fa028196fada9f43fdb1806b3703",
+    "bytes": 9460
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/experiment-summary.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/experiment-summary.md",
+    "sha256": "3ce10b682678693bbaad3247f80f42cc47207ac3dfe41370a67d295856c31687",
+    "bytes": 23952
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-accuracy-refinement-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-accuracy-refinement-plan.md",
+    "sha256": "d3ec4287f7cde7d19ecb79ce341589ab435971a387b7e64e1142a547f723642c",
+    "bytes": 3876
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/local-layout-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/local-layout-plan.md",
+    "sha256": "82e975dbd7b975289e0f8c58b7143b821e2ac60550b67da3324399ac7fe47964",
+    "bytes": 5164
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/second-model-validation-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/second-model-validation-plan.md",
+    "sha256": "953bf4ab9d801f08751aa6555783a853fc8e6d37fe9630395e9cd1ed667b4b90",
+    "bytes": 3929
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/mlp-cost-model-v2-plan.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/mlp-cost-model-v2-plan.md",
+    "sha256": "036a08d3c47c172f605dba7ed9b29ce81645e4bd53e48b427d901e1578c06ebb",
+    "bytes": 3191
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/docs/data-placement/branch-update-summary.md",
+    "destination": "sources_and_provenance/data_placement_branch/docs/data-placement/branch-update-summary.md",
+    "sha256": "4c9f4eb0cecdcc79347c7b156989f658fc52da773209c802b5aebba24616fb61",
+    "bytes": 7350
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/real-mlp-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/real-mlp-results.json",
+    "sha256": "cfa89db9cc7b6bc15da0206a467021b868ad89d220e53f95cc988ba742ac06f9",
+    "bytes": 79978
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-context-calibration-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-context-calibration-results.json",
+    "sha256": "60605aaf5667871f4971da47c377be3518b6e542160ba98a5dc21833618c26a9",
+    "bytes": 936456
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-cost-shapes.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-cost-shapes.json",
+    "sha256": "c0255e86e6fd5e9633c567e939b6f911e1a8eccfb24e126b29575a0289c85dda",
+    "bytes": 27391
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_CONTEXT_CALIBRATION_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_CONTEXT_CALIBRATION_RESULTS.md",
+    "sha256": "8487b63450d0ca7ba0b60f07f9bbaa623cd2c09fa0a354936feef0ca4de455aa",
+    "bytes": 9335
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-hardware-scope.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-hardware-scope.json",
+    "sha256": "fc71c841f0ec6e1618a564a0acb103d604711ba82c14a3a23c3000d3f2beef53",
+    "bytes": 210
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-stage-profile-raw.json.gz",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-stage-profile-raw.json.gz",
+    "sha256": "a33af87de04afde818cf46bc62e07d32d796caba8a46aa254d3dd0056d02ddb1",
+    "bytes": 1004842
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/QWEN_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/QWEN_RESULTS.md",
+    "sha256": "5796e0ffa37d6b2241026d6d491df728172b40bfce494d529e62e2b35ef80030",
+    "bytes": 4867
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-accuracy-refinement-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-accuracy-refinement-results.json",
+    "sha256": "7794ee84e6cf359f673a44450fa2c5223110be95765adddca95a3e314d4bb5a1",
+    "bytes": 824154
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/refine_mlp_costs.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/refine_mlp_costs.py",
+    "sha256": "70141845c90e0e86f30bba3a8c04da846edd331c6b1f61aab9f5113439fd20a1",
+    "bytes": 9835
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_ACCURACY_REFINEMENT_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_ACCURACY_REFINEMENT_RESULTS.md",
+    "sha256": "f5b007c5ae26ae16290e6c2fcdce6c91c09ea9bf65159a0562d4c009f95d5120",
+    "bytes": 10269
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-cost-integration.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-cost-integration.json",
+    "sha256": "f65470bb7c4e942427b6b442b93762f423737bd3eae9d77f41933c463f17dccc",
+    "bytes": 32098
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/validate_unseen_shapes.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/validate_unseen_shapes.py",
+    "sha256": "db3b92e6a956b2324d317629a7884b2da9b23b7d36bcb159d3900ea78c05a8d8",
+    "bytes": 10760
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/UNSEEN_SHAPES_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/UNSEEN_SHAPES_RESULTS.md",
+    "sha256": "d23307663c5fff296015e40a0e26c55fd36d96b409761e6b27fa022c15ce2e80",
+    "bytes": 6431
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/block_placement.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/block_placement.py",
+    "sha256": "5573a279fd636ce7fdfc2686faf666e7c55356cbb7f3d7eebd5c1a1ff40f235e",
+    "bytes": 27291
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/capture_mlp_python.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/capture_mlp_python.py",
+    "sha256": "a4d8994af06e7ae345588337487574a4c3b87a0623c1a2a861fa2c8cbcac5c2f",
+    "bytes": 3960
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/BLOCK_PLACEMENT_HARDWARE_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/BLOCK_PLACEMENT_HARDWARE_RESULTS.md",
+    "sha256": "9b97ffb682de4220546b7200ab046c97b91770fa4631b4ca1a2906dcc158a072",
+    "bytes": 13223
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/refine_mlp_accuracy.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/refine_mlp_accuracy.py",
+    "sha256": "605bb55621f5ba35ea35ccdfbd29aea88da7b0a92b38ce5749e276f099c86f4b",
+    "bytes": 16303
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/profile_mlp_stages.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/profile_mlp_stages.py",
+    "sha256": "cb2eb903f85313d249bc42145d1c0a3a3c078ed415935f731bf24a6d86fe734f",
+    "bytes": 12892
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-cost-real.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-cost-real.json",
+    "sha256": "da45b8e45c06d2f41b0fc7c0b81fcd9d4c83a672e29bcafc17d3ecace1ab88dd",
+    "bytes": 22253
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/checkpoint_files.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/checkpoint_files.py",
+    "sha256": "09b8f795240b2a320108b740db8ade9dafa9ce66c06fff4d507ec9e408d4977a",
+    "bytes": 1165
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/summarize_second_model.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/summarize_second_model.py",
+    "sha256": "85a95ba406da582d8d71f3cbcbc7c04eb8c790c423c2cf168036b990530b8dfe",
+    "bytes": 7769
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/validate_real_mlp.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/validate_real_mlp.py",
+    "sha256": "fbbd750b69439034508cebd9a9b895ca08906ac74bad528314d5286cb2aa54b7",
+    "bytes": 11434
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/EXTENDED_MLP_VALIDATION.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/EXTENDED_MLP_VALIDATION.md",
+    "sha256": "6766d70280630607c56ff2395cfd05185a150d3b87f63c91f6b333e7d0cc1f12",
+    "bytes": 7000
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/REAL_MLP_VALIDATION.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/REAL_MLP_VALIDATION.md",
+    "sha256": "f1f68ada81762cde72bb91f8cca7600861b968c73a41fc82fd485adceb48144b",
+    "bytes": 9516
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-context-calibration-audit.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-context-calibration-audit.json",
+    "sha256": "519e673bb322952ff3e8a23ca2ce947736921823ebcf8408c81294bca53b0a5c",
+    "bytes": 7124
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-study-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-study-results.json",
+    "sha256": "c2442720200cf45505153d31f971bf88b0cb95480387e5b00569ce1069cdb8f7",
+    "bytes": 115515
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/fit_mlp_costs.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/fit_mlp_costs.py",
+    "sha256": "c6c93f1bef1afa14a16e1fee6b53e646902751b685c44bbdbb8060f5b456db31",
+    "bytes": 5474
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_COST_MODEL_V2_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_COST_MODEL_V2_RESULTS.md",
+    "sha256": "c1a7389be963ace6264645965a577834f9010c2cbdc60b08f40769b865c164e2",
+    "bytes": 7440
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-accuracy-audit.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-accuracy-audit.json",
+    "sha256": "f4ec9b8f8ba506bc38bfe18c21cc16c5bcfa286e9245785a88d09ffeb7612981",
+    "bytes": 13653
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp_context_model.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp_context_model.py",
+    "sha256": "22feef291e13b1d092bca76bbcca04e7d08e41d9cb91e93243fc812fe0534d97",
+    "bytes": 7945
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/validate_second_model.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/validate_second_model.py",
+    "sha256": "ff8032f05117e8a00eb8c445f3f4eb6f4f9b68022d4351edaaa31b37022cabbd",
+    "bytes": 12280
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-stage-profile-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-stage-profile-results.json",
+    "sha256": "9e6c84194b5ed94b717a11e5e66054ad80eb02e4bc4634f4895394d44efee4b4",
+    "bytes": 664508
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_mlp_accuracy.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_mlp_accuracy.py",
+    "sha256": "9e5cbfa59bdac0bb4256033f5af5d28eabbd2751a448a280455b570f42a75177",
+    "bytes": 2351
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/profile_mlp_matched.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/profile_mlp_matched.py",
+    "sha256": "64c2be9ea5624ba608aa216481438d62c337dadb559ea04636c4a9e9fcd1f2d8",
+    "bytes": 1864
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp_block2_python.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp_block2_python.py",
+    "sha256": "e2f0a8c866730df329db89b0cdab9490d89a940c54dd406e8304347106944cf9",
+    "bytes": 1706
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/calibrate_mlp_contexts.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/calibrate_mlp_contexts.py",
+    "sha256": "46d28f4c1772890f83f8a1dcc7f89c52c244b3129602dc75afa405f5a1dbbda4",
+    "bytes": 12372
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_checkpoint_files.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_checkpoint_files.py",
+    "sha256": "37a24741f372a0c55a13db06109658d99e7a3beb9db2ac1690781765f6939d20",
+    "bytes": 1508
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/profile_mlp_packed.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/profile_mlp_packed.py",
+    "sha256": "dbe30d16cae57c93a46fca22aed34c4c84d33a039db43a3e3d35c1dc4b401dc6",
+    "bytes": 2785
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/attention_stage_diagnostic.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/attention_stage_diagnostic.py",
+    "sha256": "d04edeb91cc546d727548ec4ba3f5450d985c4ec2db584c589e2305ab1bf82b9",
+    "bytes": 8221
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-accuracy-integration-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-accuracy-integration-results.json",
+    "sha256": "6e008ba1ea81badc0f0ba06d765bd90627621a333b364451a2eea42cc0b15006",
+    "bytes": 127552
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_COST_MODEL_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_COST_MODEL_RESULTS.md",
+    "sha256": "54d466b33e901661aa4b496891b1c310422ebc461702e8f8510f28cc04c3f17f",
+    "bytes": 10620
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/block_placement_model.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/block_placement_model.py",
+    "sha256": "0d7600d50cde1898bc4b28cf97528004cb854b712196fef28b3e5cba395bac03",
+    "bytes": 5030
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_block_placement.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_block_placement.py",
+    "sha256": "6e06e8fda8bc867fc920eeb29cb4012b06e4c28f660929becf087d30e2b7abb8",
+    "bytes": 10408
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/unseen-shapes-v2-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/unseen-shapes-v2-results.json",
+    "sha256": "03a93fe201c67afd1f8782d3a719b0108119f5c5b89e988f2932c2ba72cb10da",
+    "bytes": 78927
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/plot_mlp_stages.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/plot_mlp_stages.py",
+    "sha256": "9b17d996379ca9ce3b74712e2376a8c13977c29e92d5af3d49407ccc4e6a3fc3",
+    "bytes": 3521
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/extended_mlp_validation.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/extended_mlp_validation.py",
+    "sha256": "2e708d45d4d3da7c20fd5272be3d7cac15734486910714823ad5128b31c05af9",
+    "bytes": 8211
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_TUNING_STUDY.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_TUNING_STUDY.md",
+    "sha256": "f3d43f8e54663b20f934ec3b01a3debfa84b84aace7bdad7bc0e22d8a9485059",
+    "bytes": 8971
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/SECOND_MODEL_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/SECOND_MODEL_RESULTS.md",
+    "sha256": "987ad92ad02bdef5eba3c3de0c2b9832b8d349c7dc6f92ac83dc67e8ebbd0e9d",
+    "bytes": 5514
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/probe_mlp_transition.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/probe_mlp_transition.py",
+    "sha256": "67625beceee3293ab6c9a6dac8d6eecab66ea990f6b9e5eead9a02ea94ad3947",
+    "bytes": 2438
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-stage-profile-results.png",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-stage-profile-results.png",
+    "sha256": "2435ebd43ad30188ce36eb5a8bda646afde3e64936cc42bd9635a674e3362fd1",
+    "bytes": 243267
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/profile_mlp_burst.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/profile_mlp_burst.py",
+    "sha256": "89fa0511999e61df78e1c1ddc530208aa63e2dda16f88b7754994885314a30c3",
+    "bytes": 1545
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/MLP_STAGE_PROFILING_RESULTS.md",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/MLP_STAGE_PROFILING_RESULTS.md",
+    "sha256": "d73e384171a49575c37486b98ae20765d8d3e5298a2c7252be764d478e98eb50",
+    "bytes": 9470
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/block_placement_python.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/block_placement_python.py",
+    "sha256": "fc24e668b215b6cd615db7b7c370fe64eb35d7afe7518d165ecd73137833a4d6",
+    "bytes": 20598
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/run.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/run.py",
+    "sha256": "0debb32096cc3ebf7a3bb13e4916af020def9600dbb635becaae834e9e2d9b6c",
+    "bytes": 9731
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/refine_bounded_mlp.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/refine_bounded_mlp.py",
+    "sha256": "66ffb040dbd8e2c80e424dd522f94f0ff31e6d65c37f4a752586c6c8933ba744",
+    "bytes": 8730
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp-v2-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp-v2-results.json",
+    "sha256": "bc7b66f9497ce43d792eb6aa3079ea966a807a5ffb9a304ecfece41a0464442a",
+    "bytes": 87652
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/integrate_mlp_accuracy.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/integrate_mlp_accuracy.py",
+    "sha256": "49e3cdc327a25ebc93a9cc8d3f7adb5ca50da565e249491c0cc53a94d7452252",
+    "bytes": 10911
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_mlp_stage_analysis.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_mlp_stage_analysis.py",
+    "sha256": "f746e1bb4cec862d29e5a08133800a7b320c6a0a6c4a4a8e731b1524a2b2c3a9",
+    "bytes": 2142
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/summarize_real_mlp.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/summarize_real_mlp.py",
+    "sha256": "9ca17d2b77d946a772acfc76d8cd179fffa39dc34fd5e82fddb6376bbec5a709",
+    "bytes": 8091
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/collect_mlp_costs.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/collect_mlp_costs.py",
+    "sha256": "082392e253df703ca7ed895b26ea4adf9d6d5ca140892e30b0b5e2a0c4c7296f",
+    "bytes": 11671
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/extended-mlp-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/extended-mlp-results.json",
+    "sha256": "1ad3825ae7e3b32117b6c7802174d78fab78bdc5adb6799874db9aa01a33ef2e",
+    "bytes": 171290
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/audit_mlp_accuracy.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/audit_mlp_accuracy.py",
+    "sha256": "cb177ca2a8f34025e8eaa59223a4a8cdd1434d68350f21ef1d1cc1b10b5a0610",
+    "bytes": 7361
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/tune_mlp.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/tune_mlp.py",
+    "sha256": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+    "bytes": 13183
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/qwen-results.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/qwen-results.json",
+    "sha256": "543eb30d318cadd49b669d698fa4d39963f782f36a0cba82354028a947cad2b1",
+    "bytes": 17314
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/verify_mlp_contexts.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/verify_mlp_contexts.py",
+    "sha256": "e50d40cd474a3c3eaede422262b031afc52c12c4884606fa793e47625da9b642",
+    "bytes": 9483
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/summarize_extended_mlp.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/summarize_extended_mlp.py",
+    "sha256": "037144bcc15048b9f7a0067d718ddbedabc61945e22571e2aab13f80e6fe6ddd",
+    "bytes": 8313
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/summarize_mlp_stages.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/summarize_mlp_stages.py",
+    "sha256": "5121df04988d5ca34365b0e412ef567681ba3d404c6fe1271c2f2eb78acbdcd3",
+    "bytes": 12139
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_attention_stage_diagnostic.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_attention_stage_diagnostic.py",
+    "sha256": "92f2b8156b9f4e42104048375807b5c9a00cb2b7b7fa4bf93a9ebd9b9735fa18",
+    "bytes": 1610
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/collect_mlp_contexts.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/collect_mlp_contexts.py",
+    "sha256": "b4b0166ac7927f976548f4b7bed8f3b8eaf1a671704f1cbb511089b9f93785a2",
+    "bytes": 11524
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/mlp_program_python.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/mlp_program_python.py",
+    "sha256": "0776d996719ed4b92c4b843fdc5d5a0191a98d34d524c70520cbb6245df34ea1",
+    "bytes": 1844
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_unseen_shapes.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_unseen_shapes.py",
+    "sha256": "4bbfa60bda6da3c10220ba1cac8758cdc782a36b69985049c48c103b91ed93e7",
+    "bytes": 2958
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/test_mlp_contexts.py",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/test_mlp_contexts.py",
+    "sha256": "de6a6d7944bc2a16f695a17fc18c5bd96a22df9fcd3f3f8565449685ecf897fe",
+    "bytes": 6709
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/experiments/placement_throughput/qwen15_second_model_validation.json",
+    "destination": "sources_and_provenance/data_placement_branch/experiments/placement_throughput/qwen15_second_model_validation.json",
+    "sha256": "82d6ae73740fd115f799e9f748e83f9e6e2d2eae817807155dc7be25ba58256b",
+    "bytes": 174302
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/figure_map.json",
+    "destination": "sources_and_provenance/figure_map.json",
+    "sha256": "2cbc8b1b92ed0d9a5336635837d6d59319b424f80b6be638ba179f941b74f9f1",
+    "bytes": 1814
+  },
+  {
+    "source": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/external_sources/PROVENANCE.json",
+    "destination": "overleaf_project/external_source_provenance.json",
+    "sha256": "612be766123507e9b10c95cf490f9586ad47fd81ec55524cab32c01ecf3fb616",
+    "bytes": 24242
+  }
+]

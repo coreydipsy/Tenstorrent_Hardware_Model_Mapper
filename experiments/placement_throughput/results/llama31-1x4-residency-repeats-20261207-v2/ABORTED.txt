@@ -1,0 +1,4 @@
+status=aborted_pre_device
+reason=candidate_not_in_current_strict_profile
+detail=After correcting the model identity, r_dram__a_dram__m_l1 was rejected by the current strict profile-free allowlist before device/model construction. Historical matrix evidence is retained; no numerical threshold was changed.
+replacement=llama31-1x4-residency-repeats-20261207-v3

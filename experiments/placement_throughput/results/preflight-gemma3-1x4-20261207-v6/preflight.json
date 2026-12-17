@@ -1,0 +1,13 @@
+{
+  "command": [
+    "/home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/test_physical_discovery",
+    "--gtest_filter=PhysicalDiscovery.PrintHostTopology",
+    "--gtest_color=no"
+  ],
+  "elapsed_seconds": 45.04551133298082,
+  "failure_class": "fabric_probe_timeout",
+  "ok": false,
+  "output_tail": "Running main() from gmock_main.cc\nNote: Google Test filter = PhysicalDiscovery.PrintHostTopology\n[==========] Running 1 test from 1 test suite.\n[----------] Global test environment set-up.\n[----------] 1 test from PhysicalDiscovery\n[ RUN      ] PhysicalDiscovery.PrintHostTopology\n2026-12-07 04:31:43.339 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:228)\n2026-12-07 04:31:43.339 | info     |             UMD | Cluster constructor started. (cluster.cpp:335)\n2026-12-07 04:31:43.339 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)\n2026-12-07 04:31:43.339 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)\n2026-12-07 04:31:43.340 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)\n",
+  "status": "timeout",
+  "timeout_seconds": 45
+}

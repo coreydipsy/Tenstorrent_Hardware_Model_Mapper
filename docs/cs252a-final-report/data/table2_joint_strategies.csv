@@ -1,0 +1,4 @@
+strategy,mesh,attn_mlp_axes,local_policy,predicted_ms,measured_ms,vs_ddd,numerical_status
+Inter-chip AutoShard (DDD),1x4,"[1,null]/[1,null]",DDD,28.192,29.050,0.00%,passed
+Sequential AutoShard,1x4,"[1,null]/[1,null]",IDI,27.783,28.090,-3.30%,"passed (PCC=1.0, NRMSE=0.0)"
+Joint AutoShard,1x4,"[1,null]/[1,null]",IDI,27.783,28.090,-3.30%,"passed (PCC=1.0, NRMSE=0.0)"

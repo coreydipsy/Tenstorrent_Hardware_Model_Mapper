@@ -1,0 +1,10 @@
+{
+  "eligible": [
+    "dram"
+  ],
+  "rejected": {
+    "attention_w2": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234}",
+    "attention_w4": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234}",
+    "attention_w8": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234}"
+  }
+}

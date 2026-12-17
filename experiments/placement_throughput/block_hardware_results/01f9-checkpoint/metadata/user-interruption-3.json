@@ -1,0 +1,5 @@
+{
+  "reason": "Third assistant-turn interruption during expanded development collection. Original study and push authorization remain active.",
+  "observed": "148 completed expanded Qwen7B timing results. No active corey hardware process; fuser found no device owners. Other-user Python processes were observed and left untouched.",
+  "resume": "Unchanged-source resume under existing hardware lock and ownership checks; reuse completed hashed results and retry the interrupted running child."
+}

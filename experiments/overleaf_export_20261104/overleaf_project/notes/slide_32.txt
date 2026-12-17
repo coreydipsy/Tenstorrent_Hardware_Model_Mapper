@@ -1,0 +1,60 @@
+Why is core-sharded MLP slower?
+
+Why is core-sharded MLP slower?
+
+Possible causes from single-chip Qwen7B profiling
+
+Possible reasons
+
+1. Small decode workload per core
+
+Batch 1 may not provide enough useful work to keep sharded cores busy.
+
+2. Matmul program configuration
+
+Grid and contraction-block choices matter; tuning improved throughput.
+
+3. Slower sharded activation kernels
+
+SiLU and elementwise multiplication take longer in the tested layout.
+
+4. Staging and execution overhead
+
+Conversions add little; trace/dispatch effects need more investigation.
+
+Isolated timings (ms)
+
+L1interleaved
+
+L1 sharded(8×2)
+
+Gate / Up (each)
+
+0.21
+
+0.46
+
+Down
+
+0.38
+
+0.55
+
+SiLU + mul
+
+0.03
+
+0.11
+
+Conversion
+
+0.010
+
+0.017
+
+Takeaway: compute kernels dominate the measured gap; layout conversions are not the main cause.
+
+08
+
+SPEAKER NOTES
+Why sharding is currently slower on Qwen2.5-7B (N150, batch 1): isolated operations from experiments/placement_throughput/MLP_TUNING_STUDY.md show gate and up 0.21 vs 0.46 ms each, activation/product 0.03 vs 0.11 ms, down 0.38 vs 0.55 ms, entry/exit conversions 0.010 vs 0.017 ms, L1 interleaved vs sharded 8x2. They include trace submission effects and are not a summed end-to-end latency decomposition. Possible microarchitectural explanation: batch-1 decode underutilizes cores; this has not been directly established by utilization counters. Tuning gate/up in0_block_w from 1 to 7 increased full-model throughput from initial ~16.26 to 21.04 tok/s in a separate batch, still lower than interleaved 27.09. The tuned program failed later expanded numerical eligibility (5/9). Native profiler reports geometry-specific parallelism and trace-boundary gaps on other synthetic component workloads, but does not prove them as the cause of the Qwen7B full-model gap. No cross-chip CCL occurs in this single-chip comparison. Sources: MLP_TUNING_STUDY.md, MLP_STAGE_PROFILING_RESULTS.md, QWEN_RESULTS.md.

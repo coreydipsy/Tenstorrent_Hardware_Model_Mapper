@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "method": "relative-residual NNLS: intercept_ms + ms_per_mb * quantized weight MB; per selected core for row sharding",
+  "coefficients": {
+    "dram": {
+      "intercept_ms": 0.15859151036692923,
+      "ms_per_mb": 0.0039054016851742647
+    },
+    "l1": {
+      "intercept_ms": 0.1598324237045463,
+      "ms_per_mb": 0.0037060634095483877
+    },
+    "sharded": {
+      "intercept_ms": 0.16979357211225216,
+      "ms_per_mb": 0.0709565661260982
+    }
+  },
+  "measurements_sha256": "c0255e86e6fd5e9633c567e939b6f911e1a8eccfb24e126b29575a0289c85dda",
+  "measurement_file": "experiments/placement_throughput/mlp-cost-shapes.json",
+  "candidate_registry": [
+    {
+      "name": "dram",
+      "memory": "dram",
+      "grid": null,
+      "gate_block": 1,
+      "down_block": 1,
+      "subblock": 1,
+      "budget": 262144
+    },
+    {
+      "name": "l1",
+      "memory": "l1",
+      "grid": null,
+      "gate_block": 1,
+      "down_block": 1,
+      "subblock": 1,
+      "budget": 262144
+    },
+    {
+      "name": "sharded_2_b2",
+      "memory": "l1",
+      "grid": [
+        2,
+        1
+      ],
+      "gate_block": 2,
+      "down_block": 2,
+      "subblock": 2,
+      "budget": 524288
+    },
+    {
+      "name": "sharded_4_b2",
+      "memory": "l1",
+      "grid": [
+        4,
+        1
+      ],
+      "gate_block": 2,
+      "down_block": 2,
+      "subblock": 2,
+      "budget": 524288
+    },
+    {
+      "name": "sharded_8_b2",
+      "memory": "l1",
+      "grid": [
+        8,
+        1
+      ],
+      "gate_block": 2,
+      "down_block": 2,
+      "subblock": 2,
+      "budget": 524288
+    }
+  ],
+  "execution_sources": {
+    "models/tt_transformers/tt/auto_shard/act_layout.py": "244eb3035c53f6017b728643c8887c75323c99499c15e50f600a901bc0a73405",
+    "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+    "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2"
+  },
+  "validated_domain": {
+    "model": "Qwen2.5-7B",
+    "dim": 3584,
+    "hidden": 18944,
+    "mesh": [
+      1,
+      1
+    ],
+    "batch": 1,
+    "input_dtype": "DataType.BFLOAT16",
+    "weight_dtypes": [
+      "DataType.BFLOAT4_B",
+      "DataType.BFLOAT4_B",
+      "DataType.BFLOAT8_B"
+    ],
+    "projection_dtype": "DataType.BFLOAT8_B",
+    "product_dtype": "None",
+    "kernel": [
+      [
+        "MathFidelity.LoFi",
+        "False",
+        "False",
+        "True"
+      ],
+      [
+        "MathFidelity.HiFi2",
+        "False",
+        "False",
+        "True"
+      ]
+    ],
+    "runtime_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b",
+    "arch": "wormhole_b0",
+    "worker_grid": [
+      8,
+      8
+    ]
+  },
+  "eligible_qwen_candidates": [
+    "dram",
+    "l1",
+    "sharded_8_b2"
+  ],
+  "real_validation_passed": true,
+  "evaluation": {
+    "passed": true,
+    "max_heldout_relative_error": 0.13116182001022306,
+    "heldout_winners": [
+      {
+        "shape": "qwen3",
+        "predicted": "l1",
+        "measured": "l1"
+      },
+      {
+        "shape": "llama8",
+        "predicted": "l1",
+        "measured": "l1"
+      }
+    ],
+    "latency_error_limit": 0.2
+  },
+  "rows": [
+    {
+      "shape": "qwen05",
+      "candidate": "dram",
+      "dim": 896,
+      "hidden": 4864,
+      "split": "fit",
+      "measured_ms": 0.20432428689673543,
+      "predicted_ms": 0.19582342300843697,
+      "relative_error": 0.041604764746320924
+    },
+    {
+      "shape": "qwen05",
+      "candidate": "l1",
+      "dim": 896,
+      "hidden": 4864,
+      "split": "fit",
+      "measured_ms": 0.20548867993056774,
+      "predicted_ms": 0.19516395685567128,
+      "relative_error": 0.050244729190849165
+    },
+    {
+      "shape": "qwen05",
+      "candidate": "sharded_2_b2",
+      "dim": 896,
+      "hidden": 4864,
+      "split": "fit",
+      "measured_ms": 0.5256055784411728,
+      "predicted_ms": 0.508023654996847,
+      "relative_error": 0.03345079307656867
+    },
+    {
+      "shape": "qwen15",
+      "candidate": "dram",
+      "dim": 1536,
+      "hidden": 8960,
+      "split": "fit",
+      "measured_ms": 0.2795286080799997,
+      "predicted_ms": 0.27616597134011156,
+      "relative_error": 0.012029669388707991
+    },
+    {
+      "shape": "qwen15",
+      "candidate": "l1",
+      "dim": 1536,
+      "hidden": 8960,
+      "split": "fit",
+      "measured_ms": 0.2732146019116044,
+      "predicted_ms": 0.27140568628704625,
+      "relative_error": 0.006620859982964616
+    },
+    {
+      "shape": "qwen15",
+      "candidate": "sharded_4_b2",
+      "dim": 1536,
+      "hidden": 8960,
+      "split": "fit",
+      "measured_ms": 0.7223986601457,
+      "predicted_ms": 0.7038410714037175,
+      "relative_error": 0.025688847122500986
+    },
+    {
+      "shape": "qwen7",
+      "candidate": "dram",
+      "dim": 3584,
+      "hidden": 18944,
+      "split": "fit",
+      "measured_ms": 0.8114831591956317,
+      "predicted_ms": 0.7386255178346288,
+      "relative_error": 0.0897833066963728
+    },
+    {
+      "shape": "qwen7",
+      "candidate": "l1",
+      "dim": 3584,
+      "hidden": 18944,
+      "split": "fit",
+      "measured_ms": 0.7882635970599949,
+      "predicted_ms": 0.7102605191115461,
+      "relative_error": 0.09895557557063239
+    },
+    {
+      "shape": "qwen7",
+      "candidate": "sharded_8_b2",
+      "dim": 3584,
+      "hidden": 18944,
+      "split": "fit",
+      "measured_ms": 1.5297213988378644,
+      "predicted_ms": 1.4871107370312002,
+      "relative_error": 0.027855177968377554
+    },
+    {
+      "shape": "phi35",
+      "candidate": "dram",
+      "dim": 3072,
+      "hidden": 8192,
+      "split": "fit",
+      "measured_ms": 0.3337788605131209,
+      "predicted_ms": 0.37358481043217695,
+      "relative_error": 0.11925845111299756
+    },
+    {
+      "shape": "phi35",
+      "candidate": "l1",
+      "dim": 3072,
+      "hidden": 8192,
+      "split": "fit",
+      "measured_ms": 0.32277442049235106,
+      "predicted_ms": 0.36385210385540334,
+      "relative_error": 0.12726437026947035
+    },
+    {
+      "shape": "phi35",
+      "candidate": "sharded_4_b2",
+      "dim": 3072,
+      "hidden": 8192,
+      "split": "fit",
+      "measured_ms": 1.1276515410281718,
+      "predicted_ms": 1.1463375708166463,
+      "relative_error": 0.01657074823968846
+    },
+    {
+      "shape": "phi35",
+      "candidate": "sharded_8_b2",
+      "dim": 3072,
+      "hidden": 8192,
+      "split": "fit",
+      "measured_ms": 0.6187412212602794,
+      "predicted_ms": 0.6580655714644492,
+      "relative_error": 0.06355540709583278
+    },
+    {
+      "shape": "qwen3",
+      "candidate": "dram",
+      "dim": 2048,
+      "hidden": 11008,
+      "split": "heldout",
+      "measured_ms": 0.4041816480457783,
+      "predicted_ms": 0.3511896750087137,
+      "relative_error": 0.13110930022004028
+    },
+    {
+      "shape": "qwen3",
+      "candidate": "l1",
+      "dim": 2048,
+      "hidden": 11008,
+      "split": "heldout",
+      "measured_ms": 0.39431974990293384,
+      "predicted_ms": 0.34260005383968906,
+      "relative_error": 0.13116182001022306
+    },
+    {
+      "shape": "qwen3",
+      "candidate": "sharded_4_b2",
+      "dim": 2048,
+      "hidden": 11008,
+      "split": "heldout",
+      "measured_ms": 1.0881746374070644,
+      "predicted_ms": 1.0446142376182719,
+      "relative_error": 0.04003070673710021
+    },
+    {
+      "shape": "llama8",
+      "candidate": "dram",
+      "dim": 4096,
+      "hidden": 14336,
+      "split": "heldout",
+      "measured_ms": 0.6794188707135618,
+      "predicted_ms": 0.6602425438525071,
+      "relative_error": 0.02822460147583867
+    },
+    {
+      "shape": "llama8",
+      "candidate": "l1",
+      "dim": 4096,
+      "hidden": 14336,
+      "split": "heldout",
+      "measured_ms": 0.6667246483266354,
+      "predicted_ms": 0.6358783440565461,
+      "relative_error": 0.046265432585263215
+    },
+    {
+      "shape": "llama8",
+      "candidate": "sharded_8_b2",
+      "dim": 4096,
+      "hidden": 14336,
+      "split": "heldout",
+      "measured_ms": 1.2804928002879024,
+      "predicted_ms": 1.3090949039340452,
+      "relative_error": 0.022336793802910863
+    }
+  ],
+  "fit_harness_sha256": "c6c93f1bef1afa14a16e1fee6b53e646902751b685c44bbdbb8060f5b456db31",
+  "real_validation_sha256": "da45b8e45c06d2f41b0fc7c0b81fcd9d4c83a672e29bcafc17d3ecace1ab88dd",
+  "hardware_scope": {
+    "worker_grid": [
+      8,
+      8
+    ],
+    "l1_unreserved": 1465568,
+    "runtime_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b",
+    "arch": "wormhole_b0",
+    "device_ids": [
+      0
+    ]
+  }
+}

@@ -1,0 +1,465 @@
+Mesh selection with Qwen default sampling
+
+Mesh selection with Qwen default sampling
+
+Each column is one workload · median time / fastest forced-mesh median · lower is faster
+
+Green border + AUTO = selected mesh. Llama: 7/7 exact winners; Qwen: 6/7 exact, 7/7 within 1%.
+
+† Qwen at 8K: 1×2 is 1.92 ms (0.034%) above 2×2; observed ranges overlap. Ratios are rounded.
+Three forced runs per cell; proxy = B × TTFT + (D−1) × decode ms. Compilation and first decode iteration excluded.
+Llama retains the host-sampling run from slide 18; Qwen uses the fresh default-policy, phase-calibrated sweep. DP disabled.
+
+SPEAKER NOTES
+Requested new slide19 matching slide18. Llama-3.1-8B panel retains original forced-host sampling data. Qwen2.5-7B panel replaces old forced-host data with completed phase-calibrated default-sampling runs, FORCE_HOST_SAMPLING unset, host fallback allowed. Panels are separate within-model normalizations, not a controlled sampling-only or cross-model comparison. Both datasets have105successes=7workloads×5variants×3repeats. AUTO selections are read from the AUTO runs; every heatmap value is a forced-mesh median divided by the best forced median in that workload. Same workload order and color scale as slide18. Llama exact7/7;Qwen exact6/7,within1%7/7. Qwen8K gap1.92ms=.03432175%; this cell rounds1.00x but is not the exact minimum. Three repetitions do not establish statistical equivalence. Timed proxy B*TTFT+(D-1)*decode_ms excludes compilation and first decode iteration. No new experiments were run for this slide. Sources: {"llama_host": {"source": "experiments/long_context_figures_20261026/data/results.csv", "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe"}, "qwen_default": {"source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv", "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b"}}
+Exact plotted values:
+[
+  {
+    "dataset": "llama_host",
+    "case": "short",
+    "mesh": "1x1",
+    "median_ms": 4896.84,
+    "relative_to_best": 1.276898003885318,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short_long_output",
+    "mesh": "1x1",
+    "median_ms": 19887.53,
+    "relative_to_best": 1.2799433897419328,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "medium",
+    "mesh": "1x1",
+    "median_ms": 5671.04,
+    "relative_to_best": 1.363086596609974,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long",
+    "mesh": "1x1",
+    "median_ms": 8378.220000000001,
+    "relative_to_best": 1.6914967071393097,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "very_long",
+    "mesh": "1x1",
+    "median_ms": 13144.77,
+    "relative_to_best": 2.0921168231736433,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long_short_output",
+    "mesh": "1x1",
+    "median_ms": 8892.39,
+    "relative_to_best": 2.8060998122406473,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "batch4",
+    "mesh": "1x1",
+    "median_ms": 7954.73,
+    "relative_to_best": 1.6376080024209836,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short",
+    "mesh": "1x2",
+    "median_ms": 4240.44,
+    "relative_to_best": 1.105735407241294,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short_long_output",
+    "mesh": "1x2",
+    "median_ms": 16819.079999999998,
+    "relative_to_best": 1.0824607312995,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "medium",
+    "mesh": "1x2",
+    "median_ms": 4548.92,
+    "relative_to_best": 1.093374739210276,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long",
+    "mesh": "1x2",
+    "median_ms": 5679.299999999999,
+    "relative_to_best": 1.1466059913509408,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "very_long",
+    "mesh": "1x2",
+    "median_ms": 7920.1,
+    "relative_to_best": 1.2605602419226485,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long_short_output",
+    "mesh": "1x2",
+    "median_ms": 4463.83,
+    "relative_to_best": 1.4086148408778933,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "batch4",
+    "mesh": "1x2",
+    "median_ms": 5447.9,
+    "relative_to_best": 1.1215370774858828,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short",
+    "mesh": "2x2",
+    "median_ms": 4174.29,
+    "relative_to_best": 1.0884861601846179,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short_long_output",
+    "mesh": "2x2",
+    "median_ms": 16648.23,
+    "relative_to_best": 1.07146498028681,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "medium",
+    "mesh": "2x2",
+    "median_ms": 4686.34,
+    "relative_to_best": 1.1264048994817857,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long",
+    "mesh": "2x2",
+    "median_ms": 5915.16,
+    "relative_to_best": 1.1942242698571006,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "very_long",
+    "mesh": "2x2",
+    "median_ms": 8225.48,
+    "relative_to_best": 1.3091644119051409,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long_short_output",
+    "mesh": "2x2",
+    "median_ms": 4760.88,
+    "relative_to_best": 1.5023525142397325,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "batch4",
+    "mesh": "2x2",
+    "median_ms": 5728.349999999999,
+    "relative_to_best": 1.1792721815408242,
+    "selected": false
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short",
+    "mesh": "1x4",
+    "median_ms": 3834.95,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "short_long_output",
+    "mesh": "1x4",
+    "median_ms": 15537.82,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "medium",
+    "mesh": "1x4",
+    "median_ms": 4160.44,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long",
+    "mesh": "1x4",
+    "median_ms": 4953.14,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "very_long",
+    "mesh": "1x4",
+    "median_ms": 6283.0,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "long_short_output",
+    "mesh": "1x4",
+    "median_ms": 3168.95,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "llama_host",
+    "case": "batch4",
+    "mesh": "1x4",
+    "median_ms": 4857.53,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short",
+    "mesh": "1x1",
+    "median_ms": 4864.93,
+    "relative_to_best": 1.291549191077696,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short_long_output",
+    "mesh": "1x1",
+    "median_ms": 19429.07,
+    "relative_to_best": 1.2734419907282695,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "medium",
+    "mesh": "1x1",
+    "median_ms": 5596.22,
+    "relative_to_best": 1.328249347887488,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long",
+    "mesh": "1x1",
+    "median_ms": 7941.76,
+    "relative_to_best": 1.419662073748865,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "very_long",
+    "mesh": "1x1",
+    "median_ms": 12013.61,
+    "relative_to_best": 1.6591733971207285,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long_short_output",
+    "mesh": "1x1",
+    "median_ms": 8082.69,
+    "relative_to_best": 2.511954228033154,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "batch4",
+    "mesh": "1x1",
+    "median_ms": 7572.209999999999,
+    "relative_to_best": 1.4056398528314353,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short",
+    "mesh": "1x2",
+    "median_ms": 3766.74,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short_long_output",
+    "mesh": "1x2",
+    "median_ms": 15257.13,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "medium",
+    "mesh": "1x2",
+    "median_ms": 4213.23,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long",
+    "mesh": "1x2",
+    "median_ms": 5596.04,
+    "relative_to_best": 1.0003432175212545,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "very_long",
+    "mesh": "1x2",
+    "median_ms": 7892.58,
+    "relative_to_best": 1.0900269586449967,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long_short_output",
+    "mesh": "1x2",
+    "median_ms": 4866.9800000000005,
+    "relative_to_best": 1.5125695763109561,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "batch4",
+    "mesh": "1x2",
+    "median_ms": 5387.02,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short",
+    "mesh": "2x2",
+    "median_ms": 4020.36,
+    "relative_to_best": 1.0673314324853853,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short_long_output",
+    "mesh": "2x2",
+    "median_ms": 15377.27,
+    "relative_to_best": 1.0078743512049777,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "medium",
+    "mesh": "2x2",
+    "median_ms": 4263.84,
+    "relative_to_best": 1.0120121616906745,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long",
+    "mesh": "2x2",
+    "median_ms": 5594.12,
+    "relative_to_best": 1.0,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "very_long",
+    "mesh": "2x2",
+    "median_ms": 7771.95,
+    "relative_to_best": 1.0733670132252042,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long_short_output",
+    "mesh": "2x2",
+    "median_ms": 4807.04,
+    "relative_to_best": 1.4939413057193203,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "batch4",
+    "mesh": "2x2",
+    "median_ms": 5404.73,
+    "relative_to_best": 1.0032875318821908,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short",
+    "mesh": "1x4",
+    "median_ms": 5149.67,
+    "relative_to_best": 1.367142409616804,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "short_long_output",
+    "mesh": "1x4",
+    "median_ms": 20602.97,
+    "relative_to_best": 1.35038306680221,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "medium",
+    "mesh": "1x4",
+    "median_ms": 5386.290000000001,
+    "relative_to_best": 1.2784229676518968,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long",
+    "mesh": "1x4",
+    "median_ms": 6083.429999999999,
+    "relative_to_best": 1.0874686277734478,
+    "selected": false
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "very_long",
+    "mesh": "1x4",
+    "median_ms": 7240.719999999999,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "long_short_output",
+    "mesh": "1x4",
+    "median_ms": 3217.69,
+    "relative_to_best": 1.0,
+    "selected": true
+  },
+  {
+    "dataset": "qwen_default",
+    "case": "batch4",
+    "mesh": "1x4",
+    "median_ms": 5995.33,
+    "relative_to_best": 1.112921429658698,
+    "selected": false
+  }
+]

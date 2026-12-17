@@ -1,0 +1,31 @@
+{
+  "source": "/tmp/tt-metal-qwen-phase-calibrated",
+  "runner": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/run.py",
+  "tmux_session": "qwen-phase-20261028",
+  "drive_file_id": "1N_FEPkIa-1KL41UT7GrZeWHj2f6sSQZV",
+  "tests_passed": 123,
+  "cpu_audit_configurations": 35,
+  "calibration_training_cases": [
+    "medium",
+    "long"
+  ],
+  "cpu_auto_choices": {
+    "short": "1x2",
+    "medium": "1x2",
+    "long": "1x2",
+    "very_long": "1x4",
+    "short_long_output": "1x2",
+    "long_short_output": "1x4",
+    "batch4": "1x2"
+  },
+  "parser_regression": "84 prior forced logs accepted; AUTO short accepted; nonzero exit and heartbeat failure rejected",
+  "pending": [
+    "Wait for 105 fresh successful hardware results; inspect bounded failures if any",
+    "Run analyze.py; inspect exact winners and one-percent tolerance separately; do not claim exact7 if not observed",
+    "Fetch current Drive PPTX into drive-before.pptx; preserve user changes",
+    "Run update_deck.py to replace existing three LC slides and ranking note; do not modify old DP or other suite slides",
+    "Render qa-all-slides.pptx with temporary LibreOffice; inspect changed slides and all-slide contact sheet",
+    "Recheck Drive metadata, upload in place, fetch/readback assert exact bytes",
+    "Complete active goal only after verified results and slide replacement"
+  ]
+}

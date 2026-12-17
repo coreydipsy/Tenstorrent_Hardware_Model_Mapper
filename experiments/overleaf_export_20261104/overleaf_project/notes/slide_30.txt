@@ -1,0 +1,42 @@
+Local layouts: which core holds which tiles?
+
+Local layouts: which core holds which tiles?
+
+04
+
+Residency chooses DRAM vs L1. Local layout additionally controls the tensor’s distribution across cores.
+
+Interleaved (existing default)
+
+Explicit width sharding (new)
+
+32 × 2048
+
+No explicit per-core tensor partition
+
+32 × 512
+
+Core 1
+
+32 × 512
+
+Core 2
+
+32 × 512
+
+Core 3
+
+32 × 512
+
+Core 4
+
+Residuals
+
+Width, height or block-sharded layouts
+
+MLP
+
+Width-sharded execution path only
+
+SPEAKER NOTES
+local_layout.py supports residual interleaved / width_sharded / height_sharded / block_sharded; uses padded local tensor geometry and exact shard sizes that are multiples of 32. Width example from docs: padded shape 32x2048, 4x1 grid, 32x512 per core. Interleaved storage is not the same as explicit per-core ownership. mlp_local_layout.py adds width-sharded local MLP path only. Sharding is local within each chip and independent of cross-chip mesh distribution.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

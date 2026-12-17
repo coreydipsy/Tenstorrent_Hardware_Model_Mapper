@@ -1,0 +1,524 @@
+[
+  {
+    "global_batch": 1,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6224.619605233008,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 1,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6208.164598392103,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=0)"
+    }
+  },
+  {
+    "global_batch": 1,
+    "rank": 3,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 7372.506322796718,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 1,
+    "rank": 4,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 8214.580808919665,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6249.470157597043,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6242.471719949201,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=0)"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6834.629373910149,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 7409.132494406464,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 1,
+    "predicted_completion_ms": 7972.506322796718,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 2,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 8247.147004676555,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6299.561201525113,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6311.475902263395,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=0)"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6869.5091919113265,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 7483.164716025953,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 2,
+    "predicted_completion_ms": 8009.171488326464,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8312.47436579034,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 4,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 1,
+    "predicted_completion_ms": 9172.506322796718,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 6399.406966821251,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 6449.147944331784,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=0)"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6939.600276233678,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 7630.556514144932,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8083.164716025954,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8442.960926737907,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 8,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 2,
+    "predicted_completion_ms": 9209.181236806464,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 6598.659815813529,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 6707.730143820986,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=0, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 8,
+    "predicted_completion_ms": 7079.485116238383,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 7924.462747182891,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8230.556514144933,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 8703.71470783304,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 16,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 4,
+    "predicted_completion_ms": 9283.164716025953,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 6996.897430598083,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 7118.079022609224,
+    "placements": {
+      "attn": "Placement(intermediate_axis=0, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=0, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 16,
+    "predicted_completion_ms": 7358.81611464779,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 8511.739046858807,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 16,
+    "predicted_completion_ms": 8524.462747182892,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 9225.088228423307,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)"
+    }
+  },
+  {
+    "global_batch": 32,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 8,
+    "predicted_completion_ms": 9432.486713184933,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 64,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 32,
+    "predicted_completion_ms": 7917.210028266608,
+    "placements": {
+      "attn": "Placement(intermediate_axis=1, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=1, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)}, {'attn': Placement(intermediate_axis=1, model_axis=None), 'mlp': Placement(intermediate_axis=1, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 64,
+    "rank": 2,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 32,
+    "predicted_completion_ms": 9111.73904685881,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 64,
+    "rank": 3,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 16,
+    "predicted_completion_ms": 9724.46274718289,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  },
+  {
+    "global_batch": 128,
+    "rank": 1,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 32,
+    "predicted_completion_ms": 10311.739046858807,
+    "placements": {
+      "attn": "Placement(intermediate_axis=None, model_axis=None)",
+      "mlp": "Placement(intermediate_axis=None, model_axis=None)",
+      "replicas": "({'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)}, {'attn': Placement(intermediate_axis=None, model_axis=None), 'mlp': Placement(intermediate_axis=None, model_axis=None)})"
+    }
+  }
+]

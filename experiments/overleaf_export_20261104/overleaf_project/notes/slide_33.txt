@@ -1,0 +1,32 @@
+Cost model: choose a local MLP plan
+
+Cost model: choose a local MLP plan
+
+06
+
+The new scorer runs after cross-chip placement, not instead of it.
+
+1. Build candidates
+
+DRAM interleaved
+L1 interleaved
+L1 width-sharded
+
+2. Filter candidates
+
+Valid geometry
+L1 memory budget
+Validated numerics
+
+3. Predict + select
+
+Calibrated latency
+Choose fastest estimate
+Freeze per layer
+
+V3 bounded validation
+
+12.12% worst prediction error    ·    ≤0.24% selection regret
+
+SPEAKER NOTES
+cost_model/mlp_execution.py uses AUTO_SHARD_MLP_COST_MODEL calibration path only if opted in. It checks manual options before selection, DRAM input boundary, exact model/dim/mesh/batch/dtype/kernel/runtime hash/hardware architecture/work grid, as well as padded shape (1,1,32,dim). If in domain, choose() scores admitted feasible candidates with calibrated coefficients, then sets module.residency once per first decode. Current Qwen 7B and Qwen 1.5B single-chip domains are limited. The v3 bounded evaluation (experiments/placement_throughput/MLP_ACCURACY_REFINEMENT_RESULTS.md) has 12.12% worst latency prediction error, 0.240% worst selected-placement regret, strict winner 5/7 due to two near ties. Separate newer context-specific estimator is experiment-only, not integrated.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

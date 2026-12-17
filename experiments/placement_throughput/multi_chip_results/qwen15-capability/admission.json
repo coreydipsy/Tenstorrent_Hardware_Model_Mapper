@@ -1,0 +1,15 @@
+{
+  "eligible": [
+    "dram",
+    "attention_l1_qkv_dram",
+    "attention_w2",
+    "attention_w4"
+  ],
+  "rejected": {
+    "attention_w8": "AttentionLayoutError: Attention local projection widths must divide the core grid in whole tiles",
+    "composed_w4": "MLPLayoutError: MLP local input/hidden/output widths must divide the grid in whole tiles",
+    "composed_w8": "AttentionLayoutError: Attention local projection widths must divide the core grid in whole tiles",
+    "mlp_w4": "MLPLayoutError: MLP local input/hidden/output widths must divide the grid in whole tiles",
+    "residual_w4": "Rejected: Numerical/trace gate failed for hidden/128/0/device0: {'exact': False, 'pcc': 0.982212245464325, 'nrmse': 0.19340013811525908}"
+  }
+}

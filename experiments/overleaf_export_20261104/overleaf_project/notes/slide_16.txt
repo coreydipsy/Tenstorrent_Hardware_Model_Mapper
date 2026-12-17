@@ -1,0 +1,71 @@
+Memory-first versus AUTO: steady-state decode
+
+Memory-first versus AUTO: steady-state decode
+
+Batch 1 · 128 requested decode steps · host sampling · DP disabled · three repeats per point
+
+Llama 1B AUTO uses 1×1 at 128 and 2K, then 1×4 at 8K and 16K. Memory-first always uses 1×1.
+
+Points: medians; whiskers: observed min–max. AUTO uses 1×4 for Llama 8B, Qwen 7B and Phi 3.5 mini.
+63 analytical entries reused across the full comparison; same prompts and sampling policy. Sources and exact data in notes.
+
+SPEAKER NOTES
+Completed memory-first comparison with four models. Forced host sampling, DP disabled, full model, performance precision, trace, the same seven S/D/B workloads and three successful repeats per model/case/selector. Original three-model 126 entries remain unchanged; add 21 fresh Llama-3.2-1B memory-first runs and 21 analytical observations from the prior matched Llama-1B max-TP comparison. 168 comparison entries in total; 63 analytical observations are reused (42 original Llama8B/Qwen plus 21 Llama1B), so this is not a fresh interleaved paired experiment. The new Llama1B memory-first backend matches the frozen max-TP backend. Every memory-first choice is 1x1. AUTO uses 1x4 for the three larger models; Llama1B uses 1x1 for short, medium and short_long_output, and 1x4 otherwise. Llama1B same-mesh short cases show median AUTO cost 0.27–0.47% above memory-first; do not claim a speedup for those cases. Percentage saved = 100*(1-median(AUTO timed proxy)/median(memory-first timed proxy)); negative means AUTO is slower in the recorded medians. Timed-phase proxy = B*TTFT+(D-1)*decode_ms, excluding compilation and first decode iteration, not full request latency. Whiskers are observed min–max, not confidence intervals. Sources: experiments/memory_first_20261025/generated/results.jsonl; experiments/heuristic_followups_20261028/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.
+model,case,objective,count,median,min,max
+llama,batch4,analytical,3,31.43,31.41,32.58
+llama,batch4,memory_first,3,41.26,41.11,43.27
+llama,long,analytical,3,32.03,31.64,32.07
+llama,long,memory_first,3,41.44,41.32,41.52
+llama,long_short_output,analytical,3,32.61,32.47,32.86
+llama,long_short_output,memory_first,3,44.31,44.08,44.32
+llama,medium,analytical,3,31.21,31.03,31.24
+llama,medium,memory_first,3,39.35,39.34,39.55
+llama,short,analytical,3,30.3,30.23,30.53
+llama,short,memory_first,3,38.01,37.96,38.05
+llama,short_long_output,analytical,3,30.41,30.18,30.46
+llama,short_long_output,memory_first,3,38.28,38.25,38.35
+llama,very_long,analytical,3,32.87,32.55,33.27
+llama,very_long,memory_first,3,44.15,43.84,44.23
+llama1b,batch4,analytical,3,13.03,12.9,14.57
+llama1b,batch4,memory_first,3,13.13,12.75,13.77
+llama1b,long,analytical,3,13.03,12.94,13.17
+llama1b,long,memory_first,3,12.92,12.82,13.22
+llama1b,long_short_output,analytical,3,13.48,13.38,13.55
+llama1b,long_short_output,memory_first,3,13.87,13.75,13.9
+llama1b,medium,analytical,3,12.46,12.23,12.65
+llama1b,medium,memory_first,3,12.43,12.21,13.02
+llama1b,short,analytical,3,11.77,11.75,11.9
+llama1b,short,memory_first,3,11.74,11.69,12.1
+llama1b,short_long_output,analytical,3,11.87,11.85,11.96
+llama1b,short_long_output,memory_first,3,11.83,11.75,11.85
+llama1b,very_long,analytical,3,13.46,13.46,13.49
+llama1b,very_long,memory_first,3,13.85,13.7,22.94
+phi,batch4,analytical,3,23.43,23.4,23.43
+phi,batch4,memory_first,3,39.23,39.22,39.42
+phi,long,analytical,3,23.57,23.57,23.65
+phi,long,memory_first,3,33.33,33.24,33.35
+phi,long_short_output,analytical,3,25.64,25.53,25.66
+phi,long_short_output,memory_first,3,41.64,41.54,41.69
+phi,medium,analytical,3,22.08,21.99,22.2
+phi,medium,memory_first,3,27.12,27.11,27.12
+phi,short,analytical,3,21.22,21.22,21.31
+phi,short,memory_first,3,25.09,25.08,25.13
+phi,short_long_output,analytical,3,21.19,21.16,21.27
+phi,short_long_output,memory_first,3,25.4,25.35,25.41
+phi,very_long,analytical,3,25.66,25.51,25.68
+phi,very_long,memory_first,3,41.58,41.49,41.6
+qwen,batch4,analytical,3,26.86,26.69,27.31
+qwen,batch4,memory_first,3,39.63,39.56,39.66
+qwen,long,analytical,3,26.82,26.81,26.83
+qwen,long,memory_first,3,40.36,39.84,40.54
+qwen,long_short_output,analytical,3,27.83,27.61,28.11
+qwen,long_short_output,memory_first,3,40.94,40.94,41.86
+qwen,medium,analytical,3,26.26,26.21,27.58
+qwen,medium,memory_first,3,39.0,38.78,39.01
+qwen,short,analytical,3,25.47,25.45,25.72
+qwen,short,memory_first,3,37.76,37.7,37.78
+qwen,short_long_output,analytical,3,25.7,25.29,25.96
+qwen,short_long_output,memory_first,3,37.88,37.87,38.17
+qwen,very_long,analytical,3,27.57,27.51,27.66
+qwen,very_long,memory_first,3,41.01,40.76,41.45
+

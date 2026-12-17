@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of inter-chip-only, sequential, and joint AutoShard on Llama-3.1-8B ($B=1$, $P=128$, $G=128$) across all 27 feasible inter-chip configurations. Sequential and joint optimization select the same global plan.}
+\label{tab:joint-strategies}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l c c c r r r}
+\toprule
+Strategy & Mesh & Axes & Policy & Pred. & Meas. & vs.\ \texttt{DDD} \\
+ & & (Attn/MLP) & & (ms) & (ms) & \\
+\midrule
+Inter-chip AutoShard (\texttt{DDD}) & $1\times 4$ & $[1,\text{null}]$ / $[1,\text{null}]$ & \texttt{DDD} & 28.192 & 29.050 & -- \\
+Sequential AutoShard & $1\times 4$ & $[1,\text{null}]$ / $[1,\text{null}]$ & \texttt{IDI} & 27.783 & 28.090 & $-3.30\%$ \\
+Joint AutoShard & $1\times 4$ & $[1,\text{null}]$ / $[1,\text{null}]$ & \texttt{IDI} & 27.783 & 28.090 & $-3.30\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}

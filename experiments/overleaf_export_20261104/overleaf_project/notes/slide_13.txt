@@ -1,0 +1,14 @@
+Memory-first heuristic: choose the fewest chips
+
+Memory-first heuristic: choose the fewest chips
+
+Try the same chip meshes and tensor placements as Auto-Shard
+Reject plans that are illegal or do not fit in device memory
+Choose the feasible plan that uses the fewest chips
+Among equally sized plans, minimize communication bytes ÷ nominal link bandwidth
+Use no calibrated performance parameters
+Memory-first chooses 1 chip in all 28 cases, including the new Llama 1B tests
+AUTO uses 4 chips for larger models; Llama 1B uses 1 or 4 depending on workload
+
+SPEAKER NOTES
+Completed memory-first comparison with four models. Forced host sampling, DP disabled, full model, performance precision, trace, the same seven S/D/B workloads and three successful repeats per model/case/selector. Original three-model 126 entries remain unchanged; add 21 fresh Llama-3.2-1B memory-first runs and 21 analytical observations from the prior matched Llama-1B max-TP comparison. 168 comparison entries in total; 63 analytical observations are reused (42 original Llama8B/Qwen plus 21 Llama1B), so this is not a fresh interleaved paired experiment. The new Llama1B memory-first backend matches the frozen max-TP backend. Every memory-first choice is 1x1. AUTO uses 1x4 for the three larger models; Llama1B uses 1x1 for short, medium and short_long_output, and 1x4 otherwise. Llama1B same-mesh short cases show median AUTO cost 0.27–0.47% above memory-first; do not claim a speedup for those cases. Percentage saved = 100*(1-median(AUTO timed proxy)/median(memory-first timed proxy)); negative means AUTO is slower in the recorded medians. Timed-phase proxy = B*TTFT+(D-1)*decode_ms, excluding compilation and first decode iteration, not full request latency. Whiskers are observed min–max, not confidence intervals. Sources: experiments/memory_first_20261025/generated/results.jsonl; experiments/heuristic_followups_20261028/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.

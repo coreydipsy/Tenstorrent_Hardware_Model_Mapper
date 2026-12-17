@@ -1,0 +1,117 @@
+{
+  "coefficients": {
+    "attention_l1_kernel_seconds_per_layer_step": -5.472545578409858e-06,
+    "attention_l1_launch_sync_seconds_per_layer_step": 0.0,
+    "direct_qkv_kernel_seconds_per_flop": 8.729029566849717e-14,
+    "direct_qkv_launch_sync_seconds_per_layer_step": 0.0,
+    "dram_bytes_per_second": 190000000000.0,
+    "local_bytes_per_second": 190000000000.0
+  },
+  "fit": {
+    "calibration_blocks": 8,
+    "calibration_schema": "local_cost_calibration_matrix_v1",
+    "feature_rank": 2,
+    "fit_rmse_seconds_per_timed_decode_step": 0.0004369257114767852,
+    "paired_delta_observations": 16,
+    "residuals_sum_squares": 0.04926546981712007,
+    "terms_not_identified": [
+      "local_bytes_per_second: no core-sharded candidate in this calibration matrix",
+      "launch/sync separate from kernel time: requires diagnostic operator timing"
+    ]
+  },
+  "identity": {
+    "arch": "wormhole_b0",
+    "execution_sources": {
+      "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "0b5cb811c45b324e4253aeaab15c1b8236565dc3935026746b7474f78f191a6c",
+      "models/tt_transformers/tt/auto_shard/act_layout.py": "418a4c960f90b045d7c7948a8a81b03fa11c852321eee78a03ca6726f187cf55",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "e2f55611fc34705cccbc1db08a49775f3866f268842df8b552d5de50267be4c5",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "efba420811af2e8e3cb610fff6609ab8afb5e6cabfbf82545335bb4c02483fb7",
+      "models/tt_transformers/tt/auto_shard/attention_local_layout.py": "66e86cf0ee3a2afd3c09f53abb009ed00b8454cdb774e03424bf9e0ad124772f",
+      "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+      "models/tt_transformers/tt/auto_shard/cost_model/block_execution.py": "9895d4b915d8a2d7a07c4c838c7e40c3f833ad2191435d1884b01f3975382705",
+      "models/tt_transformers/tt/auto_shard/cost_model/context.py": "acf58aa069724234cd251232fcdda9c608b4e66860645c34addacf9007ffed7b",
+      "models/tt_transformers/tt/auto_shard/cost_model/cost_models.py": "8e6c343775e9ef9f5d950d4bca266d814b7d45d1e4aa4eb00b7839d64e5b54b9",
+      "models/tt_transformers/tt/auto_shard/cost_model/joint_selection.py": "b0c0a92f4fd16516f14b07fb7dfc08d8036a851147d7eb195a457085d249d232",
+      "models/tt_transformers/tt/auto_shard/cost_model/local_analytical.py": "9cb07a5563130ae5699eb51ffc15a66b76b73089309434ab90019ce63a9e8bd6",
+      "models/tt_transformers/tt/auto_shard/cost_model/memory_first.py": "15d59c66973687fdeb515d2bfcb0bf08b9d00f44edf3848af76b06edb7219fe7",
+      "models/tt_transformers/tt/auto_shard/cost_model/mesh_selection.py": "d92e809cf8029bf5d3af64c14b8a57319efad9dc64a5ff17eeecfc0b2d7fe885",
+      "models/tt_transformers/tt/auto_shard/cost_model/mlp_execution.py": "c746ff45f98d15267d30a640bf05e220111a7a4bfb8d545cb77ac0c65c661c0c",
+      "models/tt_transformers/tt/auto_shard/cost_model/sharding.py": "ae953f51e8a185a68199daab27fe1ac1cad89455b8a29de4255cf1a8c15a3b64",
+      "models/tt_transformers/tt/auto_shard/cost_model/workload.py": "36f9e351793b221e75574fe8a28a65db960f825b6d26d30c1b93fece3065452c",
+      "models/tt_transformers/tt/auto_shard/cost_model/workload_config.py": "3417efc59b5b6c3a649d327b0de414a38b54153b59219df21c8cd7fe8975f40d",
+      "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "ae34023a8ad840a3d9a4cefcc9cf463b6cf6f83ab4af1a9485e2993f8687bcd7",
+      "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+      "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+      "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+      "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "a590f17728ae73c4ce954e11880ec06a806e656aefb234ceb10a17cb142f1bd4",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "cb9cc0793ebf27929d5efca70ef77ba09f472608857194330d3d849a2bed95fc",
+      "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "04c238d220f150cec46e6cfd0efbbc2eeb0918a4b25b3e6edda8834042e97683",
+      "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "89013be07ab981129b954dd01662edcfe2fe7399da708e47a06bda0690643993",
+      "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+      "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "3ca04973bde2d6bf38d6ef09b244f3c5b0667a16b489972845270098ffabd347",
+      "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc",
+      "models/tt_transformers/tt/common.py": "3859366b0a6aec1805f39ac4d6b28a394d5c840660d0f59f13bc482543f4051c",
+      "models/tt_transformers/tt/generator.py": "3f517e8d0fe346912872ae1a581e6fbda20faf9ea32a2bbb23ea64e5f74f641b",
+      "models/tt_transformers/tt/model.py": "0817e7bee933f93581b7540189dcc128a3ea47090ddf84194512a9d8075e7d7d",
+      "models/tt_transformers/tt/model_config.py": "262a44a0202e20977744b14a83b20a63ba100188d08616e1d52ab31e4a274348"
+    },
+    "local_model_source_sha256": "9cb07a5563130ae5699eb51ffc15a66b76b73089309434ab90019ce63a9e8bd6",
+    "mesh_shapes": [
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "models": [
+      "Qwen2.5-1.5B",
+      "Qwen2.5-7B"
+    ],
+    "runtime_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b"
+  },
+  "schema": "local_placement_cost_v1",
+  "validated": true,
+  "validation": {
+    "candidate_scope": [
+      "r_dram__a_dram__m_dram",
+      "r_dram__a_l1__m_dram",
+      "r_dram__a_l1_qkv_l1__m_dram"
+    ],
+    "decision_policy": "median regret <= 3 percent and paired-bootstrap 95 percent upper bound <= 3 percent",
+    "holdout_sha256": "b38cb6e0bbd6741472c189f77b742ac5cc105460954cf623fa55b1f14690e791",
+    "profile_training_artifact": "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/local-cost-matrix-v1-qwen-20261130/fitted-profile-unvalidated.json",
+    "profile_training_sha256": "ec3c02b58fbf917417ef2937f4b61232ca353c57189680cc1fd0383aec87d4df",
+    "promotion_checks": {
+      "qwen2515b-1x4": {
+        "bootstrap_upper_bound_within_three_percent": true,
+        "choice_matches_measured_median_winner": true,
+        "regret_within_three_percent": true
+      },
+      "qwen2515b-2x2": {
+        "bootstrap_upper_bound_within_three_percent": true,
+        "choice_matches_measured_median_winner": true,
+        "regret_within_three_percent": true
+      },
+      "qwen257b-1x4": {
+        "bootstrap_upper_bound_within_three_percent": true,
+        "choice_matches_measured_median_winner": true,
+        "regret_within_three_percent": true
+      },
+      "qwen257b-2x2": {
+        "bootstrap_upper_bound_within_three_percent": true,
+        "choice_matches_measured_median_winner": true,
+        "regret_within_three_percent": true
+      }
+    },
+    "prompt_tokens": 1536,
+    "source_identity_refresh": {
+      "reason": "Allowed AUTO_SHARD_LOCAL_COST_PROFILE in the recognized selector settings; no kernel, timing, or cost equation changed.",
+      "refreshed_execution_sources_sha256": "ed13a251293dabd393b0748039c67719b8d52a2fc74463fc5465ecab58ec7e3b"
+    }
+  },
+  "validation_status": "accepted_close_frozen_holdout"
+}

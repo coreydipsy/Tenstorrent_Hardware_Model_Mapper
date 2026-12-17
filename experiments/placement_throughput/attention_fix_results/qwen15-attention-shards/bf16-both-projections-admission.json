@@ -1,0 +1,10 @@
+{
+  "eligible": [
+    "dram"
+  ],
+  "rejected": {
+    "attention_w2_bf16": "Rejected: Numerical/trace gate failed for hidden/128/0: {'exact': False, 'pcc': 0.9570428729057312, 'nrmse': 0.2915328303199593}",
+    "attention_w4_bf16": "Rejected: Numerical/trace gate failed for hidden/128/0: {'exact': False, 'pcc': 0.9570428729057312, 'nrmse': 0.2915328303199593}",
+    "attention_w8_bf16": "Rejected: Numerical/trace gate failed for hidden/128/0: {'exact': False, 'pcc': 0.9570428729057312, 'nrmse': 0.2915328303199593}"
+  }
+}

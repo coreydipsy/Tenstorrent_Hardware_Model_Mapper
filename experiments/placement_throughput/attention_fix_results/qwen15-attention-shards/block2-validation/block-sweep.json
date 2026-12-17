@@ -1,0 +1,52 @@
+{
+  "scope": "Qwen2.5-1.5B first decode attention block, Wo width-sharded over 2 cores",
+  "rows": [
+    {
+      "in0_block_w": 1,
+      "pcc": 0.9999968409538269,
+      "nrmse": 0.0025929243835392042,
+      "exact": false
+    },
+    {
+      "in0_block_w": 2,
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "exact": true
+    },
+    {
+      "in0_block_w": 3,
+      "pcc": 0.9999979138374329,
+      "nrmse": 0.001985011176401289,
+      "exact": false
+    },
+    {
+      "in0_block_w": 4,
+      "pcc": 0.999997615814209,
+      "nrmse": 0.002335756289576969,
+      "exact": false
+    },
+    {
+      "in0_block_w": 6,
+      "pcc": 0.9999977946281433,
+      "nrmse": 0.002251665319671711,
+      "exact": false
+    },
+    {
+      "in0_block_w": 8,
+      "pcc": 0.9999980330467224,
+      "nrmse": 0.0019710810750126644,
+      "exact": false
+    },
+    {
+      "in0_block_w": 12,
+      "pcc": 0.9999979138374329,
+      "nrmse": 0.00208652446147641,
+      "exact": false
+    },
+    {
+      "in0_block_w": 24,
+      "status": "rejected",
+      "reason": "static circular buffers 1554272 B exceed 1499136 B L1 limit"
+    }
+  ]
+}

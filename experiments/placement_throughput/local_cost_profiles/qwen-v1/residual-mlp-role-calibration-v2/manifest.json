@@ -1,0 +1,84 @@
+{
+  "candidates": [
+    "r_dram__a_dram__m_dram",
+    "r_l1__a_dram__m_dram",
+    "r_dram__a_dram__m_l1",
+    "r_l1__a_dram__m_l1"
+  ],
+  "cells": [
+    {
+      "attention": {
+        "intermediate_axis": null,
+        "model_axis": 1
+      },
+      "checkpoint": "/home/corey/models/Qwen2.5-1.5B",
+      "mesh": [
+        1,
+        4
+      ],
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "model": "Qwen2.5-1.5B"
+    },
+    {
+      "attention": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "checkpoint": "/home/corey/models/Qwen2.5-7B",
+      "mesh": [
+        1,
+        4
+      ],
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "model": "Qwen2.5-7B"
+    }
+  ],
+  "no_refit_of_attention_profile": true,
+  "profile": "/home/corey/tt-metal-mapper/experiments/placement_throughput/local_cost_profiles/qwen-v1/profile.json",
+  "profile_sha256": "f27204ba6c29be897e8f079f9e67d67962301414dd05435c42352d68fd2c7a79",
+  "prompt_lengths": [
+    256,
+    768
+  ],
+  "prompt_sha256": {
+    "qwen2515b-1x4-256": "4a73d368e2b1422674348dd043735013ae32536fcf4aaf2cbf4858a23574dcf3",
+    "qwen2515b-1x4-768": "8c099dfd7bce081615cd36dc7dbeeeefe95e404815dd6ed738dfd50c914ac2c7",
+    "qwen257b-1x4-256": "4a73d368e2b1422674348dd043735013ae32536fcf4aaf2cbf4858a23574dcf3",
+    "qwen257b-1x4-768": "8c099dfd7bce081615cd36dc7dbeeeefe95e404815dd6ed738dfd50c914ac2c7"
+  },
+  "repetitions": 5,
+  "runtime_scope": {
+    "batch": 1,
+    "dp": 1,
+    "generated_iterations": 128,
+    "host_sampling": true,
+    "trace": true
+  },
+  "schema": "local_cost_role_matrix_v1",
+  "seed": 20261201,
+  "source_identity": {
+    "experiments/placement_throughput/fit_local_cost_coefficients.py": "2c70f5d72426d4411776f75d5daf0b253369debd4430976cb3fe4ef40641b0fa",
+    "experiments/placement_throughput/joint_plan_benchmark.py": "2939f769e25b33e04a71115b257d8c2d10e27e913a355461fd7f8c0de3d0864b",
+    "experiments/placement_throughput/pinned_demo.py": "970d54075a98b96c57002bc0ebcd143854578f8637dd5be602365d8e44ea1f28",
+    "experiments/placement_throughput/run_local_cost_accuracy_pilot.py": "e24db51427fa5f0dc160d26444734b2e0a171dca01cb9664cf928290397f6c05",
+    "experiments/placement_throughput/run_local_cost_matrix.py": "0fcac8ac1602d4184be119798dfbc11e36aec7ae4e566fd12d2cee0bba714d46",
+    "experiments/placement_throughput/run_local_cost_role_matrix.py": "017ff13cd6246baa0292879daa9874e7b7b3a2b7227476a92f1e447dfdb7645a",
+    "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "0b5cb811c45b324e4253aeaab15c1b8236565dc3935026746b7474f78f191a6c",
+    "models/tt_transformers/tt/auto_shard/act_layout.py": "418a4c960f90b045d7c7948a8a81b03fa11c852321eee78a03ca6726f187cf55",
+    "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "e2f55611fc34705cccbc1db08a49775f3866f268842df8b552d5de50267be4c5",
+    "models/tt_transformers/tt/auto_shard/cost_model/block_execution.py": "9895d4b915d8a2d7a07c4c838c7e40c3f833ad2191435d1884b01f3975382705",
+    "models/tt_transformers/tt/auto_shard/cost_model/cost_models.py": "8e6c343775e9ef9f5d950d4bca266d814b7d45d1e4aa4eb00b7839d64e5b54b9",
+    "models/tt_transformers/tt/auto_shard/cost_model/joint_selection.py": "b0c0a92f4fd16516f14b07fb7dfc08d8036a851147d7eb195a457085d249d232",
+    "models/tt_transformers/tt/auto_shard/cost_model/local_analytical.py": "9cb07a5563130ae5699eb51ffc15a66b76b73089309434ab90019ce63a9e8bd6",
+    "models/tt_transformers/tt/auto_shard/cost_model/mesh_selection.py": "d92e809cf8029bf5d3af64c14b8a57319efad9dc64a5ff17eeecfc0b2d7fe885",
+    "models/tt_transformers/tt/auto_shard/cost_model/sharding.py": "ae953f51e8a185a68199daab27fe1ac1cad89455b8a29de4255cf1a8c15a3b64",
+    "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "a590f17728ae73c4ce954e11880ec06a806e656aefb234ceb10a17cb142f1bd4",
+    "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "89013be07ab981129b954dd01662edcfe2fe7399da708e47a06bda0690643993"
+  }
+}

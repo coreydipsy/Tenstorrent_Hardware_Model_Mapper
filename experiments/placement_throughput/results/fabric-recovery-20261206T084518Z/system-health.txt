@@ -1,0 +1,87 @@
+Running main() from gmock_main.cc
+Note: Google Test filter = Cluster.ReportSystemHealth
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Cluster
+[ RUN      ] Cluster.ReportSystemHealth
+2026-12-06 09:46:30.494 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:228)
+2026-12-06 09:46:30.494 | info     |             UMD | Cluster constructor started. (cluster.cpp:335)
+2026-12-06 09:46:30.494 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-06 09:46:30.494 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-06 09:46:30.495 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-06 09:46:30.521 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-06 09:46:30.672 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1}/[0, 1] and remote chip ids {2, 3} (cluster.cpp:168)
+2026-12-06 09:46:30.672 | info     |             UMD | IOMMU: disabled (cluster.cpp:142)
+2026-12-06 09:46:30.672 | info     |             UMD | KMD version: 2.4.1 (cluster.cpp:145)
+2026-12-06 09:46:30.672 | info     |             UMD | Cluster constructor completed. (cluster.cpp:507)
+2026-12-06 09:46:30.674 | info     |             UMD | Starting devices in cluster (cluster.cpp:999)
+2026-12-06 09:46:30.685 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1007)
+2026-12-06 09:46:30.720 | info     |            Test | Found 4 chips in cluster:
+Chip: 3 Unique ID: 35182209e
+ eth channel 0 core 0-0 link UP (internal trace), connected to Chip 0 core 0-8
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0xf4a4 Uncorrected Codewords: 0x0
+ eth channel 1 core 0-1 link UP (internal trace), connected to Chip 0 core 0-9
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x1b026 Uncorrected Codewords: 0x0
+ eth channel 6 core 0-6 link UP (WARP), connected to Chip 2 core 0-6
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x56 Uncorrected Codewords: 0x0
+ eth channel 7 core 0-7 link UP (WARP), connected to Chip 2 core 0-7
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x491 Uncorrected Codewords: 0x0
+
+Chip: 2 Unique ID: 351822005
+ eth channel 0 core 0-0 link UP (internal trace), connected to Chip 1 core 0-8
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x963 Uncorrected Codewords: 0x0
+ eth channel 1 core 0-1 link UP (internal trace), connected to Chip 1 core 0-9
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x1a9f0 Uncorrected Codewords: 0x0
+ eth channel 6 core 0-6 link UP (WARP), connected to Chip 3 core 0-6
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x113 Uncorrected Codewords: 0x0
+ eth channel 7 core 0-7 link UP (WARP), connected to Chip 3 core 0-7
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x0 Uncorrected Codewords: 0x0
+
+Chip: 0 PCIe: 0 Unique ID: 25182209e
+ eth channel 0 core 0-0 link UP (QSFP), connected to Chip 1 core 0-0
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x5e27 Uncorrected Codewords: 0x0
+ eth channel 1 core 0-1 link UP (QSFP), connected to Chip 1 core 0-1
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0xa67c Uncorrected Codewords: 0x0
+ eth channel 6 core 0-6 link UP (QSFP), connected to Chip 1 core 0-6
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x1dd83 Uncorrected Codewords: 0x0
+ eth channel 7 core 0-7 link UP (QSFP), connected to Chip 1 core 0-7
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x977d Uncorrected Codewords: 0x0
+ eth channel 8 core 0-8 link UP (internal trace), connected to Chip 3 core 0-0
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x32f2b Uncorrected Codewords: 0x0
+ eth channel 9 core 0-9 link UP (internal trace), connected to Chip 3 core 0-1
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x10af5b Uncorrected Codewords: 0x0
+ eth channel 14 core 0-14 link UP (WARP), connected to Chip 1 core 0-14
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0xcd Uncorrected Codewords: 0x0
+ eth channel 15 core 0-15 link UP (WARP), connected to Chip 1 core 0-15
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x14a Uncorrected Codewords: 0x0
+
+Chip: 1 PCIe: 1 Unique ID: 251822005
+ eth channel 0 core 0-0 link UP (QSFP), connected to Chip 0 core 0-0
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x1110 Uncorrected Codewords: 0x0
+ eth channel 1 core 0-1 link UP (QSFP), connected to Chip 0 core 0-1
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x2878 Uncorrected Codewords: 0x0
+ eth channel 6 core 0-6 link UP (QSFP), connected to Chip 0 core 0-6
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x274a Uncorrected Codewords: 0x0
+ eth channel 7 core 0-7 link UP (QSFP), connected to Chip 0 core 0-7
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x9ce6 Uncorrected Codewords: 0x0
+ eth channel 8 core 0-8 link UP (internal trace), connected to Chip 2 core 0-0
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x1582 Uncorrected Codewords: 0x0
+ eth channel 9 core 0-9 link UP (internal trace), connected to Chip 2 core 0-1
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x14096 Uncorrected Codewords: 0x0
+ eth channel 14 core 0-14 link UP (WARP), connected to Chip 0 core 0-14
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0x0 Uncorrected Codewords: 0x0
+ eth channel 15 core 0-15 link UP (WARP), connected to Chip 0 core 0-15
+	Retrain count: 0 CRC Errors: 0x0 Corrected Codewords: 0xc Uncorrected Codewords: 0x0
+
+ (test_system_health.cpp:357)
+[       OK ] Cluster.ReportSystemHealth (226 ms)
+[----------] 1 test from Cluster (226 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (226 ms total)
+[  PASSED  ] 1 test.
+2026-12-06 09:46:30.720 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:512)
+2026-12-06 09:46:30.720 | info     |             UMD | Closing devices in cluster (cluster.cpp:1012)
+2026-12-06 09:46:30.772 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1021)
+2026-12-06 09:46:30.772 | info     |             UMD | Cluster destructor started. (cluster.cpp:729)
+2026-12-06 09:46:30.772 | info     |             UMD | Cluster destructor completed. (cluster.cpp:732)

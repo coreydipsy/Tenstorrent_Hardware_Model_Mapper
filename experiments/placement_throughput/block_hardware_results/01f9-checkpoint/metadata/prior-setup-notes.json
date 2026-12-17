@@ -1,0 +1,15 @@
+{
+  "base_commit": "01f9aff260712c19d979afe18cf03d1b14627c17",
+  "attempt1": "Original standalone probe failed topology auto-discovery before model construction. Original manifest and worker failure retained.",
+  "fix1": "Probe imports existing auto_shard.utils topology setup before opening mesh, matching production imports.",
+  "attempt2": "Probe passed. First model construction stopped by physical-device mismatch guard; fixture did not pin probe device. No tokens/timings admitted.",
+  "fix2": "Study wrapper explicitly pins ttnn.open_mesh_device to spec device, rejects conflicting explicit IDs and retains constructed-model identity guard. Added CPU regression test.",
+  "attempt3": "Fresh manifest and probe after source changes; reuse only converted tensor cache from attempt2.",
+  "preflight_tests": {
+    "initial_residency": 72,
+    "initial_study": 9,
+    "after_device_fix_study": 10
+  },
+  "hardware_execution": "Serial; shared idle_lock; no resets or interrupted third-party work.",
+  "historical_reports": "Unmodified."
+}

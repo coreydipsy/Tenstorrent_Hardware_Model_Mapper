@@ -1,0 +1,53 @@
+Qwen default sampling: prefill versus decode
+
+Qwen default sampling: prefill versus decode
+
+Batch 1 · 128 requested decode steps · default sampling · medians and observed min–max of three repeats
+
+The calibrated model selects 1×4 at 16K, where its prefill advantage outweighs slower decode.
+
+Prefill-only fit: compute, collectives and 2D utilization (2K/8K, B=1). Decode model unchanged.
+16K, B=4 and alternate output lengths excluded from fitting. All curves use fresh executions.
+Proxy = TTFT + 127 × TPOT. Compilation and first decode iteration excluded; default policy permits host fallback.
+
+SPEAKER NOTES
+Fresh phase-calibrated Qwen2.5-7B default-sampling long-context sweep: 105/105 successful runs, 7 workloads × (AUTO + four forced meshes) × three fresh processes. DP disabled, full model, performance precision, trace, exact original prompts and fixed output lengths, EOS disabled. FORCE_HOST_SAMPLING unset; default policy permits host fallback. All candidates use the same Auto-Shard backend and the revised cost model, including internal placement selection. Prior results are not pooled. Coefficients fit only the earlier forced B1,D128,S2048/8192 prefill medians (eight observations, four parameters). S16384, B4 and D32/512 were held out of parameter fitting. Runtime contains no model-name or case-name winner lookup. New prefill compute, collective and both-axis utilization costs preserve the 128-token reference and all decode constants. Fresh reruns validate repeatability on this workload family, not cross-model generalization. Metric per run: B × printed TTFT + (D−1) × printed decode ms; take the median after per-run summation. Excludes compilation and first decode iteration; not full request latency. Selection ratio uses matched forced-mesh medians; separate AUTO runs are shown only in the timing curves. Min–max whiskers are observed ranges, not confidence intervals. Exact fastest forced mesh: 6/7; selected mesh within 1% of best: 7/7. At 8K the selected 1x2 forced median is 5596.04 ms versus 5594.12 ms for 2x2: 1.92 ms / 0.0343% higher; observed ranges overlap. This is six exact winners, not seven. One-percent prediction ties prefer fewer chips. Source: experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv. Calibration: experiments/qwen_phase_calibrated_20261028/calibration.json.
+,,timed_phase_proxy_ms,timed_phase_proxy_ms,timed_phase_proxy_ms,ttft_ms,ttft_ms,ttft_ms,decode_ms,decode_ms,decode_ms
+,,median,min,max,median,min,max,median,min,max
+case,variant,,,,,,,,,
+batch4,1x1,7572.209999999999,7509.82,7576.85,624.6,624.53,625.91,39.91,39.46,39.99
+batch4,1x2,5387.02,5381.3,5502.110000000001,375.84,375.68,378.26,30.58,30.54,31.41
+batch4,1x4,5995.33,5992.81,5995.91,194.37,192.96,194.86,41.09,41.07,41.11
+batch4,2x2,5404.73,5403.4800000000005,5446.42,369.16,368.52,370.37,30.95,30.92,31.22
+batch4,auto,5400.76,5386.59,5411.389999999999,376.05,375.9,376.1,30.68,30.57,30.77
+long,1x1,7941.76,7937.43,7994.779999999999,2877.75,2876.68,2878.27,39.87,39.84,40.3
+long,1x2,5596.04,5595.62,5605.65,1688.25,1685.29,1690.24,30.79,30.77,30.83
+long,1x4,6083.429999999999,6082.04,6083.429999999999,848.49,848.49,850.91,41.22,41.19,41.22
+long,2x2,5594.12,5537.860000000001,5646.38,1644.04,1642.07,1645.69,31.09,30.66,31.53
+long,auto,5603.58,5576.49,5611.84,1691.56,1691.35,1691.98,30.8,30.59,30.87
+long_short_output,1x1,8082.69,8080.28,8085.450000000001,6808.28,6805.25,6809.18,41.13,41.11,41.17
+long_short_output,1x2,4866.9800000000005,4857.32,4874.64,3884.9,3882.68,3886.98,31.68,31.44,31.86
+long_short_output,1x4,3217.69,3214.69,3219.12,1919.41,1916.41,1920.84,41.88,41.88,41.88
+long_short_output,2x2,4807.04,4798.469999999999,4807.52,3806.16,3802.19,3806.67,32.27,32.01,32.43
+long_short_output,auto,3224.34,3217.33,3226.31,1926.99,1919.36,1928.03,41.87,41.85,41.88
+medium,1x1,5596.22,5554.28,5613.85,616.55,615.25,617.67,39.21,38.89,39.34
+medium,1x2,4213.23,4211.97,4259.71,384.18,383.67,384.19,30.15,30.14,30.52
+medium,1x4,5386.290000000001,5385.360000000001,5393.1,217.39,216.46,217.85,40.7,40.7,40.75
+medium,2x2,4263.84,4235.89,4327.07,379.91,378.9,380.18,30.58,30.37,31.08
+medium,auto,4213.1900000000005,4211.04,4222.95,382.87,382.47,385.8,30.16,30.12,30.24
+short,1x1,4864.93,4857.28,4901.03,66.87,66.84,67.41,37.78,37.72,38.06
+short,1x2,3766.74,3730.06,3778.28,44.48,44.37,44.52,29.31,29.02,29.4
+short,1x4,5149.67,5149.06,5154.7,57.63,55.7,58.19,40.11,40.09,40.13
+short,2x2,4020.36,3812.59,4044.44,53.39,52.88,54.1,31.24,29.6,31.42
+short,auto,3788.45,3738.82,3816.91,44.49,44.39,45.01,29.48,29.09,29.7
+short_long_output,1x1,19429.07,19387.98,19623.09,67.12,67.07,67.28,37.89,37.81,38.27
+short_long_output,1x2,15257.13,15011.669999999998,15257.41,44.66,44.48,44.94,29.77,29.29,29.77
+short_long_output,1x4,20602.97,20597.76,20603.07,55.66,55.56,55.76,40.21,40.2,40.21
+short_long_output,2x2,15377.27,15071.31,15699.88,53.02,52.38,53.06,29.99,29.39,30.62
+short_long_output,auto,15139.6,15139.56,15277.86,44.66,44.62,44.95,29.54,29.54,29.81
+very_long,1x1,12013.61,12009.1,12124.09,6798.29,6788.82,6819.31,41.03,40.9,42.01
+very_long,1x2,7892.58,7886.889999999999,7897.58,3883.85,3883.19,3888.19,31.57,31.52,31.57
+very_long,1x4,7240.719999999999,7237.23,7244.39,1921.01,1920.69,1925.63,41.88,41.86,41.89
+very_long,2x2,7771.95,7738.75,7778.68,3804.47,3803.02,3804.85,31.24,30.99,31.29
+very_long,auto,7238.92,7234.29,7246.51,1921.43,1920.61,1926.48,41.87,41.84,41.89
+

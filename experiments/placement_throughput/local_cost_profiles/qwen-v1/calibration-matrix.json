@@ -1,0 +1,285 @@
+{
+  "blocks": [
+    {
+      "dim": 1536,
+      "layers": 28,
+      "mesh": [
+        1,
+        4
+      ],
+      "model": "Qwen2.5-1.5B",
+      "prompt_tokens": 256,
+      "qkv_size": 2048,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          16.43,
+          17.3,
+          17.01,
+          17.05,
+          16.34
+        ],
+        "r_dram__a_l1__m_dram": [
+          17.04,
+          16.92,
+          16.81,
+          16.66,
+          16.87
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          17.31,
+          16.89,
+          16.95,
+          17.64,
+          17.19
+        ]
+      }
+    },
+    {
+      "dim": 1536,
+      "layers": 28,
+      "mesh": [
+        1,
+        4
+      ],
+      "model": "Qwen2.5-1.5B",
+      "prompt_tokens": 768,
+      "qkv_size": 2048,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          16.68,
+          16.5,
+          16.71,
+          16.84,
+          16.94
+        ],
+        "r_dram__a_l1__m_dram": [
+          16.58,
+          17.1,
+          17.62,
+          17.17,
+          16.96
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          17.13,
+          17.39,
+          17.19,
+          17.12,
+          17.17
+        ]
+      }
+    },
+    {
+      "dim": 1536,
+      "layers": 28,
+      "mesh": [
+        2,
+        2
+      ],
+      "model": "Qwen2.5-1.5B",
+      "prompt_tokens": 256,
+      "qkv_size": 2048,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          17.74,
+          18.22,
+          17.92,
+          17.67,
+          17.55
+        ],
+        "r_dram__a_l1__m_dram": [
+          17.57,
+          17.95,
+          17.46,
+          18.77,
+          17.87
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          18.23,
+          18.52,
+          18.14,
+          17.92,
+          18.99
+        ]
+      }
+    },
+    {
+      "dim": 1536,
+      "layers": 28,
+      "mesh": [
+        2,
+        2
+      ],
+      "model": "Qwen2.5-1.5B",
+      "prompt_tokens": 768,
+      "qkv_size": 2048,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          17.81,
+          17.93,
+          17.58,
+          18.63,
+          17.75
+        ],
+        "r_dram__a_l1__m_dram": [
+          18.16,
+          17.9,
+          17.41,
+          18.3,
+          18.59
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          18.04,
+          17.89,
+          17.96,
+          18.09,
+          18.05
+        ]
+      }
+    },
+    {
+      "dim": 3584,
+      "layers": 28,
+      "mesh": [
+        1,
+        4
+      ],
+      "model": "Qwen2.5-7B",
+      "prompt_tokens": 256,
+      "qkv_size": 4608,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          24.32,
+          24.41,
+          26.28,
+          24.87,
+          24.52
+        ],
+        "r_dram__a_l1__m_dram": [
+          24.34,
+          24.08,
+          24.31,
+          24.2,
+          24.31
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          26.45,
+          26.15,
+          27.6,
+          26.07,
+          25.69
+        ]
+      }
+    },
+    {
+      "dim": 3584,
+      "layers": 28,
+      "mesh": [
+        1,
+        4
+      ],
+      "model": "Qwen2.5-7B",
+      "prompt_tokens": 768,
+      "qkv_size": 4608,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          24.35,
+          24.78,
+          24.75,
+          25.0,
+          24.41
+        ],
+        "r_dram__a_l1__m_dram": [
+          24.57,
+          24.59,
+          24.5,
+          24.51,
+          24.91
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          25.96,
+          26.09,
+          26.14,
+          27.22,
+          26.2
+        ]
+      }
+    },
+    {
+      "dim": 3584,
+      "layers": 28,
+      "mesh": [
+        2,
+        2
+      ],
+      "model": "Qwen2.5-7B",
+      "prompt_tokens": 256,
+      "qkv_size": 4608,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          35.6,
+          34.4,
+          34.98,
+          35.18,
+          34.2
+        ],
+        "r_dram__a_l1__m_dram": [
+          34.5,
+          34.39,
+          34.77,
+          34.34,
+          34.24
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          37.76,
+          38.23,
+          37.99,
+          38.01,
+          37.81
+        ]
+      }
+    },
+    {
+      "dim": 3584,
+      "layers": 28,
+      "mesh": [
+        2,
+        2
+      ],
+      "model": "Qwen2.5-7B",
+      "prompt_tokens": 768,
+      "qkv_size": 4608,
+      "timed_steps": 127,
+      "tpot_ms": {
+        "r_dram__a_dram__m_dram": [
+          34.87,
+          34.29,
+          34.45,
+          35.33,
+          34.74
+        ],
+        "r_dram__a_l1__m_dram": [
+          34.56,
+          34.77,
+          34.52,
+          34.42,
+          35.29
+        ],
+        "r_dram__a_l1_qkv_l1__m_dram": [
+          37.94,
+          38.1,
+          37.97,
+          37.87,
+          37.79
+        ]
+      }
+    }
+  ],
+  "schema": "local_cost_calibration_matrix_v1"
+}

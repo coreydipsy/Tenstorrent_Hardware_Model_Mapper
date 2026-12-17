@@ -1,0 +1,1767 @@
+{
+  "time": 1794267574.586214,
+  "reason": "Completed diagnostic; retain measurements and provenance, remove rebuildable tensors",
+  "bytes": 28222416104,
+  "files": [
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/output_lm_head_2_split_shard_1_112768_mode_0_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 644131576
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 11096
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/output_lm_head_2_split_shard_0_149632_mode_0_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 854698744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/norm.weight_distributed_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 11376
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.20.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.61.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.30.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/tok_embeddings.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 2819261040
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.39.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.14.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.11.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.25.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.31.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.60.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.28.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.43.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.10.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.0.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.4.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.44.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.16.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.42.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.36.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.50.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.7.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.37.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.15.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/kvcache_torch.Size([512, 4, 64, 128])_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 33554800
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.5.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.47.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.46.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.56.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.33.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.9.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.2.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.18.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.51.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.53.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.38.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.21.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.23.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.24.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.58.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.12.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.34.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.13.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.40.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.6.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.59.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.49.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.57.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.1.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.45.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.32.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.48.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.19.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.35.feed_forward.w3_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.8.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.3.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.17.attention.k_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.54.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.55.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.26.feed_forward.w1_sharded_mesh1x4_i1mR_dtype_BFLOAT4_B_layout_TILE.tensorbin",
+      "bytes": 65028744
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.22.attention.wo_width_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 44040840
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.29.feed_forward.w2_sharded_mesh1x4_i1mR_dtype_BFLOAT8_B_layout_TILE.tensorbin",
+      "bytes": 122831496
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.52.attention.wqkv_sharded_2d_mesh1x4_i1mR_dtype_BFLOAT16_layout_TILE.tensorbin",
+      "bytes": 88081032
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.41.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    },
+    {
+      "path": "analytical/gemma_very_long_fullprefill_probe_r1/1794267040395299893/N150x4/tensor_cache_instruct_bfp8/layers.27.attention.q_norm.weight_dtype_BFLOAT16_layout_ROW_MAJOR.tensorbin",
+      "bytes": 600
+    }
+  ]
+}

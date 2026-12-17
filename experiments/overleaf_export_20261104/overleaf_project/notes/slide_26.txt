@@ -1,0 +1,544 @@
+Decode: new 1×4 max-TP alongside previous 2×2
+
+Decode: new 1×4 max-TP alongside previous 2×2
+
+Batch 1 · 128 requested decode steps · host sampling · DP disabled · three repeats per point
+
+Sampling policies remain separate: these curves use forced host sampling; the overview also covers Qwen default.
+
+Points: medians; whiskers: observed min–max. Old 2×2, new 1×4 and the historical AUTO baseline are shown together.
+Steady-state decode excludes the first decode iteration and compilation. Exact values, sources and workload checks are in notes.
+
+SPEAKER NOTES
+Added 2026-11-04. New max-TP ranks by (-TP chips, shape != (1,4), communication cost, replicas, shape); 1x4 wins over feasible 2x2; 2x2 remains fallback. Same legality, workload, placement-cost function and execution backend. 105 fresh successes: 84 forced-host across four models, plus 21 Qwen default-policy. All 105 attempts passed; no retries. All new meshes 1x4; all previous max-TP meshes 2x2. Three repeats per configuration. Previous results are temporally separated, not interleaved. 27/28 host cases improve timed-phase; Llama1B short is 3.2% slower. Qwen default is slower in five cases and faster in two 16K cases. Default sampling permits host fallback and is not pooled with forced-host. AUTO is the historical comparator; Qwen default AUTO uses the newer phase-calibrated backend while heuristics use the older backend. Timed phase = batch*TTFT+(D-1)*decode_ms; compilation and first decode excluded, not full request latency. Whiskers are observed min/max, not confidence intervals. No cross-sampling causal claim. Sources: {"fresh": {"source": "experiments/max_tp_1x4_20261102/generated/results.csv", "sha256": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f"}, "prior": {"source": "experiments/max_tp_1x4_20261102/generated/previous_results.json", "sha256": "e154923c4665b1648ad5717cb1511beb24bb0e7461cb83dde4790afac710e69a"}, "main": {"source": "experiments/max_tp_20261026/generated/results.csv", "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc"}, "llama1b": {"source": "experiments/max_tp_20261026/llama1b/generated/results.csv", "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08"}, "qwen_auto": {"source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv", "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b"}, "status": {"source": "experiments/max_tp_1x4_20261102/generated/status.json", "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922"}}
+Exact plotted data:
+[
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 128,
+    "median": 33.05,
+    "minimum": 32.95,
+    "maximum": 33.29,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 2048,
+    "median": 34.58,
+    "minimum": 34.02,
+    "maximum": 34.6,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 8192,
+    "median": 35.11,
+    "minimum": 35.03,
+    "maximum": 35.14,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 16384,
+    "median": 36.64,
+    "minimum": 36.6,
+    "maximum": 37.16,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 128,
+    "median": 30.55,
+    "minimum": 29.93,
+    "maximum": 30.63,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 2048,
+    "median": 31.21,
+    "minimum": 31.03,
+    "maximum": 31.43,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 8192,
+    "median": 32.11,
+    "minimum": 31.72,
+    "maximum": 32.2,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 16384,
+    "median": 32.48,
+    "minimum": 32.47,
+    "maximum": 34.23,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 128,
+    "median": 30.3,
+    "minimum": 30.23,
+    "maximum": 30.53,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 2048,
+    "median": 31.21,
+    "minimum": 31.03,
+    "maximum": 31.24,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 8192,
+    "median": 32.03,
+    "minimum": 31.64,
+    "maximum": 32.07,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 16384,
+    "median": 32.87,
+    "minimum": 32.55,
+    "maximum": 33.27,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 128,
+    "median": 30.06,
+    "minimum": 29.67,
+    "maximum": 32.09,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 2048,
+    "median": 30.93,
+    "minimum": 30.87,
+    "maximum": 31.18,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 8192,
+    "median": 31.18,
+    "minimum": 31.08,
+    "maximum": 31.19,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 16384,
+    "median": 32.09,
+    "minimum": 31.99,
+    "maximum": 32.18,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 128,
+    "median": 25.75,
+    "minimum": 25.71,
+    "maximum": 26.89,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 2048,
+    "median": 26.48,
+    "minimum": 26.29,
+    "maximum": 27.0,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 8192,
+    "median": 26.87,
+    "minimum": 26.81,
+    "maximum": 27.02,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 16384,
+    "median": 27.53,
+    "minimum": 27.52,
+    "maximum": 27.78,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 128,
+    "median": 25.47,
+    "minimum": 25.45,
+    "maximum": 25.72,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 2048,
+    "median": 26.26,
+    "minimum": 26.21,
+    "maximum": 27.58,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 8192,
+    "median": 26.82,
+    "minimum": 26.81,
+    "maximum": 26.83,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "qwen",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 16384,
+    "median": 27.57,
+    "minimum": 27.51,
+    "maximum": 27.66,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 128,
+    "median": 22.92,
+    "minimum": 22.88,
+    "maximum": 23.31,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 2048,
+    "median": 24.62,
+    "minimum": 24.53,
+    "maximum": 24.8,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 8192,
+    "median": 28.54,
+    "minimum": 28.46,
+    "maximum": 28.62,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 16384,
+    "median": 33.64,
+    "minimum": 33.64,
+    "maximum": 33.89,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 128,
+    "median": 21.2,
+    "minimum": 21.08,
+    "maximum": 21.83,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 2048,
+    "median": 22.06,
+    "minimum": 21.96,
+    "maximum": 22.08,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 8192,
+    "median": 23.58,
+    "minimum": 23.46,
+    "maximum": 23.7,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 16384,
+    "median": 25.61,
+    "minimum": 25.54,
+    "maximum": 25.73,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 128,
+    "median": 21.22,
+    "minimum": 21.22,
+    "maximum": 21.31,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 2048,
+    "median": 22.08,
+    "minimum": 21.99,
+    "maximum": 22.2,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 8192,
+    "median": 23.57,
+    "minimum": 23.57,
+    "maximum": 23.65,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "phi",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 16384,
+    "median": 25.66,
+    "minimum": 25.51,
+    "maximum": 25.68,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 128,
+    "median": 13.22,
+    "minimum": 12.99,
+    "maximum": 14.37,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 2048,
+    "median": 14.11,
+    "minimum": 13.32,
+    "maximum": 15.4,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 8192,
+    "median": 13.82,
+    "minimum": 13.74,
+    "maximum": 16.93,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (2\u00d72, previous)",
+    "prompt_tokens": 16384,
+    "median": 14.28,
+    "minimum": 14.21,
+    "maximum": 14.29,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 128,
+    "median": 13.65,
+    "minimum": 12.53,
+    "maximum": 14.35,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 2048,
+    "median": 13.45,
+    "minimum": 12.76,
+    "maximum": 16.5,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 8192,
+    "median": 13.24,
+    "minimum": 13.0,
+    "maximum": 13.37,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Max-TP (1\u00d74, new)",
+    "prompt_tokens": 16384,
+    "median": 13.92,
+    "minimum": 13.56,
+    "maximum": 14.04,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 128,
+    "median": 11.77,
+    "minimum": 11.75,
+    "maximum": 11.9,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 2048,
+    "median": 12.46,
+    "minimum": 12.23,
+    "maximum": 12.65,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 8192,
+    "median": 13.03,
+    "minimum": 12.94,
+    "maximum": 13.17,
+    "metric": "decode_ms"
+  },
+  {
+    "chart": "decode",
+    "model": "llama1b",
+    "sampling": "host",
+    "selector": "Auto-Shard",
+    "prompt_tokens": 16384,
+    "median": 13.46,
+    "minimum": 13.46,
+    "maximum": 13.49,
+    "metric": "decode_ms"
+  }
+]

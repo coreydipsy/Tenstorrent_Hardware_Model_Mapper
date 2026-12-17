@@ -1,0 +1,13 @@
+model,short_label,mesh,attn_mlp_axes,selected_policy,ddd_ms,selected_ms,numerical_status,source,reduction_pct,normalized_selected
+Llama-3.2-1B,"Llama-3.2-1B
+1x1 (III)",1x1,"[null,null]/[null,null]",III,12.86,12.298,validated,unified-27way-single-chip-evaluation-20261208.json (P=128),4.37,0.9563
+Qwen2.5-1.5B,"Qwen2.5-1.5B
+1x1 (III)",1x1,"[null,null]/[null,null]",III,17.167,16.628,validated,unified-27way-single-chip-evaluation-20261208.json (P=128),3.14,0.9686
+Phi-3.5-mini-instruct,"Phi-3.5-mini
+1x4 (IDI)",1x4,"[1,null]/[1,null]",IDI,20.81,20.16,timing_only,unified-dis-evaluation-s1x1-augmented-20261208.json (phi35-1x4 timing study),3.12,0.96877
+Qwen2.5-7B,"Qwen2.5-7B
+1x4 (IDI)",1x4,"[1,null]/[1,null]",IDI,24.43,23.72,validated,unified-dis-evaluation-s1x1-augmented-20261208.json + qwen7-1x4-validated-20261128,2.91,0.97094
+Llama-3.1-8B,"Llama-3.1-8B
+1x4 (IDI)",1x4,"[1,null]/[1,null]",IDI,29.05,28.09,validated,"llama31-joint-search-20261208 + numerical-validation/summary.json (PCC=1.0, NRMSE=0.0)",3.3,0.96695
+Gemma-3-27B,"Gemma-3-27B
+1x4 (IDI)",1x4,"[1,null]/[1,null]",IDI,85.57,83.74,timing_only,unified-dis-evaluation-s1x1-augmented-20261208.json + gemma3-1x4-residency-repeats-20261207,2.14,0.97861

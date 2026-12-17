@@ -1,0 +1,94 @@
+{
+  "workload": {
+    "model": "Llama-3.2-1B-Instruct",
+    "checkpoint": "/home/corey/models/Llama-3.2-1B-Instruct",
+    "batch_size": 64,
+    "data_parallel": 1,
+    "mesh_shape": [1, 1],
+    "device": "N150 (Wormhole B0)",
+    "max_seq_len": 1024,
+    "prompt_len_mean": 69.12,
+    "prompt_len_range": [52, 90],
+    "max_generated_tokens": 32,
+    "page_params": {
+      "page_block_size": 64,
+      "page_max_num_blocks_per_dp": 256
+    },
+    "enable_trace": true,
+    "force_host_sampling": true
+  },
+  "analytical_sweep_finding": {
+    "summary": "Across all 8 supported models, meshes (1,1)/(1,2)/(1,4)/(2,2), and batch sizes 1..512, Joint AutoShard never selects S globally over D/I.",
+    "local_s_winners_at_non_optimal_weight_sharding": [
+      "Phi-3.5-mini-instruct (1,4) B=64 wp_attn=(None,1): ISI beats IDI by +1.14%",
+      "Phi-3.5-mini-instruct (1,2) B=192 wp_attn=(None,1): ISI beats IDI by +5.91%",
+      "Qwen3-8B (1,4) B=96 wp_attn=(None,1): ISI beats III by +1.44%",
+      "Qwen3-8B (1,2) B=256 wp_attn=(None,1): ISI beats IDI by +7.43%",
+      "Llama-3.1-8B / Mistral-7B (1,4) B=96 wp_attn=(None,1): ISI beats III by +1.32%"
+    ],
+    "why_s_loses_globally": [
+      "On multi-chip meshes, wp_attn=(1,None) beats (None,1) due to lower KV-cache/inter-chip cost, and IDI/III beats S on (1,None).",
+      "On single-chip Llama-3.2-1B B=64, IIS has -0.702ms NoC gain and 0ms compute penalty vs III, outweighed by +2.976ms extra dispatch ops.",
+      "At B>=128, mlp_local_layout's 1D width-sharded out_subblock_h=1 incurs large compute penalties (+30ms to +115ms) relative to TTNN's default 2D interleaved matmul."
+    ]
+  },
+  "measurements": {
+    "DDD": {
+      "policy_name": "r_dram__a_dram__m_dram",
+      "local_code": "DDD",
+      "mesh": [1, 1],
+      "weight_sharding": "(None,None)/(None,None)",
+      "mlp_core_grid": null,
+      "status": "PASSED",
+      "repetitions": 1,
+      "first_token_decode_ms": 26.80,
+      "avg_decode_step_ms": 26.96,
+      "tok_s_per_user": 37.1,
+      "aggregate_tok_s": 2374.14,
+      "avg_ttft_ms": 8.42,
+      "prefill_compile_s": 1.17,
+      "decode_compile_s": 1.13,
+      "user63_output_prefix": "Tokyo is a city that never sleeps, and it's a place that is full of energy and excitement. It's a city that is full of life and energy,"
+    },
+    "Best_DI": {
+      "policy_name": "r_l1__a_l1__m_l1",
+      "local_code": "III",
+      "mesh": [1, 1],
+      "weight_sharding": "(None,None)/(None,None)",
+      "selected_by_joint_autoshard": true,
+      "mlp_core_grid": null,
+      "status": "PASSED",
+      "repetitions": 1,
+      "first_token_decode_ms": 26.31,
+      "avg_decode_step_ms": 26.63,
+      "tok_s_per_user": 37.55,
+      "aggregate_tok_s": 2403.3,
+      "avg_ttft_ms": 8.77,
+      "prefill_compile_s": 9.08,
+      "decode_compile_s": 4.72,
+      "speedup_vs_ddd_pct": 1.22,
+      "throughput_gain_vs_ddd_pct": 1.23,
+      "user63_output_prefix": "Tokyo is a city that never sleeps, and it's a place that is full of energy and excitement. It's a city that is full of life and energy,",
+      "matches_ddd_exact": true
+    },
+    "Best_S": {
+      "policy_name": "r_l1__a_l1__m_auto",
+      "local_code": "IIS",
+      "mesh": [1, 1],
+      "weight_sharding": "(None,None)/(None,None)",
+      "mlp_core_grid": [8, 8],
+      "status": "PASSED",
+      "repetitions": 1,
+      "first_token_decode_ms": 31.31,
+      "avg_decode_step_ms": 31.21,
+      "tok_s_per_user": 32.04,
+      "aggregate_tok_s": 2050.66,
+      "avg_ttft_ms": 8.52,
+      "prefill_compile_s": 3.68,
+      "decode_compile_s": 4.19,
+      "speedup_vs_ddd_pct": -15.76,
+      "speedup_vs_best_di_pct": -17.20,
+      "user63_output_prefix": "Tokyo is a city that seamlessly blends tradition and modernity, making it a fascinating destination for anyone interested in exploring the intersection of old and new.<|eot_id|><|start_header_id|><|start_header_id|><|start_header_id|>"
+    }
+  }
+}

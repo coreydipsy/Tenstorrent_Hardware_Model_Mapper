@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "name": "tt_smi",
+      "command": [
+        "/usr/local/bin/tt-smi",
+        "-ls"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.26771874399855733,
+      "output_file": "tt_smi.txt"
+    },
+    {
+      "name": "stock_topology",
+      "command": [
+        "/home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/test_physical_discovery",
+        "--gtest_filter=PhysicalDiscovery.PrintHostTopology",
+        "--gtest_color=no"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.5205240619834512,
+      "output_file": "stock_topology.txt"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "source_sha256": "09e0f8d59dda372e84db25669c25996343397731f2819ba8373593ee77d44727",
+  "output_sha256": "553ca6d7796379c91173695c465562f7ba2f194e37114f6d850a11eba0695632",
+  "original_slide_count": 32,
+  "output_slide_count": 35,
+  "modified_slide_numbers": [
+    1,
+    10,
+    11
+  ],
+  "new_slide_numbers": [
+    12,
+    13,
+    14
+  ],
+  "all_other_slides_unchanged": true,
+  "prior_125_dp_successes_unchanged": true,
+  "sources": {
+    "dp": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+      "snapshot": "data/dp.csv",
+      "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8"
+    },
+    "lc": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv",
+      "snapshot": "data/lc.csv",
+      "sha256": "95c6d389774b90d05b3d51627d0df8a8ec27a20a9de5087bc38d95e2928365b4"
+    },
+    "dp_validation": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+      "snapshot": "data/dp_validation.json",
+      "sha256": "1e8e73c88dfa9e300b536ecb4b81fd5636a15406dee325f5e6f9c51fd69de16e"
+    },
+    "dp_status": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+      "snapshot": "data/dp_status.json",
+      "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a"
+    },
+    "lc_status": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/long_context/status.json",
+      "snapshot": "data/lc_status.json",
+      "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b"
+    },
+    "queue_status": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/status.json",
+      "snapshot": "data/queue_status.json",
+      "sha256": "dc3f65e63fb5fc1d4b999044759bd26fb1618e505f223a925a9902dd6b65052b"
+    }
+  },
+  "slide_plan": [
+    {
+      "slide_id": 288,
+      "role": "Qwen default sampling: long-context selection gaps",
+      "exemplar_id": 266,
+      "method": "duplicate; replace chart/text or populate native table"
+    },
+    {
+      "slide_id": 289,
+      "role": "Long-context mesh selections and measured cost",
+      "exemplar_id": 287,
+      "method": "duplicate; replace chart/text or populate native table"
+    },
+    {
+      "slide_id": 290,
+      "role": "Qwen default sampling: prefill versus decode",
+      "exemplar_id": 266,
+      "method": "duplicate; replace chart/text or populate native table"
+    }
+  ],
+  "drive_readback_matches": true,
+  "all_slides_visually_reviewed": true,
+  "layout_repairs": 1
+}

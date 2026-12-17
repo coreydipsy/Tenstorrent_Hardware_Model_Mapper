@@ -1,0 +1,332 @@
+Max-TP topology change: all 105 reruns passed
+
+Max-TP topology change: all 105 reruns passed
+
+Prefer feasible 1×4 over 2×2 · same workloads and placement cost · median timed-phase ratios across all seven cases
+
+Host: 1×4 is faster in 27/28 cases. Qwen default: slower in five cases, faster in the two 16K cases.
+
+Green < 1: new 1×4 is faster. Orange > 1: previous 2×2 is faster. Three successful repeats per cell; ratios rounded.
+84 forced-host + 21 Qwen default-policy runs; all selected 1×4 and passed on the first attempt. Earlier runs are temporally separated.
+DP disabled. Proxy = B × TTFT + (D−1) × decode ms; compilation and first decode excluded. S / D / B = prompt / decode / batch.
+
+SPEAKER NOTES
+Added 2026-11-04. New max-TP ranks by (-TP chips, shape != (1,4), communication cost, replicas, shape); 1x4 wins over feasible 2x2; 2x2 remains fallback. Same legality, workload, placement-cost function and execution backend. 105 fresh successes: 84 forced-host across four models, plus 21 Qwen default-policy. All 105 attempts passed; no retries. All new meshes 1x4; all previous max-TP meshes 2x2. Three repeats per configuration. Previous results are temporally separated, not interleaved. 27/28 host cases improve timed-phase; Llama1B short is 3.2% slower. Qwen default is slower in five cases and faster in two 16K cases. Default sampling permits host fallback and is not pooled with forced-host. AUTO is the historical comparator; Qwen default AUTO uses the newer phase-calibrated backend while heuristics use the older backend. Timed phase = batch*TTFT+(D-1)*decode_ms; compilation and first decode excluded, not full request latency. Whiskers are observed min/max, not confidence intervals. No cross-sampling causal claim. Sources: {"fresh": {"source": "experiments/max_tp_1x4_20261102/generated/results.csv", "sha256": "bac3d38279ddcc1181d19f7728ab8b1a321170271cbbe53a9926650bb1b4270f"}, "prior": {"source": "experiments/max_tp_1x4_20261102/generated/previous_results.json", "sha256": "e154923c4665b1648ad5717cb1511beb24bb0e7461cb83dde4790afac710e69a"}, "main": {"source": "experiments/max_tp_20261026/generated/results.csv", "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc"}, "llama1b": {"source": "experiments/max_tp_20261026/llama1b/generated/results.csv", "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08"}, "qwen_auto": {"source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv", "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b"}, "status": {"source": "experiments/max_tp_1x4_20261102/generated/status.json", "sha256": "c964f08f80a60dce1a51a9779af33f68e0aaf5aab3dff3acf5abd54083573922"}}
+Exact plotted data:
+[
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "short",
+    "new_median_ms": 3928.83,
+    "old_median_ms": 4256.759999999999,
+    "ratio": 0.9229625348856878
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "short_long_output",
+    "new_median_ms": 15606.7,
+    "old_median_ms": 17080.43,
+    "ratio": 0.9137182143540883
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "medium",
+    "new_median_ms": 4184.01,
+    "old_median_ms": 4733.92,
+    "ratio": 0.8838362287491128
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "long",
+    "new_median_ms": 4999.599999999999,
+    "old_median_ms": 6025.62,
+    "ratio": 0.8297237462700933
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "very_long",
+    "new_median_ms": 6277.24,
+    "old_median_ms": 8415.36,
+    "ratio": 0.7459264963115065
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "long_short_output",
+    "new_median_ms": 3168.2200000000003,
+    "old_median_ms": 4906.26,
+    "ratio": 0.6457505309543319
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama",
+    "sampling": "host",
+    "case": "batch4",
+    "new_median_ms": 4847.42,
+    "old_median_ms": 5824.44,
+    "ratio": 0.832255118088606
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "short",
+    "new_median_ms": 3309.48,
+    "old_median_ms": 3869.14,
+    "ratio": 0.8553528691130329
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "short_long_output",
+    "new_median_ms": 13282.58,
+    "old_median_ms": 15304.32,
+    "ratio": 0.867897430268055
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "medium",
+    "new_median_ms": 3561.68,
+    "old_median_ms": 4329.28,
+    "ratio": 0.8226956907384138
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "long",
+    "new_median_ms": 4245.47,
+    "old_median_ms": 5735.6,
+    "ratio": 0.7401963177348491
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "very_long",
+    "new_median_ms": 5401.95,
+    "old_median_ms": 8149.41,
+    "ratio": 0.6628639373893325
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "long_short_output",
+    "new_median_ms": 2756.49,
+    "old_median_ms": 5059.41,
+    "ratio": 0.5448243965205429
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "host",
+    "case": "batch4",
+    "new_median_ms": 4183.47,
+    "old_median_ms": 5603.08,
+    "ratio": 0.7466375636257202
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "short",
+    "new_median_ms": 2729.2200000000003,
+    "old_median_ms": 2959.8900000000003,
+    "ratio": 0.922068049826176
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "short_long_output",
+    "new_median_ms": 10938.94,
+    "old_median_ms": 11927.89,
+    "ratio": 0.9170892756388599
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "medium",
+    "new_median_ms": 2970.18,
+    "old_median_ms": 3372.3100000000004,
+    "ratio": 0.8807553279502772
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "long",
+    "new_median_ms": 3684.44,
+    "old_median_ms": 4763.63,
+    "ratio": 0.7734521782758107
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "very_long",
+    "new_median_ms": 4872.12,
+    "old_median_ms": 7052.139999999999,
+    "ratio": 0.6908711398242237
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "long_short_output",
+    "new_median_ms": 2421.71,
+    "old_median_ms": 3824.95,
+    "ratio": 0.6331350736610937
+  },
+  {
+    "chart": "all_runs",
+    "model": "phi",
+    "sampling": "host",
+    "case": "batch4",
+    "new_median_ms": 3607.25,
+    "old_median_ms": 4455.150000000001,
+    "ratio": 0.8096809310573156
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short",
+    "new_median_ms": 1751.43,
+    "old_median_ms": 1697.51,
+    "ratio": 1.0317641722287352
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "short_long_output",
+    "new_median_ms": 6538.65,
+    "old_median_ms": 6692.76,
+    "ratio": 0.9769736252308464
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "medium",
+    "new_median_ms": 1763.61,
+    "old_median_ms": 1875.2,
+    "ratio": 0.9404916808873719
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long",
+    "new_median_ms": 1900.6,
+    "old_median_ms": 2105.32,
+    "ratio": 0.9027606254631124
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "very_long",
+    "new_median_ms": 2291.33,
+    "old_median_ms": 2692.86,
+    "ratio": 0.8508908743863401
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "long_short_output",
+    "new_median_ms": 944.06,
+    "old_median_ms": 1322.55,
+    "ratio": 0.7138180031000718
+  },
+  {
+    "chart": "all_runs",
+    "model": "llama1b",
+    "sampling": "host",
+    "case": "batch4",
+    "new_median_ms": 1847.18,
+    "old_median_ms": 2029.63,
+    "ratio": 0.910106768228692
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short",
+    "new_median_ms": 5156.37,
+    "old_median_ms": 3851.13,
+    "ratio": 1.3389239002578464
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "short_long_output",
+    "new_median_ms": 20592.34,
+    "old_median_ms": 15391.28,
+    "ratio": 1.3379225119678155
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "medium",
+    "new_median_ms": 5389.900000000001,
+    "old_median_ms": 4277.2,
+    "ratio": 1.260146825025718
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long",
+    "new_median_ms": 6081.09,
+    "old_median_ms": 5781.18,
+    "ratio": 1.051876952456073
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "very_long",
+    "new_median_ms": 7230.559999999999,
+    "old_median_ms": 8127.79,
+    "ratio": 0.8896095986731939
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "long_short_output",
+    "new_median_ms": 3223.38,
+    "old_median_ms": 5062.82,
+    "ratio": 0.6366767927755679
+  },
+  {
+    "chart": "all_runs",
+    "model": "qwen",
+    "sampling": "default",
+    "case": "batch4",
+    "new_median_ms": 5992.370000000001,
+    "old_median_ms": 5587.66,
+    "ratio": 1.0724292458739437
+  }
+]

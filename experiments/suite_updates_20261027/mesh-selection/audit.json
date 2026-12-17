@@ -1,0 +1,323 @@
+{
+  "inserted_slide": 28,
+  "total_slides": 32,
+  "all_prior_slides_unchanged": true,
+  "source_sha256": "40e03493b278faaf5940ac6e8580c36ff39f7ab2315e0b8274e621626076836e",
+  "output_sha256": "09e0f8d59dda372e84db25669c25996343397731f2819ba8373593ee77d44727",
+  "sources": [
+    {
+      "source": "experiments/memory_first_20261025/generated/results.csv",
+      "sha256": "7a2ef11d888124a033aad23d6bdde1e637b2099beb9b06c2c43dac94481a4962",
+      "selections": [
+        {
+          "model": "qwen",
+          "case": "batch4",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "batch4",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long_short_output",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long_short_output",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "medium",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "medium",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short_long_output",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short_long_output",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "very_long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "very_long",
+          "objective": "memory_first",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        }
+      ]
+    },
+    {
+      "source": "experiments/max_tp_20261026/generated/results.csv",
+      "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc",
+      "selections": [
+        {
+          "model": "qwen",
+          "case": "batch4",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "batch4",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long_short_output",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "long_short_output",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "medium",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "medium",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short_long_output",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "short_long_output",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "very_long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "qwen",
+          "case": "very_long",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        }
+      ]
+    },
+    {
+      "source": "experiments/max_tp_20261026/llama1b/generated/results.csv",
+      "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08",
+      "selections": [
+        {
+          "model": "llama1b",
+          "case": "batch4",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "batch4",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "long",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "long_short_output",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "long_short_output",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "medium",
+          "objective": "analytical",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "medium",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "short",
+          "objective": "analytical",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "short",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "short_long_output",
+          "objective": "analytical",
+          "selected_mesh": "1x1",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "short_long_output",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "very_long",
+          "objective": "analytical",
+          "selected_mesh": "1x4",
+          "successful_repeats": 3
+        },
+        {
+          "model": "llama1b",
+          "case": "very_long",
+          "objective": "max_tp",
+          "selected_mesh": "2x2",
+          "successful_repeats": 3
+        }
+      ]
+    }
+  ],
+  "drive_readback_matches": true,
+  "table_visually_reviewed": true
+}

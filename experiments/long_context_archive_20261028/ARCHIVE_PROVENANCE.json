@@ -1,0 +1,2317 @@
+{
+  "copied_at_utc": "2026-10-27T23:52:44.643545+00:00",
+  "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads",
+  "excluded": [
+    "cache",
+    "__pycache__",
+    "*.pyc",
+    "queue.lock"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 26,
+      "sha256": "7a02ce190d4b09421adcffc41cdfec59ef7e5bfcc346b8ed51e276d2fd765a8d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10924,
+      "sha256": "5835955c9bc6bdecab0b9f83c8d9dcbc0ac66496aa0f60a59332f0a6448624f9"
+    },
+    {
+      "path": "generated/attempts.jsonl",
+      "bytes": 170013,
+      "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f"
+    },
+    {
+      "path": "generated/execution.json",
+      "bytes": 265,
+      "sha256": "25cf062da03957e6aa6e0a761304a39a020ae547e3bb9917021c529abc867bb3"
+    },
+    {
+      "path": "generated/logs/initial-1792953861689860256.reset.log",
+      "bytes": 781,
+      "sha256": "5bf40ff5e2e1d0730b2230953ff0dc24b6c44573d8071e87dcb66e10e9996edb"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r1.attempt-1792957405295036523.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4cf00e4d44b6ab59db5e64078b3ddb4393381bd513dd909811b37626ae27290b"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r1.attempt-1792957405295036523.log",
+      "bytes": 62996,
+      "sha256": "12d820e39a36e8175099cf98969dbeca6a572a3aaa21cf8bdac7b0ea77dc99d2"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r2.attempt-1792968823429312760.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f0589fca50b56022ca274acce95313ef3ea23852efbedd627bc14f949a8cffb9"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r2.attempt-1792968823429312760.log",
+      "bytes": 63152,
+      "sha256": "5ead1ff0d3dec015bf7cda6129d514f592bf25e47fedf83dce2d00e90ead42e8"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r3.attempt-1792978966567806320.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c8ca87045954d0886baeabcfcef286e44b8324dae8d45e958e100ae966c9568a"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x1_r3.attempt-1792978966567806320.log",
+      "bytes": 63116,
+      "sha256": "502ed39138f4b8d592d9a0c86d0c1d0a5118e3dac0dc629582ede5482ad1fdcb"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r1.attempt-1792957558534517144.heartbeat.log",
+      "bytes": 522,
+      "sha256": "cc4c7c9c5ef28fe527332287f9143ab27a68b247bcb0dbc6222489061905b066"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r1.attempt-1792957558534517144.log",
+      "bytes": 94614,
+      "sha256": "34a20f51b9794be7a8298a9b76eae6109a890770033675dd746de726e9bbaab7"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r2.attempt-1792968972563877618.heartbeat.log",
+      "bytes": 522,
+      "sha256": "626fbc99e7f8ce751faddc2a7c0b2f1325bc6961805f9056076da60622a53a1c"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r2.attempt-1792968972563877618.log",
+      "bytes": 94524,
+      "sha256": "b538c89d364b1549e38978dd20f0231eaa046a67d19fc59ebf49d115b1ec8b9f"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r3.attempt-1792978422345211559.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5d109885e7f22078b110a64d6f3a5c6bcd513c2994e323f84a82e1f46688f816"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x2_r3.attempt-1792978422345211559.log",
+      "bytes": 94594,
+      "sha256": "00e6011b027ed44919d766c6965f6c95a67f9e992eab79807cece0fdfe24caa7"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r1.attempt-1792957860837491271.heartbeat.log",
+      "bytes": 522,
+      "sha256": "032ccef52657b22f22b1c867a9c9de47140d6c1fc5f4801d8bad7889ee621fb2"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r1.attempt-1792957860837491271.log",
+      "bytes": 76636,
+      "sha256": "14f0a7012f84ed93ddc1884aae062e8f402e34cbbb07c16955eed3253900e54f"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r2.attempt-1792969269717997035.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5ebd77f430c0287d75217e7e58a76baa1d9e3cd3710fd77f9672ed5a1521f651"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r2.attempt-1792969269717997035.log",
+      "bytes": 76741,
+      "sha256": "908049cebb892ba1d4106e2f5e5898cea5af04e237e15a3affb4ac4b24fabf8d"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r3.attempt-1792978718326182220.heartbeat.log",
+      "bytes": 522,
+      "sha256": "35b5eaec9f952a8a7f47a0d045d181538824f93c9530f804a92f1da1c8209f40"
+    },
+    {
+      "path": "generated/logs/llama_batch4_1x4_r3.attempt-1792978718326182220.log",
+      "bytes": 76714,
+      "sha256": "91d6f435c2137cf72a9bf72a63cea74167e85cce8aed61c66f1f1233cc1f4589"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r1.attempt-1792957710600872186.heartbeat.log",
+      "bytes": 522,
+      "sha256": "dd237a4643e89f43da86f63a5f7c836b1e1b2725d769bec4086071f8daa63bfd"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r1.attempt-1792957710600872186.log",
+      "bytes": 88347,
+      "sha256": "074c7d59e7eed37800b0d979d6bd5cca74bfba2cb0ce32926f960de5f97d48e5"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r2.attempt-1792969122349296951.heartbeat.log",
+      "bytes": 522,
+      "sha256": "1fe9f8877b49fb2f6109a368bea4aecccf9271022520256a233f4e110ccc0dad"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r2.attempt-1792969122349296951.log",
+      "bytes": 88251,
+      "sha256": "1f172b285c7f810ec89463a5e99a8eb80d489ad76f5c0b6e92e6253d3ae55b3a"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r3.attempt-1792978572185791717.heartbeat.log",
+      "bytes": 522,
+      "sha256": "97f89f783b4c740b513929598694e465b8b0d054398d4804a2bd5b3249247ddf"
+    },
+    {
+      "path": "generated/logs/llama_batch4_2x2_r3.attempt-1792978572185791717.log",
+      "bytes": 88380,
+      "sha256": "635fc44dedb4a8361c45d5b619c57e575c95e7ccb4723313b5a57f89bc9e940c"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r1.attempt-1792957276845620719.heartbeat.log",
+      "bytes": 522,
+      "sha256": "90629b56b9c3d7f97ecea5b61a357380b40c47de38b749da84f81827e7745ef7"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r1.attempt-1792957276845620719.log",
+      "bytes": 77678,
+      "sha256": "cdea0b2ce22384045a5be9769cac1f6f209630e06ed7ff921bd2f82f1ac0b9cc"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r2.attempt-1792969391481105860.heartbeat.log",
+      "bytes": 522,
+      "sha256": "05956896330c9511d7275547570bb09b53e6b6103869c8329101cb4ad148f65d"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r2.attempt-1792969391481105860.log",
+      "bytes": 77641,
+      "sha256": "f234d805dc9bed8119d4a97a7657ae6918fe63bd55bc8691403bd64c78e11c88"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r3.attempt-1792978841088065756.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e83ad0db408b9be4fcef8d69405c2ed7f762e2ff1ceaf0bd3bf8e5d57a1ed991"
+    },
+    {
+      "path": "generated/logs/llama_batch4_auto_r3.attempt-1792978841088065756.log",
+      "bytes": 77610,
+      "sha256": "194172f8512b952129f9260783ec2af5fa9a4214a1dff67f7118e47eeb76a179"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r1.attempt-1792955204662959592.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0e47f413372000648047d873214e3536c789c782b4efbbcb148028305c8718e5"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r1.attempt-1792955204662959592.log",
+      "bytes": 59380,
+      "sha256": "afb15550d73dbc0cd93c311593fe9a4ee8447f11083a0f9adc486212355e11ca"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r2.attempt-1792966685338411800.heartbeat.log",
+      "bytes": 522,
+      "sha256": "560bbbb002412e6beac9e7153b3053660247cceec59d00d1a64716d72945182a"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r2.attempt-1792966685338411800.log",
+      "bytes": 59416,
+      "sha256": "bf0f0145f2c33e312605dcc1409fa7da3e2c0f369d989928546cd04fb03bb8da"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r3.attempt-1792976833184332094.heartbeat.log",
+      "bytes": 522,
+      "sha256": "9d1557ddcd506fcdbe8530963a337e40340e38dac90a093e882cf151cd6b7575"
+    },
+    {
+      "path": "generated/logs/llama_long_1x1_r3.attempt-1792976833184332094.log",
+      "bytes": 59441,
+      "sha256": "10aae8f567c3140a98b1009bc503c4e8cf1ccb430dc19249bca50a8d5ff22b5f"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r1.attempt-1792955357645663596.heartbeat.log",
+      "bytes": 522,
+      "sha256": "78f8aa8524e3c361824d0ccfc1750c0fa612b76f62fd1ce7aae3e1ae69dc20ad"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r1.attempt-1792955357645663596.log",
+      "bytes": 98320,
+      "sha256": "6943308adb357931f73271b93ea46452e2edd9fb6f3cff7b311397a073e63d5b"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r2.attempt-1792966834712771937.heartbeat.log",
+      "bytes": 522,
+      "sha256": "ba9e8b150ce4c150d052c75513891ac156f0cdf66e433eedd464e9a0bfb70d06"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r2.attempt-1792966834712771937.log",
+      "bytes": 98507,
+      "sha256": "107840a6606a994276be9585a20b79eae54dffa7472b0a706e09acc2ccce886c"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r3.attempt-1792976286796957120.heartbeat.log",
+      "bytes": 522,
+      "sha256": "93556c34ce31ad18f32deb38f09db6d965102d9ebbd73db98291d2226683ebd8"
+    },
+    {
+      "path": "generated/logs/llama_long_1x2_r3.attempt-1792976286796957120.log",
+      "bytes": 98297,
+      "sha256": "328c83507e1aeda4af1405502c5ed39e4c747eb4d6a4e614c287d1a5acdb1bb2"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r1.attempt-1792955693574966673.heartbeat.log",
+      "bytes": 522,
+      "sha256": "85b1650a2f3a8e62e25f3d4c6531743e0b46fdc0100bfeaf1a77c3c24042256f"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r1.attempt-1792955693574966673.log",
+      "bytes": 69906,
+      "sha256": "dadc3fa200d530fadbe6c4e45631d49ca5f5544130f476c2951578bbffe674f9"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r2.attempt-1792967134356570379.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c747f1da598357093a038457f64ca86577c76e53f870d35904c8fedfbffd6ce6"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r2.attempt-1792967134356570379.log",
+      "bytes": 69886,
+      "sha256": "0e1da870669dd4d19c75865707b8b84f142f471b773ee3a5c38ae45258ca6276"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r3.attempt-1792976585992920517.heartbeat.log",
+      "bytes": 522,
+      "sha256": "607011ca39fa3f858239724bc69d99eeaf0ceb17a2f7f7dc3b8aeb78b155d701"
+    },
+    {
+      "path": "generated/logs/llama_long_1x4_r3.attempt-1792976585992920517.log",
+      "bytes": 70003,
+      "sha256": "700d978d74e11e44ac7a552de0dc27cf0dd530c24bd5bf9aabe2982bafd5a00c"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r1.attempt-1792955529082556790.heartbeat.log",
+      "bytes": 522,
+      "sha256": "331f650a09194b010bb3755803cd1bd464b42740ec1c90f959887e4c69230e14"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r1.attempt-1792955529082556790.log",
+      "bytes": 80243,
+      "sha256": "024500fd67f007b351bbe000530257c8328c21180c3e462d28b1b534b463ac8a"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r2.attempt-1792966988682986991.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a1ba721e5d5db475ea145d009ef12f7e11a39ffc20720dae82e38fd18dfc219a"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r2.attempt-1792966988682986991.log",
+      "bytes": 80113,
+      "sha256": "e23c6dd0891aa85ccd4ad94e408636723d3826192074cb7fda495e2ec53e8a1f"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r3.attempt-1792976440605835158.heartbeat.log",
+      "bytes": 522,
+      "sha256": "fce58704b48448d2bd6a56a81031b229ee77431a7ccd1cbdcdcd828137b70c14"
+    },
+    {
+      "path": "generated/logs/llama_long_2x2_r3.attempt-1792976440605835158.log",
+      "bytes": 80216,
+      "sha256": "1467aa9a1649690bedf6cd1fc15d03dc6a0d7f7e8a3d74985ad5bc0e194b7184"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r1.attempt-1792955078858720564.heartbeat.log",
+      "bytes": 522,
+      "sha256": "890fa0a170b738c4e337bba524b1c90079719c3554b2612f56a29da306ea2bde"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r1.attempt-1792955078858720564.log",
+      "bytes": 70906,
+      "sha256": "3456360faaf33485077547503b23ecbf52543f4cf5ef097fa9547a9eda92d95a"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r2.attempt-1792967258896617920.heartbeat.log",
+      "bytes": 522,
+      "sha256": "1648596f62b5ca67ac174061dfa588bfed1fa80ac7b465557cede39a55a8c156"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r2.attempt-1792967258896617920.log",
+      "bytes": 70808,
+      "sha256": "9bd9901adde22f962343eb4037ea2f6f584edbc6068b687b8b61a27bc66fb1d4"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r3.attempt-1792976709180745795.heartbeat.log",
+      "bytes": 522,
+      "sha256": "ac1dd37ba9073b9da362d35335e6c1941ef3eb6ba8b70298d55beb798fd15156"
+    },
+    {
+      "path": "generated/logs/llama_long_auto_r3.attempt-1792976709180745795.log",
+      "bytes": 70900,
+      "sha256": "5239b3ab7f70a8be6c1d5de77556d7b0a7140c5b3ac95e46c4cee2d7a014b45a"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r1.attempt-1792956688623954825.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5d069851fb3fa7fd46e1eda548c1e3dabe912dc420e6318a00fe4ad11ea29d53"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r1.attempt-1792956688623954825.log",
+      "bytes": 58759,
+      "sha256": "a8b30738cba6812738339ae0677122517979e5bb17cc5bdf5905f553b5e23585"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r2.attempt-1792968110251200464.heartbeat.log",
+      "bytes": 522,
+      "sha256": "17cc325bd4b7ee50adaa86a506c450a47d3c314c9222bf2c2b014e45abec57f0"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r2.attempt-1792968110251200464.log",
+      "bytes": 58718,
+      "sha256": "ac088c0d94a6959c3b28cb76c3e7c1b5fa18784d3370bfeb98b0e4dbf503dae6"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r3.attempt-1792978269958893323.heartbeat.log",
+      "bytes": 522,
+      "sha256": "753f4459a2b30643895d85b059fb004df8bcabcb4378d0c4737bd640187cab5d"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x1_r3.attempt-1792978269958893323.log",
+      "bytes": 58590,
+      "sha256": "1a4d70fd8101842ad34268c85e244d3c46cc02c8c291eb28b0bf730511193113"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r1.attempt-1792956844080238484.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4afadd23bf5cd7800b32c83855f845ca1783fcab5ca39a8764e2775bbe27e53a"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r1.attempt-1792956844080238484.log",
+      "bytes": 103680,
+      "sha256": "fa6640766c804b56400e31a9b4e506517b0d1bfd2d6c629ccb7955f30c290925"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r2.attempt-1792968264618335226.heartbeat.log",
+      "bytes": 522,
+      "sha256": "19b72fdea7a71e81681933a7269ab2736162332e35e5f953f9960ed7c5b74f89"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r2.attempt-1792968264618335226.log",
+      "bytes": 103826,
+      "sha256": "9dbd2db541f808441c76a862315fba44a3b20a17a613cf1828afea61faff3216"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r3.attempt-1792977718442091576.heartbeat.log",
+      "bytes": 522,
+      "sha256": "26bb45a042002a8a38016b70f45c9b7cdb57221c1275810470d3c5785899970f"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x2_r3.attempt-1792977718442091576.log",
+      "bytes": 103611,
+      "sha256": "989cbd2c2d5a8cfb3fabcaec9bfbd440213e976fa181477aee026db9ba84a35c"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r1.attempt-1792957154085617215.heartbeat.log",
+      "bytes": 522,
+      "sha256": "618af7fc167022a730157840214765b181c0467a6a766bdbb4b8cc4857553f4b"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r1.attempt-1792957154085617215.log",
+      "bytes": 69177,
+      "sha256": "cfe96786356591807549bdef66b659d45be233f73f3bb1aaa6a5b3ef1e3e550f"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r2.attempt-1792968578013294621.heartbeat.log",
+      "bytes": 522,
+      "sha256": "14a13113ff96bcf3034133226983703fcbce3254ad7791cd35cf5cb79c3a3f78"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r2.attempt-1792968578013294621.log",
+      "bytes": 69187,
+      "sha256": "ad09b503cd39430362f3c3ff578ddc7894ea7401cc524821feb3557ee92d1097"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r3.attempt-1792978027110397355.heartbeat.log",
+      "bytes": 522,
+      "sha256": "44ab5c0c160bb9fa5575a9bc1878ebda000769fc0f7996b6879a9a2eeb467d29"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_1x4_r3.attempt-1792978027110397355.log",
+      "bytes": 69278,
+      "sha256": "be89224e6221e07621f3bd15bbd3af873b14e11a057f64165d3d1e47249844a5"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r1.attempt-1792957008095954503.heartbeat.log",
+      "bytes": 522,
+      "sha256": "82bd03693438446cf36b39550979f8aa56fed6309c992c8fc288fc0cd0a79369"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r1.attempt-1792957008095954503.log",
+      "bytes": 79405,
+      "sha256": "d42656bcbafcdca52f7898e70f4c0d69d87d21bef828e1dfc6add73fd2e28f8a"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r2.attempt-1792968428721564160.heartbeat.log",
+      "bytes": 522,
+      "sha256": "67d0b05be8900d20642ae9146549da09e528c622c39afc0680faf3f904fbb976"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r2.attempt-1792968428721564160.log",
+      "bytes": 79419,
+      "sha256": "64d8b2e8f188777b65f83df459d48bc8536564c82e2678a9913ddc205b4d4c3d"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r3.attempt-1792977881684859169.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4881b103b1b346e2a6894fde1d2d5eeeba426a1d96335b38c6ca910b174a3c52"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_2x2_r3.attempt-1792977881684859169.log",
+      "bytes": 79407,
+      "sha256": "250185f2eabb866a62f6f1b5a50486e2c4d2b1c69473914bb592224c24765449"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r1.attempt-1792956565861673327.heartbeat.log",
+      "bytes": 522,
+      "sha256": "768eb4a8d2115f5267f7d1da5ff51b0d2d610ad22e65e4b6bfdb86add46eb7fd"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r1.attempt-1792956565861673327.log",
+      "bytes": 70112,
+      "sha256": "d224414a4b605d086300fcf8674e1736e3b4eb018be93d00092a7bc8dbb19fb2"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r2.attempt-1792968698508706366.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b87ae01ebc9bc7929e219f90741b31db6e895484f0ae628ad00021e26abafa27"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r2.attempt-1792968698508706366.log",
+      "bytes": 70081,
+      "sha256": "ccac775d141b0a8124f11bdc891cc02fed8ebb071d72092a493f4485a01ac1ec"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r3.attempt-1792978147817054069.heartbeat.log",
+      "bytes": 522,
+      "sha256": "7b4449005be43a36dc11d3a1e5d5de84d7e6eecfea5fbb8faa4dc2bcae1402b6"
+    },
+    {
+      "path": "generated/logs/llama_long_short_output_auto_r3.attempt-1792978147817054069.log",
+      "bytes": 70039,
+      "sha256": "945f8a6d62b1c950e16f8a015de8cd5841b97fedeb1eddc478508b0913e57192"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r1.attempt-1792954454161842642.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a3c7950ccdbd3aa6904dfb0656d59652b189004b04d89454ff612767dfe9d25c"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r1.attempt-1792954454161842642.log",
+      "bytes": 59376,
+      "sha256": "bd3609f215d407964f8946fd6e0ba612929eeee89a9eab909a86548ddf8c2bf8"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r2.attempt-1792966007369247707.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5e4a876943f985da0c84717c3b1c853b1428f05f857558f3b75726cb63668216"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r2.attempt-1792966007369247707.log",
+      "bytes": 59484,
+      "sha256": "00699ab733551d5873648749cdf5fd34eec9712e1b3c3a9bd35d66a6ae8e442e"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r3.attempt-1792976142703265894.heartbeat.log",
+      "bytes": 522,
+      "sha256": "25966beb4e6e4a3db12bd5484c620226a5f3e33b04762f3b1ac1ef475691266b"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x1_r3.attempt-1792976142703265894.log",
+      "bytes": 59494,
+      "sha256": "9f40ba4343e581b45cb58b175bedeec0478858f37f69bdcd09aa30570a3754f5"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r1.attempt-1792954609233152877.heartbeat.log",
+      "bytes": 522,
+      "sha256": "1a62405c54d7fa7f375edf401bc84afe560d73d751a1cb8ea61e51c19999bb84"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r1.attempt-1792954609233152877.log",
+      "bytes": 84803,
+      "sha256": "4c6f25eb3eed6cd2490172e7686d97c26c5e1f7906dd3e981d30873f3de341c3"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r2.attempt-1792966151906059053.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f98626746753c71f883ca27731c4e19e9782870952f2471a1f17e451dd2beec8"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r2.attempt-1792966151906059053.log",
+      "bytes": 84718,
+      "sha256": "d6e97bcbc946d9c2832a0a87039ad7b43cae4def0a196db8ea1f06fbe1bd5794"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r3.attempt-1792975607349171324.heartbeat.log",
+      "bytes": 522,
+      "sha256": "9fcc62fae723bcf94cedf9faa9e4dc523d29b7de663eb6af6c1a98279bde5c6f"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x2_r3.attempt-1792975607349171324.log",
+      "bytes": 84763,
+      "sha256": "535b4427f84c097dd47ce8b8f7059f18ecbb11598896c44099468833c49d9608"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r1.attempt-1792954920350020769.heartbeat.log",
+      "bytes": 522,
+      "sha256": "6013ddc01b8f14ad86dc168b5ac030bae08699f0c3edda6d0e37c65ebb0261ee"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r1.attempt-1792954920350020769.log",
+      "bytes": 88553,
+      "sha256": "67bbaa91959ad52c79c2b52b81d4484657a3d97c7713b7233f3ba12c9b06a968"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r1.attempt-1792954920350020769.reset.log",
+      "bytes": 2782,
+      "sha256": "ca9db25829140b335d95d896fe7921c6a7382422e45a44b8ed30e241a2a5afe9"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r1.attempt-1792954957784792965.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4e87d14b09364bce1c69314c4dfe479f43d90cf0ec9b85922ca5734167be9ac5"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r1.attempt-1792954957784792965.log",
+      "bytes": 69942,
+      "sha256": "1bc9ece37cb1c105513e3e7223abdc8e25488c01fee178c27ce7605033b6e12a"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r2.attempt-1792966442024271543.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d93bb8e013fe153af49522109551a4df86eb8fd48aaf67404f6af6a5ab1c68c9"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r2.attempt-1792966442024271543.log",
+      "bytes": 69936,
+      "sha256": "dc5526a21d65dc2c15229d1cddac476c60cabaf2815e60a8f02d99daa2fb4b32"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r3.attempt-1792975896986655181.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4649cd9172b5aff0528cded89c2991ab4e79109763f03a9c88e4bd4cd672d34b"
+    },
+    {
+      "path": "generated/logs/llama_medium_1x4_r3.attempt-1792975896986655181.log",
+      "bytes": 69894,
+      "sha256": "605832c3d51809b4f78341f1ee42c659117040503b8afbe929362f4a32812b4d"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r1.attempt-1792954771346866197.heartbeat.log",
+      "bytes": 522,
+      "sha256": "6ef1a011e2416d731f7c60ea15e6ddfea467b98b1c195addebcc873032f9aa8e"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r1.attempt-1792954771346866197.log",
+      "bytes": 71285,
+      "sha256": "6d8732e2ed6bb08d739fca8cd877e707050a65ec2cf82c981ca4933635118f08"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r2.attempt-1792966299083054440.heartbeat.log",
+      "bytes": 522,
+      "sha256": "31e7bba9414a765c81183f772361989dec43f0b5ec9dc583940d640c2a256d4b"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r2.attempt-1792966299083054440.log",
+      "bytes": 71411,
+      "sha256": "a51458ef178e965d32685fe34499dbd9855d0948b003c92d4fa14341514ad82b"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r3.attempt-1792975753093339251.heartbeat.log",
+      "bytes": 522,
+      "sha256": "162fce02a9c0b210bc41f7dccc726e81ac2d673f6d900d10c0dd8b8f1a3b069c"
+    },
+    {
+      "path": "generated/logs/llama_medium_2x2_r3.attempt-1792975753093339251.log",
+      "bytes": 71244,
+      "sha256": "f85d48abb79a63edd91a875cf91ba34bdee7eff90e4b0f6d2873a276fba66651"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r1.attempt-1792954314248191831.heartbeat.log",
+      "bytes": 522,
+      "sha256": "27e0821c8d56b29ee41261451354d255081531e597c2294472f8cc1c014f11a9"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r1.attempt-1792954314248191831.log",
+      "bytes": 70784,
+      "sha256": "e60e8e394603015d4d639603825fd5300c62970b1beb906e240a6497f457a3f1"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r2.attempt-1792966563772199942.heartbeat.log",
+      "bytes": 522,
+      "sha256": "549eb384817ff6ff8d6d17ff3fda681ac00c7e839c0bdc62e8e350a9479b02e1"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r2.attempt-1792966563772199942.log",
+      "bytes": 70891,
+      "sha256": "e78a93440a1ef6d4a38e209552a0e3d077bdf036c10dd1eb7907523d986dc963"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r3.attempt-1792976018350901070.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a7ffabadea301d911ce744031f815efde72c0e86155fe027429693cc7e9bfc55"
+    },
+    {
+      "path": "generated/logs/llama_medium_auto_r3.attempt-1792976018350901070.log",
+      "bytes": 70899,
+      "sha256": "fba802b67063b2d53cad102f0dbde849419751f1c6a5df4e19ee1f20a781bded"
+    },
+    {
+      "path": "generated/logs/llama_short_1x1_r1.log",
+      "bytes": 59978,
+      "sha256": "137c6b75e8f4332b0b98394ef2184fc4eb8a3c02395abf207b936de1e04f3201"
+    },
+    {
+      "path": "generated/logs/llama_short_1x1_r2.attempt-1792964603838823785.heartbeat.log",
+      "bytes": 522,
+      "sha256": "97bd6c10055d8e0ff247149d317e34828ee6b608fa4ede43d101f727a8d2fcc0"
+    },
+    {
+      "path": "generated/logs/llama_short_1x1_r2.attempt-1792964603838823785.log",
+      "bytes": 56654,
+      "sha256": "eb31884f853e3e1da0ccd45ce749a0f0028c40e384f0dd5e83a8bd90d4d0b788"
+    },
+    {
+      "path": "generated/logs/llama_short_1x1_r3.attempt-1792974731400827744.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4e096f34b86d753d640bff9ea63af27035e10b4bee8d48ee1d53c60ebf0029f1"
+    },
+    {
+      "path": "generated/logs/llama_short_1x1_r3.attempt-1792974731400827744.log",
+      "bytes": 56692,
+      "sha256": "26e9d3f874f012383729f1ea1bce078b5351822a8a271f9265c65e04e24af515"
+    },
+    {
+      "path": "generated/logs/llama_short_1x2_r1.log",
+      "bytes": 65670,
+      "sha256": "865c55d46044f955026716f125d20c717731e44d7fadcb8352a4bb34385681ec"
+    },
+    {
+      "path": "generated/logs/llama_short_1x2_r2.attempt-1792964741762523224.heartbeat.log",
+      "bytes": 522,
+      "sha256": "3a7a8f104027ab1b6ac04cedf8019be8a02069dd297383955bb68d26bec868e3"
+    },
+    {
+      "path": "generated/logs/llama_short_1x2_r2.attempt-1792964741762523224.log",
+      "bytes": 65955,
+      "sha256": "ed29b4d2ba9097db66a5f2f05ca80a12f14ed1f1a54bcbdfaa0bafa3a46917ab"
+    },
+    {
+      "path": "generated/logs/llama_short_1x2_r3.attempt-1792974203330664296.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c6653ba3294273159617cbe48475abd08306c10d4542bb440ae54f563c98c71a"
+    },
+    {
+      "path": "generated/logs/llama_short_1x2_r3.attempt-1792974203330664296.log",
+      "bytes": 66059,
+      "sha256": "f150f1d430193410fd4685b017380d329d74f44a276a0861f42ea2e94222740e"
+    },
+    {
+      "path": "generated/logs/llama_short_1x4_r1.log",
+      "bytes": 63078,
+      "sha256": "0f52eafc3eabdbd4d5b828d9e44a448bf0efcf2fe7088fca27f00f4eb47207d2"
+    },
+    {
+      "path": "generated/logs/llama_short_1x4_r2.attempt-1792965032146054806.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0cc0c214f877a2c067697d2a69529d151b03983e0cde7a611ba1bc4604f97059"
+    },
+    {
+      "path": "generated/logs/llama_short_1x4_r2.attempt-1792965032146054806.log",
+      "bytes": 59338,
+      "sha256": "24a2283bae5a2258aa176d2104f467055a91476463d9ebdc46403fe3160bc8eb"
+    },
+    {
+      "path": "generated/logs/llama_short_1x4_r3.attempt-1792974490283167153.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f06158d2fb02715f1d414e9032a581144a4f9213ffab9457b53a99374ec01f4c"
+    },
+    {
+      "path": "generated/logs/llama_short_1x4_r3.attempt-1792974490283167153.log",
+      "bytes": 59253,
+      "sha256": "a0b24676659fd8c03c0ebba4b5f7e90d41048623420c24bf4dd5e557434f20e3"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r1.attempt-1792953877526831534.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c10edcfc437d6b9ee2b362fe4cedbda5d434f196f0f12b8577a0865cd0c20fd9"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r1.attempt-1792953877526831534.log",
+      "bytes": 59758,
+      "sha256": "61cc8cdda57964f88a326dd9ace3baba8ffb5138fbad4dcfeafa752b74d730c5"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r1.log",
+      "bytes": 20679,
+      "sha256": "02e7f81ba8fdf9fa67a4531ea26e1341f6cc83cbb9c4472f88750929d84e7bfe"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r2.attempt-1792964887013953151.heartbeat.log",
+      "bytes": 522,
+      "sha256": "bd9323e2efa7e551888258fb0483510de66f7c826e3ce744d2a805317f5124bf"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r2.attempt-1792964887013953151.log",
+      "bytes": 59647,
+      "sha256": "7ac34caaafc9b2d8b79229ef1ef289fffe0bd1c3ca9f2ea1eba878b62a22491e"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r3.attempt-1792974348264161400.heartbeat.log",
+      "bytes": 522,
+      "sha256": "85cfd2a2b401ed0b56b1ded871100f3d78ec7c3b3b38c7dcd36ee6a3aee6363f"
+    },
+    {
+      "path": "generated/logs/llama_short_2x2_r3.attempt-1792974348264161400.log",
+      "bytes": 59646,
+      "sha256": "dc5c6ebace83d54eb905f66d8635dfc0b0a8e1b967ad02ad1c49c55bc10aafd5"
+    },
+    {
+      "path": "generated/logs/llama_short_auto_r1.log",
+      "bytes": 63477,
+      "sha256": "2f7bee0229d73de6cfdd06f7a5936f4251d9261183d455892f8f92c9c9936330"
+    },
+    {
+      "path": "generated/logs/llama_short_auto_r2.attempt-1792965152754267763.heartbeat.log",
+      "bytes": 522,
+      "sha256": "17f96c7695be8d343d38dfa0379efa7da40c988985917e7c383e311e46df508d"
+    },
+    {
+      "path": "generated/logs/llama_short_auto_r2.attempt-1792965152754267763.log",
+      "bytes": 60276,
+      "sha256": "73625090bf5504bc049d496ac7da0ab9a5640ff4edf852724a8cff400b1ec993"
+    },
+    {
+      "path": "generated/logs/llama_short_auto_r3.attempt-1792974611109127017.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c9e4c7c53db3394e8a02f2aa860b527250fbd335f5ac1688ef43c6324069f2ce"
+    },
+    {
+      "path": "generated/logs/llama_short_auto_r3.attempt-1792974611109127017.log",
+      "bytes": 60093,
+      "sha256": "e029b900dfdbd72c15c0e9f268877240aff3f5a9859ab9d3550b1c5933651deb"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x1_r1.log",
+      "bytes": 58663,
+      "sha256": "c295df4da6d3ba9975c88df6635072148aa619a1f237c98999491728b8e0b221"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x1_r2.attempt-1792965273642313211.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e6ac73a783d042285512a201e81eed3c18bd7e6d5613e2fb5638bfe8a470067d"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x1_r2.attempt-1792965273642313211.log",
+      "bytes": 60173,
+      "sha256": "bdb3068cfa9f7c6f67a0908ed38729f10b453584a23f1e1f3b0ea9053086eefd"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x1_r3.attempt-1792975451620660875.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5ed2e337927bc604255d98496c2072060f61db13eccbae128f831aa9192feece"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x1_r3.attempt-1792975451620660875.log",
+      "bytes": 60184,
+      "sha256": "b9bff89bdef8faad13a3816d019347ee4c15d24bb26d194add0958fdf8f3c4c6"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x2_r1.log",
+      "bytes": 71876,
+      "sha256": "fe12f13db22d6479995bd83c4ed554372617db3fb431391b568c7808617f0824"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x2_r2.attempt-1792965428184525369.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d650762e8a5695c668c9dad5d087f5607897184283f4a28e4257db30127f9e70"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x2_r2.attempt-1792965428184525369.log",
+      "bytes": 73643,
+      "sha256": "65caa64e915d7736b75c331e7d51e563ee16d66198231b9a4f7901619ce1bfb9"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x2_r3.attempt-1792974871189919381.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4346d0682e29b451cf5f8b8334c9c36eee669238794dd33b8e054af1aa600604"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x2_r3.attempt-1792974871189919381.log",
+      "bytes": 73546,
+      "sha256": "24cd4e54c9873cf82c5e7a0fadfea53144e534680f69cc603701ae1d3cc684d9"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r1.attempt-1792954181060442477.heartbeat.log",
+      "bytes": 522,
+      "sha256": "3400761a1a6d0e46a550722e28d796c7e3972b137859793eb2b0b8c82be844e8"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r1.attempt-1792954181060442477.log",
+      "bytes": 64917,
+      "sha256": "97489979ffbb6b130785c5316ce579b138167a91f0580e9421f943075726682e"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r1.log",
+      "bytes": 56994,
+      "sha256": "2c65e51f4b036d81cbbc769b3da9875174bbc00f5b5621051502d9a06225e2dc"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r2.attempt-1792965739915134416.heartbeat.log",
+      "bytes": 522,
+      "sha256": "cb9131453053fa909ce261a10ab129e4f114993ba379f22e36faa554d0cbd200"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r2.attempt-1792965739915134416.log",
+      "bytes": 64890,
+      "sha256": "fe515698eea99e7ea5414c86ad59bb1ae137087935b92bdcfdba37e4ce765cd8"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r3.attempt-1792975186656565888.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d315061372c3cce06e8a3b85eb813e23d19e18f039e50cf643bc1e410c10c162"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_1x4_r3.attempt-1792975186656565888.log",
+      "bytes": 64891,
+      "sha256": "430918907d81d09d94095587e429922c105f38ef9050f7a61108ffdd33c40766"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r1.attempt-1792954025165730583.heartbeat.log",
+      "bytes": 522,
+      "sha256": "8862de7f864aea505b8a007a1c9b9137495bee1c844e12a962d118a027277fef"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r1.attempt-1792954025165730583.log",
+      "bytes": 65025,
+      "sha256": "134418beca79014ca50dc0038a3e55996b49321d924243826537db932cd405b2"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r1.log",
+      "bytes": 42165,
+      "sha256": "4f44fb9cb06822ce0c0373517c30e4ab7c48ee1be40e70d519a8dcb63df2e023"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r2.attempt-1792965584285802042.heartbeat.log",
+      "bytes": 522,
+      "sha256": "3891cd77090f56341ef20d537525fccabd84eab5bb58facd29507dfaa1f1dbc8"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r2.attempt-1792965584285802042.log",
+      "bytes": 65074,
+      "sha256": "6b300db78ba7ff02b036266c41651c13943f9573093a8eca74e9d8cdc3264b3b"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r3.attempt-1792975029464219531.heartbeat.log",
+      "bytes": 522,
+      "sha256": "563d06a2779204dcc82850e0a8f01dcffefe164904822598b7fbe1fa754f59a7"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_2x2_r3.attempt-1792975029464219531.log",
+      "bytes": 64964,
+      "sha256": "f4eb2ed42ee361276636a9bad0d205a309411f98f295556d9e07478b142db8e2"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_auto_r1.log",
+      "bytes": 64007,
+      "sha256": "4298e5a9a0c13f26c790bc0118ee94ea0afdbb2d374a1de47faf93ab4ed135fb"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_auto_r2.attempt-1792965871934003739.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e2169c3a2ed6532e17903718ef31cc3cbe0f09a345e4fe2f3dcf98cb6b0ab5ae"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_auto_r2.attempt-1792965871934003739.log",
+      "bytes": 65829,
+      "sha256": "aa4c5d133a4d0f4234a57d2beb2a0ca356afaf6eee3d4fc100447d6693dfde31"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_auto_r3.attempt-1792975319873543797.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f1d7d5d0ceac62a2784c83fdca3abf91b2392c290066fabc3d62c50e6e0a05b0"
+    },
+    {
+      "path": "generated/logs/llama_short_long_output_auto_r3.attempt-1792975319873543797.log",
+      "bytes": 65822,
+      "sha256": "80c4347c667e160462171bf13e5ebab989235cfcea2d8b430313d213a81b6ec1"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r1.attempt-1792955948311217096.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0f802b2ff44ef6699bb81a3c596b216a35facf2b72c434e9864096a709347922"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r1.attempt-1792955948311217096.log",
+      "bytes": 59524,
+      "sha256": "8c70ce5aa393e26383853979f4ac3db3e0b8466a173b8f63c59c9c6db038a016"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r2.attempt-1792967381326073775.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0bdc5273f458e55dfaf3fc51681c807fde9918f9e6a53b68fc7ea3e1707bd0fc"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r2.attempt-1792967381326073775.log",
+      "bytes": 59735,
+      "sha256": "80669db486e8f7094b15a73797bb0c2db4d0ddd4b68adfae001e90f3c9a3bc9c"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r3.attempt-1792977560043182912.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d0d8b9651d2e16be677fc7cf95fa7bab1aea6a367ab9876137ea9bdaf1e19e67"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x1_r3.attempt-1792977560043182912.log",
+      "bytes": 59381,
+      "sha256": "862efa68e1f28d7ad947ddca41df0e5bade2a1071a2c44b72def4a634d6a5610"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r1.attempt-1792956111184387839.heartbeat.log",
+      "bytes": 522,
+      "sha256": "388efb15d70ab252f5a2a140ff86932f5807d2cc89c538248cc9f6e5aaeecc67"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r1.attempt-1792956111184387839.log",
+      "bytes": 104467,
+      "sha256": "656a334ad9b921d4702d8735e75dc67503d85121d93de16a0ff7541855d8cd9f"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r2.attempt-1792967539657239906.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a08e6f7590ccbbe0ba5483d9914ef3b543b50ba36ebf08b04d50dff703f56d24"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r2.attempt-1792967539657239906.log",
+      "bytes": 104540,
+      "sha256": "fcf74c8eac81431b0070d6628ff77354023c1fa89c9d005d05285b16f44cd1e4"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r3.attempt-1792976982171334242.heartbeat.log",
+      "bytes": 522,
+      "sha256": "dba68f07e3c66549522f9ba1306a6179899cc148ef82672393b4ae569a7886b9"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x2_r3.attempt-1792976982171334242.log",
+      "bytes": 104442,
+      "sha256": "248c84c36843236b7e1014ac5543ac807bca61341487f6ce4bdddc407c0e3465"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r1.attempt-1792956441792517621.heartbeat.log",
+      "bytes": 522,
+      "sha256": "589e400b2918ee6c4c4bf71833aeb7c919a8256c6681a66c6fb54d9883933bc0"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r1.attempt-1792956441792517621.log",
+      "bytes": 70057,
+      "sha256": "b4595d78f88b403f6b2aacac8e0b1a5c1f83711699e44002dbdc3f5b1549c8aa"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r2.attempt-1792967860791549063.heartbeat.log",
+      "bytes": 522,
+      "sha256": "90098797ddb8345a2e521df7714bdfa553d55397c614b5ac979576a7947a748d"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r2.attempt-1792967860791549063.log",
+      "bytes": 69996,
+      "sha256": "6dab13681838d29e7c61747c460b5665e9eb8cb77e66186d6537e1b4d20b7a4e"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r3.attempt-1792977304423268741.heartbeat.log",
+      "bytes": 522,
+      "sha256": "86d67ab796d8f8cb736afb0be8a491942b2edc62fcb436fa9566285881736ed5"
+    },
+    {
+      "path": "generated/logs/llama_very_long_1x4_r3.attempt-1792977304423268741.log",
+      "bytes": 69985,
+      "sha256": "748116f556e591058c055c4dff041f0f1a0702b01617e0891ea284283b589b78"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r1.attempt-1792956289410401879.heartbeat.log",
+      "bytes": 522,
+      "sha256": "9545f0f2494cfb422902005890d5547728b0d9333911a949d4dfb2362228b37e"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r1.attempt-1792956289410401879.log",
+      "bytes": 80247,
+      "sha256": "812c01627c4c4ad3192c2590297fcfb9a7e579d01e203bbdd220ef39fe202d0c"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r2.attempt-1792967707624973864.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c486184bf39a1e69b8cdae424499700dd0ff5699081399069414d8910defcb2e"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r2.attempt-1792967707624973864.log",
+      "bytes": 80227,
+      "sha256": "16e19cd57aa24f583280bda3d75b2e35733777427e399a87509eec09766a7e42"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r3.attempt-1792977150736574418.heartbeat.log",
+      "bytes": 522,
+      "sha256": "59470379b2e3fe70adb02b7234a80774cdd270d05c261c5c436934136dceb620"
+    },
+    {
+      "path": "generated/logs/llama_very_long_2x2_r3.attempt-1792977150736574418.log",
+      "bytes": 80268,
+      "sha256": "11673097b7103f6a5e3580e1e904a8742a9d232dea838871759b5dd0ba991507"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r1.attempt-1792955819420540769.heartbeat.log",
+      "bytes": 522,
+      "sha256": "230c595b75b750b87945a9e0db38b52952fa67bb4c44c8f9eccaa2572d78ef4c"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r1.attempt-1792955819420540769.log",
+      "bytes": 70879,
+      "sha256": "d38d7bbe9b7801f44836614550141db1006f490a176898538390eba7e7c07f4c"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r2.attempt-1792967986311547781.heartbeat.log",
+      "bytes": 522,
+      "sha256": "6ad2a2faef48a52a12231895be0e263675e290d8d55879363f4c9f9dbea89314"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r2.attempt-1792967986311547781.log",
+      "bytes": 70930,
+      "sha256": "5f72d852d8fa3dfb9937bf02ed9c0e54208e03f396b57b7d5acd3d5c0da44089"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r3.attempt-1792977432248386957.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e78268bb12197f9a487cb5f8698bc0417816f8f4fb0621ed8af4e265b41ef92f"
+    },
+    {
+      "path": "generated/logs/llama_very_long_auto_r3.attempt-1792977432248386957.log",
+      "bytes": 70784,
+      "sha256": "62a8c8de5fbcc857a1f097c775ee711842602893c93e690850ea07999d6c4bb5"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r1.attempt-1792964058050240994.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b4e497d6dc6e5dec34da90df89814193aa8416fcec9f4565f19a77e2a52d23df"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r1.attempt-1792964058050240994.log",
+      "bytes": 60243,
+      "sha256": "5be151133b5c4995fa5ec1a594e50204c921d0e13f06091060975ccd30731b1a"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r2.attempt-1792973551707292255.heartbeat.log",
+      "bytes": 522,
+      "sha256": "29b97a4ff3c30284f58afcab6409d537cbd6c8159612f34caf6859d734a724bf"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r2.attempt-1792973551707292255.log",
+      "bytes": 60174,
+      "sha256": "f73c9bf809bae17987d9d2af6ecbe081d249e415f87267eddb5b9adeb4520adc"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r3.attempt-1792985472618949949.heartbeat.log",
+      "bytes": 522,
+      "sha256": "25ec5d48af694dc8e1a7a5025c3b78d6ff56603169f89bfd42d80f44044ce541"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x1_r3.attempt-1792985472618949949.log",
+      "bytes": 60082,
+      "sha256": "52b8ca2ed5725d0919c2a0195d1454534a09b2dbd04e82449640478fe224925e"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r1.attempt-1792964198903780108.heartbeat.log",
+      "bytes": 522,
+      "sha256": "ac479429ebf4e4ae88c681c91b1611a90ba9cedd72511a81a5ff82699054bd1b"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r1.attempt-1792964198903780108.log",
+      "bytes": 92502,
+      "sha256": "aa9d6d967e04f23dbab8c073663b482a6c6f21c2db5e200b618a4fa96d396def"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r2.attempt-1792973689962113421.heartbeat.log",
+      "bytes": 522,
+      "sha256": "eee47ecea7b32d435edb5e24b89e1eb17df6d1b42068889e4811aa20ea1eace1"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r2.attempt-1792973689962113421.log",
+      "bytes": 92620,
+      "sha256": "1684d592a7f940e5dfa6409b216d23066c08ca50c2f842491e37c4d3a1e6addf"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r3.attempt-1792984959030427928.heartbeat.log",
+      "bytes": 522,
+      "sha256": "70762c185492737e55c382ed62d718410e3e5701bd393cee99086f1623c57879"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x2_r3.attempt-1792984959030427928.log",
+      "bytes": 92492,
+      "sha256": "bc85ef3d078b383d713c07a09cba3379fe21d06abeda21244c3c1c3548242c35"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r1.attempt-1792964487037786566.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d58b3461d0c5bb160be54ab64ecaf07af6134a21f698a9e96aecf2bff39801f7"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r1.attempt-1792964487037786566.log",
+      "bytes": 75551,
+      "sha256": "beb36c0000bfc5bd4934d64fd14518da11f5c662fd339513bc869907a9c38c66"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r2.attempt-1792973971607397756.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d1ec6f4154cbdb08aaf19811fba91d3f0dbe0f90bed008e4c8c98edd674539a4"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r2.attempt-1792973971607397756.log",
+      "bytes": 75494,
+      "sha256": "fe9770468ed4ae690de3398a7a17d1567b19052a16e469c615d299308b709011"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r3.attempt-1792985242106583510.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b9664b9cd6cdebebddd7a3b349dfe3ff0aec7f826f35ebffc2e7243b7cdccdff"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_1x4_r3.attempt-1792985242106583510.log",
+      "bytes": 75530,
+      "sha256": "753914db4ed018625cd722902406183157f710b2ba7b75806aad4f69433e4a76"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r1.attempt-1792964341097098260.heartbeat.log",
+      "bytes": 522,
+      "sha256": "06308c5e75629afc00932495604a38ae70de49e2bf0e7c69f463f91407f40a28"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r1.attempt-1792964341097098260.log",
+      "bytes": 87145,
+      "sha256": "7c86634b3c25ef34ace598a6d41ab63013ecc20b265e264f0b10969e9791fef1"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r2.attempt-1792973831930347384.heartbeat.log",
+      "bytes": 522,
+      "sha256": "dbd79e47755d7ba1c6e276cc00b09d284f3405d5a4ba69ae43dfc39d69e65a83"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r2.attempt-1792973831930347384.log",
+      "bytes": 87159,
+      "sha256": "b2014fd96a0507cd621f188e0edeea778d6ed0d392ee0c94c526ad4d9a9be16d"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r3.attempt-1792985099913237818.heartbeat.log",
+      "bytes": 522,
+      "sha256": "44b9be60ca66fbd94cffdf60f28302675599bee60435232f1f2f6a06ccb5333e"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_2x2_r3.attempt-1792985099913237818.log",
+      "bytes": 87188,
+      "sha256": "a7d741ed2f9341a91516f2002419c68810bea64010c02cb95e7dc184d22a5175"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r1.attempt-1792963933244452071.heartbeat.log",
+      "bytes": 522,
+      "sha256": "40083b39d0d976b7ff8382f4feabb0d01656faa8abb9b4ffb3074ac7537a607f"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r1.attempt-1792963933244452071.log",
+      "bytes": 76379,
+      "sha256": "01f3b17f4f33c57201ade89643e579c4334c229da2b5cb97b54abdfbce687005"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r2.attempt-1792974086277496124.heartbeat.log",
+      "bytes": 522,
+      "sha256": "83f4ed3345e4af078b02cd8d8bb3416583a902f72c39edfb3102060acd50df29"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r2.attempt-1792974086277496124.log",
+      "bytes": 76400,
+      "sha256": "4ba6f5ba99c3403174e08a1824e858c1c4118f21aef641957c9a055da421cd1d"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r3.attempt-1792985356419769805.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f1f2d2ef44acfd2af2311284fc264ccecd2ddebf074fa3b5024b023e3cbaec6b"
+    },
+    {
+      "path": "generated/logs/qwen_batch4_auto_r3.attempt-1792985356419769805.log",
+      "bytes": 76471,
+      "sha256": "84e3b91c0b58d3da01ec7b50a49b84a6f3db47fedb3956b5bcb66740efb93f6d"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r1.attempt-1792961989022730901.heartbeat.log",
+      "bytes": 522,
+      "sha256": "dc5e90f42c8e979767aeeeab0730129e5e0d33170d04ea43c45c02be3b28ebd9"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r1.attempt-1792961989022730901.log",
+      "bytes": 56245,
+      "sha256": "661ddcf654dc7ecfc14b273773ebbebe2ac291d62fc9f1ad71956983c2585f87"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r2.attempt-1792971492121314246.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e5398e21dd51634c6a03e02476d34d138c52a440b7b25c6ddc87890d3915a4ba"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r2.attempt-1792971492121314246.log",
+      "bytes": 56234,
+      "sha256": "c73d38c7f22934c3d992b5f5e32def22e0123ffd394c48c7d3cc6ce1af735230"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r3.attempt-1792983452759715580.heartbeat.log",
+      "bytes": 522,
+      "sha256": "cc770134b4ff9e642032a27f2b4d78b47f35e5632f4f404b3b555ef4eca82db6"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x1_r3.attempt-1792983452759715580.log",
+      "bytes": 56259,
+      "sha256": "3dacca2af27b3892d19310f81c8e35319331d0ce328ddca2c3a70f24f2cde8d4"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r1.attempt-1792962129096907170.heartbeat.log",
+      "bytes": 522,
+      "sha256": "31c93e32a13026949dee653a08127a3b2b9d234fc1f2738130bc471b785757a8"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r1.attempt-1792962129096907170.log",
+      "bytes": 95067,
+      "sha256": "f72c7e0e1e9a8a5bcad6abdf17aa46b0b623eb43e1dd493ffcd3a46b32a88a1b"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r2.attempt-1792971631480078817.heartbeat.log",
+      "bytes": 522,
+      "sha256": "66b5cdd9cd5d72522c94a38f1e4c131912313dcf7fe0c85ab34db579817ab232"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r2.attempt-1792971631480078817.log",
+      "bytes": 95052,
+      "sha256": "9f395d41944bbae9b94a3d71466ac22d4c132a8f7995afefa5318e9ab8e57b90"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r3.attempt-1792982934845033249.heartbeat.log",
+      "bytes": 522,
+      "sha256": "306adb35863ffe430dae8516c18f36ba0ce2bc286433a7527764b65034fa3238"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x2_r3.attempt-1792982934845033249.log",
+      "bytes": 94997,
+      "sha256": "6c771a4fe5f60804bf1c43affce8c7c55f492e75b5bf76042bb47cbb4b8d5b2e"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r1.attempt-1792962433339165458.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5e0a8b7a0bcd86b52a1d6aeef9892156797035f1594bd643bf04fc084e95cacf"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r1.attempt-1792962433339165458.log",
+      "bytes": 68143,
+      "sha256": "b5f6969ae99df0abacf05b48b3880d4653f33476dbe4a31bc1f866441d5c931a"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r2.attempt-1792971917888393102.heartbeat.log",
+      "bytes": 522,
+      "sha256": "fad3ba681cbe2792d083a0eddb7eded6d75317632023873f33143707af7134ce"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r2.attempt-1792971917888393102.log",
+      "bytes": 68186,
+      "sha256": "0171c92053dd315ac41f4f37fe7c57816dd4d67b316dbd4aa40b3b8b6e7928ca"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r3.attempt-1792983223673989090.heartbeat.log",
+      "bytes": 522,
+      "sha256": "80cb006bf94ddecfdad196bbb02f6b26a7dd6c6a025785e97d8a4e1377a8d12e"
+    },
+    {
+      "path": "generated/logs/qwen_long_1x4_r3.attempt-1792983223673989090.log",
+      "bytes": 68072,
+      "sha256": "e5e228a639479617c19497ddfdcc0b6e29ae74d275f3fe14e0250f448f9e4f82"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r1.attempt-1792962292113869098.heartbeat.log",
+      "bytes": 522,
+      "sha256": "785151fb30af50dfc91fd0ef5fb93006a13ebc4dab509c147ef50b61189d9baf"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r1.attempt-1792962292113869098.log",
+      "bytes": 78358,
+      "sha256": "beeb71029fec08fe7ad44546af79952ba6886a289312a1fafae687e6061a48cf"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r2.attempt-1792971777584441131.heartbeat.log",
+      "bytes": 522,
+      "sha256": "3907d672e3a0e4e8b0cf27b6fe32a5b82b9cb41e5101b80636c980e0c427161d"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r2.attempt-1792971777584441131.log",
+      "bytes": 78456,
+      "sha256": "c0727e1429909f22f8061ed2b17cac2e74b1400508ab17aa39b6ad95c4a180d1"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r3.attempt-1792983081900141611.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4364cdf446d990f97367c5831234820ab89042e351d34b5ba4dd23c557141050"
+    },
+    {
+      "path": "generated/logs/qwen_long_2x2_r3.attempt-1792983081900141611.log",
+      "bytes": 78386,
+      "sha256": "db2ce5e6261f50468af14f811d42aaea06d4fa64e9cca6aab2e0db6780532433"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r1.attempt-1792961867245205645.heartbeat.log",
+      "bytes": 522,
+      "sha256": "37d13f51c99a6d97b2d360adace0cc7b3f901e1a2a82ea308fd4a08064bc2f86"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r1.attempt-1792961867245205645.log",
+      "bytes": 68936,
+      "sha256": "1d23a846fce8342ad52eca937728a7c2fd1f4b8974ac09ac047d98a7c0554846"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r2.attempt-1792972033280315659.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e1db4c11e828a69da4feccd0e00fdfbd490b24b1c3f604cad27734cc7cab045b"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r2.attempt-1792972033280315659.log",
+      "bytes": 209193,
+      "sha256": "41a6ab8480e5a263c7d2a8d7989c19afa2a9e9348905c6611911f25b6417726c"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r2.attempt-1792972033280315659.reset.log",
+      "bytes": 163,
+      "sha256": "1ba9023ff8e1da8ea27ff7ae001a310144c357a7afc5d4609ae7884b3786bdd6"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r2.attempt-1792972063972641664.heartbeat.log",
+      "bytes": 522,
+      "sha256": "8dd54f858bee026a8bb6f332dbfc500bc4094101aadcf5b6afb67ec07dc5c0b4"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r2.attempt-1792972063972641664.log",
+      "bytes": 68978,
+      "sha256": "824097071ddeed96d759ac125a1ce9d071f4557be11b8da18d65d77a93b5686d"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r3.attempt-1792983338475245614.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b1d6e6091a9c538dcebe08b3171c30130f05983dd105a6e8f785fce52f86161d"
+    },
+    {
+      "path": "generated/logs/qwen_long_auto_r3.attempt-1792983338475245614.log",
+      "bytes": 69029,
+      "sha256": "378cdc60fa097b826b4b5b04d125424d84f292c4908b70647fb1421a74999215"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r1.attempt-1792963374615874524.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e9dd33f44869137ca6b60dbd78aed7b3097c6282351bb1595770d3787c12f763"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r1.attempt-1792963374615874524.log",
+      "bytes": 55784,
+      "sha256": "678fa3ccb52dcaa732fd7de9bb2ae65fdf5d16c80a07c1b2d0f5f7871c776c8e"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r2.attempt-1792972876470991133.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5e382adc027aeb92ba66944c4822301e42514d23d89e77ac3c391a766320e350"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r2.attempt-1792972876470991133.log",
+      "bytes": 55838,
+      "sha256": "4efd30162e0e8bf9b84146835360de0ad720dda121a2c2bb59b528bf0a16e38a"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r3.attempt-1792984816232945512.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e77f88408497f844bc3ef6688d594ec19c692e93c680d5a0fafa0973bcc4d1d0"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x1_r3.attempt-1792984816232945512.log",
+      "bytes": 55930,
+      "sha256": "d158814c3dd965be4689477b8ff9ecba626237ffe6738f1eae1f4641d85240f2"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r1.attempt-1792963516673761958.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b094ec07f2f7523fb0c66e9e735bef3792b0ea89e833d42b27e1e3a29342117c"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r1.attempt-1792963516673761958.log",
+      "bytes": 100859,
+      "sha256": "61477f8a06d48536871c182afe1cf8b2a408751821fefcf72270ca63f760ae2b"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r2.attempt-1792973019896669801.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e51f286c9e1748851b2aac14d0fd70492dc022a440c995c0a5def69e32692978"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r2.attempt-1792973019896669801.log",
+      "bytes": 101046,
+      "sha256": "58cd9846a60562405e26a084d40b56a81bbe12c912d1ce52e962867a572b20a1"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r3.attempt-1792984286157754102.heartbeat.log",
+      "bytes": 522,
+      "sha256": "9edf9c04206c2ff65ce31b9fe9cae7f6e2b2c14b536aff931abe47c5ebe50d12"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x2_r3.attempt-1792984286157754102.log",
+      "bytes": 100962,
+      "sha256": "122153411e662a5f5cec854d6bedda19773e303433adeccb08c6a586382b3bbd"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r1.attempt-1792963814569691934.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0fbf13600849fa776d7a0932d84975945de675dbc2884d99f29757b5673dc780"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r1.attempt-1792963814569691934.log",
+      "bytes": 67994,
+      "sha256": "5420115cb26f9a4c9c2d2e86f94b1243df1dbf5f8010a4ef94ae737543e7f80f"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r2.attempt-1792973318530630100.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f274417a964c3a069ffc565631ec166c4c3e5451d83e5f0e6acda1c354456e14"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r2.attempt-1792973318530630100.log",
+      "bytes": 68139,
+      "sha256": "a989c8268419e31a842ed209f219ad2011e748a12eb97cbf78f29341d7b357d6"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r3.attempt-1792984586612985498.heartbeat.log",
+      "bytes": 522,
+      "sha256": "ca0430c4502d888429607888cb3b8bb1bdc20277d77d67c89e49648e9f2eafe5"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_1x4_r3.attempt-1792984586612985498.log",
+      "bytes": 68029,
+      "sha256": "75d70ba813d3fde1072f159b32da952115f38ed038a41a5ff6bddfffc4471b7e"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r1.attempt-1792963673556889366.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0390114f6848c62a0d515b9f28532063395503f186c3c4bb6ce774f77efc4ce6"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r1.attempt-1792963673556889366.log",
+      "bytes": 78162,
+      "sha256": "d5be7142b89fdac9a82f2a192b0b94ef40260de559e812c893ff81deac8c40be"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r2.attempt-1792973176965646086.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0d80fdc47fdaccf549e7eb6f5c7518bff2f969da787b77ef0ded22707c9c3a51"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r2.attempt-1792973176965646086.log",
+      "bytes": 78335,
+      "sha256": "f1584e88b7dafeea6ae8463c64e7b171e7e7ce42c29d445256bedc4b21d8598e"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r3.attempt-1792984444070998004.heartbeat.log",
+      "bytes": 522,
+      "sha256": "bd53bb404255255419b887fb98573f32f70aa32019c882811350c132c11572c7"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_2x2_r3.attempt-1792984444070998004.log",
+      "bytes": 78299,
+      "sha256": "bf3d29bda554135311fcd7c7ebf2e9c677b8b5e7ae257762407ba3ac4fd3a552"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r1.attempt-1792963260070464106.heartbeat.log",
+      "bytes": 522,
+      "sha256": "fed29bb8d9d491a7aaca4edb13e045df76dbbfc03e91b84bb390dc686d04947b"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r1.attempt-1792963260070464106.log",
+      "bytes": 68965,
+      "sha256": "3142a4576197e5dab8ccd2109245d6d89a691dafde9ce4d544e27e84d3fea193"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r2.attempt-1792973434190962146.heartbeat.log",
+      "bytes": 522,
+      "sha256": "82e3b48cb20294d2c16306aa5a0acefe41837b624bc2ad1184c0693401cf7d11"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r2.attempt-1792973434190962146.log",
+      "bytes": 68883,
+      "sha256": "a421074c6bf8eac509d5ddd99bca607e0d645cbf980cf00d381b752a0107d23c"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r3.attempt-1792984700546353912.heartbeat.log",
+      "bytes": 522,
+      "sha256": "2ddb585f2523e8841d0fbc635ada40dbcaff724abdb30af48816353d20248e96"
+    },
+    {
+      "path": "generated/logs/qwen_long_short_output_auto_r3.attempt-1792984700546353912.log",
+      "bytes": 68756,
+      "sha256": "95b21025aa7931b75b12f318a79872c61ec98480f4ee418108aee1b234b1080b"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r1.attempt-1792961317314973593.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5a2550b9f59508a96237487f6dbf85453c476641662afeab34ec6bd55a2e3f95"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r1.attempt-1792961317314973593.log",
+      "bytes": 56660,
+      "sha256": "404293307bd8c49e424aa1d4b2ff8989ea37479311e62d3fe51f7d96dc53a1e5"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r2.attempt-1792970837318974069.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4a777a7e25dd6085f89336a602b7e76e7946ad83cb93c1f376ddd9181a09f53e"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r2.attempt-1792970837318974069.log",
+      "bytes": 56590,
+      "sha256": "351406420eda433859d753f5ca1ed027cf5fff3606bb7df50bda18633beddf54"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r3.attempt-1792982801797373576.heartbeat.log",
+      "bytes": 522,
+      "sha256": "147c68fe07f9c4191216632260df06b48884bbfcbd1d78cbdbfe3d9372552836"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x1_r3.attempt-1792982801797373576.log",
+      "bytes": 56554,
+      "sha256": "3a36f5d29568f98c73adc6dce15ca137012e7208e15996d97fff4f7131de6a25"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r1.attempt-1792961458593985077.heartbeat.log",
+      "bytes": 522,
+      "sha256": "fe43f7b24461b4dafc2bf0b4ee5f6bfb92a09b8dc210e89683c6ad457f77cb09"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r1.attempt-1792961458593985077.log",
+      "bytes": 83571,
+      "sha256": "eda371d8c0153d3662b6ecfb6550702b854d0173b28b426900d4aefe3f71d4a6"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r2.attempt-1792970971006318191.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f9d8451a0723dd1cbd89d4f648b7f9d852c743da716d117cf306e740acf5998c"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r2.attempt-1792970971006318191.log",
+      "bytes": 83622,
+      "sha256": "4103514b5e6556f158db40c64bd516f718f54859b4ce3b8a96ae974bf5073087"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r3.attempt-1792982255263618112.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b760396b957e41af28f0fb876fc3e2d74dd655b0f5ee1ca5a02d4c26f34e392a"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x2_r3.attempt-1792982255263618112.log",
+      "bytes": 83684,
+      "sha256": "8a72c42c6e1414fac89ce0012cfc0aea2a5ace208fca95ffcfd27f87f73a62a0"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r1.attempt-1792961753985048283.heartbeat.log",
+      "bytes": 522,
+      "sha256": "60738c8c9a9388671c71900accfbad04219852451fe106d1b5159d25c0f76d54"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r1.attempt-1792961753985048283.log",
+      "bytes": 68724,
+      "sha256": "150695c372dc65aa51a9cccac0f5ca26eb6216ddbfbe03489d8621fd351f6b3b"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r2.attempt-1792971250791324810.heartbeat.log",
+      "bytes": 522,
+      "sha256": "cf2ff5e26af943ecfa53525564ed3e3d783abe4fbe214b49dc1eaf25ee21fb45"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r2.attempt-1792971250791324810.log",
+      "bytes": 68794,
+      "sha256": "46638d97445c5395b99ba2e4862124e4a4d8c06901b7e593acb552e08d3f75ef"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r3.attempt-1792982533875982420.heartbeat.log",
+      "bytes": 522,
+      "sha256": "6c0355a3588a9cabb6444a2855816e8accc1326d931e2d05ba767e6887477dbe"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r3.attempt-1792982533875982420.log",
+      "bytes": 89270,
+      "sha256": "045186bb90ccc656739ee7093ae0b8b352c392974b02a3900de6627892afe984"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r3.attempt-1792982533875982420.reset.log",
+      "bytes": 2948,
+      "sha256": "b1fa56c65b1aab16654980b912041c7a66c0ba2a21446218ec0ecd0268e3169d"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r3.attempt-1792982572588883390.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4a88c7cc6a6defb5aa09dbe7000de74d54c95372ac99c7de35a08e64c52c13d8"
+    },
+    {
+      "path": "generated/logs/qwen_medium_1x4_r3.attempt-1792982572588883390.log",
+      "bytes": 68876,
+      "sha256": "2d4954fbcb5666121bd592d69ab5d4d45c8926917256ad31cbc8283bc203f4c4"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r1.attempt-1792961610739289986.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5ddd1ac16de35f213304bae2fde36537a1cb8422c1a21f7b3cae8056bbf79d00"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r1.attempt-1792961610739289986.log",
+      "bytes": 79006,
+      "sha256": "1183bb17cb5ed02ad671aad274c343f9512c7cfc8fb6426ead7486d3937c0b32"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r2.attempt-1792971110948811137.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c62d68b6ce0e2bfcfba9cc61cee5a9638db62b6c7cb51a094640ba79278f67b3"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r2.attempt-1792971110948811137.log",
+      "bytes": 79033,
+      "sha256": "f9ad63cd6f686d84b4237b9ad603bb79de3347cfcccf746a82b69b515a347198"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r3.attempt-1792982394310266300.heartbeat.log",
+      "bytes": 522,
+      "sha256": "860f6ec4303aa930e0563acef5ed5c2cc08e45bf07cfd8217e7754131350d035"
+    },
+    {
+      "path": "generated/logs/qwen_medium_2x2_r3.attempt-1792982394310266300.log",
+      "bytes": 79073,
+      "sha256": "d1a897d4ac393e9ad12eb9b2bbcb6d1ae0e49d3af3bf592e713b77cf54fb58b4"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r1.attempt-1792961186579195258.heartbeat.log",
+      "bytes": 522,
+      "sha256": "074ef262fdafe99496c273584a9a528d2b6fdadd3bf2ec624aa5d35e2bbb2d28"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r1.attempt-1792961186579195258.log",
+      "bytes": 69600,
+      "sha256": "02de69fd2e1a1904a1911c83fdd609844e1d5c216d82613a4c3dd346aad1bc92"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r2.attempt-1792971373476652690.heartbeat.log",
+      "bytes": 522,
+      "sha256": "663de222ba223c534307c53554b4f1413768a76a34b68ab1d4c15e8ca760af63"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r2.attempt-1792971373476652690.log",
+      "bytes": 69641,
+      "sha256": "df4a275ae077df6c89718db42fb1e5cfbc2859fb8266a310fbdb6a528d467052"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r3.attempt-1792982686682341300.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4a9fb6b86fed560e8b609ba055d291868be4faa531ed424d16988cdbc6ca9695"
+    },
+    {
+      "path": "generated/logs/qwen_medium_auto_r3.attempt-1792982686682341300.log",
+      "bytes": 69638,
+      "sha256": "6601c0e77168f53422c6bd7fc175f33afeb3ec802055c9eb0d75c7b417a24d30"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r1.attempt-1792958120387238819.heartbeat.log",
+      "bytes": 522,
+      "sha256": "63bf7c475f2b6058fba38039d4230da64f0522608fe870f401a8843e79c1bce6"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r1.attempt-1792958120387238819.log",
+      "bytes": 61853,
+      "sha256": "b0f782ebad51904cbe6a6f2793b6496dc6e1887a5e56b41671d56930bac510f7"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r2.attempt-1792969515275997651.heartbeat.log",
+      "bytes": 522,
+      "sha256": "2535b676b72d88bd3d1e65d3b1b388e300afd36de8b217bd1d53bc5164757d42"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r2.attempt-1792969515275997651.log",
+      "bytes": 54699,
+      "sha256": "f8bdf6057e70cdcc31bc042aa88cb2709732f98ef37c383bced92f60b8906106"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r3.attempt-1792979616068270070.heartbeat.log",
+      "bytes": 522,
+      "sha256": "6e42ac93697d1add5e032f43438ce1646fd1a854234ea23feaa92adff9ae7cd8"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x1_r3.attempt-1792979616068270070.log",
+      "bytes": 54504,
+      "sha256": "2b98e212788a216bc9f05b1ac37803e969d5f253f8db23794f0193dc324d629a"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r1.attempt-1792958259888498904.heartbeat.log",
+      "bytes": 522,
+      "sha256": "35aa4d7a8b3eac23cdf05adee0422867f211137f6269cba823cb8167ed3bebd6"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r1.attempt-1792958259888498904.log",
+      "bytes": 64392,
+      "sha256": "7837c36686d9a0eeec061636e686d6ad62c3f56a2ec588fa8e372ca60148d8bf"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r2.attempt-1792969645218301211.heartbeat.log",
+      "bytes": 522,
+      "sha256": "3666eacfb53b543ab0ad3ead2e3030c0eeabd1302825903c296dbe150c60a5db"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r2.attempt-1792969645218301211.log",
+      "bytes": 64477,
+      "sha256": "bee97c5bda2eedb8355998994389983214afa8e054c60e5072d5206847bd3e14"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r3.attempt-1792979113709126115.heartbeat.log",
+      "bytes": 522,
+      "sha256": "102e2a3008e8b64a185daf15352a0dcaa6a939e430c72710732196498ebb3605"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x2_r3.attempt-1792979113709126115.log",
+      "bytes": 64421,
+      "sha256": "9fa7f8da25eb3806bad54dfacb16545e77015d929a9b2d865f95292a1613daa5"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r1.attempt-1792958554787488719.heartbeat.log",
+      "bytes": 522,
+      "sha256": "0fe134299643c98e798103eac2196a53619dd5aa34f8192d3979c0efcffcd4ce"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r1.attempt-1792958554787488719.log",
+      "bytes": 58080,
+      "sha256": "aacd7c7037eb58561594cb29d5498ae5e6b0ab7f21d6085392bc5179603ace87"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r2.attempt-1792969919074735457.heartbeat.log",
+      "bytes": 522,
+      "sha256": "332431c1fd0d960239c6df9506f7db8e6ecbfab55d415e71bf7368326e4641bd"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r2.attempt-1792969919074735457.log",
+      "bytes": 58032,
+      "sha256": "3a0fcaf29a4f21e2c80dc86667b633920586fd13f7d79f7002fe2f19ae39ea8a"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r3.attempt-1792979388271872182.heartbeat.log",
+      "bytes": 522,
+      "sha256": "072d29c3d9201902df95d0f156834335999e56028309f8103f9eb1102ec1081a"
+    },
+    {
+      "path": "generated/logs/qwen_short_1x4_r3.attempt-1792979388271872182.log",
+      "bytes": 58148,
+      "sha256": "41487c4ccbd551713b6cdf7c882b459c0dbd2eb63671110b5dae42492d1f8403"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r1.attempt-1792958406726253871.heartbeat.log",
+      "bytes": 522,
+      "sha256": "47614f07e2711234b35a3927df48d6ec3b91f897e3030eec3009d6ef90bf552e"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r1.attempt-1792958406726253871.log",
+      "bytes": 63260,
+      "sha256": "202fc760001b74e4a482ae68ac801f65ae946b514949586c845ab9021b0dc9b2"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r2.attempt-1792969781012093960.heartbeat.log",
+      "bytes": 522,
+      "sha256": "8c1d62ffa4ac15ecb68b74f611907801ae80006af22cf73bc39a1030354efe22"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r2.attempt-1792969781012093960.log",
+      "bytes": 63251,
+      "sha256": "cade6623df8c48861dab5eabac8c461936b4c6aa778a88e4a1510a2e9a18ed7b"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r3.attempt-1792979249911081746.heartbeat.log",
+      "bytes": 522,
+      "sha256": "e0c2e4b3b7c363f52c09f68a7120e7320342fabba03c828e94ff8e366e8c040f"
+    },
+    {
+      "path": "generated/logs/qwen_short_2x2_r3.attempt-1792979249911081746.log",
+      "bytes": 63240,
+      "sha256": "23981e2f7ebfa75ca46c86a1a01d76e80a065c2a113a6c608534370e116d55ba"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r1.attempt-1792957983955449697.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c78dba7c86d3c58170e7d573b8d925df5554d6e6db4e53814926765cb347c537"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r1.attempt-1792957983955449697.log",
+      "bytes": 66214,
+      "sha256": "470de38af96fa90909a78291e55390c90f96ef6891a8c8f4a19c06f26d126be3"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r2.attempt-1792970031296775017.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c49d27791f559beaf620f79a551c6c7d00940a3ba18d46a4b4d4000824a6d6f1"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r2.attempt-1792970031296775017.log",
+      "bytes": 58976,
+      "sha256": "92bc4484b05d65409b432ed4073bbdf1af982dc2b1ab639d227b88a1197b09a6"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r3.attempt-1792979503918293580.heartbeat.log",
+      "bytes": 522,
+      "sha256": "5a4707dbb07b87d06b26eacd22b5e858f5e8eab7ec5b8dbb7924a9abac1de556"
+    },
+    {
+      "path": "generated/logs/qwen_short_auto_r3.attempt-1792979503918293580.log",
+      "bytes": 58831,
+      "sha256": "57bfabe99d26759c7aa30a64d49b9ecf3cc9cc286b57e4dc67b8cd375e605eac"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r1.attempt-1792958799462511134.heartbeat.log",
+      "bytes": 522,
+      "sha256": "95cf40aeb658996b971126c225c4ddb2e6c8721b610b09599aa53b357437732e"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r1.attempt-1792958799462511134.log",
+      "bytes": 57875,
+      "sha256": "71689041eaee0dad9ea886941fb4cfc9be8ba15faf652365db698ca41369acd4"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r2.attempt-1792970145672547712.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a1f7a2ba6a92240c2a481b1fa1874cc5357941fe398729f59b3d1a8eff3e191e"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r2.attempt-1792970145672547712.log",
+      "bytes": 57989,
+      "sha256": "30b85bbd1f119e6b277dd8024bf5b2c1f7a6c2d927d51ff43f7d0482366b23bb"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r3.attempt-1792982109804423390.heartbeat.log",
+      "bytes": 522,
+      "sha256": "323ba44da3741042df2cf7d2c7186cea8564ac9b4d9ba2454ac9b458eb70e5ed"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x1_r3.attempt-1792982109804423390.log",
+      "bytes": 58080,
+      "sha256": "91c9164778dce95598b39197bbebb5373244d047b08b9f8101fc98ea2e8efcbe"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r1.attempt-1792958949219124381.heartbeat.log",
+      "bytes": 522,
+      "sha256": "11c5c6a9f86c5a0cd6513dd4705b89a248e679c7ad035da1e3845218879a0375"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r1.attempt-1792958949219124381.log",
+      "bytes": 73363,
+      "sha256": "5613b2338b9b5a4e190eae59d3001c40a336676ead8e490c351121bc05ac079f"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r2.attempt-1792970291646388306.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c1d856c638b8801a727d5cec6f097c6ae4c34206e7f93b5105e2547fe3bd1db1"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r2.attempt-1792970291646388306.log",
+      "bytes": 73203,
+      "sha256": "aad1e1fe5f59e800c225e348fd22698f07db1a3e57cddcea62dc1f61ff4a19a8"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r3.attempt-1792979746107253073.heartbeat.log",
+      "bytes": 522,
+      "sha256": "45788165725ff6f0dfeff1ba35315746aad817d13bf9b0d22082bd03d5d00253"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x2_r3.attempt-1792979746107253073.log",
+      "bytes": 73165,
+      "sha256": "c5146a18dfcb2b1f5f54072bde3be316cbc745c23cb20fbe4fb74b4985a30799"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r1.attempt-1792961065706050317.heartbeat.log",
+      "bytes": 522,
+      "sha256": "350545884a4c2d9e52521b9b39712021a92ef650ab830e268ed5e947dddb7a04"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r1.attempt-1792961065706050317.log",
+      "bytes": 63601,
+      "sha256": "0f88d013e18ef370a6d39fae60c839577763ea02cc394269b1fb8c3aa9c14041"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r2.attempt-1792970589032077968.heartbeat.log",
+      "bytes": 522,
+      "sha256": "4b06c1f0203155ed9e876646ca7881b521892b2fcf24612a50b2a495ae6d2ad0"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r2.attempt-1792970589032077968.log",
+      "bytes": 63488,
+      "sha256": "19a5361f00ff79d60a8020bec91bfcb657a1b04705d52bd16c8bd78357a6f290"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r3.attempt-1792981857293417042.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c669d5d6033709f843b5cd66b014078257deef39c14dc217646daa86f264f8c9"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_1x4_r3.attempt-1792981857293417042.log",
+      "bytes": 63573,
+      "sha256": "3af4a5da31e7cc4caaaa5a0a318f4c3714550a8ec2d81ec3ec6a4fb5173e6da7"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r1.attempt-1792959105399210492.heartbeat.log",
+      "bytes": 522,
+      "sha256": "999570b885003150b0a1a4bd0692075455f77b9b0a932f48b4635ad8d770093f"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r1.attempt-1792959105399210492.log",
+      "bytes": 53089,
+      "sha256": "8f51eb01eca32ec4bbc8c43d17e86b7e231f1f8fb8a0311e0bfa9cc13be54b6b"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r1.attempt-1792959105399210492.reset.log",
+      "bytes": 163,
+      "sha256": "1ba9023ff8e1da8ea27ff7ae001a310144c357a7afc5d4609ae7884b3786bdd6"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r1.attempt-1792960915229428110.heartbeat.log",
+      "bytes": 522,
+      "sha256": "8db58e5774b6789e23bf51c9bba4d92e7b18f853ceaa6a4fe093052a20240be4"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r1.attempt-1792960915229428110.log",
+      "bytes": 71046,
+      "sha256": "8839c3fbb14230ef3ca8746e664cd6ef94dad6ca097735fa38451cedbb7e35a8"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r2.attempt-1792970439791036737.heartbeat.log",
+      "bytes": 522,
+      "sha256": "24ac319df85de233178fe43ab17097766071a2770a96f0175319d39fee770352"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r2.attempt-1792970439791036737.log",
+      "bytes": 71121,
+      "sha256": "1095a43773b3324ec2f88934099a3b6d1e65a56f09b2640edf79f7b57390ace5"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r3.attempt-1792979895022422023.heartbeat.log",
+      "bytes": 522,
+      "sha256": "fce58fc7c17c28a473d8453069ddc97d4a15d5c68f4b6b5c82d55e364fda8ed4"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r3.attempt-1792979895022422023.log",
+      "bytes": 52346,
+      "sha256": "42ce89680c5b8ca83ff56a18b65d9f62955726d10c058d545ba05a0a458c2e9a"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r3.attempt-1792979895022422023.reset.log",
+      "bytes": 2809,
+      "sha256": "f6c69efa048426a0e6644bac44fba1fe134e50abdc3ec57d07a8f93e93daf5d2"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r3.attempt-1792981712054006680.heartbeat.log",
+      "bytes": 522,
+      "sha256": "2bfe2957cec5ff8d8a3ffbfb1d732cd1a65530c58af9d3170f696407af2b4f8d"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_2x2_r3.attempt-1792981712054006680.log",
+      "bytes": 71053,
+      "sha256": "a8f5e90c1f30a946012858c2f3297d72afc9f46a66b6404690f6cbdaa5f2a70d"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r1.attempt-1792958667304548467.heartbeat.log",
+      "bytes": 522,
+      "sha256": "91d90240e3c4337ac6f6b0414e071f9aaf62944e3d439b176e8756cadb041a75"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r1.attempt-1792958667304548467.log",
+      "bytes": 64538,
+      "sha256": "cff8fbc64cba152aecac3687bb63be8aed1796aa0d1a1cc497cabe8193270ad3"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r2.attempt-1792970710888473044.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b3dd64984d6e8c9e5ba3800d6bd44331c5e3961404753bf961038ae438fdd456"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r2.attempt-1792970710888473044.log",
+      "bytes": 64420,
+      "sha256": "e638ee1d4c8719f6f58b7fc4d1aa023ffb486f1e9616ba173a134c2b8551c741"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r3.attempt-1792981981549094762.heartbeat.log",
+      "bytes": 522,
+      "sha256": "cbcae7db6a9647051eab1ce28768a903da628bc1bed0cfc91ff499e4c5c93c77"
+    },
+    {
+      "path": "generated/logs/qwen_short_long_output_auto_r3.attempt-1792981981549094762.log",
+      "bytes": 64424,
+      "sha256": "d19c4839895ccccf98c2818bc6ea5128cee08b2d25d34c84ca29b7bc9ee06133"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r1.attempt-1792962676684807257.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d6deed611f65fa6382fc1eeb700b87f0ec2f6ce3d3bf316a867efbbb06fc8848"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r1.attempt-1792962676684807257.log",
+      "bytes": 56680,
+      "sha256": "10314f12d69af1691958bb83eab128b3a38eef8d3fbd3bfe25f1099f6293c096"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r2.attempt-1792972182297500471.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c9ccf50b0cd1eefb0dfb5e1ba519e4bc2a2f08373673eb31a78c8d7684c3119d"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r2.attempt-1792972182297500471.log",
+      "bytes": 56566,
+      "sha256": "26ecffcb0532bd40d3652944d48bc7b8e330c31eb5c0154615e96cfad9d95a22"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r3.attempt-1792984138939963850.heartbeat.log",
+      "bytes": 522,
+      "sha256": "f23dc01b0580d989b0e96188eba485f4aca29f9a53aa81312a14542aae67c51b"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x1_r3.attempt-1792984138939963850.log",
+      "bytes": 56631,
+      "sha256": "f8ef988792abfc9ff73e994e6e362eb3ad2337366bfa15fa89913fe214441d45"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r1.attempt-1792962826192957116.heartbeat.log",
+      "bytes": 522,
+      "sha256": "29d3f5b5058e9e49c67d9da2717ac2227a5c36e8a4cec515df02882985398e82"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r1.attempt-1792962826192957116.log",
+      "bytes": 101799,
+      "sha256": "fe42355885b49623ec8b9accc8be5fc085fa4be8346f64938231dc2925d4eff7"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r2.attempt-1792972328602967466.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d2f3bdf2e00cd503433f09e0f14bab2f5d3788dc10a8b414a44c87123c90eeba"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r2.attempt-1792972328602967466.log",
+      "bytes": 101742,
+      "sha256": "78245415d79ca7728715cddf828b5f1119c107c6f1caf0be3a0b74b618fda9e6"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r3.attempt-1792983591096861316.heartbeat.log",
+      "bytes": 522,
+      "sha256": "8eaef35d47e4550c8dd76e95140145a19c98d28c9af6c69881bdb3412c0423e1"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x2_r3.attempt-1792983591096861316.log",
+      "bytes": 101718,
+      "sha256": "298b3e73b34cc827d7ca4eda7340dcfff9ea42168abc693b3f9529d8b16b8966"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r1.attempt-1792963141261157540.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d2cb049603faa6f2bf45ed55633a7b5dcd624e69b49afa0746698b77b9e5086f"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r1.attempt-1792963141261157540.log",
+      "bytes": 68671,
+      "sha256": "f30a4263073e69df3be00354aaf83970501b55763e1a0bee036b052a48c44dca"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r2.attempt-1792972635974498974.heartbeat.log",
+      "bytes": 522,
+      "sha256": "c9e07b817c721a0471eab45c546e0a7f07a43c01cb9049c2a5d869caa20f6cbd"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r2.attempt-1792972635974498974.log",
+      "bytes": 68772,
+      "sha256": "f8650371451f78aeab0e37c1ce39e04615a597f0540788d92d3650ca00234a0b"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r3.attempt-1792983898627427771.heartbeat.log",
+      "bytes": 522,
+      "sha256": "62d9f8db8d5ad8bb9de4ff2ba6bd4fc0e7e3ad0de63a7c79f5fe48cab7982b6a"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_1x4_r3.attempt-1792983898627427771.log",
+      "bytes": 68732,
+      "sha256": "8f9f0a83add099588098b45e69425edc0b06ef09bb79920d9329699f6eaf0c27"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r1.attempt-1792962994720982432.heartbeat.log",
+      "bytes": 522,
+      "sha256": "d6db202969f2b63aa88cc9ab45e385df20e2cb46b70ab2b47044e6eabd031baf"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r1.attempt-1792962994720982432.log",
+      "bytes": 78838,
+      "sha256": "dd444f2e5cc6a150700d8fe51639d1e19179726ab753c0610ab0ff2bc5262341"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r2.attempt-1792972489394353142.heartbeat.log",
+      "bytes": 522,
+      "sha256": "37f790c7f2085befba3df5c45592c28c708ae89284b3f91237d6afdca9559bcb"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r2.attempt-1792972489394353142.log",
+      "bytes": 78920,
+      "sha256": "c9250effcde94e38b30d01a8ff1b292b0d6b9452d3836f19966dd6c6105eb56b"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r3.attempt-1792983751780510010.heartbeat.log",
+      "bytes": 522,
+      "sha256": "b79c5f1849fd6c514c69806c9065b5926b37307543c9e0ea26dcd96c27b68869"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_2x2_r3.attempt-1792983751780510010.log",
+      "bytes": 78981,
+      "sha256": "61b7acf738af4ac625ae07cde7202d9f8988d7378875a0c9ae6039091d65d552"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r1.attempt-1792962551505381612.heartbeat.log",
+      "bytes": 522,
+      "sha256": "403d5359a2ea76f4c14f90cdda3eae6ffce533d55ac640c1f0f63cab19e2c612"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r1.attempt-1792962551505381612.log",
+      "bytes": 69723,
+      "sha256": "ed5234450d2115b0e2b43418d54f0642184c6e269ff1ab35ee3746c56bbb41e8"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r2.attempt-1792972756518138266.heartbeat.log",
+      "bytes": 522,
+      "sha256": "a45d1c1d3a215430f203f7e1bc946bc0d3b025646005334844b5bab5b9cdbd73"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r2.attempt-1792972756518138266.log",
+      "bytes": 69595,
+      "sha256": "e1809a508cab12022a0203d92442cae34ef1eb5642c190c1e872118c0e55cbff"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r3.attempt-1792984019355060485.heartbeat.log",
+      "bytes": 522,
+      "sha256": "67f14df4488368d944b64da560829389dd20e7b4eed4c395875c7b2564eff568"
+    },
+    {
+      "path": "generated/logs/qwen_very_long_auto_r3.attempt-1792984019355060485.log",
+      "bytes": 69559,
+      "sha256": "78e725e7d690ef1cb3ec7a36433d53f064d57fe253f5951e8f6208a65856661d"
+    },
+    {
+      "path": "generated/manifest.json",
+      "bytes": 439755,
+      "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772"
+    },
+    {
+      "path": "generated/memory_estimates.json",
+      "bytes": 28126,
+      "sha256": "f72c5922edf2630ff4677aea0cbcdb3a412eda5144243faff6f18b2de7b06467"
+    },
+    {
+      "path": "generated/oversized_prompt.json",
+      "bytes": 606225,
+      "sha256": "d3719f1ecd90177f24c3b24e1462e8e83e318fc057a964b08535031ccaf9eadb"
+    },
+    {
+      "path": "generated/prompts/llama/128.json",
+      "bytes": 882,
+      "sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff"
+    },
+    {
+      "path": "generated/prompts/llama/16384.json",
+      "bytes": 110240,
+      "sha256": "553e12cb667a833afef704fb331abfe46e6f6e51898d30d20d0fa59dd68ce111"
+    },
+    {
+      "path": "generated/prompts/llama/2048.json",
+      "bytes": 13793,
+      "sha256": "0aa1a19eff6f84a1ca4f7f00b10bb2effb1b398c4a2ec22066d63ebcd7714924"
+    },
+    {
+      "path": "generated/prompts/llama/8192.json",
+      "bytes": 55133,
+      "sha256": "a293b5e62d313a4888dc518a76947aa1fa35dc0f401fec6a0d34883312abecfa"
+    },
+    {
+      "path": "generated/prompts/qwen/128.json",
+      "bytes": 882,
+      "sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff"
+    },
+    {
+      "path": "generated/prompts/qwen/16384.json",
+      "bytes": 110240,
+      "sha256": "553e12cb667a833afef704fb331abfe46e6f6e51898d30d20d0fa59dd68ce111"
+    },
+    {
+      "path": "generated/prompts/qwen/2048.json",
+      "bytes": 13793,
+      "sha256": "0aa1a19eff6f84a1ca4f7f00b10bb2effb1b398c4a2ec22066d63ebcd7714924"
+    },
+    {
+      "path": "generated/prompts/qwen/8192.json",
+      "bytes": 55133,
+      "sha256": "a293b5e62d313a4888dc518a76947aa1fa35dc0f401fec6a0d34883312abecfa"
+    },
+    {
+      "path": "generated/recovery-1792953861689860256.json",
+      "bytes": 336,
+      "sha256": "b1cb94ecd07f58f1b791a7c686aa0f522558554cfc82eacf33aa498ed5084296"
+    },
+    {
+      "path": "generated/recovery.py.recovery-1792953861689860256",
+      "bytes": 1936,
+      "sha256": "74ab516e425852750ce90dd2cf0c0736bc6af0852cbfc1c71a5d65ffe182444b"
+    },
+    {
+      "path": "generated/results.before-recovery-1792953861689513382.csv",
+      "bytes": 2852,
+      "sha256": "23e9fb21b63c1ff26faa1868e774ca22a928e1c796b5632d5cb972d16dcdfa5f"
+    },
+    {
+      "path": "generated/results.before-recovery-1792953861689513382.jsonl",
+      "bytes": 5691,
+      "sha256": "c7e22ff46769874060dfcd385aacf9ff3218925aeda22fe9a8bb36e5bfc8891d"
+    },
+    {
+      "path": "generated/results.csv",
+      "bytes": 90759,
+      "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe"
+    },
+    {
+      "path": "generated/results.jsonl",
+      "bytes": 163435,
+      "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a"
+    },
+    {
+      "path": "generated/run.py.recovery-1792953861689860256",
+      "bytes": 16816,
+      "sha256": "7e520fae6d72b60c10be0bffd4133c2f84aa2b7210a2c4d5922a3a8b138f064b"
+    },
+    {
+      "path": "generated/runner.log",
+      "bytes": 20793,
+      "sha256": "b3204bb0bb56f3085b088d17fa97557317811800387d900007f615a241085732"
+    },
+    {
+      "path": "generated/source-untracked.tar.gz",
+      "bytes": 25316,
+      "sha256": "5db003fcf3ca7ac7330086daa66075b364aa62e9e09fb822a91f2819a687d9da"
+    },
+    {
+      "path": "generated/source.patch",
+      "bytes": 77286,
+      "sha256": "13e14118b2a4ad9444d57d282f1e23a52dc3ff0ae75110d6203e63ea3cf7e114"
+    },
+    {
+      "path": "generated/status.json",
+      "bytes": 77,
+      "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b"
+    },
+    {
+      "path": "plan.py",
+      "bytes": 8452,
+      "sha256": "c19149c5090f3dda23d4a27f80931541b71d035eeebc3aa1654a3f2289f3eea8"
+    },
+    {
+      "path": "recovery.py",
+      "bytes": 1936,
+      "sha256": "74ab516e425852750ce90dd2cf0c0736bc6af0852cbfc1c71a5d65ffe182444b"
+    },
+    {
+      "path": "run.py",
+      "bytes": 16816,
+      "sha256": "7e520fae6d72b60c10be0bffd4133c2f84aa2b7210a2c4d5922a3a8b138f064b"
+    }
+  ]
+}

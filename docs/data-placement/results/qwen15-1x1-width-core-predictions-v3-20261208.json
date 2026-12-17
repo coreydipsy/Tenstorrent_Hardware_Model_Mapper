@@ -1,0 +1,1798 @@
+{
+  "limitations": [
+    "Logical XY route, symmetric links and union-tree multicast are approximations, not a cycle-level NoC model.",
+    "Local L1 bandwidth is an upper-bound proxy; direct local-service microbenchmark is required before claiming absolute time accuracy.",
+    "Residual SFPU arithmetic time is omitted; residual predictions are movement-only lower bounds.",
+    "TTNN fallback to program_config=None leaves actual compute grid unknown and needs a source-matched runtime observation.",
+    "One deterministic existing block/subblock representative is modeled per grid; block tuning is out of scope."
+  ],
+  "mesh": [
+    1,
+    1
+  ],
+  "model": "Qwen2.5-1.5B",
+  "prediction_protocol": "Derived from padded shapes and documented hardware/kernel sources only. Existing pilot measurements predate this freeze and were known; none were inputs to this calculation. This is not a blind holdout or validation artifact; use it for the next source-matched run.",
+  "probe_identity_sha256": "38ca888fb9f518ea2fe8812bce5c9196f0179fec9d5c6a65401a74b1d4b44a6f",
+  "rates": {
+    "dram_bytes_per_s": 190000000000.0,
+    "l1_bytes_per_core_s": 32000000000.0,
+    "matmul_flops_per_core_s": 2000000000000.0,
+    "noc_effective_payload_bytes_per_s": 24289156626.506023,
+    "noc_startup_s": 4.4736507936507936e-07,
+    "source_classes": {
+      "dram_bytes_per_s": "existing AutoShard shared analytical DRAM rate; shared platform parameter",
+      "l1_bytes_per_core_s": "provisional ceiling proxy from TTNN L1 bisection estimate; not local service measurement",
+      "matmul_flops_per_core_s": "TT Wormhole HiFi2 report; peak/upper-bound parameter",
+      "noc_effective_payload_bytes_per_s": "slope derived from installed TT NoC estimator points 64B/450 cycles and 4096B/616 cycles at 1GHz",
+      "noc_startup_s": "intercept derived from the same two TT NoC estimator points"
+    }
+  },
+  "roles": {
+    "attention": {
+      "costs_by_grid": {
+        "1x2": {
+          "active_cores": 2,
+          "available_cores": 2,
+          "compute_grid": [
+            1,
+            2
+          ],
+          "compute_grid_cores": 2,
+          "compute_seconds": 8.8080384e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            1,
+            2
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 9.952e-06,
+          "layout_link_bytes": 159232,
+          "layout_seconds": 9.952e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 4.976e-06,
+          "mean_route_hops": 1.0,
+          "multicast_link_bytes": 196608,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 176160768.0,
+          "per_core_tile_work": 86016.0,
+          "predicted_seconds": 9.8032384e-05,
+          "remote_l1_bytes": 257536,
+          "role": "attention",
+          "storage_cores": 2,
+          "storage_grid": [
+            1,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "1x4": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            1,
+            4
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 4.4040192e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            1,
+            4
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 4.976e-06,
+          "layout_link_bytes": 398080,
+          "layout_seconds": 6.55568253968254e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 2.488e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 589824,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 88080384.0,
+          "per_core_tile_work": 43008.0,
+          "predicted_seconds": 5.354996825396825e-05,
+          "remote_l1_bytes": 386304,
+          "role": "attention",
+          "storage_cores": 4,
+          "storage_grid": [
+            1,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "1x8": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            1,
+            8
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 2.2020096e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            1,
+            8
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 2.488e-06,
+          "layout_link_bytes": 835968,
+          "layout_seconds": 6.55568253968254e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 1.244e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 1376256,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 44040192.0,
+          "per_core_tile_work": 21504.0,
+          "predicted_seconds": 5.354996825396825e-05,
+          "remote_l1_bytes": 450688,
+          "role": "attention",
+          "storage_cores": 8,
+          "storage_grid": [
+            1,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "2x1": {
+          "active_cores": 2,
+          "available_cores": 2,
+          "compute_grid": [
+            2,
+            1
+          ],
+          "compute_grid_cores": 2,
+          "compute_seconds": 8.8080384e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            2,
+            1
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 9.952e-06,
+          "layout_link_bytes": 159232,
+          "layout_seconds": 9.952e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 4.976e-06,
+          "mean_route_hops": 1.0,
+          "multicast_link_bytes": 196608,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 176160768.0,
+          "per_core_tile_work": 86016.0,
+          "predicted_seconds": 9.8032384e-05,
+          "remote_l1_bytes": 257536,
+          "role": "attention",
+          "storage_cores": 2,
+          "storage_grid": [
+            2,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "2x2": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            2,
+            2
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 4.4040192e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            2,
+            2
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 4.976e-06,
+          "layout_link_bytes": 318464,
+          "layout_seconds": 4.976e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 2.488e-06,
+          "mean_route_hops": 1.3333333333333333,
+          "multicast_link_bytes": 589824,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 88080384.0,
+          "per_core_tile_work": 43008.0,
+          "predicted_seconds": 5.197028571428571e-05,
+          "remote_l1_bytes": 386304,
+          "role": "attention",
+          "storage_cores": 4,
+          "storage_grid": [
+            2,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "2x4": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            2,
+            4
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 2.2020096e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            2,
+            4
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 2.488e-06,
+          "layout_link_bytes": 557312,
+          "layout_seconds": 3.27784126984127e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 1.244e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 1376256,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 44040192.0,
+          "per_core_tile_work": 21504.0,
+          "predicted_seconds": 5.027212698412698e-05,
+          "remote_l1_bytes": 450688,
+          "role": "attention",
+          "storage_cores": 8,
+          "storage_grid": [
+            2,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "2x8": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            2,
+            8
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 1.1010048e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            2,
+            8
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 1.244e-06,
+          "layout_link_bytes": 995200,
+          "layout_seconds": 3.27784126984127e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 6.22e-07,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 2949120,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 22020096.0,
+          "per_core_tile_work": 10752.0,
+          "predicted_seconds": 5.027212698412698e-05,
+          "remote_l1_bytes": 482880,
+          "role": "attention",
+          "storage_cores": 16,
+          "storage_grid": [
+            2,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "4x1": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            4,
+            1
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 4.4040192e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            4,
+            1
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 4.976e-06,
+          "layout_link_bytes": 398080,
+          "layout_seconds": 6.55568253968254e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 2.488e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 589824,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 88080384.0,
+          "per_core_tile_work": 43008.0,
+          "predicted_seconds": 5.354996825396825e-05,
+          "remote_l1_bytes": 386304,
+          "role": "attention",
+          "storage_cores": 4,
+          "storage_grid": [
+            4,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "4x2": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            4,
+            2
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 2.2020096e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            4,
+            2
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 2.488e-06,
+          "layout_link_bytes": 557312,
+          "layout_seconds": 3.27784126984127e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 1.244e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 1376256,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 44040192.0,
+          "per_core_tile_work": 21504.0,
+          "predicted_seconds": 5.027212698412698e-05,
+          "remote_l1_bytes": 450688,
+          "role": "attention",
+          "storage_cores": 8,
+          "storage_grid": [
+            4,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "4x4": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            4,
+            4
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 1.1010048e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            4,
+            4
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 1.244e-06,
+          "layout_link_bytes": 796160,
+          "layout_seconds": 1.638920634920635e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 6.22e-07,
+          "mean_route_hops": 2.6666666666666665,
+          "multicast_link_bytes": 2949120,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 22020096.0,
+          "per_core_tile_work": 10752.0,
+          "predicted_seconds": 4.8633206349206345e-05,
+          "remote_l1_bytes": 482880,
+          "role": "attention",
+          "storage_cores": 16,
+          "storage_grid": [
+            4,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "8x1": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            8,
+            1
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 2.2020096e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            8,
+            1
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 2.488e-06,
+          "layout_link_bytes": 835968,
+          "layout_seconds": 6.55568253968254e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 1.244e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 1376256,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 44040192.0,
+          "per_core_tile_work": 21504.0,
+          "predicted_seconds": 5.354996825396825e-05,
+          "remote_l1_bytes": 450688,
+          "role": "attention",
+          "storage_cores": 8,
+          "storage_grid": [
+            8,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "8x2": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            8,
+            2
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 1.1010048e-05,
+          "dram_bytes": 5849088,
+          "dram_seconds": 3.0784673684210524e-05,
+          "flops": 352321536,
+          "grid": [
+            8,
+            2
+          ],
+          "layout_l1_bytes": 636928,
+          "layout_l1_seconds": 1.244e-06,
+          "layout_link_bytes": 995200,
+          "layout_seconds": 3.27784126984127e-06,
+          "local_l1_bytes": 318464,
+          "local_l1_seconds": 6.22e-07,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 2949120,
+          "noc_seconds": 4.699428571428571e-05,
+          "per_core_flops": 22020096.0,
+          "per_core_tile_work": 10752.0,
+          "predicted_seconds": 5.027212698412698e-05,
+          "remote_l1_bytes": 482880,
+          "role": "attention",
+          "storage_cores": 16,
+          "storage_grid": [
+            8,
+            2
+          ],
+          "utilization": 1.0
+        }
+      },
+      "largest_feasible_grid": [
+        8,
+        2
+      ],
+      "legal_grid_count": 12,
+      "local_shapes": [
+        [
+          1,
+          1,
+          32,
+          1536
+        ],
+        [
+          1,
+          1,
+          1536,
+          2048
+        ],
+        [
+          1,
+          1,
+          1536,
+          1536
+        ]
+      ],
+      "predicted_cost_delta_vs_largest_percent": 3.2600980567981774,
+      "selected_grid": [
+        4,
+        4
+      ]
+    },
+    "mlp": {
+      "costs_by_grid": {
+        "1x8": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            1,
+            8
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.00016515072,
+          "dram_bytes": 43868160,
+          "dram_seconds": 0.00023088505263157895,
+          "flops": 2642411520,
+          "grid": [
+            1,
+            8
+          ],
+          "layout_l1_bytes": 602112,
+          "layout_l1_seconds": 2.352e-06,
+          "layout_link_bytes": 395136,
+          "layout_seconds": 3.0986666666666667e-06,
+          "local_l1_bytes": 1519616,
+          "local_l1_seconds": 5.936e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 3508736,
+          "noc_seconds": 0.00018884596825396825,
+          "per_core_flops": 330301440.0,
+          "per_core_tile_work": 161280.0,
+          "predicted_seconds": 0.0002339837192982456,
+          "remote_l1_bytes": 570304,
+          "role": "mlp",
+          "storage_cores": 8,
+          "storage_grid": [
+            1,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "2x4": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            2,
+            4
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.00016515072,
+          "dram_bytes": 43868160,
+          "dram_seconds": 0.00023088505263157895,
+          "flops": 2642411520,
+          "grid": [
+            2,
+            4
+          ],
+          "layout_l1_bytes": 602112,
+          "layout_l1_seconds": 2.352e-06,
+          "layout_link_bytes": 263424,
+          "layout_seconds": 2.352e-06,
+          "local_l1_bytes": 1519616,
+          "local_l1_seconds": 5.936e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 3508736,
+          "noc_seconds": 0.00018884596825396825,
+          "per_core_flops": 330301440.0,
+          "per_core_tile_work": 161280.0,
+          "predicted_seconds": 0.00023323705263157896,
+          "remote_l1_bytes": 570304,
+          "role": "mlp",
+          "storage_cores": 8,
+          "storage_grid": [
+            2,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "4x2": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            4,
+            2
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.00016515072,
+          "dram_bytes": 43868160,
+          "dram_seconds": 0.00023088505263157895,
+          "flops": 2642411520,
+          "grid": [
+            4,
+            2
+          ],
+          "layout_l1_bytes": 602112,
+          "layout_l1_seconds": 2.352e-06,
+          "layout_link_bytes": 263424,
+          "layout_seconds": 2.352e-06,
+          "local_l1_bytes": 1519616,
+          "local_l1_seconds": 5.936e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 3508736,
+          "noc_seconds": 0.00018884596825396825,
+          "per_core_flops": 330301440.0,
+          "per_core_tile_work": 161280.0,
+          "predicted_seconds": 0.00023323705263157896,
+          "remote_l1_bytes": 570304,
+          "role": "mlp",
+          "storage_cores": 8,
+          "storage_grid": [
+            4,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "8x1": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            8,
+            1
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.00016515072,
+          "dram_bytes": 43868160,
+          "dram_seconds": 0.00023088505263157895,
+          "flops": 2642411520,
+          "grid": [
+            8,
+            1
+          ],
+          "layout_l1_bytes": 602112,
+          "layout_l1_seconds": 2.352e-06,
+          "layout_link_bytes": 395136,
+          "layout_seconds": 3.0986666666666667e-06,
+          "local_l1_bytes": 1519616,
+          "local_l1_seconds": 5.936e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 3508736,
+          "noc_seconds": 0.00018884596825396825,
+          "per_core_flops": 330301440.0,
+          "per_core_tile_work": 161280.0,
+          "predicted_seconds": 0.0002339837192982456,
+          "remote_l1_bytes": 570304,
+          "role": "mlp",
+          "storage_cores": 8,
+          "storage_grid": [
+            8,
+            1
+          ],
+          "utilization": 1.0
+        }
+      },
+      "largest_feasible_grid": [
+        8,
+        1
+      ],
+      "legal_grid_count": 4,
+      "local_shapes": [
+        [
+          1,
+          1,
+          32,
+          1536
+        ],
+        [
+          1,
+          1,
+          1536,
+          8960
+        ],
+        [
+          1,
+          1,
+          8960,
+          1536
+        ]
+      ],
+      "predicted_cost_delta_vs_largest_percent": 0.31911052140979335,
+      "selected_grid": [
+        2,
+        4
+      ]
+    },
+    "residual": {
+      "costs_by_grid": {
+        "1x1": {
+          "active_cores": 1,
+          "available_cores": 1,
+          "compute_grid": [
+            1,
+            1
+          ],
+          "compute_grid_cores": 1,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 2.4576e-05,
+          "layout_link_bytes": 0,
+          "layout_seconds": 2.4576e-05,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.8432e-05,
+          "mean_route_hops": 0.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 98304.0,
+          "per_core_tile_work": 48.0,
+          "predicted_seconds": 4.3008e-05,
+          "remote_l1_bytes": 0,
+          "role": "residual",
+          "storage_cores": 1,
+          "storage_grid": [
+            1,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "1x2": {
+          "active_cores": 2,
+          "available_cores": 2,
+          "compute_grid": [
+            1,
+            2
+          ],
+          "compute_grid_cores": 2,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.2288e-05,
+          "layout_link_bytes": 196608,
+          "layout_seconds": 1.2288e-05,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 9.216e-06,
+          "mean_route_hops": 1.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 49152.0,
+          "per_core_tile_work": 24.0,
+          "predicted_seconds": 2.1504e-05,
+          "remote_l1_bytes": 196608,
+          "role": "residual",
+          "storage_cores": 2,
+          "storage_grid": [
+            1,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "1x3": {
+          "active_cores": 3,
+          "available_cores": 3,
+          "compute_grid": [
+            1,
+            3
+          ],
+          "compute_grid_cores": 3,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            3
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 8.192e-06,
+          "layout_link_bytes": 349524,
+          "layout_seconds": 8.192e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 6.144e-06,
+          "mean_route_hops": 1.3333333333333333,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 32768.0,
+          "per_core_tile_work": 16.0,
+          "predicted_seconds": 1.4336e-05,
+          "remote_l1_bytes": 262144,
+          "role": "residual",
+          "storage_cores": 3,
+          "storage_grid": [
+            1,
+            3
+          ],
+          "utilization": 1.0
+        },
+        "1x4": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            1,
+            4
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            4
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 6.144e-06,
+          "layout_link_bytes": 491520,
+          "layout_seconds": 8.094476190476191e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 4.608e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 24576.0,
+          "per_core_tile_work": 12.0,
+          "predicted_seconds": 1.2702476190476192e-05,
+          "remote_l1_bytes": 294912,
+          "role": "residual",
+          "storage_cores": 4,
+          "storage_grid": [
+            1,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "1x6": {
+          "active_cores": 6,
+          "available_cores": 6,
+          "compute_grid": [
+            1,
+            6
+          ],
+          "compute_grid_cores": 6,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            6
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 4.096e-06,
+          "layout_link_bytes": 764584,
+          "layout_seconds": 8.094311507936509e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.072e-06,
+          "mean_route_hops": 2.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 16384.0,
+          "per_core_tile_work": 8.0,
+          "predicted_seconds": 1.1166311507936509e-05,
+          "remote_l1_bytes": 327680,
+          "role": "residual",
+          "storage_cores": 6,
+          "storage_grid": [
+            1,
+            6
+          ],
+          "utilization": 1.0
+        },
+        "1x8": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            1,
+            8
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            1,
+            8
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 3.072e-06,
+          "layout_link_bytes": 1032192,
+          "layout_seconds": 8.094476190476191e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 2.304e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 12288.0,
+          "per_core_tile_work": 6.0,
+          "predicted_seconds": 1.0398476190476192e-05,
+          "remote_l1_bytes": 344064,
+          "role": "residual",
+          "storage_cores": 8,
+          "storage_grid": [
+            1,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "2x1": {
+          "active_cores": 2,
+          "available_cores": 2,
+          "compute_grid": [
+            2,
+            1
+          ],
+          "compute_grid_cores": 2,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.2288e-05,
+          "layout_link_bytes": 196608,
+          "layout_seconds": 1.2288e-05,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 9.216e-06,
+          "mean_route_hops": 1.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 49152.0,
+          "per_core_tile_work": 24.0,
+          "predicted_seconds": 2.1504e-05,
+          "remote_l1_bytes": 196608,
+          "role": "residual",
+          "storage_cores": 2,
+          "storage_grid": [
+            2,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "2x2": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            2,
+            2
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 6.144e-06,
+          "layout_link_bytes": 393216,
+          "layout_seconds": 6.144e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 4.608e-06,
+          "mean_route_hops": 1.3333333333333333,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 24576.0,
+          "per_core_tile_work": 12.0,
+          "predicted_seconds": 1.0752e-05,
+          "remote_l1_bytes": 294912,
+          "role": "residual",
+          "storage_cores": 4,
+          "storage_grid": [
+            2,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "2x3": {
+          "active_cores": 6,
+          "available_cores": 6,
+          "compute_grid": [
+            2,
+            3
+          ],
+          "compute_grid_cores": 6,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            3
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 4.096e-06,
+          "layout_link_bytes": 546132,
+          "layout_seconds": 4.096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.072e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 16384.0,
+          "per_core_tile_work": 8.0,
+          "predicted_seconds": 7.168e-06,
+          "remote_l1_bytes": 327680,
+          "role": "residual",
+          "storage_cores": 6,
+          "storage_grid": [
+            2,
+            3
+          ],
+          "utilization": 1.0
+        },
+        "2x4": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            2,
+            4
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            4
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 3.072e-06,
+          "layout_link_bytes": 688128,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 2.304e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 12288.0,
+          "per_core_tile_work": 6.0,
+          "predicted_seconds": 6.351238095238096e-06,
+          "remote_l1_bytes": 344064,
+          "role": "residual",
+          "storage_cores": 8,
+          "storage_grid": [
+            2,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "2x6": {
+          "active_cores": 12,
+          "available_cores": 12,
+          "compute_grid": [
+            2,
+            6
+          ],
+          "compute_grid_cores": 12,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            6
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 2.048e-06,
+          "layout_link_bytes": 961192,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.536e-06,
+          "mean_route_hops": 2.6666666666666665,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 8192.0,
+          "per_core_tile_work": 4.0,
+          "predicted_seconds": 5.583238095238096e-06,
+          "remote_l1_bytes": 360448,
+          "role": "residual",
+          "storage_cores": 12,
+          "storage_grid": [
+            2,
+            6
+          ],
+          "utilization": 1.0
+        },
+        "2x8": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            2,
+            8
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            2,
+            8
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.536e-06,
+          "layout_link_bytes": 1228800,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.152e-06,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 6144.0,
+          "per_core_tile_work": 3.0,
+          "predicted_seconds": 5.199238095238096e-06,
+          "remote_l1_bytes": 368640,
+          "role": "residual",
+          "storage_cores": 16,
+          "storage_grid": [
+            2,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "3x1": {
+          "active_cores": 3,
+          "available_cores": 3,
+          "compute_grid": [
+            3,
+            1
+          ],
+          "compute_grid_cores": 3,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            3,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 8.192e-06,
+          "layout_link_bytes": 349524,
+          "layout_seconds": 8.192e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 6.144e-06,
+          "mean_route_hops": 1.3333333333333333,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 32768.0,
+          "per_core_tile_work": 16.0,
+          "predicted_seconds": 1.4336e-05,
+          "remote_l1_bytes": 262144,
+          "role": "residual",
+          "storage_cores": 3,
+          "storage_grid": [
+            3,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "3x2": {
+          "active_cores": 6,
+          "available_cores": 6,
+          "compute_grid": [
+            3,
+            2
+          ],
+          "compute_grid_cores": 6,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            3,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 4.096e-06,
+          "layout_link_bytes": 546132,
+          "layout_seconds": 4.096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.072e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 16384.0,
+          "per_core_tile_work": 8.0,
+          "predicted_seconds": 7.168e-06,
+          "remote_l1_bytes": 327680,
+          "role": "residual",
+          "storage_cores": 6,
+          "storage_grid": [
+            3,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "3x4": {
+          "active_cores": 12,
+          "available_cores": 12,
+          "compute_grid": [
+            3,
+            4
+          ],
+          "compute_grid_cores": 12,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            3,
+            4
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 2.048e-06,
+          "layout_link_bytes": 841044,
+          "layout_seconds": 2.6979940476190476e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.536e-06,
+          "mean_route_hops": 2.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 8192.0,
+          "per_core_tile_work": 4.0,
+          "predicted_seconds": 4.233994047619048e-06,
+          "remote_l1_bytes": 360448,
+          "role": "residual",
+          "storage_cores": 12,
+          "storage_grid": [
+            3,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "3x8": {
+          "active_cores": 24,
+          "available_cores": 24,
+          "compute_grid": [
+            3,
+            8
+          ],
+          "compute_grid_cores": 24,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            3,
+            8
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.024e-06,
+          "layout_link_bytes": 1381716,
+          "layout_seconds": 2.6979940476190476e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 7.68e-07,
+          "mean_route_hops": 3.6666666666666665,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 4096.0,
+          "per_core_tile_work": 2.0,
+          "predicted_seconds": 3.4659940476190477e-06,
+          "remote_l1_bytes": 376832,
+          "role": "residual",
+          "storage_cores": 24,
+          "storage_grid": [
+            3,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "4x1": {
+          "active_cores": 4,
+          "available_cores": 4,
+          "compute_grid": [
+            4,
+            1
+          ],
+          "compute_grid_cores": 4,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            4,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 6.144e-06,
+          "layout_link_bytes": 491520,
+          "layout_seconds": 8.094476190476191e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 4.608e-06,
+          "mean_route_hops": 1.6666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 24576.0,
+          "per_core_tile_work": 12.0,
+          "predicted_seconds": 1.2702476190476192e-05,
+          "remote_l1_bytes": 294912,
+          "role": "residual",
+          "storage_cores": 4,
+          "storage_grid": [
+            4,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "4x2": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            4,
+            2
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            4,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 3.072e-06,
+          "layout_link_bytes": 688128,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 2.304e-06,
+          "mean_route_hops": 2.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 12288.0,
+          "per_core_tile_work": 6.0,
+          "predicted_seconds": 6.351238095238096e-06,
+          "remote_l1_bytes": 344064,
+          "role": "residual",
+          "storage_cores": 8,
+          "storage_grid": [
+            4,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "4x3": {
+          "active_cores": 12,
+          "available_cores": 12,
+          "compute_grid": [
+            4,
+            3
+          ],
+          "compute_grid_cores": 12,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            4,
+            3
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 2.048e-06,
+          "layout_link_bytes": 841044,
+          "layout_seconds": 2.6979940476190476e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.536e-06,
+          "mean_route_hops": 2.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 8192.0,
+          "per_core_tile_work": 4.0,
+          "predicted_seconds": 4.233994047619048e-06,
+          "remote_l1_bytes": 360448,
+          "role": "residual",
+          "storage_cores": 12,
+          "storage_grid": [
+            4,
+            3
+          ],
+          "utilization": 1.0
+        },
+        "4x4": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            4,
+            4
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            4,
+            4
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.536e-06,
+          "layout_link_bytes": 983040,
+          "layout_seconds": 2.023619047619048e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.152e-06,
+          "mean_route_hops": 2.6666666666666665,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 6144.0,
+          "per_core_tile_work": 3.0,
+          "predicted_seconds": 3.175619047619048e-06,
+          "remote_l1_bytes": 368640,
+          "role": "residual",
+          "storage_cores": 16,
+          "storage_grid": [
+            4,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "4x6": {
+          "active_cores": 24,
+          "available_cores": 24,
+          "compute_grid": [
+            4,
+            6
+          ],
+          "compute_grid_cores": 24,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            4,
+            6
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.024e-06,
+          "layout_link_bytes": 1256104,
+          "layout_seconds": 2.023454365079365e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 7.68e-07,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 4096.0,
+          "per_core_tile_work": 2.0,
+          "predicted_seconds": 2.791454365079365e-06,
+          "remote_l1_bytes": 376832,
+          "role": "residual",
+          "storage_cores": 24,
+          "storage_grid": [
+            4,
+            6
+          ],
+          "utilization": 1.0
+        },
+        "6x1": {
+          "active_cores": 6,
+          "available_cores": 6,
+          "compute_grid": [
+            6,
+            1
+          ],
+          "compute_grid_cores": 6,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            6,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 4.096e-06,
+          "layout_link_bytes": 764584,
+          "layout_seconds": 8.094311507936509e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.072e-06,
+          "mean_route_hops": 2.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 16384.0,
+          "per_core_tile_work": 8.0,
+          "predicted_seconds": 1.1166311507936509e-05,
+          "remote_l1_bytes": 327680,
+          "role": "residual",
+          "storage_cores": 6,
+          "storage_grid": [
+            6,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "6x2": {
+          "active_cores": 12,
+          "available_cores": 12,
+          "compute_grid": [
+            6,
+            2
+          ],
+          "compute_grid_cores": 12,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            6,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 2.048e-06,
+          "layout_link_bytes": 961192,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.536e-06,
+          "mean_route_hops": 2.6666666666666665,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 8192.0,
+          "per_core_tile_work": 4.0,
+          "predicted_seconds": 5.583238095238096e-06,
+          "remote_l1_bytes": 360448,
+          "role": "residual",
+          "storage_cores": 12,
+          "storage_grid": [
+            6,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "6x4": {
+          "active_cores": 24,
+          "available_cores": 24,
+          "compute_grid": [
+            6,
+            4
+          ],
+          "compute_grid_cores": 24,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            6,
+            4
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.024e-06,
+          "layout_link_bytes": 1256104,
+          "layout_seconds": 2.023454365079365e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 7.68e-07,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 4096.0,
+          "per_core_tile_work": 2.0,
+          "predicted_seconds": 2.791454365079365e-06,
+          "remote_l1_bytes": 376832,
+          "role": "residual",
+          "storage_cores": 24,
+          "storage_grid": [
+            6,
+            4
+          ],
+          "utilization": 1.0
+        },
+        "6x8": {
+          "active_cores": 48,
+          "available_cores": 48,
+          "compute_grid": [
+            6,
+            8
+          ],
+          "compute_grid_cores": 48,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            6,
+            8
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 5.12e-07,
+          "layout_link_bytes": 1796776,
+          "layout_seconds": 1.3490793650793652e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.84e-07,
+          "mean_route_hops": 4.666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 2048.0,
+          "per_core_tile_work": 1.0,
+          "predicted_seconds": 1.7330793650793653e-06,
+          "remote_l1_bytes": 385024,
+          "role": "residual",
+          "storage_cores": 48,
+          "storage_grid": [
+            6,
+            8
+          ],
+          "utilization": 1.0
+        },
+        "8x1": {
+          "active_cores": 8,
+          "available_cores": 8,
+          "compute_grid": [
+            8,
+            1
+          ],
+          "compute_grid_cores": 8,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            8,
+            1
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 3.072e-06,
+          "layout_link_bytes": 1032192,
+          "layout_seconds": 8.094476190476191e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 2.304e-06,
+          "mean_route_hops": 3.0,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 12288.0,
+          "per_core_tile_work": 6.0,
+          "predicted_seconds": 1.0398476190476192e-05,
+          "remote_l1_bytes": 344064,
+          "role": "residual",
+          "storage_cores": 8,
+          "storage_grid": [
+            8,
+            1
+          ],
+          "utilization": 1.0
+        },
+        "8x2": {
+          "active_cores": 16,
+          "available_cores": 16,
+          "compute_grid": [
+            8,
+            2
+          ],
+          "compute_grid_cores": 16,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            8,
+            2
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.536e-06,
+          "layout_link_bytes": 1228800,
+          "layout_seconds": 4.047238095238096e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 1.152e-06,
+          "mean_route_hops": 3.3333333333333335,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 6144.0,
+          "per_core_tile_work": 3.0,
+          "predicted_seconds": 5.199238095238096e-06,
+          "remote_l1_bytes": 368640,
+          "role": "residual",
+          "storage_cores": 16,
+          "storage_grid": [
+            8,
+            2
+          ],
+          "utilization": 1.0
+        },
+        "8x3": {
+          "active_cores": 24,
+          "available_cores": 24,
+          "compute_grid": [
+            8,
+            3
+          ],
+          "compute_grid_cores": 24,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            8,
+            3
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 1.024e-06,
+          "layout_link_bytes": 1381716,
+          "layout_seconds": 2.6979940476190476e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 7.68e-07,
+          "mean_route_hops": 3.6666666666666665,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 4096.0,
+          "per_core_tile_work": 2.0,
+          "predicted_seconds": 3.4659940476190477e-06,
+          "remote_l1_bytes": 376832,
+          "role": "residual",
+          "storage_cores": 24,
+          "storage_grid": [
+            8,
+            3
+          ],
+          "utilization": 1.0
+        },
+        "8x6": {
+          "active_cores": 48,
+          "available_cores": 48,
+          "compute_grid": [
+            8,
+            6
+          ],
+          "compute_grid_cores": 48,
+          "compute_seconds": 0.0,
+          "dram_bytes": 0,
+          "dram_seconds": 0.0,
+          "flops": 98304,
+          "grid": [
+            8,
+            6
+          ],
+          "layout_l1_bytes": 786432,
+          "layout_l1_seconds": 5.12e-07,
+          "layout_link_bytes": 1796776,
+          "layout_seconds": 1.3490793650793652e-06,
+          "local_l1_bytes": 589824,
+          "local_l1_seconds": 3.84e-07,
+          "mean_route_hops": 4.666666666666667,
+          "multicast_link_bytes": 0,
+          "noc_seconds": 0.0,
+          "per_core_flops": 2048.0,
+          "per_core_tile_work": 1.0,
+          "predicted_seconds": 1.7330793650793653e-06,
+          "remote_l1_bytes": 385024,
+          "role": "residual",
+          "storage_cores": 48,
+          "storage_grid": [
+            8,
+            6
+          ],
+          "utilization": 1.0
+        }
+      },
+      "largest_feasible_grid": [
+        8,
+        6
+      ],
+      "legal_grid_count": 29,
+      "local_shapes": [
+        [
+          1,
+          1,
+          32,
+          1536
+        ]
+      ],
+      "predicted_cost_delta_vs_largest_percent": 0.0,
+      "selected_grid": [
+        6,
+        8
+      ]
+    }
+  },
+  "schema": "width_shard_analytical_prediction_freeze_v3",
+  "scope": "Qwen2.5-1.5B single-chip decode local shapes; analytical prediction only",
+  "source_commit": "82527b4901a7941dd7cb96c96ab8d99a5c391339",
+  "source_sha256": {
+    "experiments/placement_throughput/width_shard_core_study.py": "78c2c2fa37f96f9fdeda1df1275d812a1867f01f5b5c6b9d39b3dcd6efd5d801",
+    "models/tt_transformers/tt/auto_shard/attention_local_layout.py": "124cec5cc10dda31a8a7428c56a47fa6d76f2e4de911b3e265e890e6c2c0e02a",
+    "models/tt_transformers/tt/auto_shard/local_layout.py": "b3a293d134b66a33dfaeb22db0d44f4ef533443185c811dda9f2cf9d2d7e05f4",
+    "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "efbe0829e21b3f1e9734ad67472426e9de3d052faf84262927d76d09b61a2462",
+    "models/tt_transformers/tt/auto_shard/width_shard_cost.py": "6a627223d2bd1e59ca849f79128a4f110842cc1b2d90abcb61140fa879584e33"
+  },
+  "working_tree_modified": true
+}

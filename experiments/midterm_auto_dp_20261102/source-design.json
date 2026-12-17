@@ -1,0 +1,371 @@
+{
+  "width": 10.0,
+  "height": 5.625,
+  "slides": [
+    {
+      "number": 1,
+      "id": 256,
+      "layout": "TITLE",
+      "shapes": [
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;54;p1",
+          "xywh": [
+            0.341,
+            0.814,
+            9.318,
+            2.245
+          ],
+          "text": "Tenstorrent Serving Mapper",
+          "paragraphs": [
+            {
+              "text": "Tenstorrent Serving Mapper",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Tenstorrent Serving Mapper",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;55;p1",
+          "xywh": [
+            0.341,
+            3.32,
+            9.318,
+            0.867
+          ],
+          "text": "Abhi Pomalapally",
+          "paragraphs": [
+            {
+              "text": "Abhi Pomalapally",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Abhi Pomalapally",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "id": 257,
+      "layout": "TITLE",
+      "shapes": [
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;60;h26f541c78dc1ea0e_0_0",
+          "xywh": [
+            1.812,
+            1.747,
+            6.375,
+            1.206
+          ],
+          "text": "Auto-CCL",
+          "paragraphs": [
+            {
+              "text": "Auto-CCL",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Auto-CCL",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "id": 258,
+      "layout": "TITLE_AND_BODY",
+      "shapes": [
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;65;p9",
+          "xywh": [
+            0.341,
+            0.487,
+            9.318,
+            0.626
+          ],
+          "text": "Auto CCL",
+          "paragraphs": [
+            {
+              "text": "Auto CCL",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Auto CCL",
+                  "font": null,
+                  "size": null,
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;66;p9",
+          "xywh": [
+            0.341,
+            1.26,
+            9.318,
+            3.736
+          ],
+          "text": "Fabric Level Changes (TT-Metal / C++):\nExpose ALL physical Ethernet links to the Fabric\nEvery physical link becomes a usable routing plane\nConnector-aware link selection\nEthernet channels are now ordered by port type (QSFP \u2192 WARP \u2192 TRACE)\nAutomatic num_links for CCL:\nNot a hard-code anymore; accounts for dispatch-only wires",
+          "paragraphs": [
+            {
+              "text": "Fabric Level Changes (TT-Metal / C++):",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Fabric Level Changes (TT-Metal / C++):",
+                  "font": null,
+                  "size": null,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "text": "Expose ALL physical Ethernet links to the Fabric",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Expose ALL physical Ethernet links to the Fabric",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Every physical link becomes a usable routing plane",
+              "level": 1,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Every physical link becomes a usable routing plane",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Connector-aware link selection",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Connector-aware link selection",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Ethernet channels are now ordered by port type (QSFP \u2192 WARP \u2192 TRACE)",
+              "level": 1,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Ethernet channels are now ordered by port type (QSFP \u2192 WARP \u2192 TRACE)",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Automatic num_links for CCL:",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Automatic ",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                },
+                {
+                  "text": "num_links",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                },
+                {
+                  "text": " for CCL:",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Not a hard-code anymore; accounts for dispatch-only wires",
+              "level": 1,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Not a hard-code anymore; accounts for dispatch-only wires",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "id": 259,
+      "layout": "TITLE_AND_BODY",
+      "shapes": [
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;71;p10",
+          "xywh": [
+            0.341,
+            0.487,
+            9.318,
+            0.626
+          ],
+          "text": "Auto CCL",
+          "paragraphs": [
+            {
+              "text": "Auto CCL",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Auto CCL",
+                  "font": null,
+                  "size": null,
+                  "bold": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "PLACEHOLDER (14)",
+          "name": "Google Shape;72;p10",
+          "xywh": [
+            0.341,
+            1.26,
+            9.318,
+            3.736
+          ],
+          "text": "Runtime Level Changes (Decoder Level / Python):\nCollectives are derived from the sharding decision, not hand-placed\n2D aware CCL\nAxis-generic, skippable primitives\nall_reduce / all_gather / partition all take the target axis and become no-ops when the axis is None or size-1\nAutomatic topology selection (ring vs linear)",
+          "paragraphs": [
+            {
+              "text": "Runtime Level Changes (Decoder Level / Python):",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Runtime Level Changes (Decoder Level / Python):",
+                  "font": null,
+                  "size": null,
+                  "bold": true
+                }
+              ]
+            },
+            {
+              "text": "Collectives are derived from the sharding decision, not hand-placed",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Collectives are derived from the sharding decision, not hand-placed",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "2D aware CCL",
+              "level": 1,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "2D aware CCL",
+                  "font": null,
+                  "size": 18.0,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Axis-generic, skippable primitives",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Axis-generic, skippable primitives",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "all_reduce / all_gather / partition all take the target axis and become no-ops when the axis is None or size-1",
+              "level": 1,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "all_reduce / all_gather / partition all take the target axis and become no-ops when the axis is None or size-1",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            },
+            {
+              "text": "Automatic topology selection (ring vs linear)",
+              "level": 0,
+              "font_size": null,
+              "runs": [
+                {
+                  "text": "Automatic topology selection (ring vs linear)",
+                  "font": null,
+                  "size": null,
+                  "bold": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

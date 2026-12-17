@@ -1,0 +1,9 @@
+# Generated outputs stay available locally while the sweep runs.
+!/results.csv
+/cache/
+/logs/
+/provenance/
+/setup_attempts/
+/runner.log
+/status.json
+__pycache__/

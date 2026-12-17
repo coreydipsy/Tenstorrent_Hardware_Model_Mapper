@@ -1,0 +1,148 @@
+{
+  "schema": "s_selector_candidate_admission_comparison_v1",
+  "timestamp": "2026-12-08T01:29:00+01:00",
+  "model": "Qwen2.5-7B",
+  "mesh": [
+    1,
+    1
+  ],
+  "device": "Wormhole N150 physical device 0",
+  "source_commits": {
+    "original": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+    "current": "9891d75087823086d29ba24e20be3c0deef94cc2"
+  },
+  "runtime": {
+    "root": "/home/abhi/tt-metal",
+    "commit": "38cbce4d3b7f3808940100bf47e7360c35adcfda"
+  },
+  "fixture_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6",
+  "pinned_selector_candidate": {
+    "selection_origin": "current analytical host selector prediction; plan explicitly pinned in replay",
+    "local_shape": {
+      "padded_height": 32,
+      "input_width": 3584,
+      "intermediate_width": 18944,
+      "output_width": 3584
+    },
+    "storage": "L1 width-sharded",
+    "storage_grid": [
+      4,
+      4
+    ],
+    "tensor_budget_bytes": 262144,
+    "program": {
+      "compute_grid": [
+        4,
+        4
+      ],
+      "gate_up_in0_block_w": 1,
+      "down_in0_block_w": 1,
+      "out_subblock_w": 1,
+      "gate_up_per_core_n": 37,
+      "down_per_core_n": 7,
+      "per_core_m": 1,
+      "mcast_in0": true
+    },
+    "precision": {
+      "input": "BF16",
+      "gate_up_weights": "BFLOAT4_B",
+      "down_weight": "BFLOAT8_B",
+      "optimized": false
+    }
+  },
+  "gates": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01,
+    "trace_eager_exact": true
+  },
+  "original": {
+    "accepted": 4,
+    "total": 9
+  },
+  "current": {
+    "accepted": 4,
+    "total": 9
+  },
+  "old_current_metrics_identical": true,
+  "cases": [
+    {
+      "sample": "layer0-pos128",
+      "pcc": 0.9988207817077637,
+      "nrmse": 0.048829566687345505,
+      "cpu_nrmse_increase": -0.003223627805709839,
+      "numerical_status": "rejected",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer0-pos143",
+      "pcc": 0.999332845211029,
+      "nrmse": 0.0424775704741478,
+      "cpu_nrmse_increase": -0.011362284421920776,
+      "numerical_status": "accepted",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer0-pos191",
+      "pcc": 0.998938798904419,
+      "nrmse": 0.04609796404838562,
+      "cpu_nrmse_increase": -0.0010815262794494629,
+      "numerical_status": "rejected",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer13-pos128",
+      "pcc": 0.9992274045944214,
+      "nrmse": 0.03968702256679535,
+      "cpu_nrmse_increase": 0.0020112916827201843,
+      "numerical_status": "accepted",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer13-pos143",
+      "pcc": 0.9992260932922363,
+      "nrmse": 0.03936120867729187,
+      "cpu_nrmse_increase": 0.0028671547770500183,
+      "numerical_status": "accepted",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer13-pos191",
+      "pcc": 0.9990742206573486,
+      "nrmse": 0.04591284319758415,
+      "cpu_nrmse_increase": 0.0013629049062728882,
+      "numerical_status": "accepted",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer27-pos128",
+      "pcc": 0.9993273615837097,
+      "nrmse": 0.039763834327459335,
+      "cpu_nrmse_increase": 0.011948946863412857,
+      "numerical_status": "rejected",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer27-pos143",
+      "pcc": 0.9990359544754028,
+      "nrmse": 0.05929785221815109,
+      "cpu_nrmse_increase": 0.02889535203576088,
+      "numerical_status": "rejected",
+      "trace_eager_exact": true
+    },
+    {
+      "sample": "layer27-pos191",
+      "pcc": 0.9992210268974304,
+      "nrmse": 0.04359756037592888,
+      "cpu_nrmse_increase": 0.01384526863694191,
+      "numerical_status": "rejected",
+      "trace_eager_exact": true
+    }
+  ],
+  "conclusion": "The selector-predicted Qwen7B 4x4/block1 program fails the strict component gate on 5/9 saved inputs on both old and current source. This is not a regression. Keep it out of strict automatic eligibility pending a generalizable correctness/admission policy; the known passing 8x1/block2 configuration remains a separate program candidate.",
+  "result_files": [
+    "experiments/placement_throughput/results/mlp-auto-selected-qwen7b-4x4-block1-20261208.json",
+    "experiments/placement_throughput/results/mlp-auto-selected-qwen7b-4x4-block1-20261208-original-7f80.json"
+  ],
+  "harness_sha256": "8a71310a89c7e2a8bcdaf8df694ec705aec0f066f69bd7fc52b2384e22b82128"
+}

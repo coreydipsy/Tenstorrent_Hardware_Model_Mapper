@@ -1,0 +1,233 @@
+[
+  {
+    "case": "long",
+    "one_by_two": [
+      5595.62,
+      5596.04,
+      5605.65
+    ],
+    "two_by_two": [
+      5646.38,
+      5594.12,
+      5537.860000000001
+    ],
+    "median_gap_ms": 1.9200000000000728,
+    "mean_gap_ms": 6.3166666666656965,
+    "exhaustive_bootstrap_positive_fraction": 0.7407407407407407,
+    "exhaustive_bootstrap_percentiles_ms": [
+      -50.76000000000022,
+      1.9200000000000728,
+      67.78999999999905
+    ],
+    "leave_one_out_median_gaps_ms": [
+      34.85499999999956,
+      8.724999999998545,
+      -19.405000000000655,
+      34.64500000000044,
+      8.514999999999418,
+      -19.61499999999978,
+      29.840000000000146,
+      3.709999999999127,
+      -24.420000000000073
+    ],
+    "note": "Descriptive bootstrap on n=3, not strong confidence evidence; all measured repetitions retained.",
+    "phases": [
+      {
+        "variant": "1x2",
+        "repeat": 1,
+        "ttft_ms": 1685.29,
+        "decode_ms": 30.79,
+        "timed_phase_proxy_ms": 5595.62
+      },
+      {
+        "variant": "2x2",
+        "repeat": 1,
+        "ttft_ms": 1642.07,
+        "decode_ms": 31.53,
+        "timed_phase_proxy_ms": 5646.38
+      },
+      {
+        "variant": "1x2",
+        "repeat": 2,
+        "ttft_ms": 1688.25,
+        "decode_ms": 30.77,
+        "timed_phase_proxy_ms": 5596.04
+      },
+      {
+        "variant": "2x2",
+        "repeat": 2,
+        "ttft_ms": 1645.69,
+        "decode_ms": 31.09,
+        "timed_phase_proxy_ms": 5594.12
+      },
+      {
+        "variant": "1x2",
+        "repeat": 3,
+        "ttft_ms": 1690.24,
+        "decode_ms": 30.83,
+        "timed_phase_proxy_ms": 5605.65
+      },
+      {
+        "variant": "2x2",
+        "repeat": 3,
+        "ttft_ms": 1644.04,
+        "decode_ms": 30.66,
+        "timed_phase_proxy_ms": 5537.860000000001
+      }
+    ]
+  },
+  {
+    "case": "medium",
+    "one_by_two": [
+      4213.23,
+      4211.97,
+      4259.71
+    ],
+    "two_by_two": [
+      4235.89,
+      4327.07,
+      4263.84
+    ],
+    "median_gap_ms": -50.61000000000058,
+    "mean_gap_ms": -47.29666666666617,
+    "exhaustive_bootstrap_positive_fraction": 0.06721536351165981,
+    "exhaustive_bootstrap_percentiles_ms": [
+      -115.09999999999945,
+      -50.61000000000058,
+      23.81999999999971
+    ],
+    "leave_one_out_median_gaps_ms": [
+      -59.61499999999978,
+      -14.024999999999636,
+      -45.63999999999942,
+      -58.98500000000058,
+      -13.395000000000437,
+      -45.01000000000022,
+      -82.85499999999956,
+      -37.26499999999942,
+      -68.8799999999992
+    ],
+    "note": "Descriptive bootstrap on n=3, not strong confidence evidence; all measured repetitions retained.",
+    "phases": [
+      {
+        "variant": "1x2",
+        "repeat": 1,
+        "ttft_ms": 384.18,
+        "decode_ms": 30.15,
+        "timed_phase_proxy_ms": 4213.23
+      },
+      {
+        "variant": "2x2",
+        "repeat": 1,
+        "ttft_ms": 378.9,
+        "decode_ms": 30.37,
+        "timed_phase_proxy_ms": 4235.89
+      },
+      {
+        "variant": "1x2",
+        "repeat": 2,
+        "ttft_ms": 384.19,
+        "decode_ms": 30.14,
+        "timed_phase_proxy_ms": 4211.97
+      },
+      {
+        "variant": "2x2",
+        "repeat": 2,
+        "ttft_ms": 379.91,
+        "decode_ms": 31.08,
+        "timed_phase_proxy_ms": 4327.07
+      },
+      {
+        "variant": "1x2",
+        "repeat": 3,
+        "ttft_ms": 383.67,
+        "decode_ms": 30.52,
+        "timed_phase_proxy_ms": 4259.71
+      },
+      {
+        "variant": "2x2",
+        "repeat": 3,
+        "ttft_ms": 380.18,
+        "decode_ms": 30.58,
+        "timed_phase_proxy_ms": 4263.84
+      }
+    ]
+  },
+  {
+    "case": "batch4",
+    "one_by_two": [
+      5502.110000000001,
+      5387.02,
+      5381.3
+    ],
+    "two_by_two": [
+      5404.73,
+      5446.42,
+      5403.4800000000005
+    ],
+    "median_gap_ms": -17.709999999999127,
+    "mean_gap_ms": 5.266666666666424,
+    "exhaustive_bootstrap_positive_fraction": 0.25925925925925924,
+    "exhaustive_bootstrap_percentiles_ms": [
+      -65.11999999999989,
+      -17.709999999999127,
+      98.63000000000011
+    ],
+    "leave_one_out_median_gaps_ms": [
+      -40.79000000000087,
+      -19.94499999999971,
+      -41.414999999999964,
+      16.7549999999992,
+      37.600000000000364,
+      16.13000000000011,
+      19.61499999999978,
+      40.460000000000946,
+      18.99000000000069
+    ],
+    "note": "Descriptive bootstrap on n=3, not strong confidence evidence; all measured repetitions retained.",
+    "phases": [
+      {
+        "variant": "1x2",
+        "repeat": 1,
+        "ttft_ms": 378.26,
+        "decode_ms": 31.41,
+        "timed_phase_proxy_ms": 5502.110000000001
+      },
+      {
+        "variant": "2x2",
+        "repeat": 1,
+        "ttft_ms": 368.52,
+        "decode_ms": 30.95,
+        "timed_phase_proxy_ms": 5404.73
+      },
+      {
+        "variant": "1x2",
+        "repeat": 2,
+        "ttft_ms": 375.84,
+        "decode_ms": 30.58,
+        "timed_phase_proxy_ms": 5387.02
+      },
+      {
+        "variant": "2x2",
+        "repeat": 2,
+        "ttft_ms": 370.37,
+        "decode_ms": 31.22,
+        "timed_phase_proxy_ms": 5446.42
+      },
+      {
+        "variant": "1x2",
+        "repeat": 3,
+        "ttft_ms": 375.68,
+        "decode_ms": 30.54,
+        "timed_phase_proxy_ms": 5381.3
+      },
+      {
+        "variant": "2x2",
+        "repeat": 3,
+        "ttft_ms": 369.16,
+        "decode_ms": 30.92,
+        "timed_phase_proxy_ms": 5403.4800000000005
+      }
+    ]
+  }
+]

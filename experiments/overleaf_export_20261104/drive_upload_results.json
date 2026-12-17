@@ -1,0 +1,2977 @@
+[
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/README.md",
+    "folder": "",
+    "name": "README.md",
+    "mime": "text/markdown",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1gZfJJLGWZh7gemiHWtV_HDSx8MMBt5HN",
+        "title": "README.md",
+        "file_name": "README.md",
+        "mime_type": "text/markdown",
+        "url": "https://drive.google.com/file/d/1gZfJJLGWZh7gemiHWtV_HDSx8MMBt5HN/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1gZfJJLGWZh7gemiHWtV_HDSx8MMBt5HN",
+          "title": "README.md",
+          "file_name": "README.md",
+          "mime_type": "text/markdown",
+          "url": "https://drive.google.com/file/d/1gZfJJLGWZh7gemiHWtV_HDSx8MMBt5HN/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_01_10_28_updates.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_01_10_28_updates.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1AeFhtdV7XkHxuGoGNYXgaYjbTqhUmpp_",
+        "title": "slide_01_10_28_updates.pdf",
+        "file_name": "slide_01_10_28_updates.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1AeFhtdV7XkHxuGoGNYXgaYjbTqhUmpp_/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1AeFhtdV7XkHxuGoGNYXgaYjbTqhUmpp_",
+          "title": "slide_01_10_28_updates.pdf",
+          "file_name": "slide_01_10_28_updates.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1AeFhtdV7XkHxuGoGNYXgaYjbTqhUmpp_/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1dHvS51XVsli6tAZX8hzB9sqMkdKLuiwJ",
+        "title": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+        "file_name": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1dHvS51XVsli6tAZX8hzB9sqMkdKLuiwJ/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1dHvS51XVsli6tAZX8hzB9sqMkdKLuiwJ",
+          "title": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+          "file_name": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1dHvS51XVsli6tAZX8hzB9sqMkdKLuiwJ/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1yy8bWvaSSy6BrwOCKPnhdrcsZWQXwU3p",
+        "title": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+        "file_name": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1yy8bWvaSSy6BrwOCKPnhdrcsZWQXwU3p/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1yy8bWvaSSy6BrwOCKPnhdrcsZWQXwU3p",
+          "title": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+          "file_name": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1yy8bWvaSSy6BrwOCKPnhdrcsZWQXwU3p/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1BpWLqaCjQ1hRqyaOyQziDg8GJLNHAohK",
+        "title": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+        "file_name": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1BpWLqaCjQ1hRqyaOyQziDg8GJLNHAohK/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1BpWLqaCjQ1hRqyaOyQziDg8GJLNHAohK",
+          "title": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+          "file_name": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1BpWLqaCjQ1hRqyaOyQziDg8GJLNHAohK/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1MyKuX4_4e3tCKq9L-yd7qHxoHJllQJx3",
+        "title": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+        "file_name": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1MyKuX4_4e3tCKq9L-yd7qHxoHJllQJx3/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1MyKuX4_4e3tCKq9L-yd7qHxoHJllQJx3",
+          "title": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+          "file_name": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1MyKuX4_4e3tCKq9L-yd7qHxoHJllQJx3/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_08_prefill_time_versus_prompt_length.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_08_prefill_time_versus_prompt_length.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1bXAebkC9q63L0jrSuWPcShPmRo8voNVU",
+        "title": "slide_08_prefill_time_versus_prompt_length.pdf",
+        "file_name": "slide_08_prefill_time_versus_prompt_length.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1bXAebkC9q63L0jrSuWPcShPmRo8voNVU/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1bXAebkC9q63L0jrSuWPcShPmRo8voNVU",
+          "title": "slide_08_prefill_time_versus_prompt_length.pdf",
+          "file_name": "slide_08_prefill_time_versus_prompt_length.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1bXAebkC9q63L0jrSuWPcShPmRo8voNVU/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_09_decode_latency_versus_prompt_history.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_09_decode_latency_versus_prompt_history.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1hDavjsu0PDdKBtamMrwv6cWDmUkZKNHL",
+        "title": "slide_09_decode_latency_versus_prompt_history.pdf",
+        "file_name": "slide_09_decode_latency_versus_prompt_history.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1hDavjsu0PDdKBtamMrwv6cWDmUkZKNHL/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1hDavjsu0PDdKBtamMrwv6cWDmUkZKNHL",
+          "title": "slide_09_decode_latency_versus_prompt_history.pdf",
+          "file_name": "slide_09_decode_latency_versus_prompt_history.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1hDavjsu0PDdKBtamMrwv6cWDmUkZKNHL/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_10_original_mesh_selection_comparison.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_10_original_mesh_selection_comparison.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1t_DZpljb3LYPDfBWiWGQn8cXJ7vRZTOs",
+        "title": "slide_10_original_mesh_selection_comparison.pdf",
+        "file_name": "slide_10_original_mesh_selection_comparison.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1t_DZpljb3LYPDfBWiWGQn8cXJ7vRZTOs/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1t_DZpljb3LYPDfBWiWGQn8cXJ7vRZTOs",
+          "title": "slide_10_original_mesh_selection_comparison.pdf",
+          "file_name": "slide_10_original_mesh_selection_comparison.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1t_DZpljb3LYPDfBWiWGQn8cXJ7vRZTOs/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1N0SVq5C0nRCuWiigol5XLg3PJVYtt6hW",
+        "title": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+        "file_name": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1N0SVq5C0nRCuWiigol5XLg3PJVYtt6hW/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1N0SVq5C0nRCuWiigol5XLg3PJVYtt6hW",
+          "title": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+          "file_name": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1N0SVq5C0nRCuWiigol5XLg3PJVYtt6hW/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1jlLPCjPgs-xqmh39Sy-vpjBNZO7PZQD0",
+        "title": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+        "file_name": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jlLPCjPgs-xqmh39Sy-vpjBNZO7PZQD0/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1jlLPCjPgs-xqmh39Sy-vpjBNZO7PZQD0",
+          "title": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+          "file_name": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1jlLPCjPgs-xqmh39Sy-vpjBNZO7PZQD0/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "12AK_ju49ayYZaGOSdqW58qMvuXRX2N0e",
+        "title": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+        "file_name": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/12AK_ju49ayYZaGOSdqW58qMvuXRX2N0e/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "12AK_ju49ayYZaGOSdqW58qMvuXRX2N0e",
+          "title": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+          "file_name": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/12AK_ju49ayYZaGOSdqW58qMvuXRX2N0e/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_15_memory_first_versus_auto_prefill.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_15_memory_first_versus_auto_prefill.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "16XxFSU3AEvVKmMC-mIloiibKlifEc08T",
+        "title": "slide_15_memory_first_versus_auto_prefill.pdf",
+        "file_name": "slide_15_memory_first_versus_auto_prefill.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/16XxFSU3AEvVKmMC-mIloiibKlifEc08T/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "16XxFSU3AEvVKmMC-mIloiibKlifEc08T",
+          "title": "slide_15_memory_first_versus_auto_prefill.pdf",
+          "file_name": "slide_15_memory_first_versus_auto_prefill.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/16XxFSU3AEvVKmMC-mIloiibKlifEc08T/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1_W4x0c3RbsmFh5YbUBrPig7Ijm8QwlEV",
+        "title": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+        "file_name": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1_W4x0c3RbsmFh5YbUBrPig7Ijm8QwlEV/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1_W4x0c3RbsmFh5YbUBrPig7Ijm8QwlEV",
+          "title": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+          "file_name": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1_W4x0c3RbsmFh5YbUBrPig7Ijm8QwlEV/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1gIVg7jJEyCRQBRIZoYe2p1tm3_oncRiQ",
+        "title": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+        "file_name": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1gIVg7jJEyCRQBRIZoYe2p1tm3_oncRiQ/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1gIVg7jJEyCRQBRIZoYe2p1tm3_oncRiQ",
+          "title": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+          "file_name": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1gIVg7jJEyCRQBRIZoYe2p1tm3_oncRiQ/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1qPTiplZIAftAq9B-sHWu2gc9pQfF10eq",
+        "title": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+        "file_name": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1qPTiplZIAftAq9B-sHWu2gc9pQfF10eq/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1qPTiplZIAftAq9B-sHWu2gc9pQfF10eq",
+          "title": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+          "file_name": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1qPTiplZIAftAq9B-sHWu2gc9pQfF10eq/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1LsxlbhqL_J6nOgXLxBogV9vVoeFo26eZ",
+        "title": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+        "file_name": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1LsxlbhqL_J6nOgXLxBogV9vVoeFo26eZ/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1LsxlbhqL_J6nOgXLxBogV9vVoeFo26eZ",
+          "title": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+          "file_name": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1LsxlbhqL_J6nOgXLxBogV9vVoeFo26eZ/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1u8LWbN_9pHaWaq2FznSINQ7xGmc6ulmP",
+        "title": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+        "file_name": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1u8LWbN_9pHaWaq2FznSINQ7xGmc6ulmP/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1u8LWbN_9pHaWaq2FznSINQ7xGmc6ulmP",
+          "title": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+          "file_name": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1u8LWbN_9pHaWaq2FznSINQ7xGmc6ulmP/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "18DpV2g9x-rLAuqZiJUDQow7GBJs3XTR8",
+        "title": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+        "file_name": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/18DpV2g9x-rLAuqZiJUDQow7GBJs3XTR8/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "18DpV2g9x-rLAuqZiJUDQow7GBJs3XTR8",
+          "title": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+          "file_name": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/18DpV2g9x-rLAuqZiJUDQow7GBJs3XTR8/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1X6wHBe9sljiKLvP2eFxSu5yTiHhSBZGh",
+        "title": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+        "file_name": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1X6wHBe9sljiKLvP2eFxSu5yTiHhSBZGh/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1X6wHBe9sljiKLvP2eFxSu5yTiHhSBZGh",
+          "title": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+          "file_name": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1X6wHBe9sljiKLvP2eFxSu5yTiHhSBZGh/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1jjKd1ppEK9lAWYZJiN6Yzh1xRE5j74jp",
+        "title": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+        "file_name": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1jjKd1ppEK9lAWYZJiN6Yzh1xRE5j74jp/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1jjKd1ppEK9lAWYZJiN6Yzh1xRE5j74jp",
+          "title": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+          "file_name": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1jjKd1ppEK9lAWYZJiN6Yzh1xRE5j74jp/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1g_Y9UdLk_8-KY_zS-5Uf4hUsZZotBkro",
+        "title": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+        "file_name": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1g_Y9UdLk_8-KY_zS-5Uf4hUsZZotBkro/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1g_Y9UdLk_8-KY_zS-5Uf4hUsZZotBkro",
+          "title": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+          "file_name": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1g_Y9UdLk_8-KY_zS-5Uf4hUsZZotBkro/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1shnJgpD8ma4pIsAJq7bkIzxWgp4wXBVy",
+        "title": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+        "file_name": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1shnJgpD8ma4pIsAJq7bkIzxWgp4wXBVy/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1shnJgpD8ma4pIsAJq7bkIzxWgp4wXBVy",
+          "title": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+          "file_name": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1shnJgpD8ma4pIsAJq7bkIzxWgp4wXBVy/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_28_new_data_placement_features.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_28_new_data_placement_features.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1lbwHpjYkX88IWvL2PgDW9mkBd_8mhX0g",
+        "title": "slide_28_new_data_placement_features.pdf",
+        "file_name": "slide_28_new_data_placement_features.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1lbwHpjYkX88IWvL2PgDW9mkBd_8mhX0g/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1lbwHpjYkX88IWvL2PgDW9mkBd_8mhX0g",
+          "title": "slide_28_new_data_placement_features.pdf",
+          "file_name": "slide_28_new_data_placement_features.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1lbwHpjYkX88IWvL2PgDW9mkBd_8mhX0g/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_29_activation_residency_dram_or_l1.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_29_activation_residency_dram_or_l1.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1pasdGlMoZptOKG70789gIvbg1qvHrHKs",
+        "title": "slide_29_activation_residency_dram_or_l1.pdf",
+        "file_name": "slide_29_activation_residency_dram_or_l1.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1pasdGlMoZptOKG70789gIvbg1qvHrHKs/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1pasdGlMoZptOKG70789gIvbg1qvHrHKs",
+          "title": "slide_29_activation_residency_dram_or_l1.pdf",
+          "file_name": "slide_29_activation_residency_dram_or_l1.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1pasdGlMoZptOKG70789gIvbg1qvHrHKs/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1wXhlbHjiQlFc1bUQdED23X1Rm74M28M7",
+        "title": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+        "file_name": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1wXhlbHjiQlFc1bUQdED23X1Rm74M28M7/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1wXhlbHjiQlFc1bUQdED23X1Rm74M28M7",
+          "title": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+          "file_name": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1wXhlbHjiQlFc1bUQdED23X1Rm74M28M7/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1B_wMBY13ATICYmaBhaatpMDdR0vjebvA",
+        "title": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+        "file_name": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1B_wMBY13ATICYmaBhaatpMDdR0vjebvA/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1B_wMBY13ATICYmaBhaatpMDdR0vjebvA",
+          "title": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+          "file_name": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1B_wMBY13ATICYmaBhaatpMDdR0vjebvA/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_32_why_is_core_sharded_mlp_slower.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1ndc2MxxerEMWD0mxMj5vLXuBHwQW2nhU",
+        "title": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+        "file_name": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1ndc2MxxerEMWD0mxMj5vLXuBHwQW2nhU/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1ndc2MxxerEMWD0mxMj5vLXuBHwQW2nhU",
+          "title": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+          "file_name": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1ndc2MxxerEMWD0mxMj5vLXuBHwQW2nhU/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1FegmzN2qLRlOEGqMt0wTUOmhgSKlrge3",
+        "title": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+        "file_name": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1FegmzN2qLRlOEGqMt0wTUOmhgSKlrge3/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1FegmzN2qLRlOEGqMt0wTUOmhgSKlrge3",
+          "title": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+          "file_name": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1FegmzN2qLRlOEGqMt0wTUOmhgSKlrge3/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_34_takeaways_and_next_steps.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_34_takeaways_and_next_steps.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1qEJaqFkMN-tU0WkVHK0LEz1XOdfZvxDh",
+        "title": "slide_34_takeaways_and_next_steps.pdf",
+        "file_name": "slide_34_takeaways_and_next_steps.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1qEJaqFkMN-tU0WkVHK0LEz1XOdfZvxDh/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1qEJaqFkMN-tU0WkVHK0LEz1XOdfZvxDh",
+          "title": "slide_34_takeaways_and_next_steps.pdf",
+          "file_name": "slide_34_takeaways_and_next_steps.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1qEJaqFkMN-tU0WkVHK0LEz1XOdfZvxDh/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "14d1UWiPm_jK7pxqeNMabq2KE11se48bd",
+        "title": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+        "file_name": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/14d1UWiPm_jK7pxqeNMabq2KE11se48bd/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "14d1UWiPm_jK7pxqeNMabq2KE11se48bd",
+          "title": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+          "file_name": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/14d1UWiPm_jK7pxqeNMabq2KE11se48bd/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1xkFKjgjFHiGijRPj3wqfu4rQo2dD22yL",
+        "title": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+        "file_name": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1xkFKjgjFHiGijRPj3wqfu4rQo2dD22yL/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1xkFKjgjFHiGijRPj3wqfu4rQo2dD22yL",
+          "title": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+          "file_name": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1xkFKjgjFHiGijRPj3wqfu4rQo2dD22yL/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "14nf_-yZbDKPpmn2Uo2MSzr8OG0S3R5Oo",
+        "title": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+        "file_name": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/14nf_-yZbDKPpmn2Uo2MSzr8OG0S3R5Oo/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "14nf_-yZbDKPpmn2Uo2MSzr8OG0S3R5Oo",
+          "title": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+          "file_name": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/14nf_-yZbDKPpmn2Uo2MSzr8OG0S3R5Oo/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_39_long_context_calibrated_auto_selections.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_39_long_context_calibrated_auto_selections.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1Aq8ahma3UKxm6McHxoGm5JpeJdCNsePf",
+        "title": "slide_39_long_context_calibrated_auto_selections.pdf",
+        "file_name": "slide_39_long_context_calibrated_auto_selections.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Aq8ahma3UKxm6McHxoGm5JpeJdCNsePf/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1Aq8ahma3UKxm6McHxoGm5JpeJdCNsePf",
+          "title": "slide_39_long_context_calibrated_auto_selections.pdf",
+          "file_name": "slide_39_long_context_calibrated_auto_selections.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1Aq8ahma3UKxm6McHxoGm5JpeJdCNsePf/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1sKeb7c3yPkpn6_1wK4bLo02R_j7I4fMN",
+        "title": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+        "file_name": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1sKeb7c3yPkpn6_1wK4bLo02R_j7I4fMN/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1sKeb7c3yPkpn6_1wK4bLo02R_j7I4fMN",
+          "title": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+          "file_name": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1sKeb7c3yPkpn6_1wK4bLo02R_j7I4fMN/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1tunp0Nsaxzoxyzrjbu53W51YHcZoXac9",
+        "title": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+        "file_name": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1tunp0Nsaxzoxyzrjbu53W51YHcZoXac9/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1tunp0Nsaxzoxyzrjbu53W51YHcZoXac9",
+          "title": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+          "file_name": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1tunp0Nsaxzoxyzrjbu53W51YHcZoXac9/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1S-g2RW-D0SQ-b81qKtRZ1lZptrcDBNRm",
+        "title": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+        "file_name": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1S-g2RW-D0SQ-b81qKtRZ1lZptrcDBNRm/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1S-g2RW-D0SQ-b81qKtRZ1lZptrcDBNRm",
+          "title": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+          "file_name": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1S-g2RW-D0SQ-b81qKtRZ1lZptrcDBNRm/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "13BcM_T2ZglwS10g8fuULQ4P-x2Qr28zt",
+        "title": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+        "file_name": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/13BcM_T2ZglwS10g8fuULQ4P-x2Qr28zt/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "13BcM_T2ZglwS10g8fuULQ4P-x2Qr28zt",
+          "title": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+          "file_name": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/13BcM_T2ZglwS10g8fuULQ4P-x2Qr28zt/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1cA5_FFJ0e2yTTZcZVmhnsEmWRaPyHVcG",
+        "title": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+        "file_name": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1cA5_FFJ0e2yTTZcZVmhnsEmWRaPyHVcG/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1cA5_FFJ0e2yTTZcZVmhnsEmWRaPyHVcG",
+          "title": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+          "file_name": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1cA5_FFJ0e2yTTZcZVmhnsEmWRaPyHVcG/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1shbMFVyT0-wIt1NmMGxFXcaIzGmeDFeN",
+        "title": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+        "file_name": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1shbMFVyT0-wIt1NmMGxFXcaIzGmeDFeN/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1shbMFVyT0-wIt1NmMGxFXcaIzGmeDFeN",
+          "title": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+          "file_name": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1shbMFVyT0-wIt1NmMGxFXcaIzGmeDFeN/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1Jn1cUgS5gVGBR0ikInTONVbeugDOQb9n",
+        "title": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+        "file_name": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1Jn1cUgS5gVGBR0ikInTONVbeugDOQb9n/view?usp=drivesdk",
+        "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1Jn1cUgS5gVGBR0ikInTONVbeugDOQb9n",
+          "title": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+          "file_name": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1Jn1cUgS5gVGBR0ikInTONVbeugDOQb9n/view?usp=drivesdk",
+          "parent_id": "11z3MjXbCoVjVGqLyujCjcBZirMAAGWrG"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-accuracy-refinement-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-accuracy-refinement-results.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1LQ83HNWwyzRegSg-5Q2-9ugNBm77T9VJ",
+        "title": "data_placement_mlp-accuracy-refinement-results.json",
+        "file_name": "data_placement_mlp-accuracy-refinement-results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1LQ83HNWwyzRegSg-5Q2-9ugNBm77T9VJ/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1LQ83HNWwyzRegSg-5Q2-9ugNBm77T9VJ",
+          "title": "data_placement_mlp-accuracy-refinement-results.json",
+          "file_name": "data_placement_mlp-accuracy-refinement-results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1LQ83HNWwyzRegSg-5Q2-9ugNBm77T9VJ/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-context-calibration-audit.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-context-calibration-audit.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1jrTl-rTN8XmelVlrygMAoSl7kg61N-0z",
+        "title": "data_placement_mlp-context-calibration-audit.json",
+        "file_name": "data_placement_mlp-context-calibration-audit.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1jrTl-rTN8XmelVlrygMAoSl7kg61N-0z/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1jrTl-rTN8XmelVlrygMAoSl7kg61N-0z",
+          "title": "data_placement_mlp-context-calibration-audit.json",
+          "file_name": "data_placement_mlp-context-calibration-audit.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1jrTl-rTN8XmelVlrygMAoSl7kg61N-0z/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-context-calibration-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-context-calibration-results.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1X1LErWBu8q8anTCaG3ef72ep1Uxv0v19",
+        "title": "data_placement_mlp-context-calibration-results.json",
+        "file_name": "data_placement_mlp-context-calibration-results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1X1LErWBu8q8anTCaG3ef72ep1Uxv0v19/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1X1LErWBu8q8anTCaG3ef72ep1Uxv0v19",
+          "title": "data_placement_mlp-context-calibration-results.json",
+          "file_name": "data_placement_mlp-context-calibration-results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1X1LErWBu8q8anTCaG3ef72ep1Uxv0v19/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-stage-profile-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-stage-profile-results.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "15ySaiftCtiRhSW4ylF2k38JnIbf6LinV",
+        "title": "data_placement_mlp-stage-profile-results.json",
+        "file_name": "data_placement_mlp-stage-profile-results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/15ySaiftCtiRhSW4ylF2k38JnIbf6LinV/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "15ySaiftCtiRhSW4ylF2k38JnIbf6LinV",
+          "title": "data_placement_mlp-stage-profile-results.json",
+          "file_name": "data_placement_mlp-stage-profile-results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/15ySaiftCtiRhSW4ylF2k38JnIbf6LinV/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-study-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-study-results.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "12DXTeUN5a-4YkvBBHTZQuq8SMK1QSdGK",
+        "title": "data_placement_mlp-study-results.json",
+        "file_name": "data_placement_mlp-study-results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/12DXTeUN5a-4YkvBBHTZQuq8SMK1QSdGK/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "12DXTeUN5a-4YkvBBHTZQuq8SMK1QSdGK",
+          "title": "data_placement_mlp-study-results.json",
+          "file_name": "data_placement_mlp-study-results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/12DXTeUN5a-4YkvBBHTZQuq8SMK1QSdGK/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen-results.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1aDINeMoBD-vvevhygWzDQ0xlwZyHAMXj",
+        "title": "data_placement_qwen-results.json",
+        "file_name": "data_placement_qwen-results.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1aDINeMoBD-vvevhygWzDQ0xlwZyHAMXj/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1aDINeMoBD-vvevhygWzDQ0xlwZyHAMXj",
+          "title": "data_placement_qwen-results.json",
+          "file_name": "data_placement_qwen-results.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1aDINeMoBD-vvevhygWzDQ0xlwZyHAMXj/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen_runs.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen_runs.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1fLg7PpoYcRJWuxHt8f3U0fKcgEWjyPel",
+        "title": "data_placement_qwen_runs.csv",
+        "file_name": "data_placement_qwen_runs.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1fLg7PpoYcRJWuxHt8f3U0fKcgEWjyPel/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1fLg7PpoYcRJWuxHt8f3U0fKcgEWjyPel",
+          "title": "data_placement_qwen_runs.csv",
+          "file_name": "data_placement_qwen_runs.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1fLg7PpoYcRJWuxHt8f3U0fKcgEWjyPel/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen_summary.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen_summary.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1f24HIK-ZYwhKtEcg3E-oKO4KBePqvmq_",
+        "title": "data_placement_qwen_summary.csv",
+        "file_name": "data_placement_qwen_summary.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1f24HIK-ZYwhKtEcg3E-oKO4KBePqvmq_/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1f24HIK-ZYwhKtEcg3E-oKO4KBePqvmq_",
+          "title": "data_placement_qwen_summary.csv",
+          "file_name": "data_placement_qwen_summary.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1f24HIK-ZYwhKtEcg3E-oKO4KBePqvmq_/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/default_sampling_mesh_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "default_sampling_mesh_plotted_values.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "14arCh8nloWSUp8ityHslrOoClWsPU2gV",
+        "title": "default_sampling_mesh_plotted_values.json",
+        "file_name": "default_sampling_mesh_plotted_values.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/14arCh8nloWSUp8ityHslrOoClWsPU2gV/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "14arCh8nloWSUp8ityHslrOoClWsPU2gV",
+          "title": "default_sampling_mesh_plotted_values.json",
+          "file_name": "default_sampling_mesh_plotted_values.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/14arCh8nloWSUp8ityHslrOoClWsPU2gV/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_auto.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1pp5AakUt1TnIvK5i58tlN1g8c0j8I_rY",
+        "title": "dp_auto.csv",
+        "file_name": "dp_auto.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1pp5AakUt1TnIvK5i58tlN1g8c0j8I_rY/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1pp5AakUt1TnIvK5i58tlN1g8c0j8I_rY",
+          "title": "dp_auto.csv",
+          "file_name": "dp_auto.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1pp5AakUt1TnIvK5i58tlN1g8c0j8I_rY/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_candidate_plot_values.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_candidate_plot_values.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1S4SAEZA9PsZHM3b3qUsT9f7Bi7lzyj4H",
+        "title": "dp_candidate_plot_values.csv",
+        "file_name": "dp_candidate_plot_values.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1S4SAEZA9PsZHM3b3qUsT9f7Bi7lzyj4H/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1S4SAEZA9PsZHM3b3qUsT9f7Bi7lzyj4H",
+          "title": "dp_candidate_plot_values.csv",
+          "file_name": "dp_candidate_plot_values.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1S4SAEZA9PsZHM3b3qUsT9f7Bi7lzyj4H/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_fixed_global.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_fixed_global.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "12GcpmVOzbxTvmDEdiOUMH3bkw06DtPFe",
+        "title": "dp_fixed_global.csv",
+        "file_name": "dp_fixed_global.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/12GcpmVOzbxTvmDEdiOUMH3bkw06DtPFe/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "12GcpmVOzbxTvmDEdiOUMH3bkw06DtPFe",
+          "title": "dp_fixed_global.csv",
+          "file_name": "dp_fixed_global.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/12GcpmVOzbxTvmDEdiOUMH3bkw06DtPFe/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_reference.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_reference.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1vRYQPszK6NR_cDtfGbXV32WriOwy5J6n",
+        "title": "dp_reference.csv",
+        "file_name": "dp_reference.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1vRYQPszK6NR_cDtfGbXV32WriOwy5J6n/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1vRYQPszK6NR_cDtfGbXV32WriOwy5J6n",
+          "title": "dp_reference.csv",
+          "file_name": "dp_reference.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1vRYQPszK6NR_cDtfGbXV32WriOwy5J6n/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/heuristic_followups.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "heuristic_followups.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1IROylrJOzNNrjNTDdChKWN3G73oUOWEG",
+        "title": "heuristic_followups.csv",
+        "file_name": "heuristic_followups.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1IROylrJOzNNrjNTDdChKWN3G73oUOWEG/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1IROylrJOzNNrjNTDdChKWN3G73oUOWEG",
+          "title": "heuristic_followups.csv",
+          "file_name": "heuristic_followups.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1IROylrJOzNNrjNTDdChKWN3G73oUOWEG/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/heuristic_mesh_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "heuristic_mesh_plotted_values.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1thFMcre2O534KhoS5p_qXIdZmo3x3H0b",
+        "title": "heuristic_mesh_plotted_values.json",
+        "file_name": "heuristic_mesh_plotted_values.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1thFMcre2O534KhoS5p_qXIdZmo3x3H0b/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1thFMcre2O534KhoS5p_qXIdZmo3x3H0b",
+          "title": "heuristic_mesh_plotted_values.json",
+          "file_name": "heuristic_mesh_plotted_values.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1thFMcre2O534KhoS5p_qXIdZmo3x3H0b/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/kv_cache_model_details.json",
+    "folder": "Data_CSV_JSON",
+    "name": "kv_cache_model_details.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "15fDo7iivbpM3opM_7vnOV41h9UtnT0AD",
+        "title": "kv_cache_model_details.json",
+        "file_name": "kv_cache_model_details.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/15fDo7iivbpM3opM_7vnOV41h9UtnT0AD/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "15fDo7iivbpM3opM_7vnOV41h9UtnT0AD",
+          "title": "kv_cache_model_details.json",
+          "file_name": "kv_cache_model_details.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/15fDo7iivbpM3opM_7vnOV41h9UtnT0AD/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/kv_cache_sizes.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "kv_cache_sizes.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1HRMhg9zufoQ8D571c02Mfl0Td6snV4-5",
+        "title": "kv_cache_sizes.csv",
+        "file_name": "kv_cache_sizes.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1HRMhg9zufoQ8D571c02Mfl0Td6snV4-5/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1HRMhg9zufoQ8D571c02Mfl0Td6snV4-5",
+          "title": "kv_cache_sizes.csv",
+          "file_name": "kv_cache_sizes.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1HRMhg9zufoQ8D571c02Mfl0Td6snV4-5/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/llama1b_max_tp_2x2_and_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "llama1b_max_tp_2x2_and_auto.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1oiWI8NgTbLAUZDgFkACwILRgfvcI4HSw",
+        "title": "llama1b_max_tp_2x2_and_auto.csv",
+        "file_name": "llama1b_max_tp_2x2_and_auto.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1oiWI8NgTbLAUZDgFkACwILRgfvcI4HSw/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1oiWI8NgTbLAUZDgFkACwILRgfvcI4HSw",
+          "title": "llama1b_max_tp_2x2_and_auto.csv",
+          "file_name": "llama1b_max_tp_2x2_and_auto.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1oiWI8NgTbLAUZDgFkACwILRgfvcI4HSw/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_mesh_comparisons.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_mesh_comparisons.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "18iF8RBKCFM3Suv5e6WXD_trbGHa_7qtq",
+        "title": "long_context_mesh_comparisons.csv",
+        "file_name": "long_context_mesh_comparisons.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/18iF8RBKCFM3Suv5e6WXD_trbGHa_7qtq/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "18iF8RBKCFM3Suv5e6WXD_trbGHa_7qtq",
+          "title": "long_context_mesh_comparisons.csv",
+          "file_name": "long_context_mesh_comparisons.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/18iF8RBKCFM3Suv5e6WXD_trbGHa_7qtq/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_original.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_original.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1GBGIz9j5KGdthIk338oy3uKTfvtUP4HC",
+        "title": "long_context_original.csv",
+        "file_name": "long_context_original.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1GBGIz9j5KGdthIk338oy3uKTfvtUP4HC/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1GBGIz9j5KGdthIk338oy3uKTfvtUP4HC",
+          "title": "long_context_original.csv",
+          "file_name": "long_context_original.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1GBGIz9j5KGdthIk338oy3uKTfvtUP4HC/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_summary.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_summary.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1rkDpzADJ7Vp0dp9mUrOaoTZUu6faKOZU",
+        "title": "long_context_summary.csv",
+        "file_name": "long_context_summary.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1rkDpzADJ7Vp0dp9mUrOaoTZUu6faKOZU/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1rkDpzADJ7Vp0dp9mUrOaoTZUu6faKOZU",
+          "title": "long_context_summary.csv",
+          "file_name": "long_context_summary.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1rkDpzADJ7Vp0dp9mUrOaoTZUu6faKOZU/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1JNAWYtDEfKbVIOEKQydWQd7uvhqy6MZ8",
+        "title": "max_tp_1x4.csv",
+        "file_name": "max_tp_1x4.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1JNAWYtDEfKbVIOEKQydWQd7uvhqy6MZ8/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1JNAWYtDEfKbVIOEKQydWQd7uvhqy6MZ8",
+          "title": "max_tp_1x4.csv",
+          "file_name": "max_tp_1x4.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1JNAWYtDEfKbVIOEKQydWQd7uvhqy6MZ8/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_plotted_values.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1lbfbFUfmBWbFYJBopPBijEN3DWbZcy_a",
+        "title": "max_tp_1x4_plotted_values.json",
+        "file_name": "max_tp_1x4_plotted_values.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1lbfbFUfmBWbFYJBopPBijEN3DWbZcy_a/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1lbfbFUfmBWbFYJBopPBijEN3DWbZcy_a",
+          "title": "max_tp_1x4_plotted_values.json",
+          "file_name": "max_tp_1x4_plotted_values.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1lbfbFUfmBWbFYJBopPBijEN3DWbZcy_a/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_previous_matched.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_previous_matched.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1UrEHTgKg4U43YieiDIz_HrnVATWuU9Hy",
+        "title": "max_tp_1x4_previous_matched.json",
+        "file_name": "max_tp_1x4_previous_matched.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1UrEHTgKg4U43YieiDIz_HrnVATWuU9Hy/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1UrEHTgKg4U43YieiDIz_HrnVATWuU9Hy",
+          "title": "max_tp_1x4_previous_matched.json",
+          "file_name": "max_tp_1x4_previous_matched.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1UrEHTgKg4U43YieiDIz_HrnVATWuU9Hy/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_summary.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_summary.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "10HmVQXw-lVWZnKPVcW34EwtFeG2C8TvJ",
+        "title": "max_tp_1x4_summary.json",
+        "file_name": "max_tp_1x4_summary.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/10HmVQXw-lVWZnKPVcW34EwtFeG2C8TvJ/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "10HmVQXw-lVWZnKPVcW34EwtFeG2C8TvJ",
+          "title": "max_tp_1x4_summary.json",
+          "file_name": "max_tp_1x4_summary.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/10HmVQXw-lVWZnKPVcW34EwtFeG2C8TvJ/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_2x2_and_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_2x2_and_auto.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1Z9NDPhLVCppiC-KMMK2vZppapePgXIij",
+        "title": "max_tp_2x2_and_auto.csv",
+        "file_name": "max_tp_2x2_and_auto.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1Z9NDPhLVCppiC-KMMK2vZppapePgXIij/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1Z9NDPhLVCppiC-KMMK2vZppapePgXIij",
+          "title": "max_tp_2x2_and_auto.csv",
+          "file_name": "max_tp_2x2_and_auto.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1Z9NDPhLVCppiC-KMMK2vZppapePgXIij/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_vs_auto_plot_input.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_vs_auto_plot_input.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1wtXK9V1lQhI4bWeN2VJf56yxOQOSZh_P",
+        "title": "max_tp_vs_auto_plot_input.csv",
+        "file_name": "max_tp_vs_auto_plot_input.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1wtXK9V1lQhI4bWeN2VJf56yxOQOSZh_P/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1wtXK9V1lQhI4bWeN2VJf56yxOQOSZh_P",
+          "title": "max_tp_vs_auto_plot_input.csv",
+          "file_name": "max_tp_vs_auto_plot_input.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1wtXK9V1lQhI4bWeN2VJf56yxOQOSZh_P/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/memory_first_original.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "memory_first_original.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1g5SvI6Jc8HBlDwzMDX5_SQNOY-mIbfWD",
+        "title": "memory_first_original.csv",
+        "file_name": "memory_first_original.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1g5SvI6Jc8HBlDwzMDX5_SQNOY-mIbfWD/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1g5SvI6Jc8HBlDwzMDX5_SQNOY-mIbfWD",
+          "title": "memory_first_original.csv",
+          "file_name": "memory_first_original.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1g5SvI6Jc8HBlDwzMDX5_SQNOY-mIbfWD/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/memory_first_vs_auto_plot_input.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "memory_first_vs_auto_plot_input.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1Q8sHbhsKJmmzlwmyjhoSUN39imxmsWZu",
+        "title": "memory_first_vs_auto_plot_input.csv",
+        "file_name": "memory_first_vs_auto_plot_input.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1Q8sHbhsKJmmzlwmyjhoSUN39imxmsWZu/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1Q8sHbhsKJmmzlwmyjhoSUN39imxmsWZu",
+          "title": "memory_first_vs_auto_plot_input.csv",
+          "file_name": "memory_first_vs_auto_plot_input.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1Q8sHbhsKJmmzlwmyjhoSUN39imxmsWZu/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_original_default_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_original_default_auto.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1MuJnR8UxsOMBlGYqm5W1OQMJwtskIPtS",
+        "title": "qwen_original_default_auto.csv",
+        "file_name": "qwen_original_default_auto.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1MuJnR8UxsOMBlGYqm5W1OQMJwtskIPtS/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1MuJnR8UxsOMBlGYqm5W1OQMJwtskIPtS",
+          "title": "qwen_original_default_auto.csv",
+          "file_name": "qwen_original_default_auto.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1MuJnR8UxsOMBlGYqm5W1OQMJwtskIPtS/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_original_default_reference.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_original_default_reference.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1eClX-NO36tSstqJpps662WChPcfu85fs",
+        "title": "qwen_original_default_reference.csv",
+        "file_name": "qwen_original_default_reference.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1eClX-NO36tSstqJpps662WChPcfu85fs/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1eClX-NO36tSstqJpps662WChPcfu85fs",
+          "title": "qwen_original_default_reference.csv",
+          "file_name": "qwen_original_default_reference.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1eClX-NO36tSstqJpps662WChPcfu85fs/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_phase_calibrated.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_phase_calibrated.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1tse0INrJMbdnR6Sf9p7FK2VAmEe9Wf6i",
+        "title": "qwen_phase_calibrated.csv",
+        "file_name": "qwen_phase_calibrated.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1tse0INrJMbdnR6Sf9p7FK2VAmEe9Wf6i/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1tse0INrJMbdnR6Sf9p7FK2VAmEe9Wf6i",
+          "title": "qwen_phase_calibrated.csv",
+          "file_name": "qwen_phase_calibrated.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1tse0INrJMbdnR6Sf9p7FK2VAmEe9Wf6i/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_phase_validation.json",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_phase_validation.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1wMdQs67oCnG4012FxhM7eJYQvrt7r0Me",
+        "title": "qwen_phase_validation.json",
+        "file_name": "qwen_phase_validation.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1wMdQs67oCnG4012FxhM7eJYQvrt7r0Me/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1wMdQs67oCnG4012FxhM7eJYQvrt7r0Me",
+          "title": "qwen_phase_validation.json",
+          "file_name": "qwen_phase_validation.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1wMdQs67oCnG4012FxhM7eJYQvrt7r0Me/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_dp.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_dp.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1J2mmopKXcj6f2Reui2ZrrPjg_OITea3x",
+        "title": "qwen_revised_dp.csv",
+        "file_name": "qwen_revised_dp.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1J2mmopKXcj6f2Reui2ZrrPjg_OITea3x/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1J2mmopKXcj6f2Reui2ZrrPjg_OITea3x",
+          "title": "qwen_revised_dp.csv",
+          "file_name": "qwen_revised_dp.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1J2mmopKXcj6f2Reui2ZrrPjg_OITea3x/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_dp_validation.json",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_dp_validation.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1blpkwYndrGGc2g8gCcx1aijgg0tLSrMo",
+        "title": "qwen_revised_dp_validation.json",
+        "file_name": "qwen_revised_dp_validation.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1blpkwYndrGGc2g8gCcx1aijgg0tLSrMo/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1blpkwYndrGGc2g8gCcx1aijgg0tLSrMo",
+          "title": "qwen_revised_dp_validation.json",
+          "file_name": "qwen_revised_dp_validation.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1blpkwYndrGGc2g8gCcx1aijgg0tLSrMo/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_long_context.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_long_context.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1bYo2-Q-aBl6jcppQGRVP3TdZT2u5Lfm2",
+        "title": "qwen_revised_long_context.csv",
+        "file_name": "qwen_revised_long_context.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1bYo2-Q-aBl6jcppQGRVP3TdZT2u5Lfm2/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1bYo2-Q-aBl6jcppQGRVP3TdZT2u5Lfm2",
+          "title": "qwen_revised_long_context.csv",
+          "file_name": "qwen_revised_long_context.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1bYo2-Q-aBl6jcppQGRVP3TdZT2u5Lfm2/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/slide_22_table_2.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "slide_22_table_2.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1B47d93ysoj1qycJPDu7S21AVCyPEuTtG",
+        "title": "slide_22_table_2.csv",
+        "file_name": "slide_22_table_2.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1B47d93ysoj1qycJPDu7S21AVCyPEuTtG/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1B47d93ysoj1qycJPDu7S21AVCyPEuTtG",
+          "title": "slide_22_table_2.csv",
+          "file_name": "slide_22_table_2.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1B47d93ysoj1qycJPDu7S21AVCyPEuTtG/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/slide_39_table_2.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "slide_39_table_2.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1uM9Ye9bjgRrMGnarsj59nENejjoVhouv",
+        "title": "slide_39_table_2.csv",
+        "file_name": "slide_39_table_2.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1uM9Ye9bjgRrMGnarsj59nENejjoVhouv/view?usp=drivesdk",
+        "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1uM9Ye9bjgRrMGnarsj59nENejjoVhouv",
+          "title": "slide_39_table_2.csv",
+          "file_name": "slide_39_table_2.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1uM9Ye9bjgRrMGnarsj59nENejjoVhouv/view?usp=drivesdk",
+          "parent_id": "1ZuvJ1Qcg3VhNnzThcSXwSMArFtVuWrb7"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slide_index.csv",
+    "folder": "",
+    "name": "slide_index.csv",
+    "mime": "text/csv",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1kuPT6bS1z8hbmR-7iFjhpCSLtNhdoUTn",
+        "title": "slide_index.csv",
+        "file_name": "slide_index.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1kuPT6bS1z8hbmR-7iFjhpCSLtNhdoUTn/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1kuPT6bS1z8hbmR-7iFjhpCSLtNhdoUTn",
+          "title": "slide_index.csv",
+          "file_name": "slide_index.csv",
+          "mime_type": "text/csv",
+          "url": "https://drive.google.com/file/d/1kuPT6bS1z8hbmR-7iFjhpCSLtNhdoUTn/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/example_figure.tex",
+    "folder": "",
+    "name": "example_figure.tex",
+    "mime": "application/x-tex",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "11BfjBoTNSiksmBe_XmMfRxYvpGN0B3rC",
+        "title": "example_figure.tex",
+        "file_name": "example_figure.tex",
+        "mime_type": "application/x-tex",
+        "url": "https://drive.google.com/file/d/11BfjBoTNSiksmBe_XmMfRxYvpGN0B3rC/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "11BfjBoTNSiksmBe_XmMfRxYvpGN0B3rC",
+          "title": "example_figure.tex",
+          "file_name": "example_figure.tex",
+          "mime_type": "application/x-tex",
+          "url": "https://drive.google.com/file/d/11BfjBoTNSiksmBe_XmMfRxYvpGN0B3rC/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project.zip",
+    "folder": "",
+    "name": "overleaf_project.zip",
+    "mime": "application/zip",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1cMf1-IvK8Xx9vknga4hFttGf2LcuIUWR",
+        "title": "overleaf_project.zip",
+        "file_name": "overleaf_project.zip",
+        "mime_type": "application/zip",
+        "url": "https://drive.google.com/file/d/1cMf1-IvK8Xx9vknga4hFttGf2LcuIUWR/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1cMf1-IvK8Xx9vknga4hFttGf2LcuIUWR",
+          "title": "overleaf_project.zip",
+          "file_name": "overleaf_project.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/1cMf1-IvK8Xx9vknga4hFttGf2LcuIUWR/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/sources_and_provenance.zip",
+    "folder": "",
+    "name": "sources_and_provenance.zip",
+    "mime": "application/zip",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1jBlugnrZ-Bjf1Yj1zLBpX6nNYq8ll_uI",
+        "title": "sources_and_provenance.zip",
+        "file_name": "sources_and_provenance.zip",
+        "mime_type": "application/zip",
+        "url": "https://drive.google.com/file/d/1jBlugnrZ-Bjf1Yj1zLBpX6nNYq8ll_uI/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1jBlugnrZ-Bjf1Yj1zLBpX6nNYq8ll_uI",
+          "title": "sources_and_provenance.zip",
+          "file_name": "sources_and_provenance.zip",
+          "mime_type": "application/zip",
+          "url": "https://drive.google.com/file/d/1jBlugnrZ-Bjf1Yj1zLBpX6nNYq8ll_uI/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_preview.pdf",
+    "folder": "",
+    "name": "overleaf_preview.pdf",
+    "mime": "application/pdf",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1HNcVTrKuY1rJRrepRy2elWwqWEJbzh3d",
+        "title": "overleaf_preview.pdf",
+        "file_name": "overleaf_preview.pdf",
+        "mime_type": "application/pdf",
+        "url": "https://drive.google.com/file/d/1HNcVTrKuY1rJRrepRy2elWwqWEJbzh3d/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1HNcVTrKuY1rJRrepRy2elWwqWEJbzh3d",
+          "title": "overleaf_preview.pdf",
+          "file_name": "overleaf_preview.pdf",
+          "mime_type": "application/pdf",
+          "url": "https://drive.google.com/file/d/1HNcVTrKuY1rJRrepRy2elWwqWEJbzh3d/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/verification.json",
+    "folder": "",
+    "name": "verification.json",
+    "mime": "application/json",
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1EPXtuiucLvQJ9zJPRex81GUI7Ak_Sk7G",
+        "title": "verification.json",
+        "file_name": "verification.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1EPXtuiucLvQJ9zJPRex81GUI7Ak_Sk7G/view?usp=drivesdk",
+        "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX",
+        "structuredContent": {
+          "accepted_input": "file_uri",
+          "success": true,
+          "id": "1EPXtuiucLvQJ9zJPRex81GUI7Ak_Sk7G",
+          "title": "verification.json",
+          "file_name": "verification.json",
+          "mime_type": "application/json",
+          "url": "https://drive.google.com/file/d/1EPXtuiucLvQJ9zJPRex81GUI7Ak_Sk7G/view?usp=drivesdk",
+          "parent_id": "1dbC3cjtcI1ujYEqT2c-TsVYPScbCSiIX"
+        }
+      },
+      "isError": false
+    }
+  }
+]

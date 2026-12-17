@@ -1,0 +1,822 @@
+[
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T07:10:07.309718+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T07:20:24.675107+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T07:20:24.675351+00:00",
+    "status": "running"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:20:39.543098+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:20:43.048946+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:20:43.049272+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:27:23.931094+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:27:23.931357+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:27:24.036478+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:27:24.036694+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:44:11.412709+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:44:11.413020+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:44:33.520518+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:44:33.520795+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:44:33.550206+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-1.5B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal"
+    ],
+    "start_utc": "2026-11-02T17:44:33.550453+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:44:38.933041+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:44:38.933404+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:50:14.591450+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:50:14.591741+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:59:06.112297+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:59:06.112680+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T17:59:06.225526+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T17:59:06.225836+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T18:07:23.222940+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T18:07:23.223377+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T18:07:34.021479+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T18:07:34.022009+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T18:07:34.059328+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-7B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal",
+      "--cache-dir",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt2/qwen7b-interleaved/tensor-cache",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T18:07:34.059605+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T18:07:44.615125+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T18:07:44.615551+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T18:38:12.515879+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T18:38:12.516299+00:00",
+    "status": "running"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:27.227965+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:30.761282+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:30.761591+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:30.826010+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:30.826375+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:30.941348+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:30.941727+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:31.246125+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:31.246624+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:31.279319+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:31.279536+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:31.311917+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-1.5B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal"
+    ],
+    "start_utc": "2026-11-02T19:57:31.312173+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:31.345937+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:31.346207+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.228689+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:34.229036+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.289141+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:34.289393+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.398953+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:34.399383+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.698433+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T19:57:34.699018+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.731934+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T19:57:34.732240+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.762586+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-7B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal",
+      "--cache-dir",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt2/qwen7b-interleaved/tensor-cache",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T19:57:34.762728+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:34.795300+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T19:57:34.795575+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T19:57:41.180324+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T19:57:41.180681+00:00",
+    "status": "running"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:54.532617+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.403258+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.403582+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.463811+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.464206+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.581914+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.582445+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.896899+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.897429+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.931124+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.931550+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.964005+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-1.5B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal"
+    ],
+    "start_utc": "2026-11-02T22:39:58.964364+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:39:58.998230+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:39:58.998413+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:02.422957+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:40:02.423357+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:02.485724+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:40:02.486116+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:02.604201+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:40:02.604825+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:02.937620+00:00"
+  },
+  {
+    "study": "qwen15-interleaved",
+    "stage": "smoke",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "smoke",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved"
+    ],
+    "start_utc": "2026-11-02T22:40:02.938074+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:02.971508+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "plan",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "plan",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T22:40:02.972111+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:03.004376+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "probe",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "probe",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded",
+      "--checkpoint",
+      "/home/corey/models/Qwen2.5-7B",
+      "--python",
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "--runtime-root",
+      "/home/abhi/tt-metal",
+      "--cache-dir",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt2/qwen7b-interleaved/tensor-cache",
+      "--include-shards"
+    ],
+    "start_utc": "2026-11-02T22:40:03.004812+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:03.041220+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T22:40:03.041686+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:40:09.962976+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T22:40:09.963391+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:43:25.139883+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "fit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "fit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T22:43:25.140487+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T22:43:25.396805+00:00"
+  },
+  {
+    "study": "qwen7b-expanded",
+    "stage": "validate",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "validate",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-expanded"
+    ],
+    "start_utc": "2026-11-02T22:43:25.397141+00:00",
+    "status": "running"
+  }
+]

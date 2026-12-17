@@ -1,0 +1,529 @@
+USER         PID STAT     ELAPSED COMMAND
+root           1 Ss    4-22:07:26 /sbin/init splash
+root           2 S     4-22:07:26 [kthreadd]
+root           3 S     4-22:07:26 [pool_workqueue_release]
+root           4 I<    4-22:07:26 [kworker/R-rcu_g]
+root           5 I<    4-22:07:26 [kworker/R-rcu_p]
+root           6 I<    4-22:07:26 [kworker/R-slub_]
+root           7 I<    4-22:07:26 [kworker/R-netns]
+root          10 I<    4-22:07:26 [kworker/0:0H-events_highpri]
+root          12 I<    4-22:07:26 [kworker/R-mm_pe]
+root          13 I     4-22:07:26 [rcu_tasks_kthread]
+root          14 I     4-22:07:26 [rcu_tasks_rude_kthread]
+root          15 I     4-22:07:26 [rcu_tasks_trace_kthread]
+root          16 S     4-22:07:26 [ksoftirqd/0]
+root          17 I     4-22:07:26 [rcu_preempt]
+root          18 S     4-22:07:26 [migration/0]
+root          19 S     4-22:07:26 [idle_inject/0]
+root          20 S     4-22:07:26 [cpuhp/0]
+root          21 S     4-22:07:26 [cpuhp/1]
+root          22 S     4-22:07:26 [idle_inject/1]
+root          23 S     4-22:07:26 [migration/1]
+root          24 S     4-22:07:26 [ksoftirqd/1]
+root          26 I<    4-22:07:26 [kworker/1:0H-events_highpri]
+root          27 S     4-22:07:26 [cpuhp/2]
+root          28 S     4-22:07:26 [idle_inject/2]
+root          29 S     4-22:07:26 [migration/2]
+root          30 S     4-22:07:26 [ksoftirqd/2]
+root          32 I<    4-22:07:26 [kworker/2:0H-events_highpri]
+root          33 S     4-22:07:26 [cpuhp/3]
+root          34 S     4-22:07:26 [idle_inject/3]
+root          35 S     4-22:07:26 [migration/3]
+root          36 S     4-22:07:26 [ksoftirqd/3]
+root          38 I<    4-22:07:26 [kworker/3:0H-events_highpri]
+root          39 S     4-22:07:26 [cpuhp/4]
+root          40 S     4-22:07:26 [idle_inject/4]
+root          41 S     4-22:07:26 [migration/4]
+root          42 S     4-22:07:26 [ksoftirqd/4]
+root          44 I<    4-22:07:26 [kworker/4:0H-events_highpri]
+root          45 S     4-22:07:26 [cpuhp/5]
+root          46 S     4-22:07:26 [idle_inject/5]
+root          47 S     4-22:07:26 [migration/5]
+root          48 S     4-22:07:26 [ksoftirqd/5]
+root          50 I<    4-22:07:26 [kworker/5:0H-events_highpri]
+root          51 S     4-22:07:26 [cpuhp/6]
+root          52 S     4-22:07:26 [idle_inject/6]
+root          53 S     4-22:07:26 [migration/6]
+root          54 S     4-22:07:26 [ksoftirqd/6]
+root          56 I<    4-22:07:26 [kworker/6:0H-events_highpri]
+root          57 S     4-22:07:26 [cpuhp/7]
+root          58 S     4-22:07:26 [idle_inject/7]
+root          59 S     4-22:07:26 [migration/7]
+root          60 S     4-22:07:26 [ksoftirqd/7]
+root          62 I<    4-22:07:26 [kworker/7:0H-events_highpri]
+root          63 S     4-22:07:26 [cpuhp/8]
+root          64 S     4-22:07:26 [idle_inject/8]
+root          65 S     4-22:07:26 [migration/8]
+root          66 S     4-22:07:26 [ksoftirqd/8]
+root          68 I<    4-22:07:26 [kworker/8:0H-events_highpri]
+root          69 S     4-22:07:26 [cpuhp/9]
+root          70 S     4-22:07:26 [idle_inject/9]
+root          71 S     4-22:07:26 [migration/9]
+root          72 S     4-22:07:26 [ksoftirqd/9]
+root          74 I<    4-22:07:26 [kworker/9:0H-events_highpri]
+root          75 S     4-22:07:26 [cpuhp/10]
+root          76 S     4-22:07:26 [idle_inject/10]
+root          77 S     4-22:07:26 [migration/10]
+root          78 S     4-22:07:26 [ksoftirqd/10]
+root          80 I<    4-22:07:26 [kworker/10:0H-events_highpri]
+root          81 S     4-22:07:26 [cpuhp/11]
+root          82 S     4-22:07:26 [idle_inject/11]
+root          83 S     4-22:07:26 [migration/11]
+root          84 S     4-22:07:26 [ksoftirqd/11]
+root          86 I<    4-22:07:26 [kworker/11:0H-events_highpri]
+root          87 S     4-22:07:26 [cpuhp/12]
+root          88 S     4-22:07:26 [idle_inject/12]
+root          89 S     4-22:07:26 [migration/12]
+root          90 S     4-22:07:26 [ksoftirqd/12]
+root          92 I<    4-22:07:26 [kworker/12:0H-events_highpri]
+root          93 S     4-22:07:26 [cpuhp/13]
+root          94 S     4-22:07:26 [idle_inject/13]
+root          95 S     4-22:07:26 [migration/13]
+root          96 S     4-22:07:26 [ksoftirqd/13]
+root          98 I<    4-22:07:26 [kworker/13:0H-events_highpri]
+root          99 S     4-22:07:26 [cpuhp/14]
+root         100 S     4-22:07:26 [idle_inject/14]
+root         101 S     4-22:07:26 [migration/14]
+root         102 S     4-22:07:26 [ksoftirqd/14]
+root         104 I<    4-22:07:26 [kworker/14:0H-events_highpri]
+root         105 S     4-22:07:26 [cpuhp/15]
+root         106 S     4-22:07:26 [idle_inject/15]
+root         107 S     4-22:07:26 [migration/15]
+root         108 S     4-22:07:26 [ksoftirqd/15]
+root         110 I<    4-22:07:26 [kworker/15:0H-events_highpri]
+root         111 S     4-22:07:26 [cpuhp/16]
+root         112 S     4-22:07:26 [idle_inject/16]
+root         113 S     4-22:07:26 [migration/16]
+root         114 S     4-22:07:26 [ksoftirqd/16]
+root         116 I<    4-22:07:26 [kworker/16:0H-events_highpri]
+root         117 S     4-22:07:26 [cpuhp/17]
+root         118 S     4-22:07:26 [idle_inject/17]
+root         119 S     4-22:07:26 [migration/17]
+root         120 S     4-22:07:26 [ksoftirqd/17]
+root         122 I<    4-22:07:26 [kworker/17:0H-events_highpri]
+root         123 S     4-22:07:26 [cpuhp/18]
+root         124 S     4-22:07:26 [idle_inject/18]
+root         125 S     4-22:07:26 [migration/18]
+root         126 S     4-22:07:26 [ksoftirqd/18]
+root         128 I<    4-22:07:26 [kworker/18:0H-events_highpri]
+root         129 S     4-22:07:26 [cpuhp/19]
+root         130 S     4-22:07:26 [idle_inject/19]
+root         131 S     4-22:07:26 [migration/19]
+root         132 S     4-22:07:26 [ksoftirqd/19]
+root         134 I<    4-22:07:26 [kworker/19:0H-events_highpri]
+root         135 S     4-22:07:26 [cpuhp/20]
+root         136 S     4-22:07:26 [idle_inject/20]
+root         137 S     4-22:07:26 [migration/20]
+root         138 S     4-22:07:26 [ksoftirqd/20]
+root         140 I<    4-22:07:26 [kworker/20:0H-events_highpri]
+root         141 S     4-22:07:26 [cpuhp/21]
+root         142 S     4-22:07:26 [idle_inject/21]
+root         143 S     4-22:07:26 [migration/21]
+root         144 S     4-22:07:26 [ksoftirqd/21]
+root         146 I<    4-22:07:26 [kworker/21:0H-events_highpri]
+root         147 S     4-22:07:26 [cpuhp/22]
+root         148 S     4-22:07:26 [idle_inject/22]
+root         149 S     4-22:07:26 [migration/22]
+root         150 S     4-22:07:26 [ksoftirqd/22]
+root         152 I<    4-22:07:26 [kworker/22:0H-events_highpri]
+root         153 S     4-22:07:26 [cpuhp/23]
+root         154 S     4-22:07:26 [idle_inject/23]
+root         155 S     4-22:07:26 [migration/23]
+root         156 S     4-22:07:26 [ksoftirqd/23]
+root         158 I<    4-22:07:26 [kworker/23:0H-events_highpri]
+root         159 S     4-22:07:26 [cpuhp/24]
+root         160 S     4-22:07:26 [idle_inject/24]
+root         161 S     4-22:07:26 [migration/24]
+root         162 S     4-22:07:26 [ksoftirqd/24]
+root         164 I<    4-22:07:26 [kworker/24:0H-kblockd]
+root         165 S     4-22:07:26 [cpuhp/25]
+root         166 S     4-22:07:26 [idle_inject/25]
+root         167 S     4-22:07:26 [migration/25]
+root         168 S     4-22:07:26 [ksoftirqd/25]
+root         170 I<    4-22:07:26 [kworker/25:0H-events_highpri]
+root         171 S     4-22:07:26 [cpuhp/26]
+root         172 S     4-22:07:26 [idle_inject/26]
+root         173 S     4-22:07:26 [migration/26]
+root         174 S     4-22:07:26 [ksoftirqd/26]
+root         176 I<    4-22:07:26 [kworker/26:0H-events_highpri]
+root         177 S     4-22:07:26 [cpuhp/27]
+root         178 S     4-22:07:26 [idle_inject/27]
+root         179 S     4-22:07:26 [migration/27]
+root         180 S     4-22:07:26 [ksoftirqd/27]
+root         182 I<    4-22:07:26 [kworker/27:0H-events_highpri]
+root         183 S     4-22:07:26 [cpuhp/28]
+root         184 S     4-22:07:26 [idle_inject/28]
+root         185 S     4-22:07:26 [migration/28]
+root         186 S     4-22:07:26 [ksoftirqd/28]
+root         188 I<    4-22:07:26 [kworker/28:0H-events_highpri]
+root         189 S     4-22:07:26 [cpuhp/29]
+root         190 S     4-22:07:26 [idle_inject/29]
+root         191 S     4-22:07:26 [migration/29]
+root         192 S     4-22:07:26 [ksoftirqd/29]
+root         194 I<    4-22:07:26 [kworker/29:0H-events_highpri]
+root         195 S     4-22:07:26 [cpuhp/30]
+root         196 S     4-22:07:26 [idle_inject/30]
+root         197 S     4-22:07:26 [migration/30]
+root         198 S     4-22:07:26 [ksoftirqd/30]
+root         200 I<    4-22:07:26 [kworker/30:0H-events_highpri]
+root         201 S     4-22:07:26 [cpuhp/31]
+root         202 S     4-22:07:26 [idle_inject/31]
+root         203 S     4-22:07:26 [migration/31]
+root         204 S     4-22:07:26 [ksoftirqd/31]
+root         206 I<    4-22:07:26 [kworker/31:0H-events_highpri]
+root         209 S     4-22:07:26 [kdevtmpfs]
+root         210 I<    4-22:07:26 [kworker/R-inet_]
+root         211 S     4-22:07:26 [kauditd]
+root         213 S     4-22:07:26 [khungtaskd]
+root         214 S     4-22:07:26 [oom_reaper]
+root         216 I<    4-22:07:26 [kworker/R-write]
+root         218 S     4-22:07:26 [kcompactd0]
+root         219 SN    4-22:07:26 [ksmd]
+root         220 SN    4-22:07:26 [khugepaged]
+root         221 I<    4-22:07:26 [kworker/R-kinte]
+root         222 I<    4-22:07:26 [kworker/R-kbloc]
+root         223 I<    4-22:07:26 [kworker/R-blkcg]
+root         224 S     4-22:07:26 [irq/9-acpi]
+root         226 I<    4-22:07:26 [kworker/R-tpm_d]
+root         227 I<    4-22:07:26 [kworker/R-ata_s]
+root         228 I<    4-22:07:26 [kworker/R-md]
+root         229 I<    4-22:07:26 [kworker/R-md_bi]
+root         230 I<    4-22:07:26 [kworker/R-edac-]
+root         232 I<    4-22:07:26 [kworker/R-devfr]
+root         233 S     4-22:07:26 [watchdogd]
+root         235 I<    4-22:07:26 [kworker/R-quota]
+root         236 I<    4-22:07:26 [kworker/0:1H-kblockd]
+root         237 S     4-22:07:26 [irq/27-AMD-Vi]
+root         239 S     4-22:07:26 [kswapd0]
+root         240 S     4-22:07:26 [ecryptfs-kthread]
+root         241 I<    4-22:07:26 [kworker/R-kthro]
+root         242 S     4-22:07:26 [irq/43-pciehp]
+root         243 S     4-22:07:26 [irq/44-pciehp]
+root         272 I<    4-22:07:26 [kworker/R-acpi_]
+root         274 I<    4-22:07:26 [kworker/R-mld]
+root         275 I<    4-22:07:26 [kworker/1:1H-kblockd]
+root         276 I<    4-22:07:26 [kworker/R-ipv6_]
+root         286 I<    4-22:07:26 [kworker/R-kstrp]
+root         289 I<    4-22:07:26 [kworker/u67:0-hci0]
+root         291 I<    4-22:07:26 [kworker/u69:0-ttm]
+root         306 I<    4-22:07:26 [kworker/R-charg]
+root         325 I<    4-22:07:26 [kworker/14:1H-kblockd]
+root         329 I<    4-22:07:26 [kworker/11:1H-kblockd]
+root         330 I<    4-22:07:26 [kworker/12:1H-kblockd]
+root         331 I<    4-22:07:26 [kworker/16:1H-kblockd]
+root         353 I<    4-22:07:26 [kworker/13:1H-kblockd]
+root         356 I<    4-22:07:26 [kworker/3:1H-kblockd]
+root         357 I<    4-22:07:26 [kworker/4:1H-kblockd]
+root         358 I<    4-22:07:26 [kworker/21:1H-kblockd]
+root         359 I<    4-22:07:26 [kworker/22:1H-kblockd]
+root         360 I<    4-22:07:26 [kworker/2:1H-kblockd]
+root         361 I<    4-22:07:26 [kworker/23:1H-kblockd]
+root         362 I<    4-22:07:26 [kworker/6:1H-kblockd]
+root         363 I<    4-22:07:26 [kworker/7:1H-kblockd]
+root         364 I<    4-22:07:26 [kworker/17:1H-kblockd]
+root         365 I<    4-22:07:26 [kworker/18:1H-kblockd]
+root         366 I<    4-22:07:26 [kworker/5:1H-kblockd]
+root         367 I<    4-22:07:26 [kworker/20:1H-kblockd]
+root         368 I<    4-22:07:26 [kworker/10:1H-kblockd]
+root         369 I<    4-22:07:26 [kworker/19:1H-kblockd]
+root         370 I<    4-22:07:26 [kworker/26:1H-kblockd]
+root         371 I<    4-22:07:26 [kworker/24:1H]
+root         372 I<    4-22:07:26 [kworker/25:1H-kblockd]
+root         373 I<    4-22:07:26 [kworker/27:1H-kblockd]
+root         381 I<    4-22:07:26 [kworker/15:1H-kblockd]
+root         389 I<    4-22:07:26 [kworker/29:1H-kblockd]
+root         390 I<    4-22:07:26 [kworker/30:1H-kblockd]
+root         393 I<    4-22:07:26 [kworker/9:1H-kblockd]
+root         398 I<    4-22:07:26 [kworker/R-nvme-]
+root         399 I<    4-22:07:26 [kworker/R-nvme-]
+root         401 I<    4-22:07:26 [kworker/R-nvme-]
+root         402 I<    4-22:07:26 [kworker/R-nvme-]
+root         408 S     4-22:07:26 [scsi_eh_0]
+root         409 I<    4-22:07:26 [kworker/R-scsi_]
+root         410 I<    4-22:07:26 [kworker/28:1H-kblockd]
+root         412 S     4-22:07:26 [scsi_eh_1]
+root         413 I<    4-22:07:26 [kworker/R-scsi_]
+root         414 S     4-22:07:26 [scsi_eh_2]
+root         415 I<    4-22:07:26 [kworker/R-scsi_]
+root         416 S     4-22:07:26 [scsi_eh_3]
+root         417 I<    4-22:07:26 [kworker/R-scsi_]
+root         418 S     4-22:07:26 [scsi_eh_4]
+root         419 I<    4-22:07:26 [kworker/R-scsi_]
+root         420 S     4-22:07:26 [scsi_eh_5]
+root         421 I<    4-22:07:26 [kworker/R-scsi_]
+root         428 S     4-22:07:26 [scsi_eh_6]
+root         429 I<    4-22:07:26 [kworker/R-scsi_]
+root         430 S     4-22:07:26 [scsi_eh_7]
+root         431 I<    4-22:07:26 [kworker/R-scsi_]
+root         432 S     4-22:07:26 [scsi_eh_8]
+root         433 I<    4-22:07:26 [kworker/R-scsi_]
+root         434 S     4-22:07:26 [scsi_eh_9]
+root         435 I<    4-22:07:26 [kworker/R-scsi_]
+root         436 S     4-22:07:26 [scsi_eh_10]
+root         437 I<    4-22:07:26 [kworker/R-scsi_]
+root         438 S     4-22:07:26 [scsi_eh_11]
+root         439 I<    4-22:07:26 [kworker/R-scsi_]
+root         454 I<    4-22:07:26 [kworker/R-atlan]
+root         510 I<    4-22:07:23 [kworker/31:1H-kblockd]
+root         513 I<    4-22:07:23 [kworker/8:1H-kblockd]
+root         533 S     4-22:07:23 [jbd2/nvme0n1p2-8]
+root         534 I<    4-22:07:23 [kworker/R-ext4-]
+root         579 S<s   4-22:07:23 /lib/systemd/systemd-journald
+root         613 I<    4-22:07:23 [kworker/R-rpcio]
+root         614 I<    4-22:07:23 [kworker/R-xprti]
+root         653 Ss    4-22:07:23 /lib/systemd/systemd-udevd
+root         857 I<    4-22:07:23 [kworker/R-crypt]
+root         866 I<    4-22:07:23 [kworker/u67:1-hci0]
+root         904 I<    4-22:07:23 [kworker/R-led_w]
+root         927 I<    4-22:07:22 [kworker/R-amdgp]
+root         934 I<    4-22:07:22 [kworker/R-ttm]
+root         938 I<    4-22:07:22 [kworker/R-amdgp]
+root         939 I<    4-22:07:22 [kworker/R-amdgp]
+root         940 I<    4-22:07:22 [kworker/R-amdgp]
+root         941 I<    4-22:07:22 [kworker/R-amdgp]
+root         942 I<    4-22:07:22 [kworker/R-dm_vb]
+root         944 S     4-22:07:22 [card1-crtc0]
+root         945 S     4-22:07:22 [card1-crtc1]
+root         946 S     4-22:07:22 [card1-crtc2]
+root         947 S     4-22:07:22 [card1-crtc3]
+_rpc        1126 Ss    4-22:07:16 /sbin/rpcbind -f -w
+systemd+    1127 Ss    4-22:07:16 /lib/systemd/systemd-oomd
+systemd+    1128 Ss    4-22:07:16 /lib/systemd/systemd-resolved
+root        1131 Ssl   4-22:07:16 /usr/sbin/rpc.gssd
+root        1134 Ss    4-22:07:16 /usr/sbin/acpid
+avahi       1136 Ss    4-22:07:16 avahi-daemon: running [boromir.local]
+root        1137 Ss    4-22:07:16 /usr/lib/bluetooth/bluetoothd
+message+    1138 Ss    4-22:07:16 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root        1140 Ssl   4-22:07:16 /usr/sbin/NetworkManager --no-daemon
+root        1146 Ssl   4-22:07:16 /usr/sbin/irqbalance --foreground
+root        1155 Ss    4-22:07:16 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root        1162 Ssl   4-22:07:16 /usr/libexec/polkitd --no-debug
+root        1164 Ssl   4-22:07:16 /usr/libexec/power-profiles-daemon
+root        1172 Ssl   4-22:07:16 /snap/snapd/current/usr/lib/snapd/snapd
+root        1174 Ss    4-22:07:16 /usr/sbin/sssd -i --logger=files
+root        1176 Ssl   4-22:07:16 /usr/libexec/switcheroo-control
+root        1181 Ssl   4-22:07:16 /usr/libexec/udisks2/udisksd
+root        1183 Ss    4-22:07:16 /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+avahi       1198 S     4-22:07:16 avahi-daemon: chroot helper
+root        1293 Ssl   4-22:07:16 /usr/sbin/ModemManager
+root        1295 Ssl   4-22:07:16 /usr/libexec/boltd
+root        1307 Ss    4-22:07:16 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+_chrony     1324 S     4-22:07:16 /usr/sbin/chronyd -F 1
+_chrony     1336 S     4-22:07:16 /usr/sbin/chronyd -F 1
+root        1354 S     4-22:07:16 /usr/libexec/sssd/sssd_be --domain cps.tum.de --uid 0 --gid 0 --logger=files
+root        1414 S     4-22:07:16 /usr/libexec/sssd/sssd_nss --uid 0 --gid 0 --logger=files
+root        1416 S     4-22:07:16 /usr/libexec/sssd/sssd_pam --uid 0 --gid 0 --logger=files
+root        1417 S     4-22:07:16 /usr/libexec/sssd/sssd_ssh --uid 0 --gid 0 --logger=files
+root        1419 S     4-22:07:16 /usr/libexec/sssd/sssd_sudo --uid 0 --gid 0 --logger=files
+root        1421 S     4-22:07:16 /usr/libexec/sssd/sssd_pac --uid 0 --gid 0 --logger=files
+root        1446 S     4-22:07:16 [irq/74-enp12s0]
+root        1471 Ssl   4-22:07:16 /usr/libexec/accounts-daemon
+root        1472 Ss    4-22:07:16 /usr/sbin/cron -f -P
+root        1474 Ss    4-22:07:16 /lib/systemd/systemd-logind
+root        1509 Ssl   4-22:07:16 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root        1514 Ssl   4-22:07:16 /usr/sbin/gdm3
+rtkit       1623 SNsl  4-22:07:15 /usr/libexec/rtkit-daemon
+root        1863 Ssl   4-22:07:15 /usr/libexec/upowerd
+root        1871 Ssl   4-22:07:15 /usr/libexec/packagekitd
+colord      2017 Ssl   4-22:07:15 /usr/libexec/colord
+root        2053 I<    4-22:07:15 [kworker/u69:1-ttm]
+root        2194 Sl    4-22:07:10 gdm-session-worker [pam/gdm-password]
+kernoops    2222 Ss    4-22:07:10 /usr/sbin/kerneloops --test
+kernoops    2224 Ss    4-22:07:10 /usr/sbin/kerneloops
+root        2260 I<    4-22:07:10 [kworker/R-nfsio]
+root        2264 I     4-22:07:10 [NFSv4 callback]
+ashutosh    2337 Ss    4-22:07:02 /lib/systemd/systemd --user
+ashutosh    2339 S     4-22:07:02 (sd-pam)
+ashutosh    2345 S<sl  4-22:07:02 /usr/bin/pipewire
+ashutosh    2346 Ssl   4-22:07:02 /usr/bin/pipewire-media-session
+ashutosh    2348 S<sl  4-22:07:02 /usr/bin/pulseaudio --daemonize=no --log-target=journal
+ashutosh    2367 Sl    4-22:07:02 /usr/bin/gnome-keyring-daemon --daemonize --login
+ashutosh    2387 Ss    4-22:07:02 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+ashutosh    2412 Ssl   4-22:07:02 /usr/libexec/xdg-document-portal
+ashutosh    2415 Ssl   4-22:07:02 /usr/libexec/xdg-permission-store
+root        2421 Ss    4-22:07:02 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1022200043/doc
+ashutosh    2430 Ssl   4-22:07:02 /usr/libexec/gvfsd
+ashutosh    2441 Sl    4-22:07:02 /usr/libexec/gvfsd-fuse /run/user/1022200043/gvfs -f
+ashutosh    2465 Ssl+  4-22:07:02 /usr/libexec/gdm-wayland-session env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+ashutosh    2468 Sl+   4-22:07:02 /usr/libexec/gnome-session-binary --session=ubuntu
+ashutosh    2529 Ssl   4-22:07:02 /usr/libexec/gnome-session-ctl --monitor
+ashutosh    2557 Ssl   4-22:07:02 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+ashutosh    2612 Sl    4-22:07:02 /usr/libexec/at-spi-bus-launcher --launch-immediately
+ashutosh    2613 Ssl   4-22:07:02 /usr/bin/gnome-shell
+ashutosh    2621 S     4-22:07:02 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1022200043/at-spi/bus
+ashutosh    2666 Sl    4-22:07:02 /usr/libexec/gnome-shell-calendar-server
+ashutosh    2672 Ssl   4-22:07:02 /usr/libexec/evolution-source-registry
+ashutosh    2677 Ssl   4-22:07:02 /usr/libexec/gvfs-udisks2-volume-monitor
+ashutosh    2682 Sl    4-22:07:02 /usr/libexec/goa-daemon
+ashutosh    2688 Ssl   4-22:07:02 /usr/libexec/evolution-calendar-factory
+ashutosh    2697 Sl    4-22:07:02 /usr/libexec/goa-identity-service
+ashutosh    2707 Ssl   4-22:07:02 /usr/libexec/dconf-service
+ashutosh    2711 Ssl   4-22:07:02 /usr/libexec/evolution-addressbook-factory
+ashutosh    2725 Ssl   4-22:07:02 /usr/libexec/gvfs-mtp-volume-monitor
+ashutosh    2729 Ssl   4-22:07:02 /usr/libexec/gvfs-gphoto2-volume-monitor
+ashutosh    2733 Ssl   4-22:07:02 /usr/libexec/gvfs-goa-volume-monitor
+ashutosh    2737 Ssl   4-22:07:02 /usr/libexec/gvfs-afc-volume-monitor
+ashutosh    2744 Ssl   4-22:07:01 /usr/libexec/gvfsd-metadata
+ashutosh    2745 Sl    4-22:07:01 /usr/libexec/gvfsd-trash --spawner :1.7 /org/gtk/gvfs/exec_spaw/0
+ashutosh    2756 Sl    4-22:07:01 /usr/bin/gjs /usr/share/gnome-shell/org.gnome.Shell.Notifications
+ashutosh    2758 Sl    4-22:07:01 /usr/libexec/at-spi2-registryd --use-gnome-session
+ashutosh    2776 Ss    4-22:07:01 sh -c /usr/bin/ibus-daemon --panel disable $([ "$XDG_SESSION_TYPE" = "x11" ] && echo "--xim")
+ashutosh    2777 Ssl   4-22:07:01 /usr/libexec/gsd-a11y-settings
+ashutosh    2780 Sl    4-22:07:01 /usr/bin/ibus-daemon --panel disable
+ashutosh    2781 Ssl   4-22:07:01 /usr/libexec/gsd-color
+ashutosh    2783 Ssl   4-22:07:01 /usr/libexec/gsd-datetime
+ashutosh    2784 Ssl   4-22:07:01 /usr/libexec/gsd-housekeeping
+ashutosh    2787 Ssl   4-22:07:01 /usr/libexec/gsd-keyboard
+ashutosh    2789 Ssl   4-22:07:01 /usr/libexec/gsd-media-keys
+ashutosh    2791 Ssl   4-22:07:01 /usr/libexec/gsd-power
+ashutosh    2795 Ssl   4-22:07:01 /usr/libexec/gsd-print-notifications
+ashutosh    2797 Ssl   4-22:07:01 /usr/libexec/gsd-rfkill
+ashutosh    2800 Ssl   4-22:07:01 /usr/libexec/gsd-screensaver-proxy
+ashutosh    2802 Ssl   4-22:07:01 /usr/libexec/gsd-sharing
+ashutosh    2803 Ssl   4-22:07:01 /usr/libexec/gsd-smartcard
+ashutosh    2804 Ssl   4-22:07:01 /usr/libexec/gsd-sound
+ashutosh    2807 Ssl   4-22:07:01 /usr/libexec/gsd-wacom
+ashutosh    2832 Sl    4-22:07:01 /usr/libexec/evolution-data-server/evolution-alarm-notify
+ashutosh    2838 Sl    4-22:07:01 /usr/libexec/gsd-disk-utility-notify
+ashutosh    2870 Sl    4-22:07:01 /usr/libexec/ibus-dconf
+ashutosh    2871 Sl    4-22:07:01 /usr/libexec/ibus-extension-gtk3
+ashutosh    2885 Sl    4-22:07:01 /usr/libexec/ibus-portal
+ashutosh    2939 Sl    4-22:07:01 /usr/libexec/ibus-engine-simple
+ashutosh    2949 Sl    4-22:07:01 /usr/libexec/gsd-printer
+ashutosh    2963 SNsl  4-22:07:01 /usr/libexec/tracker-miner-fs-3
+ashutosh    2978 Ssl   4-22:07:01 /usr/libexec/xdg-desktop-portal
+ashutosh    2985 Ssl   4-22:07:01 /usr/libexec/xdg-desktop-portal-gnome
+ashutosh    2991 Sl    4-22:07:01 /usr/bin/gjs /usr/share/gnome-shell/org.gnome.ScreenSaver
+ashutosh    3019 Ssl   4-22:07:01 /usr/libexec/xdg-desktop-portal-gtk
+root        3059 I<    4-22:07:01 [kworker/u68:6-ttm]
+ashutosh    3086 Ssl   4-22:06:59 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+ashutosh    3169 Sl    4-22:06:59 /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+ashutosh    3294 Sl    4-22:06:01 update-notifier
+ashutosh    4398 Sl    4-22:05:23 /snap/snapd/current/usr/bin/snap userd
+root        5183 I<    4-22:04:22 [kworker/u68:15-ttm]
+ashutosh    6930 Ssl   4-22:03:43 /usr/bin/speech-dispatcher -s -t 0
+ashutosh    6942 Z     4-22:03:43 [sd_espeak-ng-mb] <defunct>
+ashutosh    6945 Sl    4-22:03:43 /usr/lib/speech-dispatcher-modules/sd_espeak-ng /etc/speech-dispatcher/modules/espeak-ng.conf
+ashutosh    6948 Sl    4-22:03:43 /usr/lib/speech-dispatcher-modules/sd_dummy /etc/speech-dispatcher/modules/dummy.conf
+root        7190 I<    4-21:58:44 [kworker/R-tls-s]
+abhi        8305 Ss    4-18:23:18 /lib/systemd/systemd --user
+abhi        8306 S     4-18:23:18 (sd-pam)
+abhi        8313 Ssl   4-18:23:18 /usr/bin/pipewire
+abhi        8314 Ssl   4-18:23:18 /usr/bin/pipewire-media-session
+abhi        8317 Ssl   4-18:23:18 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+abhi        8433 S     4-18:23:18 /usr/bin/podman
+abhi        8470 Ss    4-18:23:18 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+abhi        8479 Ssl   4-18:23:18 /usr/libexec/xdg-document-portal
+abhi        8482 Ssl   4-18:23:18 /usr/libexec/xdg-permission-store
+root        8488 Ss    4-18:23:18 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1003/doc
+abhi        8580 Ssl   4-18:23:18 /usr/libexec/gvfsd
+abhi        8585 Sl    4-18:23:18 /usr/libexec/gvfsd-fuse /run/user/1003/gvfs -f
+abhi        9423 Sl    4-18:23:12 codex -c features.code_mode_host=true app-server --listen unix://
+abhi       10472 Sl    4-18:22:28 /home/abhi/.codex/packages/standalone/releases/0.162.1-x86_64-unknown-linux-musl/bin/codex-code-mode-host
+root       13941 Ssl   4-15:28:43 /usr/libexec/fwupd/fwupd
+corey      46943 Ss    2-14:30:44 /lib/systemd/systemd --user
+corey      46944 S     2-14:30:44 (sd-pam)
+corey      46951 Ssl   2-14:30:44 /usr/bin/pipewire
+corey      46952 Ssl   2-14:30:44 /usr/bin/pipewire-media-session
+corey      46955 Ssl   2-14:30:44 /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+corey      47072 S     2-14:30:44 /usr/bin/podman
+corey      47117 Ss    2-14:30:44 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+corey      47142 Ssl   2-14:30:44 /usr/libexec/xdg-document-portal
+corey      47151 Ssl   2-14:30:44 /usr/libexec/xdg-permission-store
+root       47160 Ss    2-14:30:44 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1007/doc
+corey      47311 Ssl   2-14:30:42 /home/corey/.vscode-server/code-69047191fc427f2f92828279aae1d90d8eeda7ab --cli-data-dir /home/corey/.vscode-server/cli agent host
+root      145458 I     2-06:29:21 [kworker/17:0-mm_percpu_wq]
+syslog    178267 Ssl   2-03:12:40 /usr/sbin/rsyslogd -n -iNONE
+root      507655 I     1-17:11:55 [kworker/21:0-events]
+root      562207 I     1-15:54:41 [kworker/15:1-mm_percpu_wq]
+root      635281 I     1-12:43:37 [kworker/18:0-rcu_par_gp]
+root      635395 I     1-12:43:10 [kworker/28:2-mm_percpu_wq]
+root      635513 I     1-12:42:37 [kworker/29:1-mm_percpu_wq]
+root      636082 I     1-12:40:00 [kworker/30:2-mm_percpu_wq]
+root      637684 I     1-12:35:42 [kworker/22:1-mm_percpu_wq]
+root      637694 I     1-12:35:29 [kworker/25:1-mm_percpu_wq]
+root      654736 I     1-11:17:49 [kworker/16:2-events]
+corey     688240 S       22:15:40 sh /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/bin/code-server --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=38343 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-dbd995c3-9b7f-4928-bca6-3d2a607e6ff5
+corey     688244 Sl      22:15:40 /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/server-main.js --connection-token=remotessh --accept-server-license-terms --agent-host-bridge-port=38343 --agent-host-bridge-host=127.0.0.1 --start-server --enable-remote-auto-shutdown --socket-path=/tmp/code-dbd995c3-9b7f-4928-bca6-3d2a607e6ff5
+corey     688754 Sl      22:15:33 /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/bootstrap-fork --type=ptyHost --logsPath /home/corey/.vscode-server/data/logs/20261205T112938
+corey     689214 Ss+     22:15:30 /bin/bash --init-file /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root      721557 I       21:49:34 [kworker/23:0-mm_percpu_wq]
+corey     741186 Sl      15:03:18 /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node --dns-result-order=ipv4first /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/bootstrap-fork --type=extensionHost --transformURIs --useHostProxy=false
+corey     741202 Sl      15:03:17 /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/node /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/bootstrap-fork --type=fileWatcher
+corey     741460 Sl      15:03:11 /home/corey/.vscode-server/extensions/openai.chatgpt-26.51201.41126-linux-x64/bin/linux-x86_64/codex -c features.code_mode_host=true -c features.windows_sandbox_service=true app-server --analytics-default-enabled
+corey     741503 Sl      15:03:11 /home/corey/.gemini/bin/agy --hub --hub-port=38541 --app_data_dir=antigravity --add-dir=/home/corey
+corey     743406 Sl      15:02:18 /home/corey/.vscode-server/extensions/openai.chatgpt-26.51201.41126-linux-x64/bin/linux-x86_64/codex-code-mode-host --listen grpc+stdio://
+root      856052 I       12:24:57 [kworker/7:1-mm_percpu_wq]
+root      900240 I       09:45:16 [kworker/26:1-mm_percpu_wq]
+root      900335 Ss      09:45:16 /usr/sbin/cupsd -l
+root      900338 Ssl     09:45:16 /usr/sbin/cups-browsed
+lp        900361 S       09:45:13 /usr/lib/cups/notifier/dbus dbus://
+lp        900362 S       09:45:13 /usr/lib/cups/notifier/dbus dbus://
+root      930280 I       08:18:01 [kworker/1:1-events]
+root      956971 Ss      07:28:34 sshd: corey [priv]
+corey     957032 S       07:28:33 sshd: corey@notty
+corey     957041 Ss      07:28:32 sh
+corey     957065 Sl      07:28:32 /home/corey/.vscode-server/code-69047191fc427f2f92828279aae1d90d8eeda7ab command-shell --cli-data-dir /home/corey/.vscode-server/cli --parent-process-id 957041 --on-host=127.0.0.1 --on-port
+root      989406 I       06:39:09 [kworker/22:0-pm]
+corey    1031578 Ss+     04:14:04 /bin/bash --init-file /home/corey/.vscode-server/cli/servers/Stable-69047191fc427f2f92828279aae1d90d8eeda7ab/server/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+root     1032801 I       04:12:45 [kworker/16:0-rcu_par_gp]
+root     1033622 I       04:10:47 [kworker/18:1-mm_percpu_wq]
+root     1037791 I       04:07:15 [kworker/19:1-events]
+root     1039457 I       04:05:18 [kworker/27:0-mm_percpu_wq]
+root     1049969 I       03:46:04 [kworker/25:0-events]
+root     1054991 I       03:35:05 [kworker/14:2-mm_percpu_wq]
+root     1055956 I       03:32:44 [kworker/20:2-events]
+root     1057556 I       03:28:45 [kworker/6:2-events]
+root     1058401 I       03:26:50 [kworker/8:0-mm_percpu_wq]
+root     1061434 I       03:07:22 [kworker/9:1-mm_percpu_wq]
+root     1064831 I       03:03:58 [kworker/30:1]
+root     1067190 I       03:02:18 [kworker/13:0-mm_percpu_wq]
+root     1073391 I       02:55:26 [kworker/12:1-events]
+root     1077285 I       02:51:57 [kworker/24:2-mm_percpu_wq]
+root     1081252 I       02:46:17 [kworker/13:2-cgroup_release]
+root     1083709 I       02:41:55 [kworker/12:0-inode_switch_wbs]
+root     1083912 I       02:41:27 [kworker/0:1-events_freezable]
+root     1084084 I       02:41:10 [kworker/2:0-events]
+root     1085940 I       02:37:50 [kworker/14:1-events]
+root     1086974 I       02:35:30 [kworker/31:2-mm_percpu_wq]
+root     1086981 I       02:35:30 [kworker/15:0-cgroup_free]
+root     1087188 I       02:35:00 [kworker/5:2-events]
+root     1088241 I       02:32:46 [kworker/u64:1-ipv6_addrconf]
+root     1090673 I       02:27:15 [kworker/20:1-rcu_par_gp]
+root     1092303 I       02:23:25 [kworker/4:1-events]
+root     1092719 I       02:22:41 [kworker/11:1-mm_percpu_wq]
+root     1093520 I       02:21:11 [kworker/19:2-rcu_par_gp]
+root     1093554 I       02:21:11 [kworker/0:0-cgroup_free]
+root     1094631 I       02:18:39 [kworker/u66:3-flush-259:0]
+root     1095464 I       02:15:27 [kworker/24:1-mm_percpu_wq]
+root     1096232 I       02:13:23 [kworker/21:2]
+root     1096293 I       02:13:23 [kworker/2:1-cgroup_free]
+root     1096295 I       02:13:23 [kworker/10:0-mm_percpu_wq]
+root     1096746 I       02:13:19 [kworker/u66:0-flush-259:0]
+root     1097536 I       02:09:45 [kworker/29:2]
+root     1099904 I       01:24:44 [kworker/7:2]
+root     1099987 I       01:17:45 [kworker/28:1]
+root     1100015 I       01:15:12 [kworker/u65:2-events_power_efficient]
+root     1100023 I       01:14:24 [kworker/1:0]
+root     1100068 I       01:10:56 [kworker/3:2-events]
+root     1100257 I          55:24 [kworker/31:1]
+root     1100334 I          48:44 [kworker/23:1]
+root     1100439 I          39:44 [kworker/9:2]
+root     1100464 I          37:24 [kworker/10:1]
+root     1100781 I          32:13 [kworker/3:1]
+root     1100790 I          32:13 [kworker/26:0-mm_percpu_wq]
+root     1100806 I          32:12 [kworker/u66:5-flush-259:0]
+root     1100982 I          18:32 [kworker/17:1]
+root     1101021 I          15:44 [kworker/6:1]
+root     1101799 I          14:32 [kworker/u65:3-flush-259:0]
+root     1101827 I          13:24 [kworker/5:1]
+root     1101901 I          12:32 [kworker/11:2-events]
+root     1102990 I          11:06 [kworker/u64:0-atlantic]
+root     1103186 I          10:45 [kworker/4:0-cgroup_free]
+root     1103509 I          08:44 [kworker/27:2]
+root     1103511 I          08:39 [kworker/u65:0-events_power_efficient]
+root     1104459 I          06:24 [kworker/8:1]
+root     1105464 I          02:33 [kworker/u66:1-flush-259:0]
+corey    1106635 S          01:32 sleep 180
+corey    1107209 Ss         00:00 /bin/bash -lc stamp=$(date -u +%Y%m%dT%H%M%SZ); out="experiments/placement_throughput/results/fabric-recovery-${stamp}"; mkdir -p "$out"; ps -eo user,pid,stat,etime,args > "$out/processes.txt"; for d in /dev/tenstorrent/*; do if [ -e "$d" ]; then echo "=== $d ===" >> "$out/device-users.txt"; fuser -v "$d" >> "$out/device-users.txt" 2>&1 || true; fi; done; timeout 20s /usr/local/bin/tt-smi -ls > "$out/tt-smi-list.txt" 2>&1 || echo "tt-smi -ls exit=$?" >> "$out/tt-smi-list.txt"; timeout 30s /usr/local/bin/tt-smi --snapshot_no_tty -s > "$out/tt-smi-snapshot.txt" 2>&1 || echo "tt-smi snapshot exit=$?" >> "$out/tt-smi-snapshot.txt"; for b in /sys/class/tenstorrent/tenstorrent\!*; do if [ -d "$b" ]; then echo "=== $b ===" >> "$out/sysfs.txt"; for f in card asic_id serial arc_version eth_version fw_bundle_version m3_app_version m3_bootloader_version tt_flash_version; do printf '%s=' "$f" >> "$out/sysfs.txt"; cat "$b/$f" >> "$out/sysfs.txt" 2>/dev/null || true; done; fi; done; echo "$out"; sed -n '1,80p' "$out/tt-smi-list.txt"; sed -n '1,40p' "$out/device-users.txt"
+corey    1107213 R          00:00 ps -eo user,pid,stat,etime,args

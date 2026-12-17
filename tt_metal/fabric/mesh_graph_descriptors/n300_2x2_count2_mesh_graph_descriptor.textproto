@@ -1,0 +1,19 @@
+# --- Meshes ---------------------------------------------------------------
+# n300_2x2 with the channel count lowered from 6 -> 2 to match the minimum physical
+# eth-channel count across Boromir's asymmetric 4-chip ring (edge 0<->1 has 6, edges
+# 0<->3 / 1<->2 / 2<->3 have only 2). A uniform count of 6 fails routing-table setup
+# (control_plane.cpp:1194) on the 2-channel edges.
+#
+# Use this for any shape that spans all four chips (2x2, 1x4). The count-6 n300_2x2
+# descriptor only works when the run stays on the 0<->1 edge, i.e. a 1x2 submesh.
+
+mesh_descriptors {
+  name: "M0"
+  arch: WORMHOLE_B0
+  device_topology { dims: [ 2, 2 ] }
+  host_topology   { dims: [ 1, 1 ] }
+  channels { count: 2 policy: RELAXED }
+}
+
+# --- Instantiation ----------------------------------------------------------
+top_level_instance { mesh { mesh_descriptor: "M0" mesh_id: 0 } }

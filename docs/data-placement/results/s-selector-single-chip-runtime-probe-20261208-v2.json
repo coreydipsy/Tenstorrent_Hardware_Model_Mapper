@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "scope": "single-chip synthetic RMSNorm/MLP/residual components",
+  "dim": 256,
+  "hidden": 1024,
+  "objective": "analytical",
+  "results": [],
+  "torch_version": "2.11.0+cpu",
+  "runtime_module": "/home/abhi/tt-metal/ttnn/ttnn/__init__.py",
+  "source_commit": "9459b1eab234b20e94c14939d750ca3933278708",
+  "mesh": [
+    1,
+    1
+  ],
+  "device_ids": [
+    0
+  ],
+  "device_probe": "passed"
+}

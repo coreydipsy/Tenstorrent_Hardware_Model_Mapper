@@ -1,0 +1,134 @@
+{
+  "source_sha256": "e5c0079f352d24f7a842a6c04f0300f479fde45ac09eac7b387d02c2a779ddcc",
+  "output_sha256": "15f93964562db328dedea7cadcdece1c828b5ef04c50adc373a9e2b5c5b8fb6b",
+  "original_slide_count": 29,
+  "output_slide_count": 31,
+  "modified_slide_numbers": [
+    7,
+    9,
+    10,
+    11,
+    20,
+    21,
+    22,
+    23,
+    24,
+    27
+  ],
+  "new_slide_numbers": [
+    12,
+    13
+  ],
+  "all_other_slides_unchanged": true,
+  "existing_dp_slide_unchanged": true,
+  "sources": {
+    "lc": {
+      "source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv",
+      "snapshot": "data/lc.csv",
+      "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b"
+    },
+    "lc_status": {
+      "source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/status.json",
+      "snapshot": "data/lc_status.json",
+      "sha256": "776bd1f06049b5a54d6af066fdca056a3ced1b721e62257277ab37641324c78b"
+    },
+    "validation": {
+      "source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/validation.json",
+      "snapshot": "data/validation.json",
+      "sha256": "d72c661ae32fc73bf7201662619fe02cc74b4f0ad56801a0434d208ea300e9a0"
+    },
+    "calibration": {
+      "source": "experiments/qwen_phase_calibrated_20261028/calibration.json",
+      "snapshot": "data/calibration.json",
+      "sha256": "0c83f8ec67e7cc95283661b3c658e39dd83df111894d9f8194dedb14bab59385"
+    },
+    "followups": {
+      "source": "experiments/heuristic_followups_20261028/generated/results.csv",
+      "snapshot": "data/followups.csv",
+      "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14"
+    },
+    "followup_status": {
+      "source": "experiments/heuristic_followups_20261028/generated/status.json",
+      "snapshot": "data/followup_status.json",
+      "sha256": "422044138c3c3b7a5028655f0e64a4700698a186ffd5dbcacc6c27771584c4d8"
+    },
+    "memory_original": {
+      "source": "experiments/memory_first_20261025/generated/results.jsonl",
+      "snapshot": "data/memory_original.jsonl",
+      "sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a"
+    },
+    "llama1b_max_auto": {
+      "source": "experiments/max_tp_20261026/llama1b/generated/results.csv",
+      "snapshot": "data/llama1b_max_auto.csv",
+      "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08"
+    },
+    "dp_current": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+      "snapshot": "data/dp_current.csv",
+      "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8"
+    },
+    "dp_current_status": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/status.json",
+      "snapshot": "data/dp_current_status.json",
+      "sha256": "e98eb57f3311fcf9c3f2b308611ea30bcd589d5f24026c12e1dc47f4f6150d8a"
+    }
+  },
+  "slide_plan": [
+    {
+      "slide_id": 264,
+      "role": "Qwen default sampling: calibrated mesh selection",
+      "method": "replace existing chart/text in place"
+    },
+    {
+      "slide_id": 265,
+      "role": "Long-context mesh selections and measured cost",
+      "method": "replace existing chart/text in place"
+    },
+    {
+      "slide_id": 266,
+      "role": "Qwen default sampling: prefill versus decode",
+      "method": "replace existing chart/text in place"
+    },
+    {
+      "slide_id": 274,
+      "role": "Memory-first comparison now includes Llama 1B",
+      "exemplar_id": 281,
+      "method": "replace existing full-slide raster with native chart exemplar and four-model data"
+    },
+    {
+      "slide_id": 275,
+      "role": "Memory-first versus AUTO across prompt lengths",
+      "exemplar_id": 281,
+      "method": "replace existing full-slide raster with native chart exemplar and four-model data"
+    },
+    {
+      "slide_id": 276,
+      "role": "Memory-first versus AUTO: prefill",
+      "exemplar_id": 281,
+      "method": "replace existing full-slide raster with native chart exemplar and four-model data"
+    },
+    {
+      "slide_id": 277,
+      "role": "Memory-first versus AUTO: steady-state decode",
+      "exemplar_id": 281,
+      "method": "replace existing full-slide raster with native chart exemplar and four-model data"
+    },
+    {
+      "slide_id": 280,
+      "role": "Completed host/default mesh-selection table",
+      "method": "extend existing native table; preserve sampling-policy distinctions"
+    },
+    {
+      "slide_id": 285,
+      "role": "Qwen default sampling: AUTO and both heuristics",
+      "exemplar_id": 281,
+      "method": "duplicate inspected native max-TP chart exemplar; replace all picture/text content"
+    },
+    {
+      "slide_id": 286,
+      "role": "Qwen default sampling: heuristic timing comparison",
+      "exemplar_id": 281,
+      "method": "duplicate inspected native max-TP chart exemplar; replace all picture/text content"
+    }
+  ]
+}

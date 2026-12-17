@@ -1,0 +1,129 @@
+{
+  "grid_study_source_sha256": "ddd73c74ad73065d005eaa64fd86bdf5bed7986cb4c715a9401973dddf637c66",
+  "largest_grid_at_study_time": [
+    8,
+    2
+  ],
+  "measurement_programs_by_candidate": {
+    "s-2x1": {
+      "out_subblock_w": 1,
+      "output_block_w": 1,
+      "qkv_block_w": 1
+    },
+    "s-4x4": {
+      "out_subblock_w": 1,
+      "output_block_w": 1,
+      "qkv_block_w": 1
+    },
+    "s-8x1": {
+      "out_subblock_w": 1,
+      "output_block_w": 1,
+      "qkv_block_w": 1
+    },
+    "s-8x2": {
+      "out_subblock_w": 1,
+      "output_block_w": 1,
+      "qkv_block_w": 1
+    }
+  },
+  "mesh": [
+    1,
+    1
+  ],
+  "model": "Qwen2.5-1.5B",
+  "role": "attention",
+  "rows": {
+    "s-2x1": {
+      "diagnostic_execution_passed": true,
+      "diagnostic_trace_exact": true,
+      "first_failure_tensor": null,
+      "grid": [
+        2,
+        1
+      ],
+      "measured_tpot_ms": 28.67172440944881,
+      "predicted_cost_us": 117.82504565413532,
+      "repetitions": 3,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234, 'strict_passed': False}",
+      "strict_numerical_eligible": false,
+      "timing_max_ms": 28.83514173228348,
+      "timing_min_ms": 28.55818110236221
+    },
+    "s-4x4": {
+      "diagnostic_execution_passed": true,
+      "diagnostic_trace_exact": true,
+      "first_failure_tensor": null,
+      "grid": [
+        4,
+        4
+      ],
+      "measured_tpot_ms": 17.498771653543304,
+      "predicted_cost_us": 42.57083909774436,
+      "repetitions": 3,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234, 'strict_passed': False}",
+      "strict_numerical_eligible": false,
+      "timing_max_ms": 17.558874015748035,
+      "timing_min_ms": 17.39550393700787
+    },
+    "s-8x1": {
+      "diagnostic_execution_passed": true,
+      "diagnostic_trace_exact": true,
+      "first_failure_tensor": null,
+      "grid": [
+        8,
+        1
+      ],
+      "measured_tpot_ms": 18.9401968503937,
+      "predicted_cost_us": 60.52933533834586,
+      "repetitions": 3,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234, 'strict_passed': False}",
+      "strict_numerical_eligible": false,
+      "timing_max_ms": 19.07307874015749,
+      "timing_min_ms": 18.928748031496063
+    },
+    "s-8x2": {
+      "diagnostic_execution_passed": true,
+      "diagnostic_trace_exact": true,
+      "first_failure_tensor": null,
+      "grid": [
+        8,
+        2
+      ],
+      "measured_tpot_ms": 17.345551181102362,
+      "predicted_cost_us": 48.557004511278194,
+      "repetitions": 3,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": "Rejected: Numerical/trace gate failed for cache/128/5/v: {'exact': False, 'pcc': 0.9984416365623474, 'nrmse': 0.055805126184071234, 'strict_passed': False}",
+      "strict_numerical_eligible": false,
+      "timing_max_ms": 17.431511811023622,
+      "timing_min_ms": 17.276787401574815
+    }
+  },
+  "selector_grid_at_study_time": [
+    4,
+    4
+  ]
+}

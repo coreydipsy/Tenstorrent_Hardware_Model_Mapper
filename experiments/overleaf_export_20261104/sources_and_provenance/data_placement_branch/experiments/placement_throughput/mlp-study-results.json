@@ -1,0 +1,3721 @@
+{
+  "status": "completed",
+  "meaning": "Study completed; candidate numerical rejections are retained, not converted to passes. No production candidate is promoted.",
+  "source_sha256": {
+    "experiments/placement_throughput/tune_mlp.py": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+    "experiments/placement_throughput/mlp_program_python.py": "0776d996719ed4b92c4b843fdc5d5a0191a98d34d524c70520cbb6245df34ea1",
+    "models/tt_transformers/tt/model_config.py": "965011c0ef6574dbcc2facc8bdb7f43cef5fe90b6e655e9368c57d61d8825e8b",
+    "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+    "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+    "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+    "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+    "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+    "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+    "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+    "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+    "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+    "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+    "models/tt_transformers/tt/auto_shard/act_layout.py": "5b33525bee1d5bbfc6a4c3e74d56f9cb48cffc3ce23b98ff568fb4e48db49a12",
+    "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "2ed3ab912b71473f72fa08bed4ce7abbef628a8c37c36662152c9d92edb7f5bf",
+    "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+    "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc",
+    "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+    "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "1977c864a3697414ba07e6f6bf2bf3f87a4704b6253705e660e80058d42451dc"
+  },
+  "runtime_identity": {
+    "python": "/home/abhi/miniforge3/envs/metalium/bin/python",
+    "ttnn_binary": "/home/abhi/tt-metal/ttnn/ttnn/_ttnn.so",
+    "ttnn_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b"
+  },
+  "component_sweeps": [
+    {
+      "report": {
+        "status": "passed",
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "harness_sha256": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "replays": 50,
+        "repeats": 5,
+        "seed": 2401,
+        "scope": "layer 0 real weights, seeded synthetic normalized input, one chip, reference performance precision",
+        "correctness_thresholds": {
+          "pcc_min": 0.999,
+          "nrmse_max": 0.05,
+          "cpu_nrmse_increase_max": 0.01
+        },
+        "results": [
+          {
+            "name": "dram",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 1.0,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.1427239030599594,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009782416746020317,
+                  0.009763804264366627,
+                  0.009724339470267296
+                ],
+                "median_ms": 0.009763804264366627
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.22152414079755545,
+                  0.22189905866980553,
+                  0.21718795876950026
+                ],
+                "median_ms": 0.22152414079755545
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.22156743798404932,
+                  0.22181008011102676,
+                  0.21773639600723982
+                ],
+                "median_ms": 0.22156743798404932
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.03064356278628111,
+                  0.030413717031478882,
+                  0.030382857657968998
+                ],
+                "median_ms": 0.030413717031478882
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.3868093015626073,
+                  0.38670930080115795,
+                  0.3868245193734765
+                ],
+                "median_ms": 0.3868093015626073
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.811233283020556,
+              0.8115851413458586,
+              0.8127060625702143,
+              0.8112879795953631,
+              0.8114010002464056
+            ],
+            "median_trace_ms": 0.8114010002464056
+          },
+          {
+            "name": "l1",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 1.0,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.1427239030599594,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009729340672492981,
+                  0.009681461378932,
+                  0.009695878252387047
+                ],
+                "median_ms": 0.009695878252387047
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.0092235766351223,
+                  0.009224778041243553,
+                  0.009243017993867397
+                ],
+                "median_ms": 0.009224778041243553
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.21106923930346966,
+                  0.21347638219594955,
+                  0.20950669888406992
+                ],
+                "median_ms": 0.21106923930346966
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.2134036412462592,
+                  0.20780507940798998,
+                  0.21153652109205723
+                ],
+                "median_ms": 0.21153652109205723
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.029443898238241673,
+                  0.02944790292531252,
+                  0.02922188024967909
+                ],
+                "median_ms": 0.029443898238241673
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.38116443902254105,
+                  0.3812742605805397,
+                  0.38122275844216347
+                ],
+                "median_ms": 0.38122275844216347
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.7899226993322372,
+              0.7899601804092526,
+              0.789871416054666,
+              0.7889520796015859,
+              0.7889310410246253
+            ],
+            "median_trace_ms": 0.789871416054666
+          },
+          {
+            "name": "sharded_8x2",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.999110996723175,
+              "nrmse": 0.042363423854112625,
+              "cpu_nrmse": 0.1447295993566513,
+              "cpu_nrmse_increase": 0.0020056962966918945
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009718718938529491,
+                  0.009688460268080235,
+                  0.009698080830276012
+                ],
+                "median_ms": 0.009698080830276012
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.00845212023705244,
+                  0.008727642707526684,
+                  0.008381800726056099
+                ],
+                "median_ms": 0.00845212023705244
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4585709376260638,
+                  0.45855232048779726,
+                  0.4585723392665386
+                ],
+                "median_ms": 0.4585709376260638
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45876150019466877,
+                  0.45851826202124357,
+                  0.45846034307032824
+                ],
+                "median_ms": 0.45851826202124357
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.1072663813829422,
+                  0.10696821846067905,
+                  0.1079294178634882
+                ],
+                "median_ms": 0.1072663813829422
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5540767591446638,
+                  0.5543805425986648,
+                  0.5545584578067064
+                ],
+                "median_ms": 0.5543805425986648
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008790758438408375,
+                  0.008864118717610836,
+                  0.008477577939629555
+                ],
+                "median_ms": 0.008790758438408375
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.5258728805929422,
+              1.5257498575374484,
+              1.525721000507474,
+              1.5258394414559007,
+              1.5259127598255873
+            ],
+            "median_trace_ms": 1.5258394414559007
+          },
+          {
+            "name": "sharded_4x4",
+            "grid": [
+              4,
+              4
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                4,
+                4
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.999110996723175,
+              "nrmse": 0.042363423854112625,
+              "cpu_nrmse": 0.1447295993566513,
+              "cpu_nrmse_increase": 0.0020056962966918945
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009624343365430832,
+                  0.009699701331555843,
+                  0.00970067922025919
+                ],
+                "median_ms": 0.009699701331555843
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008479980751872063,
+                  0.008653919212520123,
+                  0.008662519976496696
+                ],
+                "median_ms": 0.008653919212520123
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45940151903778315,
+                  0.4594960995018482,
+                  0.4594706557691097
+                ],
+                "median_ms": 0.4594706557691097
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4595425818115473,
+                  0.4594628419727087,
+                  0.45957906171679497
+                ],
+                "median_ms": 0.4595425818115473
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.10858725756406784,
+                  0.10736717842519283,
+                  0.10860269889235497
+                ],
+                "median_ms": 0.10858725756406784
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.6865843385457993,
+                  0.6858278997242451,
+                  0.6852351827546954
+                ],
+                "median_ms": 0.6858278997242451
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008918396197259426,
+                  0.008538700640201569,
+                  0.008710003457963467
+                ],
+                "median_ms": 0.008710003457963467
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.665473422035575,
+              1.6658759815618396,
+              1.6646356415003538,
+              1.6651496011763811,
+              1.6655706008896232
+            ],
+            "median_trace_ms": 1.665473422035575
+          },
+          {
+            "name": "sharded_8x2_gateblock7",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              1
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9991724491119385,
+              "nrmse": 0.042694393545389175,
+              "cpu_nrmse": 0.14907358586788177,
+              "cpu_nrmse_increase": 0.006349682807922363
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009738942608237267,
+                  0.00979747623205185,
+                  0.00967283733189106
+                ],
+                "median_ms": 0.009738942608237267
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008543320000171661,
+                  0.008496022783219814,
+                  0.008678939193487167
+                ],
+                "median_ms": 0.008543320000171661
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.2343379007652402,
+                  0.23473404347896576,
+                  0.23467973805963993
+                ],
+                "median_ms": 0.23467973805963993
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.23483284283429384,
+                  0.23472222033888102,
+                  0.23469840176403522
+                ],
+                "median_ms": 0.23472222033888102
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.1082836976274848,
+                  0.10840672068297863,
+                  0.10778595693409443
+                ],
+                "median_ms": 0.1082836976274848
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5544683011248708,
+                  0.5544622987508774,
+                  0.554322237148881
+                ],
+                "median_ms": 0.5544622987508774
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008728657849133015,
+                  0.008738483302295208,
+                  0.008503240533173084
+                ],
+                "median_ms": 0.008728657849133015
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.0786244785413146,
+              1.0787745798006654,
+              1.0785417398437858,
+              1.0788140166550875,
+              1.07789590023458
+            ],
+            "median_trace_ms": 1.0786244785413146
+          },
+          {
+            "name": "sharded_8x2_downblock37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              1,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9992474913597107,
+              "nrmse": 0.051511310040950775,
+              "cpu_nrmse": 0.1590563803911209,
+              "cpu_nrmse_increase": 0.0163324773311615
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x2_blocks7_37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9993202686309814,
+              "nrmse": 0.06243942305445671,
+              "cpu_nrmse": 0.16715803742408752,
+              "cpu_nrmse_increase": 0.024434134364128113
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x1",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "status": "filtered",
+            "reason": "MLP local tensor envelope 322048 bytes/core exceeds budget 262144; stages=[('input_conversion', 30464), ('gate_up', 176256), ('product', 241536), ('down', 110976), ('output_staging', 45696), ('collective_staging', 322048)]"
+          },
+          {
+            "name": "sharded_8x1_budget512k",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.999110996723175,
+              "nrmse": 0.042363423854112625,
+              "cpu_nrmse": 0.1447295993566513,
+              "cpu_nrmse_increase": 0.0020056962966918945
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009730961173772812,
+                  0.009731538593769073,
+                  0.009683240205049515
+                ],
+                "median_ms": 0.009730961173772812
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008504637517035007,
+                  0.008519659750163555,
+                  0.008482984267175198
+                ],
+                "median_ms": 0.008504637517035007
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.964763481169939,
+                  0.9640198573470116,
+                  0.9648640593513846
+                ],
+                "median_ms": 0.964763481169939
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.964846620336175,
+                  0.9647772973403335,
+                  0.9647672809660435
+                ],
+                "median_ms": 0.9647772973403335
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.14361610170453787,
+                  0.13912443537265062,
+                  0.13910879846662283
+                ],
+                "median_ms": 0.13912443537265062
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.9609188186004758,
+                  0.9611324174329638,
+                  0.9609030000865459
+                ],
+                "median_ms": 0.9609188186004758
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008586980402469635,
+                  0.008225701749324799,
+                  0.008438699878752232
+                ],
+                "median_ms": 0.008438699878752232
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              3.0583774810656905,
+              3.05834602098912,
+              3.0584101611748338,
+              3.0582408187910914,
+              3.058173297904432
+            ],
+            "median_trace_ms": 3.05834602098912
+          },
+          {
+            "name": "sharded_8x1_block2",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 2,
+            "out_subblock_w": 2,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 1.0,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.1427239030599594,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009845159947872162,
+                  0.009723519906401634,
+                  0.009670443832874298
+                ],
+                "median_ms": 0.009723519906401634
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.00858538318425417,
+                  0.008466960862278938,
+                  0.00857675913721323
+                ],
+                "median_ms": 0.00857675913721323
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45137617737054825,
+                  0.4516986012458801,
+                  0.45253737829625607
+                ],
+                "median_ms": 0.4516986012458801
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45237005688250065,
+                  0.45257283840328455,
+                  0.4525638371706009
+                ],
+                "median_ms": 0.4525638371706009
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.13908635824918747,
+                  0.13909315690398216,
+                  0.13908196240663528
+                ],
+                "median_ms": 0.13908635824918747
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5590796004980803,
+                  0.5581742990761995,
+                  0.5591032421216369
+                ],
+                "median_ms": 0.5590796004980803
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008748499676585197,
+                  0.008597997948527336,
+                  0.00864650122821331
+                ],
+                "median_ms": 0.00864650122821331
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.4900161232799292,
+              1.4902565628290176,
+              1.490092440508306,
+              1.4901954354718328,
+              1.490167579613626
+            ],
+            "median_trace_ms": 1.490167579613626
+          }
+        ],
+        "shape": {
+          "dim": 3584,
+          "hidden": 18944
+        },
+        "dtypes": {
+          "projection": "DataType.BFLOAT8_B",
+          "product": "None"
+        },
+        "l1_unreserved": 1465568,
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        }
+      },
+      "raw_log": "experiments/placement_throughput/generated/mlp-study-attempt4.log",
+      "log_sha256": "fb58f7fd19c86b2d9de4618e5e4523efd5e8fe90cb4481e9eafa43ea4731af67"
+    },
+    {
+      "report": {
+        "status": "passed",
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "harness_sha256": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "replays": 50,
+        "repeats": 5,
+        "seed": 2402,
+        "scope": "layer 0 real weights, seeded synthetic normalized input, one chip, reference performance precision",
+        "correctness_thresholds": {
+          "pcc_min": 0.999,
+          "nrmse_max": 0.05,
+          "cpu_nrmse_increase_max": 0.01
+        },
+        "results": [
+          {
+            "name": "dram",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.15055429935455322,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009764418937265873,
+                  0.009698080830276012,
+                  0.009769019670784473
+                ],
+                "median_ms": 0.009764418937265873
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.22033692337572575,
+                  0.22188184317201376,
+                  0.2167541580274701
+                ],
+                "median_ms": 0.22033692337572575
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.22204351611435413,
+                  0.22198302205651999,
+                  0.217436240054667
+                ],
+                "median_ms": 0.22198302205651999
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.0303728599101305,
+                  0.030354601331055164,
+                  0.03035302273929119
+                ],
+                "median_ms": 0.030354601331055164
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.3864592406898737,
+                  0.3866886626929045,
+                  0.3864925168454647
+                ],
+                "median_ms": 0.3864925168454647
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.8115769410505891,
+              0.8112725801765919,
+              0.8114661416038871,
+              0.8114513196051121,
+              0.8123155403882265
+            ],
+            "median_trace_ms": 0.8114661416038871
+          },
+          {
+            "name": "l1",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.15055429935455322,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009664217941462994,
+                  0.009755203500390053,
+                  0.009772437624633312
+                ],
+                "median_ms": 0.009755203500390053
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.009299521334469318,
+                  0.009276699274778366,
+                  0.00932397786527872
+                ],
+                "median_ms": 0.009299521334469318
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.21291252225637436,
+                  0.21302051842212677,
+                  0.20887591876089573
+                ],
+                "median_ms": 0.21291252225637436
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.21201823838055134,
+                  0.20897150039672852,
+                  0.2130211191251874
+                ],
+                "median_ms": 0.21201823838055134
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.029449122957885265,
+                  0.029461937956511974,
+                  0.02944772131741047
+                ],
+                "median_ms": 0.029449122957885265
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.3811893193051219,
+                  0.38122357800602913,
+                  0.3811881225556135
+                ],
+                "median_ms": 0.3811893193051219
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.7898433785885572,
+              0.789482700638473,
+              0.7891526771709323,
+              0.7893290231004357,
+              0.788645539432764
+            ],
+            "median_trace_ms": 0.7893290231004357
+          },
+          {
+            "name": "sharded_8x2",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9988824725151062,
+              "nrmse": 0.0473291389644146,
+              "cpu_nrmse": 0.15265345573425293,
+              "cpu_nrmse_increase": 0.002099156379699707
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_4x4",
+            "grid": [
+              4,
+              4
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                4,
+                4
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9988824725151062,
+              "nrmse": 0.0473291389644146,
+              "cpu_nrmse": 0.15265345573425293,
+              "cpu_nrmse_increase": 0.002099156379699707
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x2_gateblock7",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              1
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9990385174751282,
+              "nrmse": 0.04695688933134079,
+              "cpu_nrmse": 0.15673919022083282,
+              "cpu_nrmse_increase": 0.006184890866279602
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009687459096312523,
+                  0.009694057516753674,
+                  0.009737159125506878
+                ],
+                "median_ms": 0.009694057516753674
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008489000611007214,
+                  0.008512437343597412,
+                  0.008524861186742783
+                ],
+                "median_ms": 0.008512437343597412
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.23436576128005981,
+                  0.23440823890268803,
+                  0.23477371782064438
+                ],
+                "median_ms": 0.23440823890268803
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.2346461033448577,
+                  0.23470660205930471,
+                  0.2346639195457101
+                ],
+                "median_ms": 0.2346639195457101
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.10718082077801228,
+                  0.10824322234839201,
+                  0.1073304982855916
+                ],
+                "median_ms": 0.1073304982855916
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5543803377076983,
+                  0.5543491011485457,
+                  0.5544969812035561
+                ],
+                "median_ms": 0.5543803377076983
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.00889795832335949,
+                  0.008533881045877934,
+                  0.008966499008238316
+                ],
+                "median_ms": 0.00889795832335949
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.0787201020866632,
+              1.0790054174140096,
+              1.0789882019162178,
+              1.078518321737647,
+              1.0787950176745653
+            ],
+            "median_trace_ms": 1.0787950176745653
+          },
+          {
+            "name": "sharded_8x2_downblock37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              1,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9991391897201538,
+              "nrmse": 0.05582711100578308,
+              "cpu_nrmse": 0.16499143838882446,
+              "cpu_nrmse_increase": 0.01443713903427124
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x2_blocks7_37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9992142915725708,
+              "nrmse": 0.06771721690893173,
+              "cpu_nrmse": 0.173165425658226,
+              "cpu_nrmse_increase": 0.02261112630367279
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x1",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "status": "filtered",
+            "reason": "MLP local tensor envelope 322048 bytes/core exceeds budget 262144; stages=[('input_conversion', 30464), ('gate_up', 176256), ('product', 241536), ('down', 110976), ('output_staging', 45696), ('collective_staging', 322048)]"
+          },
+          {
+            "name": "sharded_8x1_budget512k",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9988824725151062,
+              "nrmse": 0.0473291389644146,
+              "cpu_nrmse": 0.15265345573425293,
+              "cpu_nrmse_increase": 0.002099156379699707
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x1_block2",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 2,
+            "out_subblock_w": 2,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.15055429935455322,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009718118235468864,
+                  0.009717722423374653,
+                  0.009707077406346798
+                ],
+                "median_ms": 0.009717722423374653
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008689379319548607,
+                  0.008731461130082607,
+                  0.008411239832639694
+                ],
+                "median_ms": 0.008689379319548607
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45223021879792213,
+                  0.45240393839776516,
+                  0.4525822773575783
+                ],
+                "median_ms": 0.45240393839776516
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45247368048876524,
+                  0.4525149567052722,
+                  0.45262294355779886
+                ],
+                "median_ms": 0.4525149567052722
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.1392741408199072,
+                  0.1391492784023285,
+                  0.139136859215796
+                ],
+                "median_ms": 0.1391492784023285
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5589606007561088,
+                  0.5589627800509334,
+                  0.5590623989701271
+                ],
+                "median_ms": 0.5589627800509334
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008622636087238789,
+                  0.00891560222953558,
+                  0.008715419098734856
+                ],
+                "median_ms": 0.008715419098734856
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.490367199294269,
+              1.4903078973293304,
+              1.4901720406487584,
+              1.490161819383502,
+              1.49026642087847
+            ],
+            "median_trace_ms": 1.49026642087847
+          }
+        ],
+        "shape": {
+          "dim": 3584,
+          "hidden": 18944
+        },
+        "dtypes": {
+          "projection": "DataType.BFLOAT8_B",
+          "product": "None"
+        },
+        "l1_unreserved": 1465568,
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        }
+      },
+      "raw_log": "experiments/placement_throughput/generated/mlp-study-seed2402.log",
+      "log_sha256": "3998b410cf6b45ab115f0072c0a361202358496692e2625b6eab3645ba58fdde"
+    },
+    {
+      "report": {
+        "status": "passed",
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "harness_sha256": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "replays": 50,
+        "repeats": 5,
+        "seed": 2403,
+        "scope": "layer 0 real weights, seeded synthetic normalized input, one chip, reference performance precision",
+        "correctness_thresholds": {
+          "pcc_min": 0.999,
+          "nrmse_max": 0.05,
+          "cpu_nrmse_increase_max": 0.01
+        },
+        "results": [
+          {
+            "name": "dram",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.14364702999591827,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009781420230865479,
+                  0.009734160266816616,
+                  0.009751780889928341
+                ],
+                "median_ms": 0.009751780889928341
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.22102360147982836,
+                  0.2216159412637353,
+                  0.21667861845344305
+                ],
+                "median_ms": 0.22102360147982836
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.2216846588999033,
+                  0.2210903214290738,
+                  0.21706935949623585
+                ],
+                "median_ms": 0.2210903214290738
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.03065638244152069,
+                  0.03067342098802328,
+                  0.03065377939492464
+                ],
+                "median_ms": 0.03065638244152069
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.38691530004143715,
+                  0.38632677868008614,
+                  0.38674235809594393
+                ],
+                "median_ms": 0.38674235809594393
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.8120981184765697,
+              0.8120516408234835,
+              0.8118164027109742,
+              0.811874121427536,
+              0.811425861902535
+            ],
+            "median_trace_ms": 0.811874121427536
+          },
+          {
+            "name": "l1",
+            "grid": null,
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.14364702999591827,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009716120548546314,
+                  0.009680641815066338,
+                  0.009686858393251896
+                ],
+                "median_ms": 0.009686858393251896
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.009236820042133331,
+                  0.009160456247627735,
+                  0.00924122054129839
+                ],
+                "median_ms": 0.009236820042133331
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.21287905983626842,
+                  0.21288545802235603,
+                  0.20868153776973486
+                ],
+                "median_ms": 0.21287905983626842
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.2132734004408121,
+                  0.20903861615806818,
+                  0.2135392976924777
+                ],
+                "median_ms": 0.2132734004408121
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.029335496947169304,
+                  0.029420037753880024,
+                  0.02943549770861864
+                ],
+                "median_ms": 0.029420037753880024
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.38115663919597864,
+                  0.38116366136819124,
+                  0.3804753581061959
+                ],
+                "median_ms": 0.38115663919597864
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              0.7885475410148501,
+              0.7895422168076038,
+              0.7886597560718656,
+              0.7893131813034415,
+              0.7889857608824968
+            ],
+            "median_trace_ms": 0.7889857608824968
+          },
+          {
+            "name": "sharded_8x2",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9990607500076294,
+              "nrmse": 0.043537385761737823,
+              "cpu_nrmse": 0.14228834211826324,
+              "cpu_nrmse_increase": -0.0013586878776550293
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009732358157634735,
+                  0.009730542078614235,
+                  0.009706700220704079
+                ],
+                "median_ms": 0.009730542078614235
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008457540534436703,
+                  0.008544102311134338,
+                  0.008610640652477741
+                ],
+                "median_ms": 0.008544102311134338
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4588625207543373,
+                  0.4588328627869487,
+                  0.4589460790157318
+                ],
+                "median_ms": 0.4588625207543373
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4590434581041336,
+                  0.4588811378926039,
+                  0.45904044061899185
+                ],
+                "median_ms": 0.45904044061899185
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.10779798030853271,
+                  0.10826388373970985,
+                  0.1088343420997262
+                ],
+                "median_ms": 0.10826388373970985
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5536403600126505,
+                  0.5542567232623696,
+                  0.5543893808498979
+                ],
+                "median_ms": 0.5542567232623696
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008680159226059914,
+                  0.008853902108967304,
+                  0.008641681633889675
+                ],
+                "median_ms": 0.008680159226059914
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.525927223265171,
+              1.5257166419178247,
+              1.5258004004135728,
+              1.525810221210122,
+              1.5258035995066166
+            ],
+            "median_trace_ms": 1.5258035995066166
+          },
+          {
+            "name": "sharded_4x4",
+            "grid": [
+              4,
+              4
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                4,
+                4
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9990607500076294,
+              "nrmse": 0.043537385761737823,
+              "cpu_nrmse": 0.14228834211826324,
+              "cpu_nrmse_increase": -0.0013586878776550293
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009693261235952377,
+                  0.009680637158453465,
+                  0.009703701362013817
+                ],
+                "median_ms": 0.009693261235952377
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.00853808131068945,
+                  0.00848699826747179,
+                  0.008636880666017532
+                ],
+                "median_ms": 0.00853808131068945
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4592812992632389,
+                  0.45849581714719534,
+                  0.45846456196159124
+                ],
+                "median_ms": 0.45849581714719534
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4591592773795128,
+                  0.45916648115962744,
+                  0.45912220142781734
+                ],
+                "median_ms": 0.4591592773795128
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.10746495798230171,
+                  0.10806447826325893,
+                  0.10771424043923616
+                ],
+                "median_ms": 0.10771424043923616
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.6872506020590663,
+                  0.6839858600869775,
+                  0.6856006802991033
+                ],
+                "median_ms": 0.6856006802991033
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008688578382134438,
+                  0.008515436202287674,
+                  0.008514639921486378
+                ],
+                "median_ms": 0.008515436202287674
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.6652496438473463,
+              1.6661407193168998,
+              1.665346841327846,
+              1.6652640607208014,
+              1.6635157633572817
+            ],
+            "median_trace_ms": 1.6652640607208014
+          },
+          {
+            "name": "sharded_8x2_gateblock7",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              1
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9991151690483093,
+              "nrmse": 0.04400555416941643,
+              "cpu_nrmse": 0.14762002229690552,
+              "cpu_nrmse_increase": 0.003972992300987244
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009696278721094131,
+                  0.009708898141980171,
+                  0.009703277610242367
+                ],
+                "median_ms": 0.009703277610242367
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008479380048811436,
+                  0.008443719707429409,
+                  0.008658519946038723
+                ],
+                "median_ms": 0.008479380048811436
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.23437779862433672,
+                  0.23440483957529068,
+                  0.23433450143784285
+                ],
+                "median_ms": 0.23437779862433672
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.23441945668309927,
+                  0.23437777999788523,
+                  0.23445172235369682
+                ],
+                "median_ms": 0.23441945668309927
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.10898542124778032,
+                  0.10778458323329687,
+                  0.10751105844974518
+                ],
+                "median_ms": 0.10778458323329687
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5543036200106144,
+                  0.5545436637476087,
+                  0.5543697392567992
+                ],
+                "median_ms": 0.5543697392567992
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008653099648654461,
+                  0.008742078207433224,
+                  0.008483799174427986
+                ],
+                "median_ms": 0.008653099648654461
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.0776991583406925,
+              1.078790221363306,
+              1.0789290815591812,
+              1.0788224777206779,
+              1.0786048788577318
+            ],
+            "median_trace_ms": 1.078790221363306
+          },
+          {
+            "name": "sharded_8x2_downblock37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              1,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9992063641548157,
+              "nrmse": 0.0530824288725853,
+              "cpu_nrmse": 0.15422923862934113,
+              "cpu_nrmse_increase": 0.010582208633422852
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x2_blocks7_37",
+            "grid": [
+              8,
+              2
+            ],
+            "in0_block_w": [
+              7,
+              37
+            ],
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "plan": {
+              "grid": [
+                8,
+                2
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 161024,
+              "tensor_budget_bytes": 262144,
+              "stages": [
+                [
+                  "input_conversion",
+                  15232
+                ],
+                [
+                  "gate_up",
+                  88128
+                ],
+                [
+                  "product",
+                  120768
+                ],
+                [
+                  "down",
+                  55488
+                ],
+                [
+                  "output_staging",
+                  22848
+                ],
+                [
+                  "collective_staging",
+                  161024
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9992818236351013,
+              "nrmse": 0.06453821063041687,
+              "cpu_nrmse": 0.1630067080259323,
+              "cpu_nrmse_increase": 0.019359678030014038
+            },
+            "status": "rejected_numerical",
+            "reason": "Predeclared numerical thresholds failed"
+          },
+          {
+            "name": "sharded_8x1",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 262144,
+            "status": "filtered",
+            "reason": "MLP local tensor envelope 322048 bytes/core exceeds budget 262144; stages=[('input_conversion', 30464), ('gate_up', 176256), ('product', 241536), ('down', 110976), ('output_staging', 45696), ('collective_staging', 322048)]"
+          },
+          {
+            "name": "sharded_8x1_budget512k",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 1,
+            "out_subblock_w": 1,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9990607500076294,
+              "nrmse": 0.043537385761737823,
+              "cpu_nrmse": 0.14228834211826324,
+              "cpu_nrmse_increase": -0.0013586878776550293
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009750379249453545,
+                  0.009730341844260693,
+                  0.009708302095532417
+                ],
+                "median_ms": 0.009730341844260693
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008504623547196388,
+                  0.008672159165143967,
+                  0.008440902456641197
+                ],
+                "median_ms": 0.008504623547196388
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.9647532785311341,
+                  0.964865698479116,
+                  0.9648622991517186
+                ],
+                "median_ms": 0.9648622991517186
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.9646887378767133,
+                  0.9649268025532365,
+                  0.9649488423019648
+                ],
+                "median_ms": 0.9649268025532365
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.13915849849581718,
+                  0.14358385931700468,
+                  0.1441519195213914
+                ],
+                "median_ms": 0.14358385931700468
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.9608064405620098,
+                  0.9609709400683641,
+                  0.9608691558241844
+                ],
+                "median_ms": 0.9608691558241844
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008685560896992683,
+                  0.008556521497666836,
+                  0.008598999120295048
+                ],
+                "median_ms": 0.008598999120295048
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              3.058257340453565,
+              3.0582020385190845,
+              3.0583464773371816,
+              3.0582911986857653,
+              3.05846911855042
+            ],
+            "median_trace_ms": 3.0582911986857653
+          },
+          {
+            "name": "sharded_8x1_block2",
+            "grid": [
+              8,
+              1
+            ],
+            "in0_block_w": 2,
+            "out_subblock_w": 2,
+            "tensor_budget": 524288,
+            "plan": {
+              "grid": [
+                8,
+                1
+              ],
+              "input_width": 3584,
+              "hidden_width": 18944,
+              "output_width": 3584,
+              "result_width": 3584,
+              "optimized": false,
+              "tensor_peak_bytes_per_core": 322048,
+              "tensor_budget_bytes": 524288,
+              "stages": [
+                [
+                  "input_conversion",
+                  30464
+                ],
+                [
+                  "gate_up",
+                  176256
+                ],
+                [
+                  "product",
+                  241536
+                ],
+                [
+                  "down",
+                  110976
+                ],
+                [
+                  "output_staging",
+                  45696
+                ],
+                [
+                  "collective_staging",
+                  322048
+                ]
+              ],
+              "workspace_reserve_bytes": 1048576
+            },
+            "correctness": {
+              "pcc": 0.9999998807907104,
+              "nrmse": 0.0,
+              "cpu_nrmse": 0.14364702999591827,
+              "cpu_nrmse_increase": 0.0
+            },
+            "isolated_operation_traces": [
+              {
+                "op": "clone",
+                "trace_ms": [
+                  0.009841560386121273,
+                  0.009722337126731873,
+                  0.009760200046002865
+                ],
+                "median_ms": 0.009760200046002865
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008463757112622261,
+                  0.008690976537764072,
+                  0.008463538251817226
+                ],
+                "median_ms": 0.008463757112622261
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.4524550400674343,
+                  0.4525894997641444,
+                  0.4525457974523306
+                ],
+                "median_ms": 0.4525457974523306
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.45257485937327147,
+                  0.4525243630632758,
+                  0.45252637937664986
+                ],
+                "median_ms": 0.45252637937664986
+              },
+              {
+                "op": "mul",
+                "trace_ms": [
+                  0.13908995781093836,
+                  0.13909158296883106,
+                  0.14363294001668692
+                ],
+                "median_ms": 0.13909158296883106
+              },
+              {
+                "op": "linear",
+                "trace_ms": [
+                  0.5590716004371643,
+                  0.5590854212641716,
+                  0.5591501388698816
+                ],
+                "median_ms": 0.5590854212641716
+              },
+              {
+                "op": "to_memory_config",
+                "trace_ms": [
+                  0.008686976507306099,
+                  0.008854479528963566,
+                  0.008452939800918102
+                ],
+                "median_ms": 0.008686976507306099
+              }
+            ],
+            "status": "passed",
+            "trace_eager_exact": true,
+            "trace_ms": [
+              1.4903065003454685,
+              1.4903074968606234,
+              1.4903956605121493,
+              1.490312097594142,
+              1.490209298208356
+            ],
+            "median_trace_ms": 1.4903074968606234
+          }
+        ],
+        "shape": {
+          "dim": 3584,
+          "hidden": 18944
+        },
+        "dtypes": {
+          "projection": "DataType.BFLOAT8_B",
+          "product": "None"
+        },
+        "l1_unreserved": 1465568,
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        }
+      },
+      "raw_log": "experiments/placement_throughput/generated/mlp-study-seed2403.log",
+      "log_sha256": "1c5b7b397b73067e8be116db82ecb8daa9ca8c538da004509cfcb7a249dc10f2"
+    }
+  ],
+  "earlier_stopped_sweep": {
+    "report": {
+      "status": "failed",
+      "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+      "harness_sha256": "cb7eccb91a4cf997a8ca0bc42c84644a39e42158ecd9a5fb30d00cdcadc2f79b",
+      "checkpoint": "/home/corey/models/Qwen2.5-7B",
+      "replays": 50,
+      "repeats": 5,
+      "scope": "layer 0 real weights, seeded synthetic normalized input, one chip, reference performance precision",
+      "correctness_thresholds": {
+        "pcc_min": 0.999,
+        "nrmse_max": 0.05,
+        "cpu_nrmse_increase_max": 0.01
+      },
+      "results": [
+        {
+          "name": "dram",
+          "grid": null,
+          "in0_block_w": 1,
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "correctness": {
+            "pcc": 1.0,
+            "nrmse": 0.0,
+            "cpu_nrmse": 0.1427239030599594,
+            "cpu_nrmse_increase": 0.0
+          },
+          "isolated_operation_traces": [
+            {
+              "op": "clone",
+              "trace_ms": [
+                0.009780218824744225,
+                0.009760800749063492,
+                0.009751180186867714
+              ],
+              "median_ms": 0.009760800749063492
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.2207997813820839,
+                0.2217281237244606,
+                0.2171374810859561
+              ],
+              "median_ms": 0.2207997813820839
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.22146004252135754,
+                0.22196095902472734,
+                0.2178991213440895
+              ],
+              "median_ms": 0.22146004252135754
+            },
+            {
+              "op": "mul",
+              "trace_ms": [
+                0.030638338066637516,
+                0.03040972165763378,
+                0.03040249925106764
+              ],
+              "median_ms": 0.03040972165763378
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.3868435602635145,
+                0.386918680742383,
+                0.3868116997182369
+              ],
+              "median_ms": 0.3868435602635145
+            }
+          ],
+          "status": "passed",
+          "trace_eager_exact": true,
+          "trace_ms": [
+            0.8118215762078762,
+            0.8121448010206223,
+            0.8121003210544586,
+            0.8122263429686427,
+            0.8125177025794983
+          ],
+          "median_trace_ms": 0.8121448010206223
+        },
+        {
+          "name": "l1",
+          "grid": null,
+          "in0_block_w": 1,
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "correctness": {
+            "pcc": 1.0,
+            "nrmse": 0.0,
+            "cpu_nrmse": 0.1427239030599594,
+            "cpu_nrmse_increase": 0.0
+          },
+          "isolated_operation_traces": [
+            {
+              "op": "clone",
+              "trace_ms": [
+                0.009713121689856052,
+                0.009778421372175217,
+                0.009712502360343933
+              ],
+              "median_ms": 0.009713121689856052
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.009235823526978493,
+                0.009252638556063175,
+                0.00916085671633482
+              ],
+              "median_ms": 0.009235823526978493
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.211774162016809,
+                0.21367676090449095,
+                0.20941772032529116
+              ],
+              "median_ms": 0.211774162016809
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.21398634184151888,
+                0.20791950169950724,
+                0.21142391953617334
+              ],
+              "median_ms": 0.21142391953617334
+            },
+            {
+              "op": "mul",
+              "trace_ms": [
+                0.029164575971662998,
+                0.029185418970882893,
+                0.029143337160348892
+              ],
+              "median_ms": 0.029164575971662998
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.3811949025839567,
+                0.3812193591147661,
+                0.3812622372061014
+              ],
+              "median_ms": 0.3812193591147661
+            }
+          ],
+          "status": "passed",
+          "trace_eager_exact": true,
+          "trace_ms": [
+            0.78911819960922,
+            0.789863420650363,
+            0.7894057407975197,
+            0.7888517016544938,
+            0.7888933783397079
+          ],
+          "median_trace_ms": 0.78911819960922
+        },
+        {
+          "name": "sharded_8x2",
+          "grid": [
+            8,
+            2
+          ],
+          "in0_block_w": 1,
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "plan": {
+            "grid": [
+              8,
+              2
+            ],
+            "input_width": 3584,
+            "hidden_width": 18944,
+            "output_width": 3584,
+            "result_width": 3584,
+            "optimized": false,
+            "tensor_peak_bytes_per_core": 161024,
+            "tensor_budget_bytes": 262144,
+            "stages": [
+              [
+                "input_conversion",
+                15232
+              ],
+              [
+                "gate_up",
+                88128
+              ],
+              [
+                "product",
+                120768
+              ],
+              [
+                "down",
+                55488
+              ],
+              [
+                "output_staging",
+                22848
+              ],
+              [
+                "collective_staging",
+                161024
+              ]
+            ],
+            "workspace_reserve_bytes": 1048576
+          },
+          "correctness": {
+            "pcc": 0.999110996723175,
+            "nrmse": 0.042363423854112625,
+            "cpu_nrmse": 0.1447295993566513,
+            "cpu_nrmse_increase": 0.0020056962966918945
+          },
+          "isolated_operation_traces": [
+            {
+              "op": "clone",
+              "trace_ms": [
+                0.009721117094159126,
+                0.009721922688186169,
+                0.00971050001680851
+              ],
+              "median_ms": 0.009721117094159126
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008446718566119671,
+                0.008692778646945953,
+                0.008517657406628132
+              ],
+              "median_ms": 0.008517657406628132
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.45895305927842855,
+                0.4590296186506748,
+                0.45876611955463886
+              ],
+              "median_ms": 0.45895305927842855
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.45907972380518913,
+                0.45900856144726276,
+                0.4589039832353592
+              ],
+              "median_ms": 0.45900856144726276
+            },
+            {
+              "op": "mul",
+              "trace_ms": [
+                0.10723872110247612,
+                0.10760623961687088,
+                0.10766131803393364
+              ],
+              "median_ms": 0.10760623961687088
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.5547454208135605,
+                0.5544256418943405,
+                0.5543747171759605
+              ],
+              "median_ms": 0.5544256418943405
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008682962507009506,
+                0.008624261245131493,
+                0.008464357815682888
+              ],
+              "median_ms": 0.008624261245131493
+            }
+          ],
+          "status": "passed",
+          "trace_eager_exact": true,
+          "trace_ms": [
+            1.5258819004520774,
+            1.5258732996881008,
+            1.5258166007697582,
+            1.5259903203696012,
+            1.5259085642173886
+          ],
+          "median_trace_ms": 1.5258819004520774
+        },
+        {
+          "name": "sharded_4x4",
+          "grid": [
+            4,
+            4
+          ],
+          "in0_block_w": 1,
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "plan": {
+            "grid": [
+              4,
+              4
+            ],
+            "input_width": 3584,
+            "hidden_width": 18944,
+            "output_width": 3584,
+            "result_width": 3584,
+            "optimized": false,
+            "tensor_peak_bytes_per_core": 161024,
+            "tensor_budget_bytes": 262144,
+            "stages": [
+              [
+                "input_conversion",
+                15232
+              ],
+              [
+                "gate_up",
+                88128
+              ],
+              [
+                "product",
+                120768
+              ],
+              [
+                "down",
+                55488
+              ],
+              [
+                "output_staging",
+                22848
+              ],
+              [
+                "collective_staging",
+                161024
+              ]
+            ],
+            "workspace_reserve_bytes": 1048576
+          },
+          "correctness": {
+            "pcc": 0.999110996723175,
+            "nrmse": 0.042363423854112625,
+            "cpu_nrmse": 0.1447295993566513,
+            "cpu_nrmse_increase": 0.0020056962966918945
+          },
+          "isolated_operation_traces": [
+            {
+              "op": "clone",
+              "trace_ms": [
+                0.009720521047711372,
+                0.009712320752441883,
+                0.00974295660853386
+              ],
+              "median_ms": 0.009720521047711372
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008542300201952457,
+                0.008668140508234501,
+                0.008673537522554398
+              ],
+              "median_ms": 0.008668140508234501
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.45938028022646904,
+                0.45950732193887234,
+                0.45946164056658745
+              ],
+              "median_ms": 0.45946164056658745
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.45941535849124193,
+                0.4594714567065239,
+                0.4595700418576598
+              ],
+              "median_ms": 0.4594714567065239
+            },
+            {
+              "op": "mul",
+              "trace_ms": [
+                0.10742468293756247,
+                0.10868925601243973,
+                0.10711027774959803
+              ],
+              "median_ms": 0.10742468293756247
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.6868538400158286,
+                0.6865851208567619,
+                0.6848542811349034
+              ],
+              "median_ms": 0.6865851208567619
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008915201760828495,
+                0.00882584135979414,
+                0.008697602897882462
+              ],
+              "median_ms": 0.00882584135979414
+            }
+          ],
+          "status": "passed",
+          "trace_eager_exact": true,
+          "trace_ms": [
+            1.6642240807414055,
+            1.6654391586780548,
+            1.6649049567058682,
+            1.6656866436824203,
+            1.6641587391495705
+          ],
+          "median_trace_ms": 1.6649049567058682
+        },
+        {
+          "name": "sharded_8x2_gateblock7",
+          "grid": [
+            8,
+            2
+          ],
+          "in0_block_w": [
+            7,
+            1
+          ],
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "plan": {
+            "grid": [
+              8,
+              2
+            ],
+            "input_width": 3584,
+            "hidden_width": 18944,
+            "output_width": 3584,
+            "result_width": 3584,
+            "optimized": false,
+            "tensor_peak_bytes_per_core": 161024,
+            "tensor_budget_bytes": 262144,
+            "stages": [
+              [
+                "input_conversion",
+                15232
+              ],
+              [
+                "gate_up",
+                88128
+              ],
+              [
+                "product",
+                120768
+              ],
+              [
+                "down",
+                55488
+              ],
+              [
+                "output_staging",
+                22848
+              ],
+              [
+                "collective_staging",
+                161024
+              ]
+            ],
+            "workspace_reserve_bytes": 1048576
+          },
+          "correctness": {
+            "pcc": 0.9991724491119385,
+            "nrmse": 0.042694393545389175,
+            "cpu_nrmse": 0.14907358586788177,
+            "cpu_nrmse_increase": 0.006349682807922363
+          },
+          "isolated_operation_traces": [
+            {
+              "op": "clone",
+              "trace_ms": [
+                0.009758183732628822,
+                0.009735343046486378,
+                0.009718122892081738
+              ],
+              "median_ms": 0.009735343046486378
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008417461067438126,
+                0.008646897040307522,
+                0.00853690318763256
+              ],
+              "median_ms": 0.00853690318763256
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.23437878116965294,
+                0.23438017815351486,
+                0.23438578005880117
+              ],
+              "median_ms": 0.23438017815351486
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.23455449845641851,
+                0.23449900094419718,
+                0.2343927975744009
+              ],
+              "median_ms": 0.23449900094419718
+            },
+            {
+              "op": "mul",
+              "trace_ms": [
+                0.10753550101071596,
+                0.10735553689301014,
+                0.10847785975784063
+              ],
+              "median_ms": 0.10753550101071596
+            },
+            {
+              "op": "linear",
+              "trace_ms": [
+                0.5540116410702467,
+                0.5539613589644432,
+                0.5540082370862365
+              ],
+              "median_ms": 0.5540082370862365
+            },
+            {
+              "op": "to_memory_config",
+              "trace_ms": [
+                0.008527860045433044,
+                0.008678161539137363,
+                0.008602803573012352
+              ],
+              "median_ms": 0.008602803573012352
+            }
+          ],
+          "status": "passed",
+          "trace_eager_exact": true,
+          "trace_ms": [
+            1.0785034578293562,
+            1.078477199189365,
+            1.0782932629808784,
+            1.0784621583297849,
+            1.078505259938538
+          ],
+          "median_trace_ms": 1.078477199189365
+        },
+        {
+          "name": "sharded_8x2_downblock37",
+          "grid": [
+            8,
+            2
+          ],
+          "in0_block_w": [
+            1,
+            37
+          ],
+          "out_subblock_w": 1,
+          "tensor_budget": 262144,
+          "plan": {
+            "grid": [
+              8,
+              2
+            ],
+            "input_width": 3584,
+            "hidden_width": 18944,
+            "output_width": 3584,
+            "result_width": 3584,
+            "optimized": false,
+            "tensor_peak_bytes_per_core": 161024,
+            "tensor_budget_bytes": 262144,
+            "stages": [
+              [
+                "input_conversion",
+                15232
+              ],
+              [
+                "gate_up",
+                88128
+              ],
+              [
+                "product",
+                120768
+              ],
+              [
+                "down",
+                55488
+              ],
+              [
+                "output_staging",
+                22848
+              ],
+              [
+                "collective_staging",
+                161024
+              ]
+            ],
+            "workspace_reserve_bytes": 1048576
+          }
+        }
+      ],
+      "shape": {
+        "dim": 3584,
+        "hidden": 18944
+      },
+      "dtypes": {
+        "projection": "DataType.BFLOAT8_B",
+        "product": "None"
+      },
+      "l1_unreserved": 1465568,
+      "checkpoint_provenance": {
+        "repo": "Qwen/Qwen2.5-7B",
+        "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+        "bytes": 15242788009,
+        "files": [
+          "config.json",
+          "generation_config.json",
+          "merges.txt",
+          "model-00001-of-00004.safetensors",
+          "model-00002-of-00004.safetensors",
+          "model-00003-of-00004.safetensors",
+          "model-00004-of-00004.safetensors",
+          "model.safetensors.index.json",
+          "tokenizer.json",
+          "tokenizer_config.json",
+          "vocab.json"
+        ]
+      },
+      "error": "AssertionError(('sharded_8x2_downblock37', 0.9992474913597107, 0.051511310040950775, 0.1590563803911209))"
+    },
+    "source_snapshot": "experiments/placement_throughput/generated/tune_mlp-attempt3.py",
+    "source_snapshot_sha256": "cb7eccb91a4cf997a8ca0bc42c84644a39e42158ecd9a5fb30d00cdcadc2f79b"
+  },
+  "full_model_confirmation": {
+    "manifest": {
+      "checkpoint": "/home/corey/models/Qwen2.5-7B",
+      "model_config": {
+        "architectures": [
+          "Qwen2ForCausalLM"
+        ],
+        "attention_dropout": 0.0,
+        "bos_token_id": 151643,
+        "eos_token_id": 151643,
+        "hidden_act": "silu",
+        "hidden_size": 3584,
+        "initializer_range": 0.02,
+        "intermediate_size": 18944,
+        "max_position_embeddings": 131072,
+        "max_window_layers": 28,
+        "model_type": "qwen2",
+        "num_attention_heads": 28,
+        "num_hidden_layers": 28,
+        "num_key_value_heads": 4,
+        "rms_norm_eps": 1e-06,
+        "rope_theta": 1000000.0,
+        "sliding_window": 131072,
+        "tie_word_embeddings": false,
+        "torch_dtype": "bfloat16",
+        "transformers_version": "4.40.1",
+        "use_cache": true,
+        "use_mrope": false,
+        "use_sliding_window": false,
+        "vocab_size": 152064
+      },
+      "checkpoint_provenance": {
+        "repo": "Qwen/Qwen2.5-7B",
+        "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+        "bytes": 15242788009,
+        "files": [
+          "config.json",
+          "generation_config.json",
+          "merges.txt",
+          "model-00001-of-00004.safetensors",
+          "model-00002-of-00004.safetensors",
+          "model-00003-of-00004.safetensors",
+          "model-00004-of-00004.safetensors",
+          "model.safetensors.index.json",
+          "tokenizer.json",
+          "tokenizer_config.json",
+          "vocab.json"
+        ]
+      },
+      "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+      "source_sha256": {
+        "experiments/placement_throughput/run.py": "e5c71c49a2caf6d9ae25dbd63cf26fef842ed2dd3d4a6f5e00343da0a0b091b1",
+        "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "1a76ba32d93bb647808ee5535cd3231745f10c027ab463b0e35f170e34aa9e09",
+        "models/tt_transformers/tt/auto_shard/act_layout.py": "5b33525bee1d5bbfc6a4c3e74d56f9cb48cffc3ce23b98ff568fb4e48db49a12",
+        "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+        "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+        "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+        "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+        "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+        "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+        "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+        "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+        "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "1977c864a3697414ba07e6f6bf2bf3f87a4704b6253705e660e80058d42451dc",
+        "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+        "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "2ed3ab912b71473f72fa08bed4ce7abbef628a8c37c36662152c9d92edb7f5bf",
+        "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+        "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+        "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+        "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc"
+      },
+      "prompt_sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff",
+      "command": [
+        "/home/corey/tt-metal-mapper/experiments/placement_throughput/mlp_program_python.py",
+        "-m",
+        "pytest",
+        "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+        "-k",
+        "performance and batch-1 and not ci",
+        "-q",
+        "-s",
+        "--color=no",
+        "--timeout=900",
+        "--batch_size",
+        "1",
+        "--max_seq_len",
+        "256",
+        "--max_generated_tokens",
+        "128",
+        "--data_parallel",
+        "1",
+        "--repeat_batches",
+        "1",
+        "--stop_at_eos",
+        "0",
+        "--enable_trace",
+        "--input_prompts",
+        "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/qwen-fixtures/prompts/qwen/128.json",
+        "--instruct",
+        "0",
+        "--mode",
+        "full",
+        "--page_params",
+        "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 4}"
+      ],
+      "variants": {
+        "dram": {
+          "AUTO_SHARD_ACT_MEM": "dram"
+        },
+        "l1_interleaved": {
+          "AUTO_SHARD_ACT_MEM": "l1"
+        },
+        "mlp_sharded_gateblock7": {
+          "AUTO_SHARD_ACT_MEM": "dram",
+          "AUTO_SHARD_MLP_MEM": "l1",
+          "AUTO_SHARD_MLP_LAYOUT": "width_sharded",
+          "AUTO_SHARD_MLP_CORE_GRID": "8x2"
+        }
+      },
+      "repeats": 3,
+      "decode_steps": 128,
+      "fixed_environment": {
+        "MESH_DEVICE": "N150",
+        "AUTO_DP": "0",
+        "AUTO_SHARD_OBJECTIVE": "memory_first",
+        "AUTO_SHARD_OPTIMIZED": "0",
+        "FORCE_HOST_SAMPLING": "1",
+        "TT_CACHE_PATH": "/home/corey/.cache/tt-placement-throughput/Qwen2.5-7B"
+      },
+      "backend": "reference",
+      "instruct": 0,
+      "expected_prompt_tokens": 128,
+      "scope": "full checkpoint model, all layers, single chip, batch1, trace, fixed prompt, performance precision; compile and first decode step excluded by demo"
+    },
+    "experimental_override": {
+      "launcher": "experiments/placement_throughput/mlp_program_python.py",
+      "launcher_sha256": "0776d996719ed4b92c4b843fdc5d5a0191a98d34d524c70520cbb6245df34ea1",
+      "gate_up_in0_block_w": 7,
+      "down_in0_block_w": 1,
+      "scope": "Only reference width-sharded Qwen2.5-7B MLP; production files unchanged"
+    },
+    "runs": [
+      {
+        "variant": "dram",
+        "repetition": 1,
+        "status": "passed",
+        "log": "dram-rep1.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.447914920048788,
+        "tpot_ms": 38.26,
+        "tokens_per_second_per_user": 26.14,
+        "tokens_per_second": 26.14,
+        "log_sha256": "2f4c7fee4988712e289f1f07b35d3fa41b46a77a4af19089d20cd94f14ecdea9",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/dram-rep1.log"
+      },
+      {
+        "variant": "l1_interleaved",
+        "repetition": 1,
+        "status": "passed",
+        "log": "l1_interleaved-rep1.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.303016390884295,
+        "tpot_ms": 36.93,
+        "tokens_per_second_per_user": 27.08,
+        "tokens_per_second": 27.08,
+        "log_sha256": "6dac55ee58c2eb9a16e49735e0ec88edaec55d12f6454b31dd36e78a022accd3",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/l1_interleaved-rep1.log"
+      },
+      {
+        "variant": "mlp_sharded_gateblock7",
+        "repetition": 1,
+        "status": "passed",
+        "log": "mlp_sharded_gateblock7-rep1.log",
+        "exit_code": 0,
+        "elapsed_seconds": 14.75511772185564,
+        "tpot_ms": 47.53,
+        "tokens_per_second_per_user": 21.04,
+        "tokens_per_second": 21.04,
+        "log_sha256": "6de856be5ddb0b3df1bf01bbf702575e3b0f6f49d0225202d891469108e6321e",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/mlp_sharded_gateblock7-rep1.log"
+      },
+      {
+        "variant": "mlp_sharded_gateblock7",
+        "repetition": 2,
+        "status": "passed",
+        "log": "mlp_sharded_gateblock7-rep2.log",
+        "exit_code": 0,
+        "elapsed_seconds": 14.55727263703011,
+        "tpot_ms": 47.87,
+        "tokens_per_second_per_user": 20.89,
+        "tokens_per_second": 20.89,
+        "log_sha256": "5dfd914181b435ddd8b3c2ff6df2b896f12b1b5113d840be0793f10725b263ae",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/mlp_sharded_gateblock7-rep2.log"
+      },
+      {
+        "variant": "l1_interleaved",
+        "repetition": 2,
+        "status": "passed",
+        "log": "l1_interleaved-rep2.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.248788931872696,
+        "tpot_ms": 36.77,
+        "tokens_per_second_per_user": 27.19,
+        "tokens_per_second": 27.19,
+        "log_sha256": "a8e171fb4795bdf67fee510945a91e336d245841da6d28e874482ba68c16597f",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/l1_interleaved-rep2.log"
+      },
+      {
+        "variant": "dram",
+        "repetition": 2,
+        "status": "passed",
+        "log": "dram-rep2.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.649551359005272,
+        "tpot_ms": 38.53,
+        "tokens_per_second_per_user": 25.95,
+        "tokens_per_second": 25.95,
+        "log_sha256": "53a8d6b264c6545b9f13f95a971d3115c2597e43df1ce37848ca634dd616f2ac",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/dram-rep2.log"
+      },
+      {
+        "variant": "dram",
+        "repetition": 3,
+        "status": "passed",
+        "log": "dram-rep3.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.55094452900812,
+        "tpot_ms": 38.44,
+        "tokens_per_second_per_user": 26.01,
+        "tokens_per_second": 26.01,
+        "log_sha256": "fc58bf01caeefbdef3811d65f4500d16bae526ce160067f9c5fcedeb0d8b89cf",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/dram-rep3.log"
+      },
+      {
+        "variant": "l1_interleaved",
+        "repetition": 3,
+        "status": "passed",
+        "log": "l1_interleaved-rep3.log",
+        "exit_code": 0,
+        "elapsed_seconds": 13.349033704958856,
+        "tpot_ms": 36.92,
+        "tokens_per_second_per_user": 27.09,
+        "tokens_per_second": 27.09,
+        "log_sha256": "c588ba9b4b1ca973a4594579cfb8302776695775880a50d4c97c96fe24902eb8",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/l1_interleaved-rep3.log"
+      },
+      {
+        "variant": "mlp_sharded_gateblock7",
+        "repetition": 3,
+        "status": "passed",
+        "log": "mlp_sharded_gateblock7-rep3.log",
+        "exit_code": 0,
+        "elapsed_seconds": 14.499803995946422,
+        "tpot_ms": 47.38,
+        "tokens_per_second_per_user": 21.11,
+        "tokens_per_second": 21.11,
+        "log_sha256": "7a442a9974091a3c96f0f55f23218cfdf22a0fbe9e5e1f4d2514290fb0f9da4e",
+        "raw_log": "experiments/placement_throughput/generated/qwen-tuned-confirmation-attempt1/mlp_sharded_gateblock7-rep3.log"
+      }
+    ],
+    "summary": [
+      {
+        "variant": "dram",
+        "runs": 3,
+        "median_tokens_per_second": 26.01,
+        "min_tokens_per_second": 25.95,
+        "max_tokens_per_second": 26.14,
+        "speedup_vs_dram": 1.0,
+        "sample_standard_deviation_tokens_per_second": 0.09712534856222353
+      },
+      {
+        "variant": "l1_interleaved",
+        "runs": 3,
+        "median_tokens_per_second": 27.09,
+        "min_tokens_per_second": 27.08,
+        "max_tokens_per_second": 27.19,
+        "speedup_vs_dram": 1.041522491349481,
+        "sample_standard_deviation_tokens_per_second": 0.06082762530298353
+      },
+      {
+        "variant": "mlp_sharded_gateblock7",
+        "runs": 3,
+        "median_tokens_per_second": 21.04,
+        "min_tokens_per_second": 20.89,
+        "max_tokens_per_second": 21.11,
+        "speedup_vs_dram": 0.8089196462898884,
+        "sample_standard_deviation_tokens_per_second": 0.11239810200058178
+      }
+    ]
+  },
+  "limitations": [
+    "Layer-0 weights and synthetic inputs do not establish full-model accuracy.",
+    "Isolated operation traces include dispatch overhead and do not establish roofline compute/bandwidth bounds.",
+    "One chip, batch1, short context, reference backend only.",
+    "Historical current-sharded throughput comparison comes from an earlier run batch."
+  ]
+}

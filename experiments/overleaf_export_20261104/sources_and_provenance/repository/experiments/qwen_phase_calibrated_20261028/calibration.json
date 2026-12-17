@@ -1,0 +1,410 @@
+{
+  "created": "2026-10-27T23:24:51.157874+00:00",
+  "source": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv",
+  "source_sha256": "95c6d389774b90d05b3d51627d0df8a8ec27a20a9de5087bc38d95e2928365b4",
+  "coefficients": {
+    "projection_scale": 1.3036392454850385,
+    "collective_scale": 0.16068462313631876,
+    "two_axis_compute_scale": 1.2854205697702694,
+    "attention_scale": 1.2659433176196706
+  },
+  "training_cases": [
+    "medium",
+    "long"
+  ],
+  "training_metric": "median forced prefill; relative residual NNLS",
+  "rows": [
+    {
+      "case": "short",
+      "shape": "1x1",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.032044386009744866
+      ],
+      "measured_prefill_s": 0.06709,
+      "predicted_prefill_s": 0.032044386009744866,
+      "training": false
+    },
+    {
+      "case": "short",
+      "shape": "1x2",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.020525153735347388
+      ],
+      "measured_prefill_s": 0.046990000000000004,
+      "predicted_prefill_s": 0.020525153735347388,
+      "training": false
+    },
+    {
+      "case": "short",
+      "shape": "2x2",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.022642969760645133
+      ],
+      "measured_prefill_s": 0.05354,
+      "predicted_prefill_s": 0.022642969760645133,
+      "training": false
+    },
+    {
+      "case": "short",
+      "shape": "1x4",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.019213714384768012
+      ],
+      "measured_prefill_s": 0.05589,
+      "predicted_prefill_s": 0.019213714384768012,
+      "training": false
+    },
+    {
+      "case": "short_long_output",
+      "shape": "1x1",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.032044386009744866
+      ],
+      "measured_prefill_s": 0.06791,
+      "predicted_prefill_s": 0.032044386009744866,
+      "training": false
+    },
+    {
+      "case": "short_long_output",
+      "shape": "1x2",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.020525153735347388
+      ],
+      "measured_prefill_s": 0.04453,
+      "predicted_prefill_s": 0.020525153735347388,
+      "training": false
+    },
+    {
+      "case": "short_long_output",
+      "shape": "2x2",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.022642969760645133
+      ],
+      "measured_prefill_s": 0.05275,
+      "predicted_prefill_s": 0.022642969760645133,
+      "training": false
+    },
+    {
+      "case": "short_long_output",
+      "shape": "1x4",
+      "features": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.019213714384768012
+      ],
+      "measured_prefill_s": 0.05546,
+      "predicted_prefill_s": 0.019213714384768012,
+      "training": false
+    },
+    {
+      "case": "medium",
+      "shape": "1x1",
+      "features": [
+        0.48066579014617306,
+        -4.85722573273506e-17,
+        0.0,
+        0.015139080004603876,
+        0.032044386009744866
+      ],
+      "measured_prefill_s": 0.62115,
+      "predicted_prefill_s": 0.6778243911731097,
+      "training": true
+    },
+    {
+      "case": "medium",
+      "shape": "1x2",
+      "features": [
+        0.24601005007481294,
+        0.019531255955397897,
+        0.0,
+        0.007569540002301938,
+        0.020525153735347385
+      ],
+      "measured_prefill_s": 0.38423,
+      "predicted_prefill_s": 0.35395449088255404,
+      "training": true
+    },
+    {
+      "case": "medium",
+      "shape": "2x2",
+      "features": [
+        0.1438212600437368,
+        0.0899832863659402,
+        0.11354310003452907,
+        0.007569540002301938,
+        0.022642969760645136
+      ],
+      "measured_prefill_s": 0.37958,
+      "predicted_prefill_s": 0.3801261840702842,
+      "training": true
+    },
+    {
+      "case": "medium",
+      "shape": "1x4",
+      "features": [
+        0.12868218003913295,
+        0.11718753573238724,
+        0.0,
+        0.003784770001150969,
+        0.019213714384768012
+      ],
+      "measured_prefill_s": 0.21799000000000002,
+      "predicted_prefill_s": 0.21059039378547018,
+      "training": true
+    },
+    {
+      "case": "long",
+      "shape": "1x1",
+      "features": [
+        1.986751932604182,
+        -5.551115123125783e-17,
+        0.0,
+        0.25433654407734513,
+        0.06408877201948976
+      ],
+      "measured_prefill_s": 2.87244,
+      "predicted_prefill_s": 2.9760722108067434,
+      "training": true
+    },
+    {
+      "case": "long",
+      "shape": "1x2",
+      "features": [
+        1.0332422103142145,
+        0.08203127501267102,
+        0.0,
+        0.12716827203867256,
+        0.020525153735347385
+      ],
+      "measured_prefill_s": 1.6919300000000002,
+      "predicted_prefill_s": 1.5416692379040642,
+      "training": true
+    },
+    {
+      "case": "long",
+      "shape": "2x2",
+      "features": [
+        0.5944612081807789,
+        0.37193091697921943,
+        0.46931148014272017,
+        0.12716827203867256,
+        0.04528593952129026
+      ],
+      "measured_prefill_s": 1.64675,
+      "predicted_prefill_s": 1.6442629340571384,
+      "training": true
+    },
+    {
+      "case": "long",
+      "shape": "1x4",
+      "features": [
+        0.5318863441617494,
+        0.4843751476938672,
+        0.0,
+        0.06358413601933628,
+        0.03842742876953602
+      ],
+      "measured_prefill_s": 0.85048,
+      "predicted_prefill_s": 0.8901408913204413,
+      "training": true
+    },
+    {
+      "case": "very_long",
+      "shape": "1x1",
+      "features": [
+        3.973503865208364,
+        -2.220446049250313e-16,
+        0.0,
+        1.0254203523118357,
+        0.12817754403897963
+      ],
+      "measured_prefill_s": 6.80222,
+      "predicted_prefill_s": 6.606317167571472,
+      "training": false
+    },
+    {
+      "case": "very_long",
+      "shape": "1x2",
+      "features": [
+        2.0828850906334164,
+        0.1653646337557021,
+        0.0,
+        0.5127101761559179,
+        0.020525153735347468
+      ],
+      "measured_prefill_s": 3.89055,
+      "predicted_prefill_s": 3.4114894769560298,
+      "training": false
+    },
+    {
+      "case": "very_long",
+      "shape": "2x2",
+      "features": [
+        1.1889224163615577,
+        0.7438618339584389,
+        0.9386229602854403,
+        0.5127101761559179,
+        0.09057187904258057
+      ],
+      "measured_prefill_s": 3.8076999999999996,
+      "predicted_prefill_s": 3.6156122410932694,
+      "training": false
+    },
+    {
+      "case": "very_long",
+      "shape": "1x4",
+      "features": [
+        1.0637726883234988,
+        0.9687502953877344,
+        0.0,
+        0.2563550880779589,
+        0.07685485753907206
+      ],
+      "measured_prefill_s": 1.92419,
+      "predicted_prefill_s": 1.9438249691303788,
+      "training": false
+    },
+    {
+      "case": "long_short_output",
+      "shape": "1x1",
+      "features": [
+        3.973503865208364,
+        -2.220446049250313e-16,
+        0.0,
+        1.0254203523118357,
+        0.12817754403897963
+      ],
+      "measured_prefill_s": 6.8155600000000005,
+      "predicted_prefill_s": 6.606317167571472,
+      "training": false
+    },
+    {
+      "case": "long_short_output",
+      "shape": "1x2",
+      "features": [
+        2.0828850906334164,
+        0.1653646337557021,
+        0.0,
+        0.5127101761559179,
+        0.020525153735347468
+      ],
+      "measured_prefill_s": 3.8919,
+      "predicted_prefill_s": 3.4114894769560298,
+      "training": false
+    },
+    {
+      "case": "long_short_output",
+      "shape": "2x2",
+      "features": [
+        1.1889224163615577,
+        0.7438618339584389,
+        0.9386229602854403,
+        0.5127101761559179,
+        0.09057187904258057
+      ],
+      "measured_prefill_s": 3.80908,
+      "predicted_prefill_s": 3.6156122410932694,
+      "training": false
+    },
+    {
+      "case": "long_short_output",
+      "shape": "1x4",
+      "features": [
+        1.0637726883234988,
+        0.9687502953877344,
+        0.0,
+        0.2563550880779589,
+        0.07685485753907206
+      ],
+      "measured_prefill_s": 1.92576,
+      "predicted_prefill_s": 1.9438249691303788,
+      "training": false
+    },
+    {
+      "case": "batch4",
+      "shape": "1x1",
+      "features": [
+        1.9226631605846922,
+        -1.942890293094024e-16,
+        0.0,
+        0.0605563200184155,
+        0.12817754403897946
+      ],
+      "measured_prefill_s": 2.50812,
+      "predicted_prefill_s": 2.7112975646924387,
+      "training": false
+    },
+    {
+      "case": "batch4",
+      "shape": "1x2",
+      "features": [
+        0.9840402002992518,
+        0.07812502382159159,
+        0.0,
+        0.03027816000920775,
+        0.08210061494138954
+      ],
+      "measured_prefill_s": 1.50576,
+      "predicted_prefill_s": 1.4158179635302162,
+      "training": false
+    },
+    {
+      "case": "batch4",
+      "shape": "2x2",
+      "features": [
+        0.5752850401749472,
+        0.3599331454637608,
+        0.4541724001381163,
+        0.03027816000920775,
+        0.09057187904258054
+      ],
+      "measured_prefill_s": 1.47964,
+      "predicted_prefill_s": 1.5205047362811368,
+      "training": false
+    },
+    {
+      "case": "batch4",
+      "shape": "1x4",
+      "features": [
+        0.5147287201565318,
+        0.468750142929549,
+        0.0,
+        0.015139080004603876,
+        0.07685485753907205
+      ],
+      "measured_prefill_s": 0.77332,
+      "predicted_prefill_s": 0.8423615751418807,
+      "training": false
+    }
+  ]
+}

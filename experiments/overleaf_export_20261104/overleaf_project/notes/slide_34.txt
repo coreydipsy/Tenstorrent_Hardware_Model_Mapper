@@ -1,0 +1,40 @@
+Takeaways and next steps
+
+Takeaways and next steps
+
+TT-METAL MAPPER  /  DATA PLACEMENT
+
+08
+
+Working now
+
+Next to validate
+
+•
+
+Manual DRAM / L1 placement across decoder roles.
+
+•
+
+Actual local L1-sharded residual and MLP execution.
+
+•
+
+Guarded automatic local MLP candidate selection.
+
+•
+
+Improve core-sharded MLP performance.
+
+•
+
+Validate more models, shapes and multi-chip workloads.
+
+•
+
+Calibrate with full decoder-trace execution context.
+
+Local placement is functional; L1 interleaved looks promising, while sharded execution still needs tuning.
+
+SPEAKER NOTES
+Existing hardware studies validate local layouts, eager/trace execution and single-chip Qwen7B/Qwen1.5B. Sharded kernels are slower in these full-model trials, so a dedicated tuning effort remains. Recent geometry and trace context study (experiments/placement_throughput/MLP_CONTEXT_CALIBRATION_RESULTS.md) passes its context-specific fresh evaluation but remains experiment-only; production decoder trace validation outstanding. Multi-chip local placement and wider checkpoint/model generality not established.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

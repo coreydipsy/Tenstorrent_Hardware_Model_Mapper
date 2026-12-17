@@ -1,0 +1,11 @@
+{
+  "suite": "dp",
+  "configurations": [
+    "qwen:64"
+  ],
+  "run_ids": [
+    "qwen_g64_auto_r2",
+    "qwen_g64_auto_r3"
+  ],
+  "reason": "Explicit diagnostic deferral; these runs have no measurement and must not be treated as successful."
+}

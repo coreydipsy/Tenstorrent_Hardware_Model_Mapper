@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-11-03T23:52:16.652828+00:00",
+  "drive_file_id": "1N_FEPkIa-1KL41UT7GrZeWHj2f6sSQZV",
+  "drive_readback_exact_match": true,
+  "slides": 46,
+  "added_slide_numbers": [
+    20,
+    21,
+    24,
+    26
+  ],
+  "original_42_slides_preserved": true,
+  "original_42_renders_identical": true,
+  "sha256": "050bfc1911d1055262e7c4beca104d90a3601fc8a63b60779f273fa5a3f4c5b9",
+  "bytes": 3819242
+}

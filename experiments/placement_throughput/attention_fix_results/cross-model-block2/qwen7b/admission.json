@@ -1,0 +1,10 @@
+{
+  "eligible": [
+    "dram",
+    "attention_wo_w4",
+    "attention_wo_w8"
+  ],
+  "rejected": {
+    "attention_wo_w2": "AttentionLayoutError: Attention tensor envelope 386048 bytes/core exceeds budget 262144"
+  }
+}

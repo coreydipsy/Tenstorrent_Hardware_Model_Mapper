@@ -1,0 +1,28 @@
+mesh,attention_axes,mlp_axes,selected_local_policy,selected_dis,predicted_ddd_ms,predicted_selected_ms,measured_ddd_ms,measured_selected_ms,improvement_pct,numerical_status
+1x1,"[null,null]","[null,null]",r_l1__a_l1__m_l1,III,40.061937,39.353007,42.71,41.69,2.388,passed (1x1 27-way P=128 DDD & III)
+1x2,"[1,null]","[1,null]",r_l1__a_dram__m_l1,IDI,33.670136,33.164799,34.22,31.4,8.241,"passed (PCC=1.0, NRMSE=0.0; trace exact)"
+1x2,"[null,1]","[1,null]",r_l1__a_l1__m_l1,III,33.704904,33.176948,35.61,34.65,2.696,not measured by performance runner
+1x2,"[1,null]","[null,1]",r_l1__a_dram__m_l1,IDI,35.388682,34.866588,45.77,44.82,2.076,not measured by performance runner
+1x2,"[null,1]","[null,1]",r_l1__a_l1__m_l1,III,35.423449,35.035198,49.01,46.67,4.775,not measured by performance runner
+1x4,"[1,null]","[1,null]",r_l1__a_dram__m_l1,IDI,28.191581,27.782938,29.05,28.09,3.305,"passed (PCC=1.0, NRMSE=0.0; trace exact)"
+1x4,"[null,1]","[1,null]",r_l1__a_l1__m_l1,III,28.273863,27.838062,31.08,31.26,-0.579,not measured by performance runner
+1x4,"[null,1]","[null,1]",r_l1__a_l1__m_auto,IIS,30.394144,29.803259,35.7,34.34,3.81,not measured by performance runner
+1x4,"[1,null]","[null,1]",r_l1__a_dram__m_auto,IDS,30.311863,29.523884,36.31,34.63,4.627,"passed (PCC=1.0, NRMSE=0.0; trace exact)"
+2x2,"[1,null]","[0,null]",r_l1__a_l1__m_l1,III,33.71031,33.309963,34.11,32.49,4.749,not measured by performance runner
+2x2,"[0,null]","[1,null]",r_l1__a_l1__m_l1,III,33.71031,33.309963,33.55,32.77,2.325,not measured by performance runner
+2x2,"[1,null]","[1,null]",r_l1__a_l1__m_l1,III,33.750483,33.350136,33.61,32.99,1.845,not measured by performance runner
+2x2,"[0,1]","[0,null]",r_l1__a_dram__m_l1,IDI,35.930172,35.433607,34.12,33.25,2.55,not measured by performance runner
+2x2,"[0,null]","[0,null]",r_l1__a_l1__m_l1,III,33.670136,33.269789,33.52,33.59,-0.209,not measured by performance runner
+2x2,"[0,1]","[1,null]",r_l1__a_dram__m_l1,IDI,35.970346,35.473781,34.01,33.66,1.029,not measured by performance runner
+2x2,"[0,null]","[1,0]",r_l1__a_l1__m_l1,III,34.129878,33.831597,36.25,35.8,1.241,not measured by performance runner
+2x2,"[0,1]","[1,0]",r_l1__a_dram__m_l1,IDI,36.389914,35.995415,37.03,35.98,2.836,not measured by performance runner
+2x2,"[1,null]","[1,0]",r_l1__a_l1__m_l1,III,34.170052,33.871771,36.47,35.99,1.316,not measured by performance runner
+2x2,"[1,null]","[0,1]",r_l1__a_l1__m_l1,III,34.310659,34.012378,36.42,36.31,0.302,not measured by performance runner
+2x2,"[0,null]","[0,1]",r_l1__a_l1__m_l1,III,34.270486,33.972204,36.35,36.72,-1.018,not measured by performance runner
+2x2,"[0,1]","[0,1]",r_l1__a_l1__m_l1,III,36.530522,36.323651,37.37,36.95,1.124,not measured by performance runner
+2x2,"[0,null]","[null,1]",r_l1__a_l1__m_l1,III,35.669896,35.244021,46.8,45.65,2.457,not measured by performance runner
+2x2,"[0,null]","[null,0]",r_l1__a_l1__m_l1,III,35.388682,34.962806,47.28,45.7,3.342,not measured by performance runner
+2x2,"[1,null]","[null,0]",r_l1__a_l1__m_l1,III,35.428855,35.00298,46.88,45.71,2.496,not measured by performance runner
+2x2,"[0,1]","[null,1]",r_l1__a_dram__m_l1,IDI,37.929932,37.407839,47.46,46.34,2.36,not measured by performance runner
+2x2,"[1,null]","[null,1]",r_l1__a_l1__m_l1,III,35.71007,35.284195,48.33,46.53,3.724,not measured by performance runner
+2x2,"[0,1]","[null,0]",r_l1__a_dram__m_l1,IDI,37.648718,37.126624,47.45,46.73,1.517,not measured by performance runner

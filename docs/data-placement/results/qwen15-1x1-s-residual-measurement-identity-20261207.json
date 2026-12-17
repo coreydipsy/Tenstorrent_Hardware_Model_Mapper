@@ -1,0 +1,113 @@
+{
+  "grid_study_source_sha256": "4c1cf48f1b2d646ff1d052e1fe625843e0c4871e01e7fbb66703d1229e3bd8bd",
+  "largest_grid_at_study_time": [
+    8,
+    6
+  ],
+  "measurement_programs_by_candidate": {
+    "s-1x1": {},
+    "s-2x1": {},
+    "s-2x6": {},
+    "s-8x6": {}
+  },
+  "mesh": [
+    1,
+    1
+  ],
+  "model": "Qwen2.5-1.5B",
+  "role": "residual",
+  "rows": {
+    "s-1x1": {
+      "diagnostic_execution_passed": null,
+      "diagnostic_trace_exact": null,
+      "first_failure_tensor": null,
+      "grid": [
+        1,
+        1
+      ],
+      "measured_tpot_ms": 17.457496062992128,
+      "predicted_cost_us": 8.607999999999999,
+      "repetitions": 5,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": null,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 18.712771653543317,
+      "timing_min_ms": 17.411661417322833
+    },
+    "s-2x1": {
+      "diagnostic_execution_passed": null,
+      "diagnostic_trace_exact": null,
+      "first_failure_tensor": null,
+      "grid": [
+        2,
+        1
+      ],
+      "measured_tpot_ms": 17.31214173228348,
+      "predicted_cost_us": 37.66911278195489,
+      "repetitions": 5,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": null,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 17.38728346456694,
+      "timing_min_ms": 16.946566929133855
+    },
+    "s-2x6": {
+      "diagnostic_execution_passed": null,
+      "diagnostic_trace_exact": null,
+      "first_failure_tensor": null,
+      "grid": [
+        2,
+        6
+      ],
+      "measured_tpot_ms": 17.191842519685043,
+      "predicted_cost_us": 20.96655639097744,
+      "repetitions": 5,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": null,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 17.68703149606299,
+      "timing_min_ms": 17.030866141732282
+    },
+    "s-8x6": {
+      "diagnostic_execution_passed": null,
+      "diagnostic_trace_exact": null,
+      "first_failure_tensor": null,
+      "grid": [
+        8,
+        6
+      ],
+      "measured_tpot_ms": 17.041503937007878,
+      "predicted_cost_us": 10.823518796992483,
+      "repetitions": 5,
+      "strict_comparison": {
+        "exact": null,
+        "nrmse": null,
+        "pcc": null,
+        "strict_passed": null
+      },
+      "strict_failure": null,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 17.11894488188976,
+      "timing_min_ms": 16.85299212598424
+    }
+  },
+  "selector_grid_at_study_time": [
+    1,
+    1
+  ]
+}

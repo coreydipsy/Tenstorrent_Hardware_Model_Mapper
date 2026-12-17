@@ -1,0 +1,99 @@
+Long context: calibrated AUTO selections
+
+Long context: calibrated AUTO selections
+
+Default sampling · selected-mesh and best-mesh costs use matched forced-run medians
+
+8K near tie: 1×2 is 1.92 ms (0.034%) above 2×2 over 5.6 s; observed ranges overlap.
+
+S / D / B = prompt tokens / requested decode steps / batch. Extra cost = selected / best − 1.
+These are forced-mesh medians, not the timings of separate AUTO executions. Three successful repeats per cell.
+
+SPEAKER NOTES
+Fresh phase-calibrated Qwen2.5-7B default-sampling long-context sweep: 105/105 successful runs, 7 workloads × (AUTO + four forced meshes) × three fresh processes. DP disabled, full model, performance precision, trace, exact original prompts and fixed output lengths, EOS disabled. FORCE_HOST_SAMPLING unset; default policy permits host fallback. All candidates use the same Auto-Shard backend and the revised cost model, including internal placement selection. Prior results are not pooled. Coefficients fit only the earlier forced B1,D128,S2048/8192 prefill medians (eight observations, four parameters). S16384, B4 and D32/512 were held out of parameter fitting. Runtime contains no model-name or case-name winner lookup. New prefill compute, collective and both-axis utilization costs preserve the 128-token reference and all decode constants. Fresh reruns validate repeatability on this workload family, not cross-model generalization. Metric per run: B × printed TTFT + (D−1) × printed decode ms; take the median after per-run summation. Excludes compilation and first decode iteration; not full request latency. Selection ratio uses matched forced-mesh medians; separate AUTO runs are shown only in the timing curves. Min–max whiskers are observed ranges, not confidence intervals. Exact fastest forced mesh: 6/7; selected mesh within 1% of best: 7/7. At 8K the selected 1x2 forced median is 5596.04 ms versus 5594.12 ms for 2x2: 1.92 ms / 0.0343% higher; observed ranges overlap. This is six exact winners, not seven. One-percent prediction ties prefer fewer chips. Source: experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv. Calibration: experiments/qwen_phase_calibrated_20261028/calibration.json.
+[
+  {
+    "case": "short",
+    "S": 128,
+    "D": 128,
+    "B": 1,
+    "auto_mesh": "1x2",
+    "best_mesh": "1x2",
+    "selected_forced_ms": 3766.74,
+    "best_forced_ms": 3766.74,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 3788.45
+  },
+  {
+    "case": "medium",
+    "S": 2048,
+    "D": 128,
+    "B": 1,
+    "auto_mesh": "1x2",
+    "best_mesh": "1x2",
+    "selected_forced_ms": 4213.23,
+    "best_forced_ms": 4213.23,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 4213.1900000000005
+  },
+  {
+    "case": "long",
+    "S": 8192,
+    "D": 128,
+    "B": 1,
+    "auto_mesh": "1x2",
+    "best_mesh": "2x2",
+    "selected_forced_ms": 5596.04,
+    "best_forced_ms": 5594.12,
+    "selected_over_best": 1.0003432175212545,
+    "actual_auto_ms": 5603.58
+  },
+  {
+    "case": "very_long",
+    "S": 16384,
+    "D": 128,
+    "B": 1,
+    "auto_mesh": "1x4",
+    "best_mesh": "1x4",
+    "selected_forced_ms": 7240.719999999999,
+    "best_forced_ms": 7240.719999999999,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 7238.92
+  },
+  {
+    "case": "short_long_output",
+    "S": 128,
+    "D": 512,
+    "B": 1,
+    "auto_mesh": "1x2",
+    "best_mesh": "1x2",
+    "selected_forced_ms": 15257.13,
+    "best_forced_ms": 15257.13,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 15139.6
+  },
+  {
+    "case": "long_short_output",
+    "S": 16384,
+    "D": 32,
+    "B": 1,
+    "auto_mesh": "1x4",
+    "best_mesh": "1x4",
+    "selected_forced_ms": 3217.69,
+    "best_forced_ms": 3217.69,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 3224.34
+  },
+  {
+    "case": "batch4",
+    "S": 2048,
+    "D": 128,
+    "B": 4,
+    "auto_mesh": "1x2",
+    "best_mesh": "1x2",
+    "selected_forced_ms": 5387.02,
+    "best_forced_ms": 5387.02,
+    "selected_over_best": 1.0,
+    "actual_auto_ms": 5400.76
+  }
+]

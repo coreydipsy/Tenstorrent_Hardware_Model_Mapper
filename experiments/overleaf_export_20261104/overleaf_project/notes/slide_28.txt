@@ -1,0 +1,26 @@
+New Data Placement Features
+
+New Data Placement Features
+
+02
+
+1
+
+Activation residency
+
+Place decode activations in DRAM or L1, with independent settings for residual, attention and MLP.
+
+2
+
+Explicit local core layouts within one chip
+
+Residency chooses DRAM vs L1. Local layout additionally controls the tensor’s distribution across cores.
+
+3
+
+Calibrated Cost Model MLP selection 
+
+Optionally rank feasible local MLP execution choices using hardware-measured latency.
+
+SPEAKER NOTES
+Main entry point: models/tt_transformers/tt/auto_shard/act_layout.py, local_layout.py, mlp_local_layout.py, cost_model/mlp_execution.py. This is new intra-chip/local control on the data-placement branch, not a replacement for cross-chip mapper or current weight and KV placement. Docs: docs/data-placement/README.md.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

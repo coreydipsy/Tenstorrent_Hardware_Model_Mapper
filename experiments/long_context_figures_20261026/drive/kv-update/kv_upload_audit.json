@@ -1,0 +1,35 @@
+{
+  "file_id": "1N_FEPkIa-1KL41UT7GrZeWHj2f6sSQZV",
+  "source_sha256": "80c83cf5565479d4113897ad6debee42e64d9664cd150aecb8141b48eef3abd2",
+  "updated_sha256": "fae37e451ac8dca7d2edda993b1845f19104cacb3cf20a8aef99e70660115ce6",
+  "original_slides": 12,
+  "total_slides": 14,
+  "modified_slide_numbers": [
+    11
+  ],
+  "added_slide_numbers": [
+    13,
+    14
+  ],
+  "preserved_slide_ids": [
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    265,
+    267
+  ],
+  "figures": [
+    "10_mesh_selection_comparison",
+    "12_kv_content_and_capacity",
+    "13_kv_sharding_impact"
+  ],
+  "verified_drive_sha256": "fae37e451ac8dca7d2edda993b1845f19104cacb3cf20a8aef99e70660115ce6",
+  "verified_same_file_id": true,
+  "verified_slide_count": 14
+}

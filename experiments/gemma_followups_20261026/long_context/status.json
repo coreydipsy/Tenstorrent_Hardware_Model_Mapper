@@ -1,0 +1,9 @@
+{
+  "state": "paused",
+  "updated": "2026-10-26T22:07:54.135809+00:00",
+  "completed": 13,
+  "total": 57,
+  "successful": 9,
+  "failed": 4,
+  "reason": "User requested skipping Gemma for now; resume only on explicit request"
+}

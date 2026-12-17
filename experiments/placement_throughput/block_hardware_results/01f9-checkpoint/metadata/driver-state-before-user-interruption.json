@@ -1,0 +1,30 @@
+[
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "admit",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "admit",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T07:10:07.309718+00:00",
+    "status": "passed",
+    "exit_code": 0,
+    "end_utc": "2026-11-02T07:20:24.675107+00:00"
+  },
+  {
+    "study": "qwen7b-interleaved",
+    "stage": "collect",
+    "argv": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_placement.py",
+      "collect",
+      "--directory",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen7b-interleaved"
+    ],
+    "start_utc": "2026-11-02T07:20:24.675351+00:00",
+    "status": "running"
+  }
+]

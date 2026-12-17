@@ -1,0 +1,248 @@
+[
+  {
+    "model": "gemma",
+    "global_batch": 1,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 13149.524911875533,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 1,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 15706.239426815433,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 2,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 13233.40531471963,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 2,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 15827.869133717215,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 4,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 13401.16612040782,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 4,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 16071.128547520771,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 8,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 13736.687731784205,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 8,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 16557.647375127894,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 16,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 14407.730954536966,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 16,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 17530.68503034213,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    }
+  },
+  {
+    "model": "gemma",
+    "global_batch": 32,
+    "rank": 1,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 15749.817400042495,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/tmp/tt-metal-gemma-memory-first/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 32
+    }
+  }
+]

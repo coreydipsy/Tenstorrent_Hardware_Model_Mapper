@@ -1,0 +1,1978 @@
+{
+  "status": "completed",
+  "harness_sha256": "911c31b9310ccfcc08680099aca330b5cf3f7700ce0c264636bc92e6ac1e7b7b",
+  "source_commit": "e9ff4c7f7a4de3870b4ff4e359e98b444154ed64",
+  "captures": {
+    "status": "complete",
+    "layers": [
+      0,
+      13,
+      27
+    ],
+    "positions": [
+      128,
+      143,
+      191
+    ],
+    "samples": [
+      "layer0-pos128",
+      "layer0-pos143",
+      "layer0-pos191",
+      "layer13-pos128",
+      "layer13-pos143",
+      "layer13-pos191",
+      "layer27-pos128",
+      "layer27-pos143",
+      "layer27-pos191"
+    ],
+    "decode_trace": false,
+    "scope": "real normalized MLP inputs and outputs from full-model DRAM baseline; not throughput",
+    "harness_sha256": "555da94ddc7b08e0fd56e0f7035ef706b67ac2c888a00bd1e2fd993eb3fd3bae",
+    "samples_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6"
+  },
+  "capture_path": "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/real-mlp-inputs-attempt1",
+  "thresholds": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01
+  },
+  "timing_replays": 1,
+  "timing_repeats": 3,
+  "candidate_config": {
+    "grid": [
+      8,
+      1
+    ],
+    "in0_block_w": 1,
+    "out_subblock_w": 1,
+    "budget_bytes": 524288
+  },
+  "scope": "nine captured DRAM-baseline inputs; isolated reference MLP, three real layers, fixed performance precision",
+  "results": [
+    {
+      "sample": "layer0-pos128",
+      "layer": 0,
+      "position": 128,
+      "candidate": "dram",
+      "pcc": 0.9999998807907104,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.26889029145240784,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+      "output_sha256": "dc5b53cc2fc9652334db3c5f736207c4e0d7af23408855a2c02e302a2f30531d",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0591050377115607,
+        1.0629328899085522,
+        1.069605932570994
+      ],
+      "median_trace_ms": 1.0629328899085522
+    },
+    {
+      "sample": "layer0-pos128",
+      "layer": 0,
+      "position": 128,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9988207817077637,
+      "nrmse": 0.048829566687345505,
+      "cpu_nrmse": 0.265666663646698,
+      "cpu_nrmse_increase": -0.003223627805709839,
+      "numerical_status": "rejected",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+      "output_sha256": "6492bb06f5edc80d98866a05779ece4a5a5ed3f5d6daaaab540fc07f555840b7",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer0-pos143",
+      "layer": 0,
+      "position": 143,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.2174585908651352,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+      "output_sha256": "749a2c3217fdfc75ce4923a1fcef56300d2a9462297462e134652d7c6e4b4033",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0524430545046926,
+        1.0473240399733186,
+        1.0622619884088635
+      ],
+      "median_trace_ms": 1.0524430545046926
+    },
+    {
+      "sample": "layer0-pos143",
+      "layer": 0,
+      "position": 143,
+      "candidate": "sharded_candidate",
+      "pcc": 0.999332845211029,
+      "nrmse": 0.0424775704741478,
+      "cpu_nrmse": 0.20609630644321442,
+      "cpu_nrmse_increase": -0.011362284421920776,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+      "output_sha256": "c0acef1382bfae806dc1ac3964c7aa9f21bcc0a4217bdd6f9c563cad10b8b84c",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        3.497109981253743,
+        3.502479987218976,
+        3.472664044238627
+      ],
+      "median_trace_ms": 3.497109981253743,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer0-pos191",
+      "layer": 0,
+      "position": 191,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.27746692299842834,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+      "output_sha256": "9af71ebaec0fa0106efded0e9d74698f03b6e1e20b63ae2a865a34df0419e77b",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0554089676588774,
+        1.0592460166662931,
+        1.0520119685679674
+      ],
+      "median_trace_ms": 1.0554089676588774
+    },
+    {
+      "sample": "layer0-pos191",
+      "layer": 0,
+      "position": 191,
+      "candidate": "sharded_candidate",
+      "pcc": 0.998938798904419,
+      "nrmse": 0.04609796404838562,
+      "cpu_nrmse": 0.2763853967189789,
+      "cpu_nrmse_increase": -0.0010815262794494629,
+      "numerical_status": "rejected",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+      "output_sha256": "c2b9d5cba48d1ad6f801afc0b4ed2b14a02430c25ee78b10568601a18bf98c8c",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer13-pos128",
+      "layer": 13,
+      "position": 128,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.11757681518793106,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+      "output_sha256": "d326e66b2f20850292f177942f77b60db647a865fc9b0e0c0d9a5a3f6713ff6f",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0527439881116152,
+        1.0492670116946101,
+        1.061590970493853
+      ],
+      "median_trace_ms": 1.0527439881116152
+    },
+    {
+      "sample": "layer13-pos128",
+      "layer": 13,
+      "position": 128,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9992274045944214,
+      "nrmse": 0.03968702256679535,
+      "cpu_nrmse": 0.11958810687065125,
+      "cpu_nrmse_increase": 0.0020112916827201843,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+      "output_sha256": "db5af1bffcf8c563239551105fe2a19d8c86c739b4425cd5cefd9b28a5de708a",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        3.4613530151546,
+        3.499184036627412,
+        3.495967946946621
+      ],
+      "median_trace_ms": 3.495967946946621,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer13-pos143",
+      "layer": 13,
+      "position": 143,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.10841929912567139,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+      "output_sha256": "d8b2e0d260649278e6fa23cf5dc63421cdf42efbda690a8606529e3dbf2a08ba",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0615299688652158,
+        1.0529339779168367,
+        1.0549179278314114
+      ],
+      "median_trace_ms": 1.0549179278314114
+    },
+    {
+      "sample": "layer13-pos143",
+      "layer": 13,
+      "position": 143,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9992260932922363,
+      "nrmse": 0.03936120867729187,
+      "cpu_nrmse": 0.1112864539027214,
+      "cpu_nrmse_increase": 0.0028671547770500183,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+      "output_sha256": "52129394cbecae1fb6c9435df0a08b7052ffd849ec90dfa760f1c5755d3e5625",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        3.5028010606765747,
+        3.512730007059872,
+        3.4719420364126563
+      ],
+      "median_trace_ms": 3.5028010606765747,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer13-pos191",
+      "layer": 13,
+      "position": 191,
+      "candidate": "dram",
+      "pcc": 0.9999999403953552,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.09204641729593277,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+      "output_sha256": "e871e5214a4d4776cd83968dd0d5184d3cd8835953fb840d5489d3ef2d90bfcb",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0579440277069807,
+        1.0481249773874879,
+        1.0512109147384763
+      ],
+      "median_trace_ms": 1.0512109147384763
+    },
+    {
+      "sample": "layer13-pos191",
+      "layer": 13,
+      "position": 191,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9990742206573486,
+      "nrmse": 0.04591284319758415,
+      "cpu_nrmse": 0.09340932220220566,
+      "cpu_nrmse_increase": 0.0013629049062728882,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+      "output_sha256": "67e5de95d62494235723ac7052882601049eab17b3b7aa41642f63414b7b1610",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        3.5165470326319337,
+        3.5050949081778526,
+        3.510355018079281
+      ],
+      "median_trace_ms": 3.510355018079281,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer27-pos128",
+      "layer": 27,
+      "position": 128,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.05337391421198845,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+      "output_sha256": "99bab45d94c791174efc4ffcab2d94f7f37dc74c74a7aa76aec7c509bb2c72c4",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.050229067914188,
+        1.0421440238133073,
+        1.0578829096630216
+      ],
+      "median_trace_ms": 1.050229067914188
+    },
+    {
+      "sample": "layer27-pos128",
+      "layer": 27,
+      "position": 128,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9993273615837097,
+      "nrmse": 0.039763834327459335,
+      "cpu_nrmse": 0.0653228610754013,
+      "cpu_nrmse_increase": 0.011948946863412857,
+      "numerical_status": "rejected",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+      "output_sha256": "64e4b94a433859ab6f9b950b7d677d113ce67741ea759c8e1ac96abc3833884c",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer27-pos143",
+      "layer": 27,
+      "position": 143,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.05751762166619301,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+      "output_sha256": "5941c61f267b4aa09da42dfd484402aef2339a44abe2d980e7a90809fdccf292",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.063985051587224,
+        1.034499960951507,
+        1.0694150114431977
+      ],
+      "median_trace_ms": 1.063985051587224
+    },
+    {
+      "sample": "layer27-pos143",
+      "layer": 27,
+      "position": 143,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9990359544754028,
+      "nrmse": 0.05929785221815109,
+      "cpu_nrmse": 0.08641297370195389,
+      "cpu_nrmse_increase": 0.02889535203576088,
+      "numerical_status": "rejected",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+      "output_sha256": "ba9109da2c0cf9511b1720368e7600fd5ec97dc3c2ff5bc8ba3359564e23f6df",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    },
+    {
+      "sample": "layer27-pos191",
+      "layer": 27,
+      "position": 191,
+      "candidate": "dram",
+      "pcc": 1.0,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.05865384265780449,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+      "output_sha256": "995636a6d1c4706c4324703672949593d4ff916e7afe009c011738700268e100",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.054817927069962,
+        1.0521529475226998,
+        1.0437670862302184
+      ],
+      "median_trace_ms": 1.0521529475226998
+    },
+    {
+      "sample": "layer27-pos191",
+      "layer": 27,
+      "position": 191,
+      "candidate": "sharded_candidate",
+      "pcc": 0.9992210268974304,
+      "nrmse": 0.04359756037592888,
+      "cpu_nrmse": 0.0724991112947464,
+      "cpu_nrmse_increase": 0.01384526863694191,
+      "numerical_status": "rejected",
+      "input_dtype": "DataType.BFLOAT16",
+      "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+      "output_sha256": "0981e67bfa9024bf70a0609492e17b7da69add33c83070088f2c9598a151db6a",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": false,
+      "trace_eager_exact": true,
+      "l1_plan": {
+        "grid": [
+          8,
+          1
+        ],
+        "input_width": 3584,
+        "hidden_width": 18944,
+        "output_width": 3584,
+        "result_width": 3584,
+        "optimized": false,
+        "tensor_peak_bytes_per_core": 322048,
+        "tensor_budget_bytes": 524288,
+        "stages": [
+          [
+            "input_conversion",
+            57344
+          ],
+          [
+            "gate_up",
+            189696
+          ],
+          [
+            "product",
+            241536
+          ],
+          [
+            "down",
+            110976
+          ],
+          [
+            "output_staging",
+            45696
+          ],
+          [
+            "collective_staging",
+            322048
+          ]
+        ],
+        "workspace_reserve_bytes": 1048576,
+        "gate_block_w": 1,
+        "down_block_w": 1,
+        "out_subblock_w": 1
+      },
+      "actual_matmul_program_configs": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ]
+    }
+  ],
+  "l1_unreserved_bytes": 1465568,
+  "summary": {
+    "dram": {
+      "accepted": 9,
+      "total": 9
+    },
+    "sharded_candidate": {
+      "accepted": 4,
+      "total": 9
+    }
+  }
+}

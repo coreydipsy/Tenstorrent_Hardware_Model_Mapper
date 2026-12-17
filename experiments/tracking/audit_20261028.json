@@ -1,0 +1,410 @@
+{
+  "observed_at_utc": "2026-10-27T23:55:24.232685+00:00",
+  "suites": [
+    {
+      "name": "Fixed global batch",
+      "directory": "/home/abhi/tt-metal/experiments/global_batch_20261022",
+      "state": {
+        "state": "complete",
+        "completed": 54
+      },
+      "total": 54,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/global_batch_20261022/results.csv"
+      ],
+      "rows": 54,
+      "outcomes": {
+        "ok": 53,
+        "failed": 1
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {},
+      "issues": []
+    },
+    {
+      "name": "Original AUTO DP",
+      "directory": "/home/abhi/tt-metal/experiments/global_batch_auto_20261023",
+      "state": {
+        "state": "complete_with_gaps",
+        "completed": 70,
+        "total": 72,
+        "failed": [
+          "qwen_g64_auto_r1"
+        ],
+        "deferred": [
+          "qwen_g64_auto_r2",
+          "qwen_g64_auto_r3"
+        ]
+      },
+      "total": 72,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/measurements.csv"
+      ],
+      "rows": 70,
+      "outcomes": {
+        "ok": 69,
+        "failed": 1
+      },
+      "reused": 0,
+      "remaining_without_row": 2,
+      "history_rows": {},
+      "issues": []
+    },
+    {
+      "name": "Original reference DP",
+      "directory": "/home/abhi/tt-metal/experiments/global_batch_reference_20261023",
+      "state": {
+        "state": "complete",
+        "completed": 306,
+        "total": 306
+      },
+      "total": 306,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/global_batch_reference_20261023/measurements.csv"
+      ],
+      "rows": 306,
+      "outcomes": {
+        "ok": 306
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {},
+      "issues": []
+    },
+    {
+      "name": "Qwen original default sampling",
+      "directory": "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026",
+      "state": {
+        "state": "complete",
+        "updated": "2026-10-26T09:55:24.621957+00:00",
+        "completed": 126,
+        "total": 126,
+        "successful": 126,
+        "failed": [],
+        "deferred": []
+      },
+      "total": 126,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/auto/measurements.csv",
+        "/home/abhi/tt-metal/experiments/qwen_default_sampling_20261026/reference/measurements.csv"
+      ],
+      "rows": 126,
+      "outcomes": {
+        "ok": 126
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {},
+      "issues": []
+    },
+    {
+      "name": "Original long context",
+      "directory": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated",
+      "state": {
+        "state": "complete",
+        "completed": 210,
+        "total": 210,
+        "failed": 0
+      },
+      "total": 210,
+      "canonical_csvs": [
+        "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/results.csv"
+      ],
+      "rows": 210,
+      "outcomes": {
+        "ok": 210
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 210,
+        "attempts.jsonl": 218
+      },
+      "issues": []
+    },
+    {
+      "name": "Memory-first",
+      "directory": "/home/abhi/tt-metal/experiments/memory_first_20261025/generated",
+      "state": {
+        "state": "complete",
+        "updated": "2026-10-26T06:14:23.801575+00:00",
+        "completed": 126
+      },
+      "total": 126,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/results.csv"
+      ],
+      "rows": 126,
+      "outcomes": {
+        "ok": 126
+      },
+      "reused": 42,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 142
+      },
+      "issues": []
+    },
+    {
+      "name": "Max-TP three models",
+      "directory": "/home/abhi/tt-metal/experiments/max_tp_20261026/generated",
+      "state": {
+        "state": "complete",
+        "updated": "2026-10-27T01:37:55.501154+00:00",
+        "completed": 126,
+        "successful": 126,
+        "failed": 0,
+        "total": 126
+      },
+      "total": 126,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/max_tp_20261026/generated/results.csv"
+      ],
+      "rows": 126,
+      "outcomes": {
+        "ok": 126
+      },
+      "reused": 63,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 126,
+        "attempts.jsonl": 67
+      },
+      "issues": []
+    },
+    {
+      "name": "Max-TP Llama 1B",
+      "directory": "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated",
+      "state": {
+        "state": "complete",
+        "updated": "2026-10-27T02:12:27.154390+00:00",
+        "completed": 42,
+        "successful": 42,
+        "failed": 0,
+        "total": 42
+      },
+      "total": 42,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/max_tp_20261026/llama1b/generated/results.csv"
+      ],
+      "rows": 42,
+      "outcomes": {
+        "ok": 42
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 42,
+        "attempts.jsonl": 44
+      },
+      "issues": []
+    },
+    {
+      "name": "Gemma memory-first",
+      "directory": "/home/abhi/tt-metal/experiments/gemma_memory_first_20261026/generated",
+      "state": {
+        "state": "complete_with_gaps",
+        "updated": "2026-10-26T17:54:34.409300+00:00",
+        "completed": 42,
+        "successful": 12,
+        "failed": 10,
+        "total": 42,
+        "deferred": 20,
+        "reason": "All entries resolved; runtime OOM and unsupported operations remain explicit gaps"
+      },
+      "total": 42,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/gemma_memory_first_20261026/generated/results.csv"
+      ],
+      "rows": 42,
+      "outcomes": {
+        "failed": 10,
+        "ok": 12,
+        "deferred": 20
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 42,
+        "attempts.jsonl": 42
+      },
+      "issues": []
+    },
+    {
+      "name": "Gemma long context",
+      "directory": "/home/abhi/tt-metal/experiments/gemma_followups_20261026/long_context",
+      "state": {
+        "state": "paused",
+        "updated": "2026-10-26T22:07:54.135809+00:00",
+        "completed": 13,
+        "total": 57,
+        "successful": 9,
+        "failed": 4,
+        "reason": "User requested skipping Gemma for now; resume only on explicit request"
+      },
+      "total": 57,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/gemma_followups_20261026/long_context/results.csv"
+      ],
+      "rows": 13,
+      "outcomes": {
+        "ok": 9,
+        "failed": 4
+      },
+      "reused": 0,
+      "remaining_without_row": 44,
+      "history_rows": {
+        "results.jsonl": 13,
+        "attempts.jsonl": 21
+      },
+      "issues": []
+    },
+    {
+      "name": "Gemma DP",
+      "directory": "/home/abhi/tt-metal/experiments/gemma_followups_20261026/dp",
+      "state": {
+        "state": "paused",
+        "updated": "2026-10-26T22:07:54.136020+00:00",
+        "completed": 0,
+        "total": 33,
+        "successful": 0,
+        "failed": 0,
+        "dependency": "/home/abhi/tt-metal/experiments/gemma_followups_20261026/long_context/status.json",
+        "dependency_state": "halted",
+        "reason": "User requested skipping Gemma for now; resume only on explicit request"
+      },
+      "total": 33,
+      "canonical_csvs": [],
+      "rows": 0,
+      "outcomes": {},
+      "reused": 0,
+      "remaining_without_row": 33,
+      "history_rows": {},
+      "issues": []
+    },
+    {
+      "name": "Qwen revised DP",
+      "directory": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp",
+      "state": {
+        "state": "complete",
+        "completed": 126,
+        "total": 126,
+        "failed": 0
+      },
+      "total": 126,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv"
+      ],
+      "rows": 126,
+      "outcomes": {
+        "ok": 126
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 126,
+        "attempts.jsonl": 130
+      },
+      "issues": []
+    },
+    {
+      "name": "Qwen revised long context",
+      "directory": "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context",
+      "state": {
+        "state": "complete",
+        "completed": 105,
+        "total": 105,
+        "failed": 0
+      },
+      "total": 105,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv"
+      ],
+      "rows": 105,
+      "outcomes": {
+        "ok": 105
+      },
+      "reused": 0,
+      "remaining_without_row": 0,
+      "history_rows": {
+        "results.jsonl": 105,
+        "attempts.jsonl": 109
+      },
+      "issues": []
+    },
+    {
+      "name": "Qwen phase calibration",
+      "directory": "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context",
+      "state": {
+        "state": "checking_ethernet",
+        "completed": 12,
+        "total": 105,
+        "failed": 0,
+        "current": "qwen_phase_medium_1x2_r1",
+        "attempt": 1
+      },
+      "total": 105,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv"
+      ],
+      "rows": 12,
+      "outcomes": {
+        "ok": 12
+      },
+      "reused": 0,
+      "remaining_without_row": 93,
+      "history_rows": {
+        "results.jsonl": 12,
+        "attempts.jsonl": 12
+      },
+      "issues": []
+    },
+    {
+      "name": "Heuristic follow-ups",
+      "directory": "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated",
+      "state": {
+        "state": "queued",
+        "updated": "2026-10-27T23:55:09.241494+00:00",
+        "completed": 0,
+        "successful": 0,
+        "failed": 0,
+        "total": 63,
+        "dependencies": {
+          "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/status.json": "running"
+        }
+      },
+      "total": 63,
+      "canonical_csvs": [
+        "/home/abhi/tt-metal/experiments/heuristic_followups_20261028/generated/results.csv"
+      ],
+      "rows": 0,
+      "outcomes": {},
+      "reused": 0,
+      "remaining_without_row": 63,
+      "history_rows": {},
+      "issues": []
+    }
+  ],
+  "issues": [],
+  "other_status_files": [
+    "/home/abhi/tt-metal/experiments/gemma_memory_first_20261026/generated/requeue-1793030980383573555/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_20261022/setup_attempts/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/eager/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/eager_sync/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/linear/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/preprobe/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/preprobe_watcher/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/sync_watcher/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/prefill_diagnosis/sync_watcher_lite/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/qwen64_retry_20261026/status.json",
+    "/home/abhi/tt-metal/experiments/global_batch_auto_20261023/logs/retry_02/status.json",
+    "/home/abhi/tt-metal/experiments/long_context_archive_20261028/generated/status.json",
+    "/home/abhi/tt-metal/experiments/long_context_figures_20261026/data/status.json",
+    "/home/abhi/tt-metal/experiments/memory_first_20261025/generated/runner_repair_20261026/status.json",
+    "/home/abhi/tt-metal/experiments/qwen_phase_calibrated_20261028/generated/status.json",
+    "/home/abhi/tt-metal/experiments/qwen_sampling_ranking_20261026/generated/status.json"
+  ],
+  "new_manifest_directories_to_review": []
+}

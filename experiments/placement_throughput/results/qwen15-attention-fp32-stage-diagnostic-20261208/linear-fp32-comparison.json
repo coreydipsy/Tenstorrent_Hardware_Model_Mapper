@@ -1,0 +1,106 @@
+{
+  "dram": [
+    {
+      "effective_weight_sha256": "7b80104fd802ee4879b3a074178ba30baafc311a857555c46646c129ac88301b",
+      "exact": false,
+      "input_sha256": "5fc00fd155f40714490545f0c18659efc032fd421696d74c5257824e91319388",
+      "input_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "nrmse": 0.006556911315927215,
+      "output_shape": [
+        1,
+        1,
+        1,
+        2048
+      ],
+      "pcc": 0.9999841451644897,
+      "weight_shape": [
+        1,
+        1,
+        1536,
+        2048
+      ]
+    },
+    {
+      "effective_weight_sha256": "ceb91c0edb4eeedf7403a1c45a5028cfafa2fb82661bb0e1ebbb04334d92ef1b",
+      "exact": false,
+      "input_sha256": "25e34cca092f32eaa579789da0b74f631629113aac581b0855f49ad3b8f669a4",
+      "input_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "nrmse": 0.011551989212296375,
+      "output_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "pcc": 0.9999369382858276,
+      "weight_shape": [
+        1,
+        1,
+        1536,
+        1536
+      ]
+    }
+  ],
+  "l1": [
+    {
+      "effective_weight_sha256": "7b80104fd802ee4879b3a074178ba30baafc311a857555c46646c129ac88301b",
+      "exact": false,
+      "input_sha256": "5fc00fd155f40714490545f0c18659efc032fd421696d74c5257824e91319388",
+      "input_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "nrmse": 0.006556911315927215,
+      "output_shape": [
+        1,
+        1,
+        1,
+        2048
+      ],
+      "pcc": 0.9999841451644897,
+      "weight_shape": [
+        1,
+        1,
+        1536,
+        2048
+      ]
+    },
+    {
+      "effective_weight_sha256": "ceb91c0edb4eeedf7403a1c45a5028cfafa2fb82661bb0e1ebbb04334d92ef1b",
+      "exact": false,
+      "input_sha256": "25e34cca092f32eaa579789da0b74f631629113aac581b0855f49ad3b8f669a4",
+      "input_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "nrmse": 0.011536126625533546,
+      "output_shape": [
+        1,
+        1,
+        1,
+        1536
+      ],
+      "pcc": 0.9999370574951172,
+      "weight_shape": [
+        1,
+        1,
+        1536,
+        1536
+      ]
+    }
+  ]
+}

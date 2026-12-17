@@ -1,0 +1,128 @@
+{
+  "attention": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "candidates": [
+    "r_dram__a_dram__m_dram",
+    "r_dram__a_dram__m_l1",
+    "r_dram__a_l1__m_dram",
+    "r_dram__a_l1__m_l1",
+    "r_l1__a_dram__m_dram",
+    "r_l1__a_dram__m_l1",
+    "r_l1__a_l1__m_dram",
+    "r_l1__a_l1__m_l1"
+  ],
+  "checkpoint": "/home/corey/models/Phi-3.5-mini-instruct",
+  "dp": 1,
+  "jobs": [
+    [
+      3,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_l1"
+    ]
+  ],
+  "mesh": [
+    1,
+    4
+  ],
+  "mlp": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "model": "Phi-3.5-mini-instruct",
+  "repetitions": 3,
+  "seed": 20261206,
+  "source_commit": "94cdb056ec49c449991a59626b38a45509442679"
+}

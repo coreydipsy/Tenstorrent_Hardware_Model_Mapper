@@ -1,0 +1,307 @@
+[
+  {
+    "logical": "Long_context/host_timed_phase.png",
+    "id": "1B1xoZo82oSM-VV9AhlXI00uxfgH30-Tn",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/host_timed_phase.png",
+    "name": "host_timed_phase.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "45f1b01273123583d7b8eece2c50dc5b7f22c0477be11177e88888997e8eab64",
+    "sha256": "4c522212cebf085af85c2442ed8d7e54fd4f0e16933576984552f3fb437664cf",
+    "bytes": 285145
+  },
+  {
+    "logical": "Long_context/host_prefill.png",
+    "id": "1LYBJWpQD1OiukZvlF9lAOjaR3Zfdr_B6",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/host_prefill.png",
+    "name": "host_prefill.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "a902de49e12f26cf9f0f9bb98f6ef53de7c5caae58a4288fd214d6972aac4f0c",
+    "sha256": "2ada9ba6aa40bcf7a2c9f53b45b4db24d8f07e7cb48c1498e60b2f6bd35e80fc",
+    "bytes": 297861
+  },
+  {
+    "logical": "Long_context/host_decode.png",
+    "id": "16pWBxeFHVbkH0Y87hLx5ZooqXRwyFJDi",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/host_decode.png",
+    "name": "host_decode.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "f965ad921780fcb01e0f8d081c56ced2c5ab531d40fc9299af4c616e193ac038",
+    "sha256": "aa542dc4de9158cd1070064e6f232f86d43d6ba9eefe0bb0102a47b2327f5e4e",
+    "bytes": 252477
+  },
+  {
+    "logical": "Long_context/host_mesh_selection.png",
+    "id": "1paTHNPOyyuGscz0PA5x3pw3-ofy9Qj1f",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/host_mesh_selection.png",
+    "name": "host_mesh_selection.png",
+    "folder": "Long_context",
+    "replaced": [
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO"
+    ],
+    "data_hash": "eea1d5d1b2299b2cf540a86cdd5a2565d58923230f3c4ee440dbce4e32b21266",
+    "sha256": "1554b11b2f52aafc41ccb20d3018a6241d09d7e520dbcea792a173d7eaac72ef",
+    "bytes": 312814
+  },
+  {
+    "logical": "Long_context/host_output_length_and_batch_controls.png",
+    "id": "1IQqgaPVdEg-YLTQbf7xoX1Vs6aX2w3i_",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/host_output_length_and_batch_controls.png",
+    "name": "host_output_length_and_batch_controls.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "09b5ee8147ff800d2485214b03e5f88c3bdb133d510156a2d3960c007026b61b",
+    "sha256": "18e617a352deea007ddc5533bd5ed8c00848bcb2c3ed777b2e225d57a9ef0d8f",
+    "bytes": 226295
+  },
+  {
+    "logical": "Long_context/analytical_kv_sharding_impact.png",
+    "id": "188G9x67KIioVwRl2mZs2Nqw7GsFatVgT",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/analytical_kv_sharding_impact.png",
+    "name": "analytical_kv_sharding_impact.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO / 1\u00d74: four head shards"
+    ],
+    "data_hash": "709b34413da742b351dd8fd4ff88874605f052c5e285bd4611bb57921a1b1e1f",
+    "sha256": "a0d9fc20f842c5cbcce73c3cc773526b43933ef1c17085ca66eaea8238f7fa25",
+    "bytes": 221986
+  },
+  {
+    "logical": "Heuristics/Max_TP_1x4/mesh_and_timing_vs_auto_and_2x2.png",
+    "id": "1iCr293gPID8osbdhe-vwZX1nx4zD81dn",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Max_TP_1x4/mesh_and_timing_vs_auto_and_2x2.png",
+    "name": "mesh_and_timing_vs_auto_and_2x2.png",
+    "folder": "Heuristics/Max_TP_1x4",
+    "replaced": [
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO"
+    ],
+    "data_hash": "b0f6e5cd6fbc38e7809147e078199b55e12336a6721d072076ae98486ca7b100",
+    "sha256": "f277f0061a9758d8757dc379b15cfcbf0e7b977e602175178c6e2f1baa755132",
+    "bytes": 491820
+  },
+  {
+    "logical": "Heuristics/Memory_first/mesh_and_timing_vs_auto.png",
+    "id": "157pi-ylqrP4LOJ5RGIsKL16CAOdv-MRk",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Memory_first/mesh_and_timing_vs_auto.png",
+    "name": "mesh_and_timing_vs_auto.png",
+    "folder": "Heuristics/Memory_first",
+    "replaced": [
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO"
+    ],
+    "data_hash": "70f59a3b215b15026441f67e375d8a9525a7923462a394cd6dceeaf24da19b03",
+    "sha256": "6aa4f48b9b5e86fce3ef505dcdeb60d57ddea1ef571e36fcd7b02faaba1e1fcc",
+    "bytes": 289701
+  },
+  {
+    "logical": "Heuristics/Max_TP_2x2/mesh_and_timing_vs_auto.png",
+    "id": "1_AoO6NofR-ymKrtlo_VaFezAFV1T5lzX",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Max_TP_2x2/mesh_and_timing_vs_auto.png",
+    "name": "mesh_and_timing_vs_auto.png",
+    "folder": "Heuristics/Max_TP_2x2",
+    "replaced": [
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO",
+      "AUTO"
+    ],
+    "data_hash": "10aaf4beda66cfcff2240c3c53e404e129857e247507ce4b26d66a3147e2bbdb",
+    "sha256": "8f325944e9b8aec7701e49b2c6e015f7bf4bae6251097dd8c822ab7f361a2e78",
+    "bytes": 258341
+  },
+  {
+    "logical": "Long_context/qwen_default_calibrated_mesh_selection.png",
+    "id": "16uFCIJw8J-LAEcdN8Kxob1WXR3_N1751",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/qwen_default_calibrated_mesh_selection.png",
+    "name": "qwen_default_calibrated_mesh_selection.png",
+    "folder": "Long_context",
+    "replaced": [
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO"
+    ],
+    "data_hash": "69e48346e1ffb50695e578c77855ad778cd3c32527adf8200e44299a8670a38d",
+    "sha256": "8f52714fd6c9be8c41017d28d3aeee201915708fa0bbd6b01956ad262403698f",
+    "bytes": 252827
+  },
+  {
+    "logical": "Long_context/qwen_default_calibrated_prefill_and_decode.png",
+    "id": "1aNr8m4b3U_9R9y_VI1rqAFdNrXEirx_W",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/qwen_default_calibrated_prefill_and_decode.png",
+    "name": "qwen_default_calibrated_prefill_and_decode.png",
+    "folder": "Long_context",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "d2dfb2cf776c1b24bc258f5de6069635b866e4faaa47a4f4742652a3018fbc7b",
+    "sha256": "65cf8fd207952c5360d0d032d4a02df884ce3b41e588567a439c6e3a4d533c8a",
+    "bytes": 312443
+  },
+  {
+    "logical": "Heuristics/Memory_first/host_timed_phase_vs_auto.png",
+    "id": "1_FlXUmk1lzQ21SffcybQtG-jCdFrQC4Q",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Memory_first/host_timed_phase_vs_auto.png",
+    "name": "host_timed_phase_vs_auto.png",
+    "folder": "Heuristics/Memory_first",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "731f0e1476579002a1e6f45dc5f555c7d95a064c0e68bbdaddcd334be22eee9a",
+    "sha256": "75078b75fb3b3d2aea8f5556182ff69839c0413a7599f8ca0951f0f405a8a14f",
+    "bytes": 264509
+  },
+  {
+    "logical": "Heuristics/Memory_first/host_prefill_vs_auto.png",
+    "id": "1yOI48YkSTCxn4GdMMa1jSA1nKFRQSQkI",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Memory_first/host_prefill_vs_auto.png",
+    "name": "host_prefill_vs_auto.png",
+    "folder": "Heuristics/Memory_first",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "813640bfc1a36ba0aec1f8fbdfcfd7fdde6f1dc280e135680c51b2a137f35878",
+    "sha256": "352f28825aa0f9ba124c7ceb090178ab826ea3f1c3bf41c20ee48e252d2d73e5",
+    "bytes": 275126
+  },
+  {
+    "logical": "Heuristics/Memory_first/host_decode_vs_auto.png",
+    "id": "17U_x_sic5hfAl7MVsODWDQjuFzvlsAna",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Memory_first/host_decode_vs_auto.png",
+    "name": "host_decode_vs_auto.png",
+    "folder": "Heuristics/Memory_first",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "a572ab8cb38cf8079892a083303ca3d6bc16d6029cf7c52e5f948da807959db6",
+    "sha256": "ff517aa27d64ae24c109d47b23a19dbfb97fd0d3dcd2a60365df95d20d9f0378",
+    "bytes": 241830
+  },
+  {
+    "logical": "Heuristics/Comparisons/qwen_default_heuristics_prefill_and_decode.png",
+    "id": "15cMG1ij8dE1j46g7VXy5_GpRlDSA-HC0",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/Comparisons/qwen_default_heuristics_prefill_and_decode.png",
+    "name": "qwen_default_heuristics_prefill_and_decode.png",
+    "folder": "Heuristics/Comparisons",
+    "replaced": [
+      "AUTO"
+    ],
+    "data_hash": "a7b7005eb2fd2a62bbcf01baff10f87949c2c16689b1f6bbf0f877551a80b1a3",
+    "sha256": "5dd76f2eae419f840474b85d4bda651809ad275a478ed395365a18efb08152da",
+    "bytes": 276261
+  },
+  {
+    "logical": "Long_context/default_sampling_mesh_selection_across_models.png",
+    "id": "1Ftxa4bpIybHi3FDBehWbJBAs42vTxNQ6",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Long_context/long_context_llama_qwen.png",
+    "name": "long_context_llama_qwen.png",
+    "folder": "Long_context",
+    "replaced": [
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO\u2020",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO",
+      "1.00\u00d7\nAUTO"
+    ],
+    "data_hash": "ce616fe5bbc56cefa0d8e77849fe9850826e67a296ca9572593c1d00ba00d002",
+    "sha256": "e8f586058592ffbd8b4a4c6093d3dde4c047a7cab3fb3b57e1d41a2c24ebd81d",
+    "bytes": 334214
+  },
+  {
+    "logical": "Heuristics/llama_3_1_8b_all_heuristics_host.png",
+    "id": "1AnkGiBHR4wE0m9K-gZETnquD6q2venOH",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/llama_3_1_8b_all_heuristics_host.png",
+    "name": "llama_3_1_8b_all_heuristics_host.png",
+    "folder": "Heuristics",
+    "replaced": [],
+    "data_hash": "e077e9ed4098e2e471b3a177f5012e86b06fb1a77ec9ee066925ede7f4352574",
+    "sha256": "a746756f04e05fda17a47805e80cdae2bd1cd416cb35c41f2a18a79d2af9de40",
+    "bytes": 415563
+  },
+  {
+    "logical": "Heuristics/qwen_2_5_7b_all_heuristics_default.png",
+    "id": "1sZZEM8DitCzoTsMwEmtOy1uTmAbDj4od",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/qwen_2_5_7b_all_heuristics_default.png",
+    "name": "qwen_2_5_7b_all_heuristics_default.png",
+    "folder": "Heuristics",
+    "replaced": [],
+    "data_hash": "8ecd0a09b8ed6240e6d3d1aadaf383e2f39837bde6f30d56560a38e22af9af78",
+    "sha256": "9a20db5c919f1510ddbed6a185274b7d70173610981a5b32a89880e473ba49a6",
+    "bytes": 415572
+  },
+  {
+    "logical": "Heuristics/phi_3_5_mini_all_heuristics_host.png",
+    "id": "1oXgwUE5kQp7uckuVDlTeFhzZwdBvavBw",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/phi_3_5_mini_all_heuristics_host.png",
+    "name": "phi_3_5_mini_all_heuristics_host.png",
+    "folder": "Heuristics",
+    "replaced": [],
+    "data_hash": "ef2a47e32cd2923d7efdedf2b0d653829a13fe6dc040097253848eb2fad824b2",
+    "sha256": "3fa3e6e9cb4722d891a42f5a8b841f1a57e522547e1d8d64613131e5515a09e2",
+    "bytes": 403456
+  },
+  {
+    "logical": "Heuristics/llama_3_2_1b_all_heuristics_host.png",
+    "id": "1UeSRDUa8u-DYnhIuwHUGuGbvWQ-vilCb",
+    "path": "/home/abhi/tt-metal/experiments/autoshard_plot_labels_20261109/Plots_PNG/Heuristics/llama_3_2_1b_all_heuristics_host.png",
+    "name": "llama_3_2_1b_all_heuristics_host.png",
+    "folder": "Heuristics",
+    "replaced": [],
+    "data_hash": "9fb991de19cd317fd057b12ad388d34fa688629ee8dbdff117960d89be0436c0",
+    "sha256": "a13303a9d89fc713fbc9ba973be7a9f80a5261130e776188f73b8f39c00e842e",
+    "bytes": 409487
+  }
+]

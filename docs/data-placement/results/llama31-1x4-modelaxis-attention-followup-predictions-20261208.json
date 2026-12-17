@@ -1,0 +1,386 @@
+{
+  "analytical_model": "current unfitted unified joint model; no hardware decoder timing used",
+  "cases": [
+    {
+      "attention_weight_placement": [
+        null,
+        1
+      ],
+      "candidate_name": "r_dram__a_dram__m_dram",
+      "case_id": "DDD",
+      "dp": 1,
+      "local_cost_terms": null,
+      "local_operation_shapes": {
+        "attention_dense_width": 1024,
+        "attention_head_width": 4096,
+        "attention_in_width": 1024,
+        "attention_out_width": 1024,
+        "attention_qkv_width": 6144,
+        "attn_requires_gather": false,
+        "attn_splits": [
+          1,
+          4
+        ],
+        "batch": 1,
+        "decode_steps": 127,
+        "global_dim": 4096,
+        "layers": 32,
+        "mesh_shape": [
+          1,
+          4
+        ],
+        "mlp_dense_width": 1024,
+        "mlp_hidden_width": 14336,
+        "mlp_in_width": 1024,
+        "mlp_out_width": 1024,
+        "mlp_requires_gather": false,
+        "mlp_splits": [
+          1,
+          4
+        ],
+        "norm_per_module_residual": false,
+        "residual_fused": true,
+        "residual_in_width": 1024,
+        "residual_mid_width": 1024,
+        "stack_fractured": true
+      },
+      "mesh": [
+        1,
+        4
+      ],
+      "mlp_weight_placement": [
+        null,
+        1
+      ],
+      "predicted_cross_chip_baseline_ms": 3773.602344421801,
+      "predicted_local_correction_ms": 0.0,
+      "predicted_total_decode_ms": 3773.602344421801,
+      "predicted_tpot_ms": 29.713404286785835,
+      "prediction_status": "frozen-before-hardware",
+      "resolved_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      },
+      "resolved_local_policy": {
+        "attention": "dram",
+        "attention_core_grid": null,
+        "attention_l1_tensor_budget_bytes": 262144,
+        "attention_layout": "interleaved",
+        "attention_out_subblock_w": 1,
+        "attention_output_block_w": 1,
+        "attention_qkv_block_w": 1,
+        "attention_qkv_dtype": "ccl",
+        "attention_qkv_memory": "attention",
+        "memory": "dram",
+        "mlp": "dram",
+        "mlp_core_grid": null,
+        "mlp_down_block_w": 1,
+        "mlp_gate_block_w": 1,
+        "mlp_l1_tensor_budget_bytes": 262144,
+        "mlp_layout": "interleaved",
+        "mlp_out_subblock_w": 1,
+        "residual": "dram",
+        "residual_core_grid": null,
+        "residual_layout": "interleaved"
+      },
+      "tp": 4
+    },
+    {
+      "attention_weight_placement": [
+        null,
+        1
+      ],
+      "candidate_name": "r_l1__a_dram__m_l1",
+      "case_id": "IDI",
+      "dp": 1,
+      "local_cost_terms": {
+        "ccl_dram_bytes": 2122383360.0,
+        "ccl_dram_bytes_delta": -9904455680.0,
+        "ccl_dram_seconds_delta": 0.0,
+        "direct_qkv_kernel_seconds_delta": 0.0,
+        "dispatch_ops": 8128,
+        "dispatch_ops_delta": 4064,
+        "dispatch_seconds_delta": 0.012192,
+        "dram_act_bytes": 4644274176.0,
+        "dram_act_bytes_delta": -15098052608.0,
+        "dram_act_seconds_delta": -0.07946343477894736,
+        "l1_noc_bytes": 27416199168.0,
+        "l1_noc_bytes_delta": 25285492736.0,
+        "l1_noc_seconds_delta": 0.049385728,
+        "s_compute_seconds_delta": 0.0,
+        "s_noc_seconds_delta": 0.0,
+        "total_delta_seconds": -0.015493508042105157,
+        "total_seconds": 1.6982209706666667,
+        "unresolved_s_roles": [],
+        "width_shard_delta_seconds": 0.0,
+        "width_shard_reference_seconds": 0.0,
+        "width_shard_seconds": 0.0
+      },
+      "local_operation_shapes": {
+        "attention_dense_width": 1024,
+        "attention_head_width": 4096,
+        "attention_in_width": 1024,
+        "attention_out_width": 1024,
+        "attention_qkv_width": 6144,
+        "attn_requires_gather": false,
+        "attn_splits": [
+          1,
+          4
+        ],
+        "batch": 1,
+        "decode_steps": 127,
+        "global_dim": 4096,
+        "layers": 32,
+        "mesh_shape": [
+          1,
+          4
+        ],
+        "mlp_dense_width": 1024,
+        "mlp_hidden_width": 14336,
+        "mlp_in_width": 1024,
+        "mlp_out_width": 1024,
+        "mlp_requires_gather": false,
+        "mlp_splits": [
+          1,
+          4
+        ],
+        "norm_per_module_residual": false,
+        "residual_fused": true,
+        "residual_in_width": 1024,
+        "residual_mid_width": 1024,
+        "stack_fractured": true
+      },
+      "mesh": [
+        1,
+        4
+      ],
+      "mlp_weight_placement": [
+        null,
+        1
+      ],
+      "predicted_cross_chip_baseline_ms": 3773.602344421801,
+      "predicted_local_correction_ms": -15.493508042105157,
+      "predicted_total_decode_ms": 3758.1088363796957,
+      "predicted_tpot_ms": 29.591408160470046,
+      "prediction_status": "frozen-before-hardware",
+      "resolved_execution_mapping": null,
+      "resolved_local_policy": {
+        "attention": "dram",
+        "attention_core_grid": null,
+        "attention_l1_tensor_budget_bytes": 262144,
+        "attention_layout": "interleaved",
+        "attention_out_subblock_w": 1,
+        "attention_output_block_w": 1,
+        "attention_qkv_block_w": 1,
+        "attention_qkv_dtype": "ccl",
+        "attention_qkv_memory": "attention",
+        "memory": "dram",
+        "mlp": "l1",
+        "mlp_core_grid": null,
+        "mlp_down_block_w": 1,
+        "mlp_gate_block_w": 1,
+        "mlp_l1_tensor_budget_bytes": 262144,
+        "mlp_layout": "interleaved",
+        "mlp_out_subblock_w": 1,
+        "residual": "l1",
+        "residual_core_grid": null,
+        "residual_layout": "interleaved"
+      },
+      "tp": 4
+    },
+    {
+      "attention_weight_placement": [
+        null,
+        1
+      ],
+      "candidate_name": "r_l1__a_dram__m_auto",
+      "case_id": "IDS",
+      "dp": 1,
+      "local_cost_terms": {
+        "ccl_dram_bytes": 2122383360.0,
+        "ccl_dram_bytes_delta": -9904455680.0,
+        "ccl_dram_seconds_delta": 0.0,
+        "direct_qkv_kernel_seconds_delta": 0.0,
+        "dispatch_ops": 32512,
+        "dispatch_ops_delta": 28448,
+        "dispatch_seconds_delta": 0.085344,
+        "dram_act_bytes": 4644274176.0,
+        "dram_act_bytes_delta": -15098052608.0,
+        "dram_act_seconds_delta": -0.07946343477894736,
+        "l1_noc_bytes": 27416199168.0,
+        "l1_noc_bytes_delta": 25285492736.0,
+        "l1_noc_seconds_delta": 0.049385728,
+        "s_compute_seconds_delta": 0.0,
+        "s_noc_seconds_delta": -0.16303315417076028,
+        "total_delta_seconds": -0.06459738932397628,
+        "total_seconds": 1.6491170893847957,
+        "unresolved_s_roles": [],
+        "width_shard_delta_seconds": -0.16303315417076028,
+        "width_shard_reference_seconds": 1.1718066872140351,
+        "width_shard_seconds": 1.0087735330432748
+      },
+      "local_operation_shapes": {
+        "attention_dense_width": 1024,
+        "attention_head_width": 4096,
+        "attention_in_width": 1024,
+        "attention_out_width": 1024,
+        "attention_qkv_width": 6144,
+        "attn_requires_gather": false,
+        "attn_splits": [
+          1,
+          4
+        ],
+        "batch": 1,
+        "decode_steps": 127,
+        "global_dim": 4096,
+        "layers": 32,
+        "mesh_shape": [
+          1,
+          4
+        ],
+        "mlp_dense_width": 1024,
+        "mlp_hidden_width": 14336,
+        "mlp_in_width": 1024,
+        "mlp_out_width": 1024,
+        "mlp_requires_gather": false,
+        "mlp_splits": [
+          1,
+          4
+        ],
+        "norm_per_module_residual": false,
+        "residual_fused": true,
+        "residual_in_width": 1024,
+        "residual_mid_width": 1024,
+        "stack_fractured": true
+      },
+      "mesh": [
+        1,
+        4
+      ],
+      "mlp_weight_placement": [
+        null,
+        1
+      ],
+      "predicted_cross_chip_baseline_ms": 3773.602344421801,
+      "predicted_local_correction_ms": -64.59738932397629,
+      "predicted_total_decode_ms": 3709.0049550978247,
+      "predicted_tpot_ms": 29.204763425967123,
+      "prediction_status": "frozen-before-hardware",
+      "resolved_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      },
+      "resolved_local_policy": {
+        "attention": "dram",
+        "attention_core_grid": null,
+        "attention_l1_tensor_budget_bytes": 262144,
+        "attention_layout": "interleaved",
+        "attention_out_subblock_w": 1,
+        "attention_output_block_w": 1,
+        "attention_qkv_block_w": 1,
+        "attention_qkv_dtype": "ccl",
+        "attention_qkv_memory": "attention",
+        "memory": "dram",
+        "mlp": "l1",
+        "mlp_core_grid": [
+          4,
+          8
+        ],
+        "mlp_down_block_w": 7,
+        "mlp_gate_block_w": 1,
+        "mlp_l1_tensor_budget_bytes": 262144,
+        "mlp_layout": "width_sharded",
+        "mlp_out_subblock_w": 1,
+        "residual": "l1",
+        "residual_core_grid": null,
+        "residual_layout": "interleaved"
+      },
+      "tp": 4
+    }
+  ],
+  "model": {
+    "checkpoint": "/home/corey/models/Llama-3.1-8B-Instruct",
+    "config_sha256": "29e4c210b0d6ac178b16b2a255a568bdb23b581e50ca1ef6a6d071dd85704e6e",
+    "dimensions": {
+      "dim": 4096,
+      "head_dim": 128,
+      "hidden_dim": 14336,
+      "layers": 32,
+      "model_name": "Llama-3.1-8B",
+      "n_heads": 32,
+      "n_kv_heads": 8,
+      "norm_per_module_residual": false,
+      "vocab_size": 128256
+    },
+    "name": "Llama-3.1-8B"
+  },
+  "numerical_status": "not measured; performance study must not imply numerical admission",
+  "predicted_local_s_minus_i_ms_per_token": -0.3866447345029229,
+  "predicted_local_s_minus_i_ms_total": -49.103881281871054,
+  "schema": "secondary_model_s_placement_prediction_v1",
+  "source_commit": "9e4e321215c14aaaa366ac08fe0b16a54b55f6b2",
+  "source_set_sha256": "8d0e6fc6bc5795f2022e6aae654d1e3b2d82d10333ef4209a568415f2736368a",
+  "source_sha256": {
+    "experiments/placement_throughput/evaluate_unified_dis_replay.py": "8e33e1b9c66f430ac03c5ce728743966e2ec3ae1281a5a1fd9c95d0a6bcf5c9e",
+    "experiments/placement_throughput/freeze_llama31_attention_partition.py": "5ab9a95f6d33fc267d25ec7c35d859361ea7410f04247e2a128ed7534af50462",
+    "experiments/placement_throughput/joint_plan_benchmark.py": "2f13d3b277af2e87cbbf5d104c2ea525386fe4f8f25fef732d088b071b273e6f",
+    "models/tt_transformers/tt/auto_shard/attention_local_layout.py": "ff50afc5899cb36190a1c054272394cdd209187d3d5a03a96486fcc152242c6c",
+    "models/tt_transformers/tt/auto_shard/cost_model/block_execution.py": "4441804d74907bd33d2c791690644fc04ac5fc52a86b240aa0a867a5f37f8cc2",
+    "models/tt_transformers/tt/auto_shard/cost_model/cost_models.py": "8e6c343775e9ef9f5d950d4bca266d814b7d45d1e4aa4eb00b7839d64e5b54b9",
+    "models/tt_transformers/tt/auto_shard/cost_model/joint_selection.py": "317146059db6b13bd5b2fd88640fab5f1d264b1893e5bfa1a02a8f3dec9e2099",
+    "models/tt_transformers/tt/auto_shard/cost_model/local_analytical.py": "62127a6aeda4d75d9bd7851cf52526319872b880a965bf8a3a4699ffe7a1f411",
+    "models/tt_transformers/tt/auto_shard/cost_model/mesh_selection.py": "4caac3d51c96098aa806471cc260ee5f3dd4da2d76e4a79d83efcdf23ca42069",
+    "models/tt_transformers/tt/auto_shard/cost_model/sharding.py": "ae953f51e8a185a68199daab27fe1ac1cad89455b8a29de4255cf1a8c15a3b64",
+    "models/tt_transformers/tt/auto_shard/cost_model/workload.py": "36f9e351793b221e75574fe8a28a65db960f825b6d26d30c1b93fece3065452c",
+    "models/tt_transformers/tt/auto_shard/local_layout.py": "b3a293d134b66a33dfaeb22db0d44f4ef533443185c811dda9f2cf9d2d7e05f4",
+    "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "7c5c53c6e28e3df59ddcff42ca54572bc74c14c18d7ab9169aa2b8546caf47cd",
+    "models/tt_transformers/tt/auto_shard/width_shard_cost.py": "9107177a19ecea5c129d752ac81613c74a612bf7c7705c4f4cdb8a52c1bd009f"
+  },
+  "workload": {
+    "attention_weight_placement": [
+      null,
+      1
+    ],
+    "batch": 1,
+    "dp": 1,
+    "max_seq_len": 1024,
+    "mesh": [
+      1,
+      4
+    ],
+    "mlp_weight_placement": [
+      null,
+      1
+    ],
+    "page_params": {
+      "page_block_size": 64,
+      "page_max_num_blocks_per_dp": 16
+    },
+    "prompt_length": 128,
+    "requested_generation_length": 128,
+    "timed_decode_steps": 127
+  }
+}

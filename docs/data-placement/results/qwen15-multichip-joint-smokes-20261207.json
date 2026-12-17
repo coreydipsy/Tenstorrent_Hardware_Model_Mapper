@@ -1,0 +1,18 @@
+{
+  "model": "Qwen2.5-1.5B",
+  "workload": {"batch": 1, "max_seq_len": 1024, "decode_tokens": 16, "trace": true, "host_sampling": true},
+  "source_commit": "8563a02cb3",
+  "runs": [
+    {"mesh": "1x2", "mode": "joint_auto", "local": "dram_interleaved", "attention_weight": "i1/mNone", "mlp_weight": "i1/mNone", "first_token_tok_s": 60.21, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-1x2-joint-auto-20261207-v5"},
+    {"mesh": "1x2", "mode": "explicit", "local": "l1_interleaved_all_roles", "first_token_tok_s": 59.42, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-1x2-all-l1-interleaved-20261207-v1"},
+    {"mesh": "1x4", "mode": "joint_auto", "local": "dram_interleaved", "attention_weight": "iNone/m1", "mlp_weight": "i1/mNone", "first_token_tok_s": 58.96, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-1x4-joint-auto-20261207-v4"},
+    {"mesh": "1x4", "mode": "explicit", "local": "l1_interleaved_all_roles", "first_token_tok_s": 58.45, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-1x4-all-l1-interleaved-20261207-v1"},
+    {"mesh": "2x2", "mode": "joint_auto", "local": "dram_interleaved", "attention_weight": "i0/mNone", "mlp_weight": "i0/mNone", "first_token_tok_s": 50.47, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-2x2-joint-auto-20261207-v1"},
+    {"mesh": "2x2", "mode": "explicit", "local": "l1_interleaved_all_roles", "first_token_tok_s": 55.33, "status": "pass", "artifact": "experiments/placement_throughput/results/qwen15-2x2-all-l1-interleaved-20261207-v1"}
+  ],
+  "notes": [
+    "These are capability smokes, not repeated performance measurements.",
+    "The joint selector selected DRAM on all three tested meshes; this is a valid analytical result, not an L1 exclusion.",
+    "The explicit L1 runs verify that the local L1 path executes on 1x2, 1x4, and 2x2."
+  ]
+}

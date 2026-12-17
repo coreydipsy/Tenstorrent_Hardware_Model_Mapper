@@ -1,0 +1,155 @@
+{
+  "schema": "s_width_sharding_old_current_regression_v1",
+  "timestamp": "2026-12-08T01:14:00+01:00",
+  "branch": "data-placement",
+  "old_source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+  "current_base_commit": "82527b4901a7941dd7cb96c96ab8d99a5c391339",
+  "current_worktree_dirty": true,
+  "runtime": {
+    "root": "/home/abhi/tt-metal",
+    "commit": "38cbce4d3b7f3808940100bf47e7360c35adcfda",
+    "runtime_worktree_dirty": true,
+    "python": "/home/abhi/miniforge3/envs/metalium/bin/python",
+    "device": "Wormhole N150 physical device 0",
+    "firmware_bundle": "19.5.0"
+  },
+  "validation_gate": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01,
+    "eager_trace": "exact"
+  },
+  "qwen7b_previously_passing_regression": {
+    "model": "Qwen2.5-7B",
+    "mesh": [1, 1],
+    "device": "Wormhole N150 physical device 0",
+    "batch": 1,
+    "local_shape": {
+      "padded_height": 32,
+      "input_width": 3584,
+      "intermediate_width": 18944,
+      "output_width": 3584
+    },
+    "s_config": {
+      "residency": "L1 width-sharded",
+      "grid": [8, 1],
+      "l1_tensor_budget_bytes": 524288,
+      "optimized": false,
+      "gate_in0_block_w": 2,
+      "down_in0_block_w": 2,
+      "out_subblock_w": 2,
+      "gate_up_per_core_n": 74,
+      "down_per_core_n": 14,
+      "per_core_m": 1,
+      "mcast_in0": true,
+      "input_dtype": "BF16",
+      "gate_up_weight_dtype": "BFLOAT4_B",
+      "down_weight_dtype": "BFLOAT8_B"
+    },
+    "fixture": {
+      "layers": [0, 13, 27],
+      "positions": [128, 143, 191],
+      "sample_count": 9,
+      "samples_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6"
+    },
+    "original": {
+      "accepted": 9,
+      "total": 9,
+      "pcc_min_observed": 0.9999998807907104,
+      "nrmse_max_observed": 0.0,
+      "trace_eager_exact": true,
+      "cpu_nrmse_increase_max": 0.0
+    },
+    "current_worktree": {
+      "accepted": 9,
+      "total": 9,
+      "pcc_min_observed": 0.9999998807907104,
+      "nrmse_max_observed": 0.0,
+      "trace_eager_exact": true,
+      "cpu_nrmse_increase_max": 0.0
+    },
+    "harness_sha256": "fbbd750b69439034508cebd9a9b895ca08906ac74bad528314d5286cb2aa54b7",
+    "result_files": [
+      "experiments/placement_throughput/results/mlp-regression-qwen7b-8x1-block2-20261208/original-7f80a774.json",
+      "experiments/placement_throughput/results/mlp-regression-qwen7b-8x1-block2-20261208/current-working-tree.json"
+    ]
+  },
+  "qwen15_same_fixed_mlp_replay": {
+    "model": "Qwen2.5-1.5B",
+    "mesh": [1, 1],
+    "device": "Wormhole N150 physical device 0",
+    "layer": 0,
+    "activation_shape": [1, 1, 32, 1536],
+    "activation_dtype": "BF16",
+    "activation_sha256": "2e32dfac5215de4700e59dd9055b4bd42822a60549f479a730d6a766396063c5",
+    "s_config": {
+      "residency": "L1 width-sharded",
+      "grid": [2, 4],
+      "l1_tensor_budget_bytes": 262144,
+      "gate_up_program": {
+        "in0_block_w": 1,
+        "out_subblock_w": 1,
+        "per_core_m": 1,
+        "per_core_n": 35,
+        "mcast_in0": true
+      },
+      "down_program": {
+        "in0_block_w": 1,
+        "out_subblock_w": 1,
+        "per_core_m": 1,
+        "per_core_n": 6,
+        "mcast_in0": true
+      }
+    },
+    "old_vs_current": {
+      "dram_output_hash_equal": true,
+      "s_output_hash_equal": true,
+      "dram_output_sha256": "91168186157f5a03a81ffd60b1d6933da72c7bf8e57b44110470e875a6ff93fd",
+      "s_output_sha256": "020a52351fc0f71b3fbbdcb3e732e40477d4e1302a23e7244b4209e30775b162",
+      "pcc_vs_dram": 0.9995150566101074,
+      "nrmse_vs_dram": 0.03125190734863281,
+      "component_gate_pass": true
+    },
+    "result_files": [
+      "experiments/placement_throughput/results/mlp-regression-qwen15-2x4-block1-20261208/original-7f80a774.json",
+      "experiments/placement_throughput/results/mlp-regression-qwen15-2x4-block1-20261208/current-working-tree.json"
+    ],
+    "full_decoder_current_status": {
+      "strict_pass": false,
+      "first_failure": "logits/128",
+      "pcc": 0.9989246129989624,
+      "nrmse": 0.03899088520492062,
+      "later_first_hidden_failures": [
+        {"position": 191, "layer": 9},
+        {"position": 255, "layer": 4}
+      ],
+      "old_full_decoder_replay_completed": false
+    }
+  },
+  "current_auto_selector_host_prediction": {
+    "qwen15": {"grid": [2, 4], "program_blocks": [1, 1, 1]},
+    "qwen7b": {"grid": [4, 4], "program_blocks": [1, 1, 1]},
+    "qwen7b_historical_passing_manual_config": {"grid": [8, 1], "program_blocks": [2, 2, 2]},
+    "note": "The Qwen7B auto-selected tuple is not covered by the passing regression. Validate it separately; grid and matmul program cannot be conflated."
+  },
+  "current_source_sha256": {
+    "mlp_local_layout.py": "efbe0829e21b3f1e9734ad67472426e9de3d052faf84262927d76d09b61a2462",
+    "mlp_auto_shard.py": "a590f17728ae73c4ce954e11880ec06a806e656aefb234ceb10a17cb142f1bd4",
+    "local_layout.py": "b3a293d134b66a33dfaeb22db0d44f4ef533443185c811dda9f2cf9d2d7e05f4",
+    "act_layout.py": "c949343ea371c801a4c8a8ac5de09a366e1b8ccfaae92d5ce671013cde663267",
+    "width_shard_cost.py": "6a627223d2bd1e59ca849f79128a4f110842cc1b2d90abcb61140fa879584e33",
+    "mlp_fixed_input_replay.py": "84caae95c5cfbfae0eaa373ce472fd994df4328e87fa3230a78bc3060eee065a"
+  },
+  "interpretation": {
+    "mlp_regression_on_pinned_program": false,
+    "qwen15_shape_specific_full_decoder_issue": "Strongly indicated, but end-to-end old-source replay remains outstanding.",
+    "automatic_selector_numerical_admission": "Not established for the current predicted Qwen7B 4x4/block1 or for Qwen15 full decoder.",
+    "thresholds_changed": false,
+    "production_execution_source_modified_during_comparison": false
+  },
+  "reproduction": {
+    "qwen7b_original": "Create a detached worktree at old_source_commit; copy the current validate_real_mlp.py harness into it; run metalium/bin/python experiments/placement_throughput/validate_real_mlp.py --checkpoint /home/corey/models/Qwen2.5-7B --captures /home/corey/tt-metal-mapper/experiments/placement_throughput/generated/real-mlp-inputs-attempt1 --output /home/corey/tt-metal-mapper/experiments/placement_throughput/results/mlp-regression-qwen7b-8x1-block2-20261208/original-7f80a774.json --timing-replays 1 --timing-repeats 3.",
+    "qwen7b_current": "Run the same command from the current data-placement checkout, changing only --output to current-working-tree.json.",
+    "qwen15_both": "Run experiments/placement_throughput/mlp_fixed_input_replay.py with REGRESSION_CHECKPOINT=/home/corey/models/Qwen2.5-1.5B, REGRESSION_STAGES=/home/corey/tt-metal-mapper/experiments/placement_throughput/results/qwen15-mlp-fp32-stage-diagnostic-20261208/dram/stages.pt, REGRESSION_GRID=2x4, REGRESSION_BUDGET=262144, REGRESSION_REPO_ROOT set to the old worktree then current checkout, and distinct REGRESSION_OUTPUT paths."
+  }
+}

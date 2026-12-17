@@ -1,0 +1,9 @@
+[
+  "Added attention policy fields, generic shape/capacity planning and explicit QKV/Wo width-sharded programs; reference, batch1, single-chip only.",
+  "Added a manual multi-family runner reusing recorded trajectories, existing numerical/trace gates and 127 timed steps; automatic Qwen calibration scope unchanged.",
+  "Added a controlled probe flag for manual capability studies and checked constructed policy identity; the existing default Qwen study restriction is preserved.",
+  "Explicit writable runtime cache is now set for the diagnostic and manual capability studies.",
+  "Environment metadata used importlib.metadata.version because TTNN does not expose __version__; no device was opened.",
+  "Local formatter multiprocessing stalled under sandboxing; stopped only our formatter controllers and used the serial formatting API.",
+  "Early preparation was replaced with fresh manifests after source changes; no early prepared study ran on hardware."
+]

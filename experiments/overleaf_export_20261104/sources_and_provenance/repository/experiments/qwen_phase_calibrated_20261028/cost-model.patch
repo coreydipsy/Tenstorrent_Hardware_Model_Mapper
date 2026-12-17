@@ -1,0 +1,164 @@
+--- a/models/tt_transformers/tt/auto_shard/cost_model/cost_models.py
++++ b/models/tt_transformers/tt/auto_shard/cost_model/cost_models.py
+@@ -19,6 +19,8 @@
+ # extension uses explicit uncalibrated seeds, relative to the old short-context fit.
+ 
+ from collections import Counter
++
++from . import prefill_calibration as pf
+ 
+ from models.tt_transformers.tt.auto_shard.utils import fabric_link_report
+ from models.tt_transformers.tt.auto_shard.cost_model.context import (
+@@ -148,7 +150,7 @@
+     execution = [prefill_execution(seq, chunk_limit) for seq in sequences]
+     # Sequential prefill projections pay a collective launch for every executed chunk.
+     prefill = sum(
+-        launches * _regime(p, shapes, mesh_shape, length // launches, TFLOPS_PREFILL, False, beta)
++        launches * _prefill_regime(p, shapes, mesh_shape, length // launches, beta)
+         for length, launches in execution
+         if launches
+     )
+@@ -170,7 +172,7 @@
+                     / calibration.reference_prefill
+                     * prefill_attention(calibration.reference_prefill, 1, shapes, head_shards, layer, calibration)
+                 )
+-            extra_prefill += max(0.0, actual - reference)
++            extra_prefill += pf.ATTENTION_SCALE * max(0.0, actual - reference)
+         extra_decode = 0.0
+         reference = (
+             decode_attention([calibration.reference_decode] * len(sequences), shapes, head_shards, layer, calibration)
+@@ -184,6 +186,22 @@
+             extra_decode += max(0.0, actual - reference)
+         additions.append(count * (extra_prefill + extra_decode))
+     return prefill + decode + sum(additions) / len(workload.attention_layers)
++
++
++def _prefill_regime(p, shapes, mesh_shape, tokens, beta):
++    """Phase-specific effective projection/collective costs; decode is unchanged."""
++    if not tokens:
++        return 0.0
++    anchor_tokens = min(tokens, pf.REFERENCE_TOKENS)
++    anchor = _regime(p, shapes, mesh_shape, anchor_tokens, TFLOPS_PREFILL, False, beta)
++    if tokens == anchor_tokens:
++        return anchor
++    intermediate = _axis_size(mesh_shape, p.intermediate_axis)
++    model = _axis_size(mesh_shape, p.model_axis)
++    compute = (tokens - anchor_tokens) * _flops_and_comm(shapes)[0] / (intermediate * model * TFLOPS_PREFILL)
++    extension = _regime(p, shapes, mesh_shape, tokens, TFLOPS_PREFILL, False, beta) - anchor
++    utilization = pf.TWO_AXIS_COMPUTE_SCALE * (model - 1) if intermediate > 1 else 0.0
++    return anchor + (pf.PROJECTION_SCALE + utilization) * compute + pf.COLLECTIVE_SCALE * (extension - compute)
+ 
+ 
+ def _regime(p, shapes, mesh_shape, tokens, tflops, latency_bound, beta):
+--- /dev/null
++++ b/models/tt_transformers/tt/auto_shard/cost_model/prefill_calibration.py
+@@ -0,0 +1,19 @@
++# SPDX-FileCopyrightText: © 2026 Tenstorrent USA, Inc.
++# SPDX-License-Identifier: Apache-2.0
++"""Prefill-only effective costs for the Wormhole reference implementation.
++
++Fit to forced Qwen default-sampling S=2048/8192, B=1, D=128 runs.
++S=16384, D=32/512 and B=4 were withheld. These are effective end-to-end
++coefficients, not isolated kernel throughput measurements. No model name,
++workload case, or winning mesh is used by the estimator. See PREFILL_CALIBRATION.md.
++"""
++
++# Multipliers on the existing analytical projection and payload costs.
++PROJECTION_SCALE = 1.30363925
++COLLECTIVE_SCALE = 0.16068462
++# Contraction-axis partitioning reduces the local matmul K dimension. Charge
++# its observed utilization loss when both axes partition a projection.
++TWO_AXIS_COMPUTE_SCALE = 1.28542057
++ATTENTION_SCALE = 1.26594332
++# Preserve the measured short-context/decode fit; only extrapolate beyond it.
++REFERENCE_TOKENS = 128
+--- /dev/null
++++ b/models/tt_transformers/tt/auto_shard/cost_model/PREFILL_CALIBRATION.md
+@@ -0,0 +1,9 @@
++# Prefill calibration (2026-10-28)
++
++The previous single-bandwidth projection model overstated 1x4 prefill communication and assumed ideal compute scaling for both-axis MLP partitioning. Preserve the existing 128-token reference and all decode constants. For each executed prefill chunk, price the reference with the original model, then extrapolate extra tokens using separately fitted compute and collective coefficients. A both-axis compute term represents reduced local contraction-dimension utilization. Attention still uses actual causal pairs, head partitions, KV precision and chunking; its prefill extension receives an independent scale. No model identity, case name, desired winner or context threshold selects a mesh.
++
++The coefficients are nonnegative least-squares effective costs fitted to prior forced Qwen default-sampling prefill medians at S=2048 and 8192, B=1, D=128 across all four meshes. Residuals are divided by observed prefill time. Four parameters, eight training observations. They are not isolated kernel measurements, so the individual coefficients should not be interpreted as physical bandwidth or proof of a particular kernel bottleneck. Source data: `experiments/qwen_sampling_ranking_20261026/generated/long_context/results.csv`; reproducible fit and source hashes: `experiments/qwen_phase_calibrated_20261028/calibrate.py` and `calibration.json` in the main workspace.
++
++The two S=16384 cases, S=2048/B=4, and D=512 case are held out of parameter fitting. All seven setups are rerun with every forced mesh and AUTO (three fresh processes each), using the same default sampling, hardware checks and timing proxy. Fresh reruns establish repeatability on this suite, not cross-model generalization. The unchanged one-percent ranking tie preference favors fewer devices when predicted costs are indistinguishable. Timing noise can still swap nearly tied forced medians.
++
++Prefill changes can alter internal placements (notably 2x2 at 16K); therefore every forced candidate is rerun with the new model, rather than comparing new AUTO timings against old forced measurements. Runtime layer selection and pre-open mesh ranking call the same phase estimator. CPU DP regressions cover all eight previously measured global batches. No Gemma hardware tests are included.
+--- /dev/null
++++ b/models/tt_transformers/tt/auto_shard/tests/test_prefill_ranking.py
+@@ -0,0 +1,51 @@
++# SPDX-FileCopyrightText: © 2026 Tenstorrent USA, Inc.
++# SPDX-License-Identifier: Apache-2.0
++"""Phase calibration regressions, including workloads excluded from the fit."""
++from dataclasses import replace
++
++import pytest
++
++from models.tt_transformers.tt.auto_shard.cost_model import mesh_selection as mesh
++from models.tt_transformers.tt.auto_shard.cost_model.cost_models import placement_cost
++from models.tt_transformers.tt.auto_shard.cost_model.sharding import AttentionShapes, MLPShapes, Placement
++from models.tt_transformers.tt.auto_shard.cost_model.workload import AttentionLayer, SequenceWorkload, Workload
++from models.tt_transformers.tt.params import BETA
++
++
++def workload(s, d, b):
++    return Workload((tuple(SequenceWorkload(s, s, s) for _ in range(b)),), d,
++                    attention_layers=(AttentionLayer(),) * 28,
++                    prefill_chunk_limits=((1, 4096), (2, 32768), (4, 4096)))
++
++
++@pytest.mark.parametrize('s,d,b,expected', [
++    (128, 128, 1, (1, 2)), (128, 512, 1, (1, 2)),
++    (2048, 128, 1, (1, 2)), (8192, 128, 1, (1, 2)),
++    (16384, 128, 1, (1, 4)), (16384, 32, 1, (1, 4)),
++    (2048, 128, 4, (1, 2)),
++])
++def test_qwen_prefill_mix_ranking(monkeypatch, s, d, b, expected):
++    monkeypatch.delenv('FORCE_HOST_SAMPLING', raising=False)
++    monkeypatch.setenv('AUTO_DP', '0')
++    model = mesh.ModelShapes(AttentionShapes(28, 4, 128, 3584, 4608), MLPShapes(3584, 18944), 28, 152064, 16)
++    work = workload(s, d, b)
++    candidates = []
++    for shape, plan in mesh.PLANS.items():
++        candidate = mesh._candidate_model(model, work, shape)
++        memory = mesh.default_memory_params(candidate, b, 1 << (s + d - 1).bit_length())
++        cost, placements = mesh.mesh_cost(shape, candidate, memory_params=memory, batch_size=b,
++                                          workload=work, normalize_by_dp=False)
++        candidates.append((replace(plan, max_split=1), cost, placements))
++    assert mesh._rank_candidates(candidates)[0][0].shape == expected
++
++
++@pytest.mark.parametrize('shape,p', [((1, 1), Placement(None, None)), ((1, 2), Placement(1, None)),
++                                     ((2, 2), Placement(1, 0)), ((1, 4), Placement(1, None))])
++def test_prefill_calibration_preserves_decode_and_short_anchor(shape, p):
++    # MLP has no context extension: this detects unintended changes to decode.
++    shapes = MLPShapes(3584, 20480)
++    work = workload(128, 200, 4)
++    assert placement_cost(p, shapes, shape, [BETA, BETA], workload=work) == pytest.approx(
++        4 * placement_cost(p, shapes, shape, [BETA, BETA], prefill_len=128, decode_steps=0)
++        + placement_cost(p, shapes, shape, [BETA, BETA], prefill_len=0, decode_steps=200, batch_size=4)
++    )
+--- a/models/tt_transformers/tt/auto_shard/tests/test_context_costs.py
++++ b/models/tt_transformers/tt/auto_shard/tests/test_context_costs.py
+@@ -141,9 +141,18 @@
+     chunked = replace(w, prefill_chunk_limits=((4, 4096),))
+     calibration = replace(ABSOLUTE, prefill_launch_s=0.001)
+     p = Placement(1, None)
+-    assert price(chunked, p, (1, 4), calibration=calibration) - price(
+-        w, p, (1, 4), calibration=calibration
+-    ) == pytest.approx(ALPHA + 0.001)
++    # Each extra chunk retains collective launches and adds the calibrated SDPA
++    # launch. Projection payloads now use the independent prefill calibration.
++    from models.tt_transformers.tt.auto_shard.cost_model import prefill_calibration as pf
++
++    chunk_cost = price(chunked, p, (1, 4), calibration=calibration)
++    whole_cost = price(w, p, (1, 4), calibration=calibration)
++    assert chunk_cost > whole_cost
++    without_launch = replace(calibration, prefill_launch_s=0.0)
++    launch_difference = (chunk_cost - price(chunked, p, (1, 4), calibration=without_launch)) - (
++        whole_cost - price(w, p, (1, 4), calibration=without_launch)
++    )
++    assert launch_difference == pytest.approx(pf.ATTENTION_SCALE * 0.001)
+ 
+ 
+ def test_workload_replica_slicing_preserves_repeat_schedule_and_metadata():

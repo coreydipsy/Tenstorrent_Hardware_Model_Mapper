@@ -1,0 +1,34 @@
+{
+  "generated": "2026-12-07",
+  "eight_way": {
+    "cell_count": 10,
+    "selector_regret_mean": 0.009324714061461781,
+    "selector_regret_median": 0.006749326417223589,
+    "baseline_speedup_mean": 0.02616896672100147,
+    "spearman_mean": 0.43287740092899185,
+    "top1_accuracy": 0.2,
+    "top3_accuracy": 0.8,
+    "spread_fraction_mean": 0.03502712062264459,
+    "always_dram_regret_mean": 0.02695750165004518,
+    "always_l1_regret_mean": 0.001624836680287589,
+    "random_eligible_mean_regret_mean": 0.018323563210433734
+  },
+  "twenty_seven_way": {
+    "cell_count": 5,
+    "selector_regret_mean": 0.0030402688021732515,
+    "selector_regret_median": 0.00444128619648243,
+    "baseline_speedup_mean": 0.031725709527792995,
+    "spearman_mean": 0.5494785813724457,
+    "top1_accuracy": 0.4,
+    "top3_accuracy": 1.0,
+    "spread_fraction_mean": 0.6131688165033272,
+    "always_dram_regret_mean": 0.03278860040272891,
+    "always_l1_regret_mean": 0.0042873046512228894,
+    "random_eligible_mean_regret_mean": 0.21489839660540533
+  },
+  "notes": [
+    "Only completed measured cells are included; fabric-blocked meshes are not inferred.",
+    "27-way spread is large because shape-driven candidates can be substantially slower; this is not hidden by averaging.",
+    "All rates are fractions, not percentages."
+  ]
+}

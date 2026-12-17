@@ -1,0 +1,427 @@
+[
+  {
+    "path": "DP/initial_matched_global_batch.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/01_matched_global_batch.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "DP vs TP at the same global batch",
+      "Initial fixed-global experiment \u2022 all configurations use four chips \u2022 higher throughput is better",
+      "Bars: median; whiskers: observed min\u2013max. Three successful repeats, except Llama G8 / DP4 (two).\nGlobal batch = micro batch \u00d7 DP. Source: fixed-global sweep (53 successful samples); not pooled with later sweeps."
+    ],
+    "pixels": [
+      3782,
+      1561
+    ],
+    "sha256": "5c536ed37e1bdda8959ed8f607fb110d2648e428bd79ea8094cb5efaa9fcc593"
+  },
+  {
+    "path": "DP/host_sampling_auto_throughput.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/02_auto_throughput.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Throughput of the auto-selected plans",
+      "Global batch is held fixed during selection; micro batch and DP degree are selected together",
+      "Points: median of three successful repeats; whiskers: observed min\u2013max. Qwen G64 is unavailable (gap), not zero.\nSelected plans: G1\u201332 \u2192 TP4/DP1; G64 \u2192 TP2/DP2; G128 \u2192 TP1/DP4. Source: auto sweep, 69 successful samples."
+    ],
+    "pixels": [
+      3787,
+      1582
+    ],
+    "sha256": "de732d39516216596896ab930c3071fe308959b98f52ca7ebab1b35335af9862"
+  },
+  {
+    "path": "DP/host_sampling_auto_decode_latency.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/03_auto_latency.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Decode latency of the auto-selected plans",
+      "Global batch is held fixed during selection; micro batch and DP degree are selected together",
+      "Points: median of three successful repeats; whiskers: observed min\u2013max. Qwen G64 is unavailable (gap), not zero.\nSelected plans: G1\u201332 \u2192 TP4/DP1; G64 \u2192 TP2/DP2; G128 \u2192 TP1/DP4. Source: auto sweep, 69 successful samples."
+    ],
+    "pixels": [
+      3702,
+      1567
+    ],
+    "sha256": "0b7c114dae05bab487cc0e2db030da8b0f8f01b03c99b8343c18094bd76787b1"
+  },
+  {
+    "path": "DP/llama_host_candidate_comparison.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/04_llama_candidate_comparison.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Llama-3.1-8B: candidates at matched global batches",
+      "Median decode throughput as a percentage of the best measured candidate in each column",
+      "* auto-selected plan     \u2014 outside the supported candidate set",
+      "100% = highest measured median among the tested candidates at that global batch.\nThree successful repeats per measured cell. Auto + reference sweeps. G128 has only one candidate; optimizer costs prefill + decode."
+    ],
+    "pixels": [
+      3358,
+      1555
+    ],
+    "sha256": "adb6d8140573e5f7009de4cb98b4548fc388e0c7f45dfb77fa4b06d34107428e"
+  },
+  {
+    "path": "DP/qwen_host_candidate_comparison.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/05_qwen_candidate_comparison.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Qwen2.5-7B: candidates at matched global batches",
+      "Median decode throughput as a percentage of the best measured candidate in each column",
+      "* auto-selected plan     \u2014 outside the supported candidate set",
+      "Qwen G64: selected TP2/DP2 unavailable; 100% uses only the two measured alternatives.\nThree successful repeats per measured cell. Auto + reference sweeps. G128 has only one candidate; optimizer costs prefill + decode."
+    ],
+    "pixels": [
+      3358,
+      1555
+    ],
+    "sha256": "8bde783f8e31911e392e639569f85e34fa290bde0d026287e77870146c40483c"
+  },
+  {
+    "path": "DP/phi_host_candidate_comparison.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/dp/plots/06_phi_candidate_comparison.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Phi-3.5-mini: candidates at matched global batches",
+      "Median decode throughput as a percentage of the best measured candidate in each column",
+      "* auto-selected plan     \u2014 outside the supported candidate set",
+      "100% = highest measured median among the tested candidates at that global batch.\nThree successful repeats per measured cell. Auto + reference sweeps. G128 has only one candidate; optimizer costs prefill + decode."
+    ],
+    "pixels": [
+      3358,
+      1555
+    ],
+    "sha256": "4c624d59d5c43ecea263b474536d70ce6962935e3774fe5c85ee99c5da489c4c"
+  },
+  {
+    "path": "Heuristics/Max_TP_1x4/mesh_and_timing_vs_auto_and_2x2.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/new/mesh_vs_auto.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [],
+    "pixels": [
+      3509,
+      1476
+    ],
+    "sha256": "0021bc10410561c993ec5919802e0747b64d9616b0727f382fb24dbc139aaa45"
+  },
+  {
+    "path": "Heuristics/Max_TP_1x4/all_workloads_1x4_vs_2x2_timing_ratio.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/new/all_runs.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "New 1\u00d74 median / previous 2\u00d72 median"
+    ],
+    "pixels": [
+      3165,
+      1375
+    ],
+    "sha256": "4028064fcd506739653f9dcaddd368e9cd9a54e37b09bc9a4814f103e6f2b7c5"
+  },
+  {
+    "path": "Heuristics/Max_TP_1x4/host_prefill_1x4_vs_2x2_and_auto.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/new/prefill.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [],
+    "pixels": [
+      3795,
+      1407
+    ],
+    "sha256": "98efc45d91bfae1ea26536951e48e2f6c330645d2e30009cf2b036b9eacbd28c"
+  },
+  {
+    "path": "Heuristics/Max_TP_1x4/host_decode_1x4_vs_2x2_and_auto.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/new/decode.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [],
+    "pixels": [
+      3781,
+      1407
+    ],
+    "sha256": "ae1f94e7c630c66479b57c1538cb08e048776f118ee285e8b829df79a800b142"
+  },
+  {
+    "path": "Long_context/host_timed_phase.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/07_long_context_timed_phase.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "",
+      "Batch 1 \u2022 128 requested decode steps \u2022 DP disabled \u2022 three fresh-process repetitions"
+    ],
+    "pixels": [
+      3758,
+      1598
+    ],
+    "sha256": "1b6d06aed478e78b5e29c9cd917dbc4564d62af2cb4e4e08b6f239bc9d58a421"
+  },
+  {
+    "path": "Long_context/host_prefill.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/08_long_context_prefill.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "",
+      "Batch 1 \u2022 128 requested decode steps \u2022 DP disabled \u2022 three fresh-process repetitions"
+    ],
+    "pixels": [
+      3724,
+      1598
+    ],
+    "sha256": "af249638c7e2363ec5613003fa410365c63aea1bb650088d554aa963a2f93d2d"
+  },
+  {
+    "path": "Long_context/host_decode.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/09_long_context_decode.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "",
+      "Batch 1 \u2022 128 requested decode steps \u2022 DP disabled \u2022 three fresh-process repetitions"
+    ],
+    "pixels": [
+      3758,
+      1598
+    ],
+    "sha256": "e76051050397395c0ef63fa1d83903a959ede7a9300b018028fa39b6527434b3"
+  },
+  {
+    "path": "Long_context/host_mesh_selection.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/10_mesh_selection_comparison.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "AUTO chooses the fastest measured mesh in every workload",
+      "Each column is one workload \u2022 cell = median time / fastest forced-mesh median \u2022 lower is faster",
+      "1.00\u00d7 = fastest measured mesh. Green border + AUTO = the mesh the selector chose."
+    ],
+    "pixels": [
+      3825,
+      1355
+    ],
+    "sha256": "d7978f3693c31dc1254cec3326a6bf156f6e9a173a041024a5535f35964809f1"
+  },
+  {
+    "path": "Long_context/host_output_length_and_batch_controls.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/11_decode_and_batch_controls.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Output length and batch size: controlled workload changes",
+      "All five mesh configurations \u2022 DP disabled \u2022 full model layers \u2022 three fresh-process repetitions"
+    ],
+    "pixels": [
+      3796,
+      1592
+    ],
+    "sha256": "65e5b65084fa9738f3b2e9cdf01b3b6781f0da52aedc6ad84c3c88a17cda5a97"
+  },
+  {
+    "path": "Long_context/analytical_kv_content_and_capacity.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/12_kv_content_and_capacity.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "KV cache: populated tokens versus reserved capacity",
+      "AUTO 1\u00d74 \u2022 batch 1, 128 decode steps \u2022 analytic tensor sizes, including BFLOAT8_B block exponents"
+    ],
+    "pixels": [
+      3792,
+      1635
+    ],
+    "sha256": "ae938afc35cdba110dc4b18fef7bca7be270b947b7c0aaf5eddb262cdeee3d8c"
+  },
+  {
+    "path": "Long_context/analytical_kv_sharding_impact.png",
+    "source": "/home/abhi/tt-metal/experiments/plots_only_20261104/staging/lc/plots/13_kv_sharding_impact.png",
+    "method": "Re-rendered original plotting code; figure captions/titles removed; axes and legends retained",
+    "removed_figure_text": [
+      "Head sharding reduces KV-cache memory per chip",
+      "Batch 1, 128 decode steps \u2022 same cache capacity policy on all meshes \u2022 analytic allocated K/V tensor sizes"
+    ],
+    "pixels": [
+      3826,
+      1592
+    ],
+    "sha256": "d66b8d63279224426d70e85c80bc0e21e8503c9e674a9d664bf729ae850aa525"
+  },
+  {
+    "path": "DP/qwen_default_initial_candidate_comparison.png",
+    "source": "experiments/suite_updates_20261027/plots/qwen_original.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3121,
+      1317
+    ],
+    "sha256": "d12fb060415c1a2ba1bbc4fd8ff2f101721f063d1dc6ce16ed441745760ac17a"
+  },
+  {
+    "path": "DP/qwen_default_revised_candidate_comparison.png",
+    "source": "experiments/qwen_updates_20261028/plots/dp_complete.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3121,
+      1317
+    ],
+    "sha256": "8b5d3196aed9467744a47a9a637686cd8ca6ab50a30bcdbda9ff4631cade2701"
+  },
+  {
+    "path": "Long_context/default_sampling_mesh_selection_across_models.png",
+    "source": "experiments/qwen_default_slide19_20261028/heatmap.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3805,
+      1325
+    ],
+    "sha256": "9dcb33c2ff76109c6b5e83a107a78ebe081ebdfccff466706c60b00e8844278a"
+  },
+  {
+    "path": "Long_context/qwen_default_calibrated_mesh_selection.png",
+    "source": "experiments/results_slides_20261028/plots/lc_selection.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3376,
+      1167
+    ],
+    "sha256": "3d63ec23de8b25a73399efca8d34be98ff64f6be19d3c7196bc869164b30ebc2"
+  },
+  {
+    "path": "Long_context/qwen_default_calibrated_prefill_and_decode.png",
+    "source": "experiments/results_slides_20261028/plots/lc_timing.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3484,
+      1275
+    ],
+    "sha256": "f1bb776bccc1a02f10ef3e3ea491b5a1dfa860c40295f66c6663f9dc1246a3b7"
+  },
+  {
+    "path": "Heuristics/Memory_first/mesh_and_timing_vs_auto.png",
+    "source": "experiments/heuristic_mesh_slides_20261028/memory_first.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3784,
+      1405
+    ],
+    "sha256": "dd12b6f92a86c8e91e2a130ff84514b4681ad0c9164df1a56224b917c0a2d306"
+  },
+  {
+    "path": "Heuristics/Memory_first/host_prefill_vs_auto.png",
+    "source": "experiments/results_slides_20261028/plots/memory_prefill.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3463,
+      1288
+    ],
+    "sha256": "f0c89cd996f4f862323e945eb678951d45e6d0b43e6e8a4bd93e40f3af67e4b6"
+  },
+  {
+    "path": "Heuristics/Memory_first/host_decode_vs_auto.png",
+    "source": "experiments/results_slides_20261028/plots/memory_decode.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3492,
+      1288
+    ],
+    "sha256": "f159227c9949ef4bdde10983a91b98feb4416017e51d4bc77c7546956545c4a6"
+  },
+  {
+    "path": "Heuristics/Memory_first/host_auto_time_savings_all_workloads.png",
+    "source": "experiments/results_slides_20261028/plots/memory_all_four.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3296,
+      1034
+    ],
+    "sha256": "3b18ffbf4ef31980dcbc5ff3a6d68d68a74d44852d76fde086aeb7093cee29cd"
+  },
+  {
+    "path": "Heuristics/Memory_first/host_timed_phase_vs_auto.png",
+    "source": "experiments/results_slides_20261028/plots/memory_timed.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3492,
+      1288
+    ],
+    "sha256": "2c2c1fae6b36e0a88b693bd4d9e173c10b7bb59c5c8c9292812a753fa3984ac1"
+  },
+  {
+    "path": "Heuristics/Max_TP_2x2/mesh_and_timing_vs_auto.png",
+    "source": "experiments/heuristic_mesh_slides_20261028/max_tp.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3742,
+      1405
+    ],
+    "sha256": "2517e7bfc66cb3e9c91dad7587ef278d7672a0769df6265d4dad78d3f9a3b0a8"
+  },
+  {
+    "path": "Heuristics/Max_TP_2x2/host_prefill_vs_auto.png",
+    "source": "experiments/suite_updates_20261027/plots/max_tp_prefill.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3505,
+      1284
+    ],
+    "sha256": "a07fbfc08c6f0016ca1d3e64bc64478cd88efbe259a24cfa744c1daa67ac0453"
+  },
+  {
+    "path": "Heuristics/Max_TP_2x2/host_decode_vs_auto.png",
+    "source": "experiments/suite_updates_20261027/plots/max_tp_decode.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3492,
+      1284
+    ],
+    "sha256": "c1bdfa69343b7632866fac2934bfcd701ee91ecc4eb8b79cf696f0d4c862bace"
+  },
+  {
+    "path": "Heuristics/Max_TP_2x2/host_auto_time_savings_all_workloads.png",
+    "source": "experiments/suite_updates_20261027/plots/max_tp_savings.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3280,
+      1005
+    ],
+    "sha256": "c202e4d5f283d0958a37a8645f310719eaa3cafb0c33aae7ec565c91fcb65613"
+  },
+  {
+    "path": "Heuristics/Max_TP_2x2/host_timed_phase_vs_auto.png",
+    "source": "experiments/suite_updates_20261027/plots/max_tp_timed.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3463,
+      1284
+    ],
+    "sha256": "dc0b785c3567cf4a452f8e8886bdf1cbb409afd94cd131e01b0aa1e3bf4db8f4"
+  },
+  {
+    "path": "Heuristics/Comparisons/qwen_default_auto_time_savings_vs_memory_first_and_max_tp_2x2.png",
+    "source": "experiments/results_slides_20261028/plots/qwen_default_heuristics.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3284,
+      1034
+    ],
+    "sha256": "03fac90c5498951b9bee8ae7fd8a52e4cef6d1b0a016f7f9792c1300f685284d"
+  },
+  {
+    "path": "Heuristics/Comparisons/qwen_default_heuristics_prefill_and_decode.png",
+    "source": "experiments/results_slides_20261028/plots/qwen_default_heuristic_timing.pdf",
+    "method": "Rasterized original caption-free vector plot at 300 dpi with tight bounds",
+    "removed_figure_text": [],
+    "pixels": [
+      3484,
+      1275
+    ],
+    "sha256": "4a7c0c7cde7577eeb8b5a30e69df9c99aad6304b457f1686db587bece36c2dd3"
+  }
+]

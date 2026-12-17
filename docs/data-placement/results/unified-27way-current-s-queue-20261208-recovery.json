@@ -1,0 +1,24 @@
+{
+  "schema": "unified_27way_queue_recovery_v1",
+  "model": "Qwen2.5-1.5B",
+  "mesh": [1, 1],
+  "status": "interrupted",
+  "prior_top_level_status": "complete (incorrect)",
+  "prediction_sha256": "7947b0c8f57a1eb07ed733c345dd422670fd1948df988e1df8d3fa4304079ee1",
+  "study": "experiments/placement_throughput/block_hardware_results/qwen15-1x1-27way-current-s-20261208",
+  "completed_candidates": [
+    "r_auto__a_auto__m_auto",
+    "r_auto__a_auto__m_dram"
+  ],
+  "partial_candidate": "r_auto__a_auto__m_l1",
+  "partial_workload": {
+    "prompt_length": 2048,
+    "completed_repetitions": [0],
+    "unfinished_repetitions": [1, 2],
+    "stale_run_ids": ["6d2d453f76f969b380569e05", "a6ab3fe094505caa6b66b5e9"],
+    "worker_alive_at_recovery": false
+  },
+  "qwen_all_s_p128_median_ms": 25.620944881889763,
+  "qwen_all_s_p128_samples_ms": [25.441653543307087, 25.620944881889763, 25.958811023622037],
+  "comparison_33_9_ms_source": "not yet identified as same-workload paired evidence"
+}

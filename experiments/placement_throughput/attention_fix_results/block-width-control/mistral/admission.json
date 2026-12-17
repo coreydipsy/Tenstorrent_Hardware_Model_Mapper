@@ -1,0 +1,10 @@
+{
+  "eligible": [
+    "dram"
+  ],
+  "rejected": {
+    "attention_wo_w2": "AttentionLayoutError: Attention tensor envelope 497664 bytes/core exceeds budget 262144",
+    "attention_wo_w4": "Rejected: Numerical/trace gate failed for cache/128/9/v: {'exact': False, 'pcc': 0.9989708662033081, 'nrmse': 0.04586550408115095}",
+    "attention_wo_w8": "Rejected: Numerical/trace gate failed for cache/128/9/v: {'exact': False, 'pcc': 0.9989708662033081, 'nrmse': 0.04586550408115095}"
+  }
+}

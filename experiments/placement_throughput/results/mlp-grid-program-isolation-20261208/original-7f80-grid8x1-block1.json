@@ -1,0 +1,80 @@
+{
+  "status": "failed",
+  "harness_sha256": "db811acf5cff89b0f946534c03d643c8bcbdfd3fc9a8f440ac316988d860f16a",
+  "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+  "captures": {
+    "status": "complete",
+    "layers": [
+      0,
+      13,
+      27
+    ],
+    "positions": [
+      128,
+      143,
+      191
+    ],
+    "samples": [
+      "layer0-pos128",
+      "layer0-pos143",
+      "layer0-pos191",
+      "layer13-pos128",
+      "layer13-pos143",
+      "layer13-pos191",
+      "layer27-pos128",
+      "layer27-pos143",
+      "layer27-pos191"
+    ],
+    "decode_trace": false,
+    "scope": "real normalized MLP inputs and outputs from full-model DRAM baseline; not throughput",
+    "harness_sha256": "555da94ddc7b08e0fd56e0f7035ef706b67ac2c888a00bd1e2fd993eb3fd3bae",
+    "samples_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6"
+  },
+  "capture_path": "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/real-mlp-inputs-attempt1",
+  "thresholds": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01
+  },
+  "timing_replays": 1,
+  "timing_repeats": 3,
+  "candidate_config": {
+    "grid": [
+      8,
+      1
+    ],
+    "in0_block_w": 1,
+    "out_subblock_w": 1,
+    "budget_bytes": 262144
+  },
+  "scope": "nine captured DRAM-baseline inputs; isolated reference MLP, three real layers, fixed performance precision",
+  "results": [
+    {
+      "sample": "layer0-pos128",
+      "layer": 0,
+      "position": 128,
+      "candidate": "dram",
+      "pcc": 0.9999998807907104,
+      "nrmse": 0.0,
+      "cpu_nrmse": 0.26889029145240784,
+      "cpu_nrmse_increase": 0.0,
+      "numerical_status": "accepted",
+      "input_dtype": "DataType.BFLOAT16",
+      "weights": [
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT4_B",
+        "DataType.BFLOAT8_B"
+      ],
+      "baseline_exact_capture_match": true,
+      "trace_eager_exact": true,
+      "trace_ms": [
+        1.0583250550553203,
+        1.0458709439262748,
+        1.0532650630921125
+      ],
+      "median_trace_ms": 1.0532650630921125
+    }
+  ],
+  "l1_unreserved_bytes": 1465568,
+  "error": "ValueError(\"MLP local tensor envelope 322048 bytes/core exceeds budget 262144; stages=[('input_conversion', 57344), ('gate_up', 189696), ('product', 241536), ('down', 110976), ('output_staging', 45696), ('collective_staging', 322048)]\")"
+}

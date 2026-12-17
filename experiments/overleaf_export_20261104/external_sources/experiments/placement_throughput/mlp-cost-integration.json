@@ -1,0 +1,720 @@
+{
+  "status": "completed",
+  "calibration_file": "models/tt_transformers/tt/auto_shard/cost_model/calibration/mlp_execution_wormhole_v1.json",
+  "calibration_sha256": "9077603259deabc0d541a7cba755428036e2eba848cd03f9767c5f608d6fbb84",
+  "source_sha256": {
+    "models/tt_transformers/tt/auto_shard/act_layout.py": "244eb3035c53f6017b728643c8887c75323c99499c15e50f600a901bc0a73405",
+    "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+    "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2",
+    "models/tt_transformers/tt/auto_shard/cost_model/mlp_execution.py": "61a473f197b8dc6896393655d99767aaae22126bf07b1de806b16bb72e1f0842",
+    "experiments/placement_throughput/collect_mlp_costs.py": "b787967da8788013d1030034a7f726777e824dae3baab1d9622d36fa5bbed9f7",
+    "experiments/placement_throughput/fit_mlp_costs.py": "c6c93f1bef1afa14a16e1fee6b53e646902751b685c44bbdbb8060f5b456db31"
+  },
+  "calibration_evaluation": {
+    "passed": true,
+    "max_heldout_relative_error": 0.13116182001022306,
+    "heldout_winners": [
+      {
+        "shape": "qwen3",
+        "predicted": "l1",
+        "measured": "l1"
+      },
+      {
+        "shape": "llama8",
+        "predicted": "l1",
+        "measured": "l1"
+      }
+    ],
+    "latency_error_limit": 0.2
+  },
+  "shape_rows": 60,
+  "shape_timed_rows": 38,
+  "shape_filtered_rows": 22,
+  "real_rows": 45,
+  "real_passed_rows": 27,
+  "real_filtered_rows": 18,
+  "full_model_runs": [
+    {
+      "stage": "main comparison, before final scope-only guards",
+      "manifest": {
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "model_config": {
+          "architectures": [
+            "Qwen2ForCausalLM"
+          ],
+          "attention_dropout": 0.0,
+          "bos_token_id": 151643,
+          "eos_token_id": 151643,
+          "hidden_act": "silu",
+          "hidden_size": 3584,
+          "initializer_range": 0.02,
+          "intermediate_size": 18944,
+          "max_position_embeddings": 131072,
+          "max_window_layers": 28,
+          "model_type": "qwen2",
+          "num_attention_heads": 28,
+          "num_hidden_layers": 28,
+          "num_key_value_heads": 4,
+          "rms_norm_eps": 1e-06,
+          "rope_theta": 1000000.0,
+          "sliding_window": 131072,
+          "tie_word_embeddings": false,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.40.1",
+          "use_cache": true,
+          "use_mrope": false,
+          "use_sliding_window": false,
+          "vocab_size": 152064
+        },
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        },
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "source_sha256": {
+          "experiments/placement_throughput/run.py": "e5c71c49a2caf6d9ae25dbd63cf26fef842ed2dd3d4a6f5e00343da0a0b091b1",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "1a76ba32d93bb647808ee5535cd3231745f10c027ab463b0e35f170e34aa9e09",
+          "models/tt_transformers/tt/auto_shard/act_layout.py": "244eb3035c53f6017b728643c8887c75323c99499c15e50f600a901bc0a73405",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+          "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+          "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+          "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+          "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+          "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+          "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+          "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+          "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+          "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+          "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+          "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc"
+        },
+        "prompt_sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff",
+        "command": [
+          "/home/abhi/miniforge3/envs/metalium/bin/python",
+          "-m",
+          "pytest",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+          "-k",
+          "performance and batch-1 and not ci",
+          "-q",
+          "-s",
+          "--color=no",
+          "--timeout=900",
+          "--batch_size",
+          "1",
+          "--max_seq_len",
+          "256",
+          "--max_generated_tokens",
+          "128",
+          "--data_parallel",
+          "1",
+          "--repeat_batches",
+          "1",
+          "--stop_at_eos",
+          "0",
+          "--enable_trace",
+          "--input_prompts",
+          "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/qwen-fixtures/prompts/qwen/128.json",
+          "--instruct",
+          "0",
+          "--mode",
+          "full",
+          "--page_params",
+          "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 4}"
+        ],
+        "variants": {
+          "dram": {
+            "AUTO_SHARD_ACT_MEM": "dram"
+          },
+          "manual_mlp_l1": {
+            "AUTO_SHARD_ACT_MEM": "dram",
+            "AUTO_SHARD_MLP_MEM": "l1"
+          },
+          "calibrated_mlp": {
+            "AUTO_SHARD_MLP_COST_MODEL": "/home/corey/tt-metal-mapper/models/tt_transformers/tt/auto_shard/cost_model/calibration/mlp_execution_wormhole_v1.json"
+          },
+          "manual_sharded_b2": {
+            "AUTO_SHARD_ACT_MEM": "dram",
+            "AUTO_SHARD_MLP_MEM": "l1",
+            "AUTO_SHARD_MLP_LAYOUT": "width_sharded",
+            "AUTO_SHARD_MLP_CORE_GRID": "8x1",
+            "AUTO_SHARD_MLP_GATE_BLOCK_W": "2",
+            "AUTO_SHARD_MLP_DOWN_BLOCK_W": "2",
+            "AUTO_SHARD_MLP_OUT_SUBBLOCK_W": "2",
+            "AUTO_SHARD_MLP_L1_TENSOR_BUDGET_BYTES": "524288"
+          }
+        },
+        "repeats": 3,
+        "decode_steps": 128,
+        "fixed_environment": {
+          "MESH_DEVICE": "N150",
+          "AUTO_DP": "0",
+          "AUTO_SHARD_OBJECTIVE": "memory_first",
+          "AUTO_SHARD_OPTIMIZED": "0",
+          "FORCE_HOST_SAMPLING": "1",
+          "TT_CACHE_PATH": "/home/corey/.cache/tt-placement-throughput/Qwen2.5-7B"
+        },
+        "backend": "reference",
+        "instruct": 0,
+        "expected_prompt_tokens": 128,
+        "scope": "full checkpoint model, all layers, single chip, batch1, trace, fixed prompt, performance precision; compile and first decode step excluded by demo"
+      },
+      "runs": [
+        {
+          "variant": "dram",
+          "repetition": 1,
+          "status": "passed",
+          "log": "dram-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.344792692922056,
+          "tpot_ms": 38.48,
+          "tokens_per_second_per_user": 25.99,
+          "tokens_per_second": 25.99,
+          "log_sha256": "76428a4d4bf23af047bd9ba109da575857a494a95101ec036548490040db810a",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/dram-rep1.log"
+        },
+        {
+          "variant": "manual_mlp_l1",
+          "repetition": 1,
+          "status": "passed",
+          "log": "manual_mlp_l1-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.041580029996112,
+          "tpot_ms": 37.14,
+          "tokens_per_second_per_user": 26.93,
+          "tokens_per_second": 26.93,
+          "log_sha256": "f4ac55a909e05ae941087b2f9862a054124434f989bfcb8f71b354b3299b6d6d",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_mlp_l1-rep1.log"
+        },
+        {
+          "variant": "calibrated_mlp",
+          "repetition": 1,
+          "status": "passed",
+          "log": "calibrated_mlp-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.093088863883168,
+          "tpot_ms": 37.21,
+          "tokens_per_second_per_user": 26.88,
+          "tokens_per_second": 26.88,
+          "log_sha256": "308c71f3a86c2455e861f3c0cd98f3bdfb7d61c9bf35832b924473c349df1275",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/calibrated_mlp-rep1.log"
+        },
+        {
+          "variant": "manual_sharded_b2",
+          "repetition": 1,
+          "status": "passed",
+          "log": "manual_sharded_b2-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 15.892688078107312,
+          "tpot_ms": 58.42,
+          "tokens_per_second_per_user": 17.12,
+          "tokens_per_second": 17.12,
+          "log_sha256": "1786d8ec39741bcd452844ef69b7c145b10928d172d09c0d1dd329cb7b13ce08",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_sharded_b2-rep1.log"
+        },
+        {
+          "variant": "manual_sharded_b2",
+          "repetition": 2,
+          "status": "passed",
+          "log": "manual_sharded_b2-rep2.log",
+          "exit_code": 0,
+          "elapsed_seconds": 15.852133595151827,
+          "tpot_ms": 58.62,
+          "tokens_per_second_per_user": 17.06,
+          "tokens_per_second": 17.06,
+          "log_sha256": "2511d550646f5d7ffe41500bf32599f18e67f3665d14f06aad8758ce50564c33",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_sharded_b2-rep2.log"
+        },
+        {
+          "variant": "calibrated_mlp",
+          "repetition": 2,
+          "status": "passed",
+          "log": "calibrated_mlp-rep2.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.301276324084029,
+          "tpot_ms": 37.72,
+          "tokens_per_second_per_user": 26.51,
+          "tokens_per_second": 26.51,
+          "log_sha256": "84316ac809e397c2c54ba0e4c0fc7b1621cf0d323cd410a103198232e1ce0bbb",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/calibrated_mlp-rep2.log"
+        },
+        {
+          "variant": "manual_mlp_l1",
+          "repetition": 2,
+          "status": "passed",
+          "log": "manual_mlp_l1-rep2.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.151267786044627,
+          "tpot_ms": 37.87,
+          "tokens_per_second_per_user": 26.4,
+          "tokens_per_second": 26.4,
+          "log_sha256": "51aaf2d2ee153ebed5ed016a9711a939c0cb9844743c07752253fc0ad322acfd",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_mlp_l1-rep2.log"
+        },
+        {
+          "variant": "dram",
+          "repetition": 2,
+          "status": "passed",
+          "log": "dram-rep2.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.294964391971007,
+          "tpot_ms": 37.94,
+          "tokens_per_second_per_user": 26.36,
+          "tokens_per_second": 26.36,
+          "log_sha256": "eaead3f34b401759cd1671204c7224d9f2a2c7f7f9ac099c6b796def99e51615",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/dram-rep2.log"
+        },
+        {
+          "variant": "dram",
+          "repetition": 3,
+          "status": "passed",
+          "log": "dram-rep3.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.293257653014734,
+          "tpot_ms": 38.43,
+          "tokens_per_second_per_user": 26.02,
+          "tokens_per_second": 26.02,
+          "log_sha256": "5fe06dcbe4ac059e637afee09eb3bcbd879bbb899d6fce235055ef2a484f10b2",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/dram-rep3.log"
+        },
+        {
+          "variant": "manual_mlp_l1",
+          "repetition": 3,
+          "status": "passed",
+          "log": "manual_mlp_l1-rep3.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.147189830895513,
+          "tpot_ms": 36.95,
+          "tokens_per_second_per_user": 27.06,
+          "tokens_per_second": 27.06,
+          "log_sha256": "c7b6f7f69fbdfb8c9b2ec415326601f0b55c208b46511b51e2746992be5d1409",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_mlp_l1-rep3.log"
+        },
+        {
+          "variant": "calibrated_mlp",
+          "repetition": 3,
+          "status": "passed",
+          "log": "calibrated_mlp-rep3.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.247003027936444,
+          "tpot_ms": 37.65,
+          "tokens_per_second_per_user": 26.56,
+          "tokens_per_second": 26.56,
+          "log_sha256": "202760621e066d4dc8cc2a3c18f2032a5462f770ec495fd3b1f1e1c2d07d102e",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/calibrated_mlp-rep3.log"
+        },
+        {
+          "variant": "manual_sharded_b2",
+          "repetition": 3,
+          "status": "passed",
+          "log": "manual_sharded_b2-rep3.log",
+          "exit_code": 0,
+          "elapsed_seconds": 16.0020258941222,
+          "tpot_ms": 58.72,
+          "tokens_per_second_per_user": 17.03,
+          "tokens_per_second": 17.03,
+          "log_sha256": "31927b533302d95e7bfff41e8289d76148a7fc9af4e3a5e02d52a6a238cf696b",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-production-attempt1/manual_sharded_b2-rep3.log"
+        }
+      ],
+      "summary": [
+        {
+          "variant": "dram",
+          "runs": 3,
+          "median_tokens_per_second": 26.02,
+          "min_tokens_per_second": 25.99,
+          "max_tokens_per_second": 26.36,
+          "speedup_vs_dram": 1.0
+        },
+        {
+          "variant": "manual_mlp_l1",
+          "runs": 3,
+          "median_tokens_per_second": 26.93,
+          "min_tokens_per_second": 26.4,
+          "max_tokens_per_second": 27.06,
+          "speedup_vs_dram": 1.0349730976172176
+        },
+        {
+          "variant": "calibrated_mlp",
+          "runs": 3,
+          "median_tokens_per_second": 26.56,
+          "min_tokens_per_second": 26.51,
+          "max_tokens_per_second": 26.88,
+          "speedup_vs_dram": 1.0207532667179093
+        },
+        {
+          "variant": "manual_sharded_b2",
+          "runs": 3,
+          "median_tokens_per_second": 17.06,
+          "min_tokens_per_second": 17.03,
+          "max_tokens_per_second": 17.12,
+          "speedup_vs_dram": 0.6556495003843197
+        }
+      ],
+      "generated_text_equal_by_repetition": {
+        "1": true,
+        "2": true,
+        "3": true
+      },
+      "note": ""
+    },
+    {
+      "stage": "worker-grid scope check",
+      "manifest": {
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "model_config": {
+          "architectures": [
+            "Qwen2ForCausalLM"
+          ],
+          "attention_dropout": 0.0,
+          "bos_token_id": 151643,
+          "eos_token_id": 151643,
+          "hidden_act": "silu",
+          "hidden_size": 3584,
+          "initializer_range": 0.02,
+          "intermediate_size": 18944,
+          "max_position_embeddings": 131072,
+          "max_window_layers": 28,
+          "model_type": "qwen2",
+          "num_attention_heads": 28,
+          "num_hidden_layers": 28,
+          "num_key_value_heads": 4,
+          "rms_norm_eps": 1e-06,
+          "rope_theta": 1000000.0,
+          "sliding_window": 131072,
+          "tie_word_embeddings": false,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.40.1",
+          "use_cache": true,
+          "use_mrope": false,
+          "use_sliding_window": false,
+          "vocab_size": 152064
+        },
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        },
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "source_sha256": {
+          "experiments/placement_throughput/run.py": "e5c71c49a2caf6d9ae25dbd63cf26fef842ed2dd3d4a6f5e00343da0a0b091b1",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "1a76ba32d93bb647808ee5535cd3231745f10c027ab463b0e35f170e34aa9e09",
+          "models/tt_transformers/tt/auto_shard/act_layout.py": "244eb3035c53f6017b728643c8887c75323c99499c15e50f600a901bc0a73405",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+          "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+          "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+          "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+          "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+          "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+          "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+          "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+          "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+          "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+          "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+          "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc"
+        },
+        "prompt_sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff",
+        "command": [
+          "/home/abhi/miniforge3/envs/metalium/bin/python",
+          "-m",
+          "pytest",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+          "-k",
+          "performance and batch-1 and not ci",
+          "-q",
+          "-s",
+          "--color=no",
+          "--timeout=900",
+          "--batch_size",
+          "1",
+          "--max_seq_len",
+          "256",
+          "--max_generated_tokens",
+          "128",
+          "--data_parallel",
+          "1",
+          "--repeat_batches",
+          "1",
+          "--stop_at_eos",
+          "0",
+          "--enable_trace",
+          "--input_prompts",
+          "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/qwen-fixtures/prompts/qwen/128.json",
+          "--instruct",
+          "0",
+          "--mode",
+          "full",
+          "--page_params",
+          "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 4}"
+        ],
+        "variants": {
+          "dram": {
+            "AUTO_SHARD_ACT_MEM": "dram"
+          },
+          "calibrated_mlp": {
+            "AUTO_SHARD_MLP_COST_MODEL": "/home/corey/tt-metal-mapper/models/tt_transformers/tt/auto_shard/cost_model/calibration/mlp_execution_wormhole_v1.json"
+          }
+        },
+        "repeats": 1,
+        "decode_steps": 128,
+        "fixed_environment": {
+          "MESH_DEVICE": "N150",
+          "AUTO_DP": "0",
+          "AUTO_SHARD_OBJECTIVE": "memory_first",
+          "AUTO_SHARD_OPTIMIZED": "0",
+          "FORCE_HOST_SAMPLING": "1",
+          "TT_CACHE_PATH": "/home/corey/.cache/tt-placement-throughput/Qwen2.5-7B"
+        },
+        "backend": "reference",
+        "instruct": 0,
+        "expected_prompt_tokens": 128,
+        "scope": "full checkpoint model, all layers, single chip, batch1, trace, fixed prompt, performance precision; compile and first decode step excluded by demo"
+      },
+      "runs": [
+        {
+          "variant": "dram",
+          "repetition": 1,
+          "status": "passed",
+          "log": "dram-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.19225172419101,
+          "tpot_ms": 38.13,
+          "tokens_per_second_per_user": 26.23,
+          "tokens_per_second": 26.23,
+          "log_sha256": "9513d096374caace1e76a4a5bf579d8db8a10c5ef49b69da1f66d0f5603416dd",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-scope-smoke-attempt2/dram-rep1.log"
+        },
+        {
+          "variant": "calibrated_mlp",
+          "repetition": 1,
+          "status": "passed",
+          "log": "calibrated_mlp-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.194854106986895,
+          "tpot_ms": 37.82,
+          "tokens_per_second_per_user": 26.44,
+          "tokens_per_second": 26.44,
+          "log_sha256": "b5f551ff98da5e3a91a6a290f04f5c9558fa16cbbad2d519f46a7a10f16bc80a",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-scope-smoke-attempt2/calibrated_mlp-rep1.log"
+        }
+      ],
+      "summary": [
+        {
+          "variant": "dram",
+          "runs": 1,
+          "median_tokens_per_second": 26.23,
+          "min_tokens_per_second": 26.23,
+          "max_tokens_per_second": 26.23,
+          "speedup_vs_dram": 1.0
+        },
+        {
+          "variant": "calibrated_mlp",
+          "runs": 1,
+          "median_tokens_per_second": 26.44,
+          "min_tokens_per_second": 26.44,
+          "max_tokens_per_second": 26.44,
+          "speedup_vs_dram": 1.0080060998856273
+        }
+      ],
+      "generated_text_equal_by_repetition": {
+        "1": true
+      },
+      "note": ""
+    },
+    {
+      "stage": "final selector with grid and input-boundary guards",
+      "manifest": {
+        "checkpoint": "/home/corey/models/Qwen2.5-7B",
+        "model_config": {
+          "architectures": [
+            "Qwen2ForCausalLM"
+          ],
+          "attention_dropout": 0.0,
+          "bos_token_id": 151643,
+          "eos_token_id": 151643,
+          "hidden_act": "silu",
+          "hidden_size": 3584,
+          "initializer_range": 0.02,
+          "intermediate_size": 18944,
+          "max_position_embeddings": 131072,
+          "max_window_layers": 28,
+          "model_type": "qwen2",
+          "num_attention_heads": 28,
+          "num_hidden_layers": 28,
+          "num_key_value_heads": 4,
+          "rms_norm_eps": 1e-06,
+          "rope_theta": 1000000.0,
+          "sliding_window": 131072,
+          "tie_word_embeddings": false,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.40.1",
+          "use_cache": true,
+          "use_mrope": false,
+          "use_sliding_window": false,
+          "vocab_size": 152064
+        },
+        "checkpoint_provenance": {
+          "repo": "Qwen/Qwen2.5-7B",
+          "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+          "bytes": 15242788009,
+          "files": [
+            "config.json",
+            "generation_config.json",
+            "merges.txt",
+            "model-00001-of-00004.safetensors",
+            "model-00002-of-00004.safetensors",
+            "model-00003-of-00004.safetensors",
+            "model-00004-of-00004.safetensors",
+            "model.safetensors.index.json",
+            "tokenizer.json",
+            "tokenizer_config.json",
+            "vocab.json"
+          ]
+        },
+        "source_commit": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+        "source_sha256": {
+          "experiments/placement_throughput/run.py": "e5c71c49a2caf6d9ae25dbd63cf26fef842ed2dd3d4a6f5e00343da0a0b091b1",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "1a76ba32d93bb647808ee5535cd3231745f10c027ab463b0e35f170e34aa9e09",
+          "models/tt_transformers/tt/auto_shard/act_layout.py": "244eb3035c53f6017b728643c8887c75323c99499c15e50f600a901bc0a73405",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+          "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+          "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+          "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+          "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+          "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+          "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+          "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "b03c2caa1c67046f31f00a6851d8673228c48c0e4e2dfad547ba1c3353ea34b2",
+          "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+          "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "d3453b21c0b5dd5629a1c50af1fbc78ec40c6246b551485a227492e6676b4000",
+          "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+          "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+          "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+          "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc"
+        },
+        "prompt_sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff",
+        "command": [
+          "/home/abhi/miniforge3/envs/metalium/bin/python",
+          "-m",
+          "pytest",
+          "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+          "-k",
+          "performance and batch-1 and not ci",
+          "-q",
+          "-s",
+          "--color=no",
+          "--timeout=900",
+          "--batch_size",
+          "1",
+          "--max_seq_len",
+          "256",
+          "--max_generated_tokens",
+          "128",
+          "--data_parallel",
+          "1",
+          "--repeat_batches",
+          "1",
+          "--stop_at_eos",
+          "0",
+          "--enable_trace",
+          "--input_prompts",
+          "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/qwen-fixtures/prompts/qwen/128.json",
+          "--instruct",
+          "0",
+          "--mode",
+          "full",
+          "--page_params",
+          "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 4}"
+        ],
+        "variants": {
+          "calibrated_mlp": {
+            "AUTO_SHARD_MLP_COST_MODEL": "/home/corey/tt-metal-mapper/models/tt_transformers/tt/auto_shard/cost_model/calibration/mlp_execution_wormhole_v1.json"
+          }
+        },
+        "repeats": 1,
+        "decode_steps": 128,
+        "fixed_environment": {
+          "MESH_DEVICE": "N150",
+          "AUTO_DP": "0",
+          "AUTO_SHARD_OBJECTIVE": "memory_first",
+          "AUTO_SHARD_OPTIMIZED": "0",
+          "FORCE_HOST_SAMPLING": "1",
+          "TT_CACHE_PATH": "/home/corey/.cache/tt-placement-throughput/Qwen2.5-7B"
+        },
+        "backend": "reference",
+        "instruct": 0,
+        "expected_prompt_tokens": 128,
+        "scope": "full checkpoint model, all layers, single chip, batch1, trace, fixed prompt, performance precision; compile and first decode step excluded by demo"
+      },
+      "runs": [
+        {
+          "variant": "calibrated_mlp",
+          "repetition": 1,
+          "status": "passed",
+          "log": "calibrated_mlp-rep1.log",
+          "exit_code": 0,
+          "elapsed_seconds": 13.244144833879545,
+          "tpot_ms": 37.6,
+          "tokens_per_second_per_user": 26.6,
+          "tokens_per_second": 26.6,
+          "log_sha256": "c8e73b1497234bd48a8c049ef196bb9c2eda106bf0c152674a9bea5c81f0e6ca",
+          "raw_log": "experiments/placement_throughput/generated/qwen-calibrated-final-boundary-smoke/calibrated_mlp-rep1.log"
+        }
+      ],
+      "summary": [
+        {
+          "variant": "calibrated_mlp",
+          "runs": 1,
+          "median_tokens_per_second": 26.6,
+          "min_tokens_per_second": 26.6,
+          "max_tokens_per_second": 26.6,
+          "speedup_vs_dram": 1.0
+        }
+      ],
+      "generated_text_equal_by_repetition": {
+        "1": true
+      },
+      "note": "Summary ratios for the final single-variant smoke are relative to itself, not to a measured DRAM baseline."
+    }
+  ],
+  "cpu_tests_passed": 50,
+  "caveats": [
+    "Synthetic shape measurements do not validate other real model weights.",
+    "Automatic selection is opt-in and restricted to the calibrated real-Qwen domain.",
+    "Manual role residency includes the input norm; local automatic scoring preserves the DRAM norm boundary.",
+    "Full-model integration and one-prompt generation agreement do not establish broad model quality."
+  ]
+}

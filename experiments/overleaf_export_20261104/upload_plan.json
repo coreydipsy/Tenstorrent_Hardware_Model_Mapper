@@ -1,0 +1,512 @@
+[
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_01_10_28_updates.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_01_10_28_updates.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_03_llama_dp_candidates_at_matched_global_batches.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_04_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_05_phi_dp_candidates_at_matched_global_batches.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_07_kv_cache_populated_tokens_versus_reserved_capacity.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_08_prefill_time_versus_prompt_length.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_08_prefill_time_versus_prompt_length.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_09_decode_latency_versus_prompt_history.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_09_decode_latency_versus_prompt_history.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_10_original_mesh_selection_comparison.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_10_original_mesh_selection_comparison.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_11_mesh_selection_with_qwen_default_sampling.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_13_memory_first_heuristic_choose_the_fewest_chips.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_14_memory_first_versus_auto_mesh_choices_across_all_models.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_15_memory_first_versus_auto_prefill.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_15_memory_first_versus_auto_prefill.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_16_memory_first_versus_auto_steady_state_decode.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_18_max_tp_heuristic_choose_the_largest_feasible_mesh.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_19_max_tp_versus_auto_mesh_choices_across_all_models.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_20_max_tp_1x4_rerun_mesh_choices_versus_auto.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_21_max_tp_topology_change_all_105_reruns_passed.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_22_meshes_chosen_by_auto_and_both_heuristics.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_23_prefill_longer_prompts_favor_the_analytical_mesh_choice.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_24_prefill_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_25_auto_shard_also_lowers_steady_state_decode_time.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_26_decode_new_1x4_max_tp_alongside_previous_2x2.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_28_new_data_placement_features.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_28_new_data_placement_features.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_29_activation_residency_dram_or_l1.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_29_activation_residency_dram_or_l1.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_30_local_layouts_which_core_holds_which_tiles.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_31_early_result_l1_interleaved_helps_qwen7b.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_32_why_is_core_sharded_mlp_slower.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_32_why_is_core_sharded_mlp_slower.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_33_cost_model_choose_a_local_mlp_plan.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_34_takeaways_and_next_steps.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_34_takeaways_and_next_steps.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_36_qwen_ranking_account_for_the_actual_sampling_path.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_37_qwen_auto_stays_within_0_19_of_the_best.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_38_qwen_default_sampling_calibrated_mesh_selection.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_39_long_context_calibrated_auto_selections.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_39_long_context_calibrated_auto_selections.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_40_qwen_default_sampling_prefill_versus_decode.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_41_qwen_default_sampling_auto_and_both_heuristics.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_42_qwen_default_sampling_heuristic_timing_comparison.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_43_memory_first_comparison_now_includes_llama_1b.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_44_memory_first_versus_auto_across_prompt_lengths.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_45_auto_shard_uses_less_time_than_max_tp_in_all_28_cases.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/figures/slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+    "folder": "Figures_PDF",
+    "name": "slide_46_max_tp_the_time_gap_widens_with_longer_prompts.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-accuracy-refinement-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-accuracy-refinement-results.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-context-calibration-audit.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-context-calibration-audit.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-context-calibration-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-context-calibration-results.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-stage-profile-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-stage-profile-results.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_mlp-study-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_mlp-study-results.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen-results.json",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen-results.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen_runs.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen_runs.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/data_placement_qwen_summary.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "data_placement_qwen_summary.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/default_sampling_mesh_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "default_sampling_mesh_plotted_values.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_auto.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_candidate_plot_values.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_candidate_plot_values.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_fixed_global.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_fixed_global.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/dp_reference.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "dp_reference.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/heuristic_followups.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "heuristic_followups.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/heuristic_mesh_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "heuristic_mesh_plotted_values.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/kv_cache_model_details.json",
+    "folder": "Data_CSV_JSON",
+    "name": "kv_cache_model_details.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/kv_cache_sizes.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "kv_cache_sizes.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/llama1b_max_tp_2x2_and_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "llama1b_max_tp_2x2_and_auto.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_mesh_comparisons.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_mesh_comparisons.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_original.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_original.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/long_context_summary.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "long_context_summary.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_plotted_values.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_plotted_values.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_previous_matched.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_previous_matched.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_1x4_summary.json",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_1x4_summary.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_2x2_and_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_2x2_and_auto.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/max_tp_vs_auto_plot_input.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "max_tp_vs_auto_plot_input.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/memory_first_original.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "memory_first_original.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/memory_first_vs_auto_plot_input.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "memory_first_vs_auto_plot_input.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_original_default_auto.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_original_default_auto.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_original_default_reference.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_original_default_reference.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_phase_calibrated.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_phase_calibrated.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_phase_validation.json",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_phase_validation.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_dp.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_dp.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_dp_validation.json",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_dp_validation.json",
+    "mime": "application/json"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/qwen_revised_long_context.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "qwen_revised_long_context.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/slide_22_table_2.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "slide_22_table_2.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/data/slide_39_table_2.csv",
+    "folder": "Data_CSV_JSON",
+    "name": "slide_39_table_2.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/README.md",
+    "folder": "",
+    "name": "README.md",
+    "mime": "text/markdown"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/slide_index.csv",
+    "folder": "",
+    "name": "slide_index.csv",
+    "mime": "text/csv"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project/example_figure.tex",
+    "folder": "",
+    "name": "example_figure.tex",
+    "mime": "application/x-tex"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_project.zip",
+    "folder": "",
+    "name": "overleaf_project.zip",
+    "mime": "application/zip"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/sources_and_provenance.zip",
+    "folder": "",
+    "name": "sources_and_provenance.zip",
+    "mime": "application/zip"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/overleaf_preview.pdf",
+    "folder": "",
+    "name": "overleaf_preview.pdf",
+    "mime": "application/pdf"
+  },
+  {
+    "path": "/home/abhi/tt-metal/experiments/overleaf_export_20261104/verification.json",
+    "folder": "",
+    "name": "verification.json",
+    "mime": "application/json"
+  }
+]

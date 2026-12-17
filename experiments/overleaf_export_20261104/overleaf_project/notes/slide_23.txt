@@ -1,0 +1,48 @@
+Prefill: longer prompts favor the analytical mesh choice
+
+Prefill: longer prompts favor the analytical mesh choice
+
+Batch 1 · 128 requested decode steps · host sampling · DP disabled · three repeats per point
+
+Llama 1B exception: max-TP has faster prefill at 128 and 2K tokens; AUTO still wins on total timed-phase cost.
+
+Points: medians; whiskers: observed min–max, not confidence intervals. 63 analytical observations reused across the full suite.
+AUTO uses 1×4; Llama 1B uses 1×1 at 128 and 2K tokens, then 1×4 at 8K and 16K. Exact data and sources are in notes.
+
+SPEAKER NOTES
+Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch × printed TTFT + (D−1) × printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.
+Plotted metric: ttft_ms. Raw units are milliseconds.
+model,case,objective,count,median,min,max
+llama,long,analytical,3,920.05,920.0,920.65
+llama,long,max_tp,3,1566.92,1562.84,1567.81
+llama,medium,analytical,3,220.06,218.04,220.46
+llama,medium,max_tp,3,340.95,339.05,342.26
+llama,short,analytical,3,48.74,46.47,49.49
+llama,short,max_tp,3,59.41,59.11,60.72
+llama,very_long,analytical,3,2151.17,2149.14,2152.8
+llama,very_long,max_tp,3,3764.56,3762.08,3766.73
+llama1b,long,analytical,3,219.58,218.58,222.3
+llama1b,long,max_tp,3,350.18,349.19,352.42
+llama1b,medium,analytical,3,97.7,93.09,98.57
+llama1b,medium,max_tp,3,76.52,76.4,83.23
+llama1b,short,analytical,3,20.53,20.33,20.62
+llama1b,short,max_tp,3,18.84,18.57,19.9
+llama1b,very_long,analytical,3,524.62,524.61,524.79
+llama1b,very_long,max_tp,3,878.72,878.52,879.3
+phi,long,analytical,3,687.54,686.85,690.24
+phi,long,max_tp,3,1139.07,1139.05,1143.48
+phi,medium,analytical,3,166.49,165.63,167.44
+phi,medium,max_tp,3,245.44,245.34,245.57
+phi,short,analytical,3,38.87,36.51,40.45
+phi,short,max_tp,3,49.05,48.66,51.62
+phi,very_long,analytical,3,1624.5,1621.16,1624.88
+phi,very_long,max_tp,3,2779.12,2776.02,2779.86
+qwen,long,analytical,3,831.08,830.08,831.44
+qwen,long,max_tp,3,1775.74,1772.16,1775.81
+qwen,medium,analytical,3,201.74,199.31,202.03
+qwen,medium,max_tp,3,401.45,401.17,402.44
+qwen,short,analytical,3,37.36,37.26,40.34
+qwen,short,max_tp,3,50.74,48.02,51.52
+qwen,very_long,analytical,3,1908.92,1903.62,1910.24
+qwen,very_long,max_tp,3,4073.43,4072.89,4073.98
+

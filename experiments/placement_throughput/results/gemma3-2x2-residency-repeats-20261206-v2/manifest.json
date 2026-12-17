@@ -1,0 +1,128 @@
+{
+  "attention": {
+    "intermediate_axis": 0,
+    "model_axis": 1
+  },
+  "candidates": [
+    "r_dram__a_dram__m_dram",
+    "r_l1__a_dram__m_dram",
+    "r_dram__a_l1__m_dram",
+    "r_dram__a_dram__m_l1",
+    "r_l1__a_dram__m_l1",
+    "r_dram__a_l1__m_l1",
+    "r_l1__a_l1__m_dram",
+    "r_l1__a_l1__m_l1"
+  ],
+  "checkpoint": "/home/corey/models/gemma-3-27b-it",
+  "dp": 1,
+  "jobs": [
+    [
+      3,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_dram__m_l1"
+    ]
+  ],
+  "mesh": [
+    2,
+    2
+  ],
+  "mlp": {
+    "intermediate_axis": 1,
+    "model_axis": 0
+  },
+  "model": "Gemma-3-27B",
+  "repetitions": 3,
+  "seed": 20261206,
+  "source_commit": "d1e1e11255a2c6954110459158d8e1ff1a328984"
+}

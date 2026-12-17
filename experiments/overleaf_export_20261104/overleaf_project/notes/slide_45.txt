@@ -1,0 +1,14 @@
+Auto-Shard uses less time than max-TP in all 28 cases
+
+Auto-Shard uses less time than max-TP in all 28 cases
+
+Cells show % less median timed-phase cost: 100 × (1 − AUTO / max-TP) · larger means more time saved
+
+Max-TP picks 2×2 throughout. AUTO picks 1×4, except Llama 1B short/medium/long-output cases: 1×1.
+
+First four cases: B=1, D=128; final three vary output length or batch. Proxy = B × TTFT + (D−1) × TPOT.
+Three successful repeats per selector/case. 63 analytical results reused; compilation and first decode iteration excluded.
+
+SPEAKER NOTES
+Four models: meta-llama/Llama-3.1-8B, Qwen/Qwen2.5-7B, microsoft/Phi-3.5-mini-instruct, meta-llama/Llama-3.2-1B. Full layers, performance precision, host sampling, trace, DP disabled, exact-token prompts. Seven cases: S/D/B = 128/128/1, 2048/128/1, 8192/128/1, 16384/128/1, 128/512/1, 16384/32/1, 2048/128/4. Three successful repeats per model/case/selector: 168 entries, comprising 84 fresh max-TP, 21 fresh Llama-1B analytical, and 63 reused analytical observations from the three-model matched baseline. Reuse is temporally separated, not fresh interleaved pairs. Timed-phase proxy per sample = batch × printed TTFT + (D−1) × printed decode ms. Not full request latency; compilation and first decode iteration excluded. Max-TP always chooses 2x2. Analytical chooses 1x4 for the three larger models; Llama-1B chooses 1x1 on short, medium, short_long_output and 1x4 otherwise. Sources: experiments/max_tp_20261026/generated/results.csv; experiments/max_tp_20261026/llama1b/generated/results.csv.
+Exact max-TP/AUTO ratios: [[1.0929987135935415, 1.13205363356139, 1.2079118605742052, 1.330779947593392, 1.095725367328191, 1.5510726682979572, 1.2088389671683053], [1.1824819302883511, 1.2249224039634103, 1.3539141375395096, 1.5059067231129992, 1.162083931928697, 1.8311623445954506, 1.3427819610136265], [1.0820723918709947, 1.1352094659417973, 1.2941376228290133, 1.4441281750939934, 1.0976360301797479, 1.5838564613906647, 1.2396766653681341], [1.12016549976574, 1.1161107539937625, 1.1215751873891249, 1.205285089584238, 1.0996705634925201, 1.4021946564885495, 1.0980410190379841]]

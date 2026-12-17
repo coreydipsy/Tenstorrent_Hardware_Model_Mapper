@@ -1,0 +1,8 @@
+/logs/
+/provenance/
+/runner.log
+/status.json
+/measurements.csv
+/MEASUREMENTS.md
+!/predictions.csv
+__pycache__/

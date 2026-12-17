@@ -1,0 +1,678 @@
+{
+  "schema": "mlp_s_grid_program_factorial_regression_v1",
+  "timestamp": "2026-12-08",
+  "model": "Qwen2.5-7B",
+  "mesh": [
+    1,
+    1
+  ],
+  "device": "Wormhole N150 physical device 0",
+  "runtime": {
+    "root": "/home/abhi/tt-metal",
+    "commit": "38cbce4d3b7f3808940100bf47e7360c35adcfda",
+    "firmware_bundle": "19.5.0",
+    "kmd": "2.4.1"
+  },
+  "source_commits": {
+    "original": "7f80a774eb7079deaecb43e75bb7e3bffdc19cfa",
+    "current": "e9ff4c7f7a4de3870b4ff4e359e98b444154ed64",
+    "production_code_checkpoint": "9891d75087823086d29ba24e20be3c0deef94cc2"
+  },
+  "fixture_sha256": "0be1514cad0a45153ceb6524298c08d78fd9e6cf51a31aa910b3429274943ae6",
+  "harness_sha256": "911c31b9310ccfcc08680099aca330b5cf3f7700ce0c264636bc92e6ac1e7b7b",
+  "weights": {
+    "activation": "BF16",
+    "gate_up": "BFLOAT4_B",
+    "down": "BFLOAT8_B"
+  },
+  "gates": {
+    "pcc_min": 0.999,
+    "nrmse_max": 0.05,
+    "cpu_nrmse_increase_max": 0.01,
+    "trace_eager_exact": true
+  },
+  "method": "Nine identical captured DRAM-baseline inputs; fixed model weights and precision; original commit runs precede current runs for each candidate. TTNN actual MatmulMultiCoreReuseMultiCast1DProgramConfig keyword arguments were captured. Output hashes are SHA256 of downloaded float32 output tensors.",
+  "candidate_results": [
+    {
+      "id": "grid4x4-block1-sub1",
+      "storage_grid_xy": [
+        4,
+        4
+      ],
+      "compute_grid_xy": [
+        4,
+        4
+      ],
+      "compute_grid_equals_storage_grid_in_this_path": true,
+      "in0_block_w": 1,
+      "out_subblock_w": 1,
+      "tensor_budget_bytes": 262144,
+      "padded_local_shape": {
+        "m": 32,
+        "input_width": 3584,
+        "gate_up_output_width": 18944,
+        "down_output_width": 3584
+      },
+      "strict_gate_pass_count": 4,
+      "sample_count": 9,
+      "eager_trace_exact_count": 9,
+      "original_vs_current_output_hashes_identical": true,
+      "cases": [
+        {
+          "sample": "layer0-pos128",
+          "pcc": 0.9988207817077637,
+          "nrmse": 0.048829566687345505,
+          "cpu_nrmse_increase": -0.003223627805709839,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+          "output_sha256": "6492bb06f5edc80d98866a05779ece4a5a5ed3f5d6daaaab540fc07f555840b7"
+        },
+        {
+          "sample": "layer0-pos143",
+          "pcc": 0.999332845211029,
+          "nrmse": 0.0424775704741478,
+          "cpu_nrmse_increase": -0.011362284421920776,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+          "output_sha256": "c0acef1382bfae806dc1ac3964c7aa9f21bcc0a4217bdd6f9c563cad10b8b84c"
+        },
+        {
+          "sample": "layer0-pos191",
+          "pcc": 0.998938798904419,
+          "nrmse": 0.04609796404838562,
+          "cpu_nrmse_increase": -0.0010815262794494629,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+          "output_sha256": "c2b9d5cba48d1ad6f801afc0b4ed2b14a02430c25ee78b10568601a18bf98c8c"
+        },
+        {
+          "sample": "layer13-pos128",
+          "pcc": 0.9992274045944214,
+          "nrmse": 0.03968702256679535,
+          "cpu_nrmse_increase": 0.0020112916827201843,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+          "output_sha256": "db5af1bffcf8c563239551105fe2a19d8c86c739b4425cd5cefd9b28a5de708a"
+        },
+        {
+          "sample": "layer13-pos143",
+          "pcc": 0.9992260932922363,
+          "nrmse": 0.03936120867729187,
+          "cpu_nrmse_increase": 0.0028671547770500183,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+          "output_sha256": "52129394cbecae1fb6c9435df0a08b7052ffd849ec90dfa760f1c5755d3e5625"
+        },
+        {
+          "sample": "layer13-pos191",
+          "pcc": 0.9990742206573486,
+          "nrmse": 0.04591284319758415,
+          "cpu_nrmse_increase": 0.0013629049062728882,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+          "output_sha256": "67e5de95d62494235723ac7052882601049eab17b3b7aa41642f63414b7b1610"
+        },
+        {
+          "sample": "layer27-pos128",
+          "pcc": 0.9993273615837097,
+          "nrmse": 0.039763834327459335,
+          "cpu_nrmse_increase": 0.011948946863412857,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+          "output_sha256": "64e4b94a433859ab6f9b950b7d677d113ce67741ea759c8e1ac96abc3833884c"
+        },
+        {
+          "sample": "layer27-pos143",
+          "pcc": 0.9990359544754028,
+          "nrmse": 0.05929785221815109,
+          "cpu_nrmse_increase": 0.02889535203576088,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+          "output_sha256": "ba9109da2c0cf9511b1720368e7600fd5ec97dc3c2ff5bc8ba3359564e23f6df"
+        },
+        {
+          "sample": "layer27-pos191",
+          "pcc": 0.9992210268974304,
+          "nrmse": 0.04359756037592888,
+          "cpu_nrmse_increase": 0.01384526863694191,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+          "output_sha256": "0981e67bfa9024bf70a0609492e17b7da69add33c83070088f2c9598a151db6a"
+        }
+      ],
+      "ttnn_actual_matmul_program_configs_gateup_and_down": [
+        {
+          "compute_with_storage_grid_size": [
+            4,
+            4
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 37,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            4,
+            4
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 7,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ],
+      "raw_original_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid4x4-block1-sub1-hashed.json",
+      "raw_current_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/current-e9ff-grid4x4-block1-sub1-hashed.json"
+    },
+    {
+      "id": "grid8x1-block1-sub1",
+      "storage_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_equals_storage_grid_in_this_path": true,
+      "in0_block_w": 1,
+      "out_subblock_w": 1,
+      "tensor_budget_bytes": 524288,
+      "padded_local_shape": {
+        "m": 32,
+        "input_width": 3584,
+        "gate_up_output_width": 18944,
+        "down_output_width": 3584
+      },
+      "strict_gate_pass_count": 4,
+      "sample_count": 9,
+      "eager_trace_exact_count": 9,
+      "original_vs_current_output_hashes_identical": true,
+      "cases": [
+        {
+          "sample": "layer0-pos128",
+          "pcc": 0.9988207817077637,
+          "nrmse": 0.048829566687345505,
+          "cpu_nrmse_increase": -0.003223627805709839,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+          "output_sha256": "6492bb06f5edc80d98866a05779ece4a5a5ed3f5d6daaaab540fc07f555840b7"
+        },
+        {
+          "sample": "layer0-pos143",
+          "pcc": 0.999332845211029,
+          "nrmse": 0.0424775704741478,
+          "cpu_nrmse_increase": -0.011362284421920776,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+          "output_sha256": "c0acef1382bfae806dc1ac3964c7aa9f21bcc0a4217bdd6f9c563cad10b8b84c"
+        },
+        {
+          "sample": "layer0-pos191",
+          "pcc": 0.998938798904419,
+          "nrmse": 0.04609796404838562,
+          "cpu_nrmse_increase": -0.0010815262794494629,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+          "output_sha256": "c2b9d5cba48d1ad6f801afc0b4ed2b14a02430c25ee78b10568601a18bf98c8c"
+        },
+        {
+          "sample": "layer13-pos128",
+          "pcc": 0.9992274045944214,
+          "nrmse": 0.03968702256679535,
+          "cpu_nrmse_increase": 0.0020112916827201843,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+          "output_sha256": "db5af1bffcf8c563239551105fe2a19d8c86c739b4425cd5cefd9b28a5de708a"
+        },
+        {
+          "sample": "layer13-pos143",
+          "pcc": 0.9992260932922363,
+          "nrmse": 0.03936120867729187,
+          "cpu_nrmse_increase": 0.0028671547770500183,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+          "output_sha256": "52129394cbecae1fb6c9435df0a08b7052ffd849ec90dfa760f1c5755d3e5625"
+        },
+        {
+          "sample": "layer13-pos191",
+          "pcc": 0.9990742206573486,
+          "nrmse": 0.04591284319758415,
+          "cpu_nrmse_increase": 0.0013629049062728882,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+          "output_sha256": "67e5de95d62494235723ac7052882601049eab17b3b7aa41642f63414b7b1610"
+        },
+        {
+          "sample": "layer27-pos128",
+          "pcc": 0.9993273615837097,
+          "nrmse": 0.039763834327459335,
+          "cpu_nrmse_increase": 0.011948946863412857,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+          "output_sha256": "64e4b94a433859ab6f9b950b7d677d113ce67741ea759c8e1ac96abc3833884c"
+        },
+        {
+          "sample": "layer27-pos143",
+          "pcc": 0.9990359544754028,
+          "nrmse": 0.05929785221815109,
+          "cpu_nrmse_increase": 0.02889535203576088,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+          "output_sha256": "ba9109da2c0cf9511b1720368e7600fd5ec97dc3c2ff5bc8ba3359564e23f6df"
+        },
+        {
+          "sample": "layer27-pos191",
+          "pcc": 0.9992210268974304,
+          "nrmse": 0.04359756037592888,
+          "cpu_nrmse_increase": 0.01384526863694191,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+          "output_sha256": "0981e67bfa9024bf70a0609492e17b7da69add33c83070088f2c9598a151db6a"
+        }
+      ],
+      "ttnn_actual_matmul_program_configs_gateup_and_down": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 1,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ],
+      "raw_original_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid8x1-block1-sub1-hashed.json",
+      "raw_current_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/current-e9ff-grid8x1-block1-sub1-hashed.json"
+    },
+    {
+      "id": "grid8x1-block1-sub2",
+      "storage_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_equals_storage_grid_in_this_path": true,
+      "in0_block_w": 1,
+      "out_subblock_w": 2,
+      "tensor_budget_bytes": 524288,
+      "padded_local_shape": {
+        "m": 32,
+        "input_width": 3584,
+        "gate_up_output_width": 18944,
+        "down_output_width": 3584
+      },
+      "strict_gate_pass_count": 4,
+      "sample_count": 9,
+      "eager_trace_exact_count": 9,
+      "original_vs_current_output_hashes_identical": true,
+      "cases": [
+        {
+          "sample": "layer0-pos128",
+          "pcc": 0.9988207817077637,
+          "nrmse": 0.048829566687345505,
+          "cpu_nrmse_increase": -0.003223627805709839,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+          "output_sha256": "6492bb06f5edc80d98866a05779ece4a5a5ed3f5d6daaaab540fc07f555840b7"
+        },
+        {
+          "sample": "layer0-pos143",
+          "pcc": 0.999332845211029,
+          "nrmse": 0.0424775704741478,
+          "cpu_nrmse_increase": -0.011362284421920776,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+          "output_sha256": "c0acef1382bfae806dc1ac3964c7aa9f21bcc0a4217bdd6f9c563cad10b8b84c"
+        },
+        {
+          "sample": "layer0-pos191",
+          "pcc": 0.998938798904419,
+          "nrmse": 0.04609796404838562,
+          "cpu_nrmse_increase": -0.0010815262794494629,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+          "output_sha256": "c2b9d5cba48d1ad6f801afc0b4ed2b14a02430c25ee78b10568601a18bf98c8c"
+        },
+        {
+          "sample": "layer13-pos128",
+          "pcc": 0.9992274045944214,
+          "nrmse": 0.03968702256679535,
+          "cpu_nrmse_increase": 0.0020112916827201843,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+          "output_sha256": "db5af1bffcf8c563239551105fe2a19d8c86c739b4425cd5cefd9b28a5de708a"
+        },
+        {
+          "sample": "layer13-pos143",
+          "pcc": 0.9992260932922363,
+          "nrmse": 0.03936120867729187,
+          "cpu_nrmse_increase": 0.0028671547770500183,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+          "output_sha256": "52129394cbecae1fb6c9435df0a08b7052ffd849ec90dfa760f1c5755d3e5625"
+        },
+        {
+          "sample": "layer13-pos191",
+          "pcc": 0.9990742206573486,
+          "nrmse": 0.04591284319758415,
+          "cpu_nrmse_increase": 0.0013629049062728882,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+          "output_sha256": "67e5de95d62494235723ac7052882601049eab17b3b7aa41642f63414b7b1610"
+        },
+        {
+          "sample": "layer27-pos128",
+          "pcc": 0.9993273615837097,
+          "nrmse": 0.039763834327459335,
+          "cpu_nrmse_increase": 0.011948946863412857,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+          "output_sha256": "64e4b94a433859ab6f9b950b7d677d113ce67741ea759c8e1ac96abc3833884c"
+        },
+        {
+          "sample": "layer27-pos143",
+          "pcc": 0.9990359544754028,
+          "nrmse": 0.05929785221815109,
+          "cpu_nrmse_increase": 0.02889535203576088,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+          "output_sha256": "ba9109da2c0cf9511b1720368e7600fd5ec97dc3c2ff5bc8ba3359564e23f6df"
+        },
+        {
+          "sample": "layer27-pos191",
+          "pcc": 0.9992210268974304,
+          "nrmse": 0.04359756037592888,
+          "cpu_nrmse_increase": 0.01384526863694191,
+          "numerical_status": "rejected",
+          "trace_eager_exact": true,
+          "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+          "output_sha256": "0981e67bfa9024bf70a0609492e17b7da69add33c83070088f2c9598a151db6a"
+        }
+      ],
+      "ttnn_actual_matmul_program_configs_gateup_and_down": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 2,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 1,
+          "out_subblock_h": 1,
+          "out_subblock_w": 2,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ],
+      "raw_original_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid8x1-block1-sub2-hashed.json",
+      "raw_current_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/current-e9ff-grid8x1-block1-sub2-hashed.json"
+    },
+    {
+      "id": "grid8x1-block2-sub2",
+      "storage_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_xy": [
+        8,
+        1
+      ],
+      "compute_grid_equals_storage_grid_in_this_path": true,
+      "in0_block_w": 2,
+      "out_subblock_w": 2,
+      "tensor_budget_bytes": 524288,
+      "padded_local_shape": {
+        "m": 32,
+        "input_width": 3584,
+        "gate_up_output_width": 18944,
+        "down_output_width": 3584
+      },
+      "strict_gate_pass_count": 9,
+      "sample_count": 9,
+      "eager_trace_exact_count": 9,
+      "original_vs_current_output_hashes_identical": true,
+      "cases": [
+        {
+          "sample": "layer0-pos128",
+          "pcc": 0.9999998807907104,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "0d79d363838e8041960fdf76a6d2b142d39c98c54baa5afd3a3338aacb1c967b",
+          "output_sha256": "dc5b53cc2fc9652334db3c5f736207c4e0d7af23408855a2c02e302a2f30531d"
+        },
+        {
+          "sample": "layer0-pos143",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "514c3458e256ef1c8fd40b74a84f0f8c6e925b82f7e88f53b582eebec0a977b9",
+          "output_sha256": "749a2c3217fdfc75ce4923a1fcef56300d2a9462297462e134652d7c6e4b4033"
+        },
+        {
+          "sample": "layer0-pos191",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "1cb26e74c16b587072294dd2aa8e856d6722da1c41b2b91b13804b50c4129e05",
+          "output_sha256": "9af71ebaec0fa0106efded0e9d74698f03b6e1e20b63ae2a865a34df0419e77b"
+        },
+        {
+          "sample": "layer13-pos128",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "c4a733440d8ab768a3c20e6278a9ba012999352127c76ef0cd691b9c76938c54",
+          "output_sha256": "d326e66b2f20850292f177942f77b60db647a865fc9b0e0c0d9a5a3f6713ff6f"
+        },
+        {
+          "sample": "layer13-pos143",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "6b29e754a22bc17878e666c88bc418e9717034ceba8db52c3b438c57222a4f06",
+          "output_sha256": "d8b2e0d260649278e6fa23cf5dc63421cdf42efbda690a8606529e3dbf2a08ba"
+        },
+        {
+          "sample": "layer13-pos191",
+          "pcc": 0.9999999403953552,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "1099a7ef9ee75885e837eb52fb09aa30b0f28de2cdecdb6c5abd150208990e7a",
+          "output_sha256": "e871e5214a4d4776cd83968dd0d5184d3cd8835953fb840d5489d3ef2d90bfcb"
+        },
+        {
+          "sample": "layer27-pos128",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "e67927f38652274e2e6323e6290caa7a5d2117db3f0feef2d31334393e314ce9",
+          "output_sha256": "99bab45d94c791174efc4ffcab2d94f7f37dc74c74a7aa76aec7c509bb2c72c4"
+        },
+        {
+          "sample": "layer27-pos143",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "2b592cff023a57df700c33f5bc36179a57759f49639e48c4a2c53cb1626a1979",
+          "output_sha256": "5941c61f267b4aa09da42dfd484402aef2339a44abe2d980e7a90809fdccf292"
+        },
+        {
+          "sample": "layer27-pos191",
+          "pcc": 1.0,
+          "nrmse": 0.0,
+          "cpu_nrmse_increase": 0.0,
+          "numerical_status": "accepted",
+          "trace_eager_exact": true,
+          "input_sha256": "c65bb74e32649ff3aae212dc21556f794bd40522c2ea483a5fd85ae496ffa483",
+          "output_sha256": "995636a6d1c4706c4324703672949593d4ff916e7afe009c011738700268e100"
+        }
+      ],
+      "ttnn_actual_matmul_program_configs_gateup_and_down": [
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 2,
+          "out_subblock_h": 1,
+          "out_subblock_w": 2,
+          "per_core_M": 1,
+          "per_core_N": 74,
+          "fuse_batch": true,
+          "mcast_in0": true
+        },
+        {
+          "compute_with_storage_grid_size": [
+            8,
+            1
+          ],
+          "in0_block_w": 2,
+          "out_subblock_h": 1,
+          "out_subblock_w": 2,
+          "per_core_M": 1,
+          "per_core_N": 14,
+          "fuse_batch": true,
+          "mcast_in0": true
+        }
+      ],
+      "raw_original_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid8x1-block2-sub2-hashed.json",
+      "raw_current_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/current-e9ff-grid8x1-block2-sub2-hashed.json"
+    }
+  ],
+  "program_constraint_failures": [
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "in0_block_w": 2,
+      "out_subblock_w": 2,
+      "attempt_status": "TTNN rejected before executing the S candidate",
+      "reason": "out_block_w=37 is not divisible by out_subblock_w=2",
+      "raw_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid4x4-block2-budget256k.json"
+    },
+    {
+      "grid": [
+        4,
+        4
+      ],
+      "in0_block_w": 2,
+      "out_subblock_w": 1,
+      "attempt_status": "TTNN rejected before executing the S candidate",
+      "reason": "input activation shard width is 224 elements = 7 tiles; 7 is not divisible by in0_block_w=2",
+      "raw_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid4x4-block2-sub1-budget256k.json"
+    },
+    {
+      "grid": [
+        8,
+        1
+      ],
+      "in0_block_w": 1,
+      "out_subblock_w": 1,
+      "tensor_budget_bytes": 262144,
+      "attempt_status": "software feasibility precheck rejected before the S kernel",
+      "reason": "conservative envelope is 322048 bytes/core and exceeds budget 262144; rerun with the 524288-byte historical budget passed",
+      "raw_json": "experiments/placement_throughput/results/mlp-grid-program-isolation-20261208/original-7f80-grid8x1-block1.json"
+    }
+  ],
+  "conclusion": {
+    "grid_effect_at_in0_block_1": "Changing storage/compute grid from 8x1 to 4x4 produced bit-identical output hashes on all nine captured inputs on both source snapshots when in0_block_w=1 and out_subblock_w=1.",
+    "subblock_effect_at_in0_block_1": "Changing out_subblock_w from 1 to 2 on 8x1 produced bit-identical output hashes on all nine captured inputs on both source snapshots.",
+    "in0_block_effect_at_8x1_subblock_2": "Changing in0_block_w from 1 to 2 changed output hashes and strict admission from 4/9 to 9/9 on both source snapshots. Old and current outputs for each exact candidate are bit-identical.",
+    "interpretation": "No source regression is observed. In this fixed-input replay, the strict discrepancy follows the matmul contraction block setting, not the storage-grid orientation or output subblock. The historical passing config uses the different arithmetic blocking (in0_block_w=2); adopting it must be treated as a compute-program choice, not a storage-placement effect.",
+    "selector_status": "The current analytical selector still predicts a numerically unadmitted Qwen7B 4x4/block1 candidate under the unchanged gates. Do not silently promote it; keep placement and numerical admission separate."
+  },
+  "raw_runs": [
+    "current-e9ff-grid4x4-block1-sub1-hashed.json",
+    "current-e9ff-grid8x1-block1-sub1-hashed.json",
+    "current-e9ff-grid8x1-block1-sub2-hashed.json",
+    "current-e9ff-grid8x1-block2-sub2-hashed.json",
+    "original-7f80-grid4x4-block1-sub1-hashed.json",
+    "original-7f80-grid8x1-block1-sub1-hashed.json",
+    "original-7f80-grid8x1-block1-sub2-hashed.json",
+    "original-7f80-grid8x1-block2-sub2-hashed.json"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "reason": "Second user interruption, followed by request to finish and push.",
+  "observed": "No active Python process or device owner. Expanded Qwen7B collection has 119 completed timing processes and one interrupted running child.",
+  "resume": "Reuse completed hashed results with unchanged execution and measurement sources; retry interrupted child only under the hardware lock.",
+  "new_authorization": "Commit and push completed fixes, reports and compact artifacts. Broader attention sharding and other models are the subsequent capability/validation priority."
+}

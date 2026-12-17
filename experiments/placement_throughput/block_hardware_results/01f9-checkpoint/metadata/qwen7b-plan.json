@@ -1,0 +1,27 @@
+{
+  "candidate_count": 8,
+  "candidate_names": [
+    "r_dram__a_dram__m_dram",
+    "r_dram__a_dram__m_l1",
+    "r_dram__a_l1__m_dram",
+    "r_dram__a_l1__m_l1",
+    "r_l1__a_dram__m_dram",
+    "r_l1__a_dram__m_l1",
+    "r_l1__a_l1__m_dram",
+    "r_l1__a_l1__m_l1"
+  ],
+  "development": [
+    128,
+    512,
+    1024,
+    2048
+  ],
+  "heldout": [
+    256,
+    768,
+    1536
+  ],
+  "repetitions": 3,
+  "performance_runs_per_model": 177,
+  "note": "Upper bound before geometry/correctness filtering; excludes admission/trajectory/smoke runs"
+}

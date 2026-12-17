@@ -1,0 +1,68 @@
+[
+  {
+    "slide_id": 278,
+    "role": "Qwen: Default Sampling",
+    "exemplar_slide": 2,
+    "method": "duplicate native text exemplar"
+  },
+  {
+    "slide_id": 279,
+    "role": "Qwen default sampling changes the measured winners",
+    "exemplar_slide": 7,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  },
+  {
+    "slide_id": 280,
+    "role": "Qwen ranking: account for the actual sampling path",
+    "exemplar_slide": 18,
+    "method": "duplicate native text exemplar"
+  },
+  {
+    "slide_id": 281,
+    "role": "Revised Qwen AUTO stays within 0.19% of the best",
+    "exemplar_slide": 7,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  },
+  {
+    "slide_id": 282,
+    "role": "Qwen numerical audit and coverage",
+    "exemplar_slide": 18,
+    "method": "native table; no source table exemplar exists"
+  },
+  {
+    "slide_id": 283,
+    "role": "Heuristic Baseline: Max-TP",
+    "exemplar_slide": 2,
+    "method": "duplicate native text exemplar"
+  },
+  {
+    "slide_id": 284,
+    "role": "Max-TP heuristic: choose the largest feasible mesh",
+    "exemplar_slide": 18,
+    "method": "duplicate native text exemplar"
+  },
+  {
+    "slide_id": 285,
+    "role": "Auto-Shard uses less time than max-TP in all 28 cases",
+    "exemplar_slide": 19,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  },
+  {
+    "slide_id": 286,
+    "role": "Max-TP: the time gap widens with longer prompts",
+    "exemplar_slide": 19,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  },
+  {
+    "slide_id": 287,
+    "role": "Prefill: longer prompts favor the analytical mesh choice",
+    "exemplar_slide": 19,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  },
+  {
+    "slide_id": 288,
+    "role": "Auto-Shard also lowers steady-state decode time",
+    "exemplar_slide": 19,
+    "method": "chart composition with editable title/subtitle/captions; source chart replaced"
+  }
+]

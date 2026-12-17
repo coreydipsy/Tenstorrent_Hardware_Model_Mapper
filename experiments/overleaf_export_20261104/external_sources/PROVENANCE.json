@@ -1,0 +1,570 @@
+{
+  "repository": "https://github.com/coreydipsy/tt-metal-mapper",
+  "commit": "64958bcc9317018669274cb56e01dcb76cddf879",
+  "files": [
+    {
+      "path": "experiments/placement_throughput/BLOCK_PLACEMENT_HARDWARE_RESULTS.md",
+      "git_blob_sha1": "1703f0acb57a718bf68aad81ae5f491e2d17ec1b",
+      "sha256": "9b97ffb682de4220546b7200ab046c97b91770fa4631b4ca1a2906dcc158a072",
+      "bytes": 13223
+    },
+    {
+      "path": "experiments/placement_throughput/EXTENDED_MLP_VALIDATION.md",
+      "git_blob_sha1": "231b40b51345039e34b51ffb7fde2cbf43a39807",
+      "sha256": "6766d70280630607c56ff2395cfd05185a150d3b87f63c91f6b333e7d0cc1f12",
+      "bytes": 7000
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_ACCURACY_REFINEMENT_RESULTS.md",
+      "git_blob_sha1": "b5246adfe2507faa34b5dcfc42c8930c7dbbfc15",
+      "sha256": "f5b007c5ae26ae16290e6c2fcdce6c91c09ea9bf65159a0562d4c009f95d5120",
+      "bytes": 10269
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_CONTEXT_CALIBRATION_RESULTS.md",
+      "git_blob_sha1": "d55196addba1792621588ce1ac4f1929f9a54e62",
+      "sha256": "8487b63450d0ca7ba0b60f07f9bbaa623cd2c09fa0a354936feef0ca4de455aa",
+      "bytes": 9335
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_COST_MODEL_RESULTS.md",
+      "git_blob_sha1": "fb7c4cfde4317021c0ebe56afb9fb5172807bd00",
+      "sha256": "54d466b33e901661aa4b496891b1c310422ebc461702e8f8510f28cc04c3f17f",
+      "bytes": 10620
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_COST_MODEL_V2_RESULTS.md",
+      "git_blob_sha1": "53ad7735539a8d22315855f3ba0128de28147e08",
+      "sha256": "c1a7389be963ace6264645965a577834f9010c2cbdc60b08f40769b865c164e2",
+      "bytes": 7440
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_STAGE_PROFILING_RESULTS.md",
+      "git_blob_sha1": "13e8934f696c0d9c9b7b4b94a7c5ad588cdb6d4a",
+      "sha256": "d73e384171a49575c37486b98ae20765d8d3e5298a2c7252be764d478e98eb50",
+      "bytes": 9470
+    },
+    {
+      "path": "experiments/placement_throughput/MLP_TUNING_STUDY.md",
+      "git_blob_sha1": "c439502c3d26119867a0c70b89ff08efff811223",
+      "sha256": "f3d43f8e54663b20f934ec3b01a3debfa84b84aace7bdad7bc0e22d8a9485059",
+      "bytes": 8971
+    },
+    {
+      "path": "experiments/placement_throughput/QWEN_RESULTS.md",
+      "git_blob_sha1": "5f2dfda746184b41bababaa368b4341862b3b29a",
+      "sha256": "5796e0ffa37d6b2241026d6d491df728172b40bfce494d529e62e2b35ef80030",
+      "bytes": 4867
+    },
+    {
+      "path": "experiments/placement_throughput/REAL_MLP_VALIDATION.md",
+      "git_blob_sha1": "b76d18735d5efa29309b7a5d4698ad1ca71d86e9",
+      "sha256": "f1f68ada81762cde72bb91f8cca7600861b968c73a41fc82fd485adceb48144b",
+      "bytes": 9516
+    },
+    {
+      "path": "experiments/placement_throughput/SECOND_MODEL_RESULTS.md",
+      "git_blob_sha1": "9887f4cd1048cbfb30477ea61f68375afa5f26bc",
+      "sha256": "987ad92ad02bdef5eba3c3de0c2b9832b8d349c7dc6f92ac83dc67e8ebbd0e9d",
+      "bytes": 5514
+    },
+    {
+      "path": "experiments/placement_throughput/UNSEEN_SHAPES_RESULTS.md",
+      "git_blob_sha1": "1276d42c4dd580bd76afbcefe9f3ae93c78933b4",
+      "sha256": "d23307663c5fff296015e40a0e26c55fd36d96b409761e6b27fa022c15ce2e80",
+      "bytes": 6431
+    },
+    {
+      "path": "experiments/placement_throughput/attention_stage_diagnostic.py",
+      "git_blob_sha1": "88e2e837114bd80e8a2fcd7acb4f831bacd203ce",
+      "sha256": "d04edeb91cc546d727548ec4ba3f5450d985c4ec2db584c589e2305ab1bf82b9",
+      "bytes": 8221
+    },
+    {
+      "path": "experiments/placement_throughput/audit_mlp_accuracy.py",
+      "git_blob_sha1": "59fcb9e0c3858c63f7a3149a37aaca82d082922d",
+      "sha256": "cb177ca2a8f34025e8eaa59223a4a8cdd1434d68350f21ef1d1cc1b10b5a0610",
+      "bytes": 7361
+    },
+    {
+      "path": "experiments/placement_throughput/block_placement.py",
+      "git_blob_sha1": "db282871a295887556d8989b827c11a6c5700b09",
+      "sha256": "5573a279fd636ce7fdfc2686faf666e7c55356cbb7f3d7eebd5c1a1ff40f235e",
+      "bytes": 27291
+    },
+    {
+      "path": "experiments/placement_throughput/block_placement_model.py",
+      "git_blob_sha1": "030c2e798d40f1acfd7eeffc5113df66cc898864",
+      "sha256": "0d7600d50cde1898bc4b28cf97528004cb854b712196fef28b3e5cba395bac03",
+      "bytes": 5030
+    },
+    {
+      "path": "experiments/placement_throughput/block_placement_python.py",
+      "git_blob_sha1": "c6c804941dce5c398a0315778ec25671da86d5ad",
+      "sha256": "fc24e668b215b6cd615db7b7c370fe64eb35d7afe7518d165ecd73137833a4d6",
+      "bytes": 20598
+    },
+    {
+      "path": "experiments/placement_throughput/calibrate_mlp_contexts.py",
+      "git_blob_sha1": "6768a8386c280297c74e9f866827bc0a34ee5084",
+      "sha256": "46d28f4c1772890f83f8a1dcc7f89c52c244b3129602dc75afa405f5a1dbbda4",
+      "bytes": 12372
+    },
+    {
+      "path": "experiments/placement_throughput/capture_mlp_python.py",
+      "git_blob_sha1": "addbfa4b0ef270f1130f7cfef04be864c1784bea",
+      "sha256": "a4d8994af06e7ae345588337487574a4c3b87a0623c1a2a861fa2c8cbcac5c2f",
+      "bytes": 3960
+    },
+    {
+      "path": "experiments/placement_throughput/checkpoint_files.py",
+      "git_blob_sha1": "7d985973e71994d3f4edd5556d866b3aaf5db46f",
+      "sha256": "09b8f795240b2a320108b740db8ade9dafa9ce66c06fff4d507ec9e408d4977a",
+      "bytes": 1165
+    },
+    {
+      "path": "experiments/placement_throughput/collect_mlp_contexts.py",
+      "git_blob_sha1": "554992b5bf8d7efc06dedf526533932040c9e926",
+      "sha256": "b4b0166ac7927f976548f4b7bed8f3b8eaf1a671704f1cbb511089b9f93785a2",
+      "bytes": 11524
+    },
+    {
+      "path": "experiments/placement_throughput/collect_mlp_costs.py",
+      "git_blob_sha1": "f9b104c7fa8abf75dc1820b95d4ae928e09a5c14",
+      "sha256": "082392e253df703ca7ed895b26ea4adf9d6d5ca140892e30b0b5e2a0c4c7296f",
+      "bytes": 11671
+    },
+    {
+      "path": "experiments/placement_throughput/extended-mlp-results.json",
+      "git_blob_sha1": "a2ee39931fb4c676733ed9f96ae631ce5d896359",
+      "sha256": "1ad3825ae7e3b32117b6c7802174d78fab78bdc5adb6799874db9aa01a33ef2e",
+      "bytes": 171290
+    },
+    {
+      "path": "experiments/placement_throughput/extended_mlp_validation.py",
+      "git_blob_sha1": "9305957367f67489199f7ef94a5a0e3bb432f921",
+      "sha256": "2e708d45d4d3da7c20fd5272be3d7cac15734486910714823ad5128b31c05af9",
+      "bytes": 8211
+    },
+    {
+      "path": "experiments/placement_throughput/fit_mlp_costs.py",
+      "git_blob_sha1": "ac4e699cb9f00635e2024dfe70e7102582e36890",
+      "sha256": "c6c93f1bef1afa14a16e1fee6b53e646902751b685c44bbdbb8060f5b456db31",
+      "bytes": 5474
+    },
+    {
+      "path": "experiments/placement_throughput/integrate_mlp_accuracy.py",
+      "git_blob_sha1": "83fa9f232fdbd7ac77c1ca46977f139cf061cd13",
+      "sha256": "49e3cdc327a25ebc93a9cc8d3f7adb5ca50da565e249491c0cc53a94d7452252",
+      "bytes": 10911
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-accuracy-audit.json",
+      "git_blob_sha1": "ceca653e85beac65850ea15ec671201e89d5ebd1",
+      "sha256": "f4ec9b8f8ba506bc38bfe18c21cc16c5bcfa286e9245785a88d09ffeb7612981",
+      "bytes": 13653
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-accuracy-integration-results.json",
+      "git_blob_sha1": "c38c938b42c7a8bcce0f5deabb4d022eac4f94ea",
+      "sha256": "6e008ba1ea81badc0f0ba06d765bd90627621a333b364451a2eea42cc0b15006",
+      "bytes": 127552
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-accuracy-refinement-results.json",
+      "git_blob_sha1": "edcd1c41bbd9e0be6b1b776bd2dca8b203e3eefb",
+      "sha256": "7794ee84e6cf359f673a44450fa2c5223110be95765adddca95a3e314d4bb5a1",
+      "bytes": 824154
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-context-calibration-audit.json",
+      "git_blob_sha1": "b8ea79d109b8684f2a94c6b22d1e72e3edfc9891",
+      "sha256": "519e673bb322952ff3e8a23ca2ce947736921823ebcf8408c81294bca53b0a5c",
+      "bytes": 7124
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-context-calibration-results.json",
+      "git_blob_sha1": "4d7240729a6bc10b01d4d7dacce0a15f93c884e7",
+      "sha256": "60605aaf5667871f4971da47c377be3518b6e542160ba98a5dc21833618c26a9",
+      "bytes": 936456
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-cost-integration.json",
+      "git_blob_sha1": "c3b292b381f5b5587c39b3b1a9599dd50c4256ca",
+      "sha256": "f65470bb7c4e942427b6b442b93762f423737bd3eae9d77f41933c463f17dccc",
+      "bytes": 32098
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-cost-real.json",
+      "git_blob_sha1": "6a7b7911b701f3100b6a4341f099d36051526a67",
+      "sha256": "da45b8e45c06d2f41b0fc7c0b81fcd9d4c83a672e29bcafc17d3ecace1ab88dd",
+      "bytes": 22253
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-cost-shapes.json",
+      "git_blob_sha1": "13398d4b4685d1e732a092bbcc777dcaf296421b",
+      "sha256": "c0255e86e6fd5e9633c567e939b6f911e1a8eccfb24e126b29575a0289c85dda",
+      "bytes": 27391
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-hardware-scope.json",
+      "git_blob_sha1": "50f533be36a0bbf35f176bbbf5341aed903c2343",
+      "sha256": "fc71c841f0ec6e1618a564a0acb103d604711ba82c14a3a23c3000d3f2beef53",
+      "bytes": 210
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-stage-profile-raw.json.gz",
+      "git_blob_sha1": "36135521784634626b7ee3fc6526f05be763cfa3",
+      "sha256": "a33af87de04afde818cf46bc62e07d32d796caba8a46aa254d3dd0056d02ddb1",
+      "bytes": 1004842
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-stage-profile-results.json",
+      "git_blob_sha1": "305ce58188930d67e51929c9380297c6859d0a89",
+      "sha256": "9e6c84194b5ed94b717a11e5e66054ad80eb02e4bc4634f4895394d44efee4b4",
+      "bytes": 664508
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-stage-profile-results.png",
+      "git_blob_sha1": "4b264dd8aa40e6d269d8a8d341aa469f9c8f4d08",
+      "sha256": "2435ebd43ad30188ce36eb5a8bda646afde3e64936cc42bd9635a674e3362fd1",
+      "bytes": 243267
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-study-results.json",
+      "git_blob_sha1": "75956ad00b40142f4a02f4c2330d5e27765ea99e",
+      "sha256": "c2442720200cf45505153d31f971bf88b0cb95480387e5b00569ce1069cdb8f7",
+      "bytes": 115515
+    },
+    {
+      "path": "experiments/placement_throughput/mlp-v2-results.json",
+      "git_blob_sha1": "fb7590412b9c4c585b9ebe18a410921c51659567",
+      "sha256": "bc7b66f9497ce43d792eb6aa3079ea966a807a5ffb9a304ecfece41a0464442a",
+      "bytes": 87652
+    },
+    {
+      "path": "experiments/placement_throughput/mlp_block2_python.py",
+      "git_blob_sha1": "c77affa9c1eeab34d9eae9f45d81965ca473c219",
+      "sha256": "e2f0a8c866730df329db89b0cdab9490d89a940c54dd406e8304347106944cf9",
+      "bytes": 1706
+    },
+    {
+      "path": "experiments/placement_throughput/mlp_context_model.py",
+      "git_blob_sha1": "e807b507511f30f5b8f48d2bf860924959261eef",
+      "sha256": "22feef291e13b1d092bca76bbcca04e7d08e41d9cb91e93243fc812fe0534d97",
+      "bytes": 7945
+    },
+    {
+      "path": "experiments/placement_throughput/mlp_program_python.py",
+      "git_blob_sha1": "70fff8927b0cdc0fd761c1e567559892aba67b30",
+      "sha256": "0776d996719ed4b92c4b843fdc5d5a0191a98d34d524c70520cbb6245df34ea1",
+      "bytes": 1844
+    },
+    {
+      "path": "experiments/placement_throughput/plot_mlp_stages.py",
+      "git_blob_sha1": "349e133f0237e07dcabcc54490dcff6d0ae24e64",
+      "sha256": "9b17d996379ca9ce3b74712e2376a8c13977c29e92d5af3d49407ccc4e6a3fc3",
+      "bytes": 3521
+    },
+    {
+      "path": "experiments/placement_throughput/probe_mlp_transition.py",
+      "git_blob_sha1": "7a5cedb91eef8268e6c71b9a6a4607ab04ba3236",
+      "sha256": "67625beceee3293ab6c9a6dac8d6eecab66ea990f6b9e5eead9a02ea94ad3947",
+      "bytes": 2438
+    },
+    {
+      "path": "experiments/placement_throughput/profile_mlp_burst.py",
+      "git_blob_sha1": "56644a32e7dd5b6125a287370a8580e4dd2f3de1",
+      "sha256": "89fa0511999e61df78e1c1ddc530208aa63e2dda16f88b7754994885314a30c3",
+      "bytes": 1545
+    },
+    {
+      "path": "experiments/placement_throughput/profile_mlp_matched.py",
+      "git_blob_sha1": "252692e11f4c5c391dff5a1288adde0211171385",
+      "sha256": "64c2be9ea5624ba608aa216481438d62c337dadb559ea04636c4a9e9fcd1f2d8",
+      "bytes": 1864
+    },
+    {
+      "path": "experiments/placement_throughput/profile_mlp_packed.py",
+      "git_blob_sha1": "5f03d82c6112391260a70a1fff5248b58c86c8b3",
+      "sha256": "dbe30d16cae57c93a46fca22aed34c4c84d33a039db43a3e3d35c1dc4b401dc6",
+      "bytes": 2785
+    },
+    {
+      "path": "experiments/placement_throughput/profile_mlp_stages.py",
+      "git_blob_sha1": "338b02e921350cc51b0283fc20d90316154f222d",
+      "sha256": "cb2eb903f85313d249bc42145d1c0a3a3c078ed415935f731bf24a6d86fe734f",
+      "bytes": 12892
+    },
+    {
+      "path": "experiments/placement_throughput/qwen-results.json",
+      "git_blob_sha1": "d65abd21dd30e5dc0a95462f305b0d2c71030a20",
+      "sha256": "543eb30d318cadd49b669d698fa4d39963f782f36a0cba82354028a947cad2b1",
+      "bytes": 17314
+    },
+    {
+      "path": "experiments/placement_throughput/qwen15_second_model_validation.json",
+      "git_blob_sha1": "6e898eafd7a9c59bd5267ac61799d596ee090b6b",
+      "sha256": "82d6ae73740fd115f799e9f748e83f9e6e2d2eae817807155dc7be25ba58256b",
+      "bytes": 174302
+    },
+    {
+      "path": "experiments/placement_throughput/real-mlp-results.json",
+      "git_blob_sha1": "939ac34e0ded8658ee7563c81f4a5e55ca1f14d7",
+      "sha256": "cfa89db9cc7b6bc15da0206a467021b868ad89d220e53f95cc988ba742ac06f9",
+      "bytes": 79978
+    },
+    {
+      "path": "experiments/placement_throughput/refine_bounded_mlp.py",
+      "git_blob_sha1": "6dbddff5d9d45d57c4799f8be0a8fa68aaab581f",
+      "sha256": "66ffb040dbd8e2c80e424dd522f94f0ff31e6d65c37f4a752586c6c8933ba744",
+      "bytes": 8730
+    },
+    {
+      "path": "experiments/placement_throughput/refine_mlp_accuracy.py",
+      "git_blob_sha1": "bcbc4f8aef89f97d9da99529c2d3287c8fd2bf1a",
+      "sha256": "605bb55621f5ba35ea35ccdfbd29aea88da7b0a92b38ce5749e276f099c86f4b",
+      "bytes": 16303
+    },
+    {
+      "path": "experiments/placement_throughput/refine_mlp_costs.py",
+      "git_blob_sha1": "459113c2ffc4cc3eb131a10569d8d57ca06b8824",
+      "sha256": "70141845c90e0e86f30bba3a8c04da846edd331c6b1f61aab9f5113439fd20a1",
+      "bytes": 9835
+    },
+    {
+      "path": "experiments/placement_throughput/run.py",
+      "git_blob_sha1": "980bb45acfe83c0e6268ba5802194ac311ebfc5d",
+      "sha256": "0debb32096cc3ebf7a3bb13e4916af020def9600dbb635becaae834e9e2d9b6c",
+      "bytes": 9731
+    },
+    {
+      "path": "experiments/placement_throughput/summarize_extended_mlp.py",
+      "git_blob_sha1": "5fe5bb2fc9bd156f7afba455a9d495de412a0b5d",
+      "sha256": "037144bcc15048b9f7a0067d718ddbedabc61945e22571e2aab13f80e6fe6ddd",
+      "bytes": 8313
+    },
+    {
+      "path": "experiments/placement_throughput/summarize_mlp_stages.py",
+      "git_blob_sha1": "060eab9ad9f7a67b822b04158e7236db49a46d89",
+      "sha256": "5121df04988d5ca34365b0e412ef567681ba3d404c6fe1271c2f2eb78acbdcd3",
+      "bytes": 12139
+    },
+    {
+      "path": "experiments/placement_throughput/summarize_real_mlp.py",
+      "git_blob_sha1": "daeca8da604ce9ac7dbdfe93bed308cc6c66f72d",
+      "sha256": "9ca17d2b77d946a772acfc76d8cd179fffa39dc34fd5e82fddb6376bbec5a709",
+      "bytes": 8091
+    },
+    {
+      "path": "experiments/placement_throughput/summarize_second_model.py",
+      "git_blob_sha1": "fdc5c1fa9463b2fe47eba293f108240f51282bdf",
+      "sha256": "85a95ba406da582d8d71f3cbcbc7c04eb8c790c423c2cf168036b990530b8dfe",
+      "bytes": 7769
+    },
+    {
+      "path": "experiments/placement_throughput/test_attention_stage_diagnostic.py",
+      "git_blob_sha1": "026125bcba2bce935a2e33f66faea5ff50957732",
+      "sha256": "92f2b8156b9f4e42104048375807b5c9a00cb2b7b7fa4bf93a9ebd9b9735fa18",
+      "bytes": 1610
+    },
+    {
+      "path": "experiments/placement_throughput/test_block_placement.py",
+      "git_blob_sha1": "5e00c8d6acf546263f6c7023e16986775bf2949c",
+      "sha256": "6e06e8fda8bc867fc920eeb29cb4012b06e4c28f660929becf087d30e2b7abb8",
+      "bytes": 10408
+    },
+    {
+      "path": "experiments/placement_throughput/test_checkpoint_files.py",
+      "git_blob_sha1": "204f5dae708c2df83103cc7fb9ce1f86ecb68296",
+      "sha256": "37a24741f372a0c55a13db06109658d99e7a3beb9db2ac1690781765f6939d20",
+      "bytes": 1508
+    },
+    {
+      "path": "experiments/placement_throughput/test_mlp_accuracy.py",
+      "git_blob_sha1": "c39c52f6c860e1c25d10092149ecfd95cb792e21",
+      "sha256": "9e5cbfa59bdac0bb4256033f5af5d28eabbd2751a448a280455b570f42a75177",
+      "bytes": 2351
+    },
+    {
+      "path": "experiments/placement_throughput/test_mlp_contexts.py",
+      "git_blob_sha1": "1d9600fc71cc0d91eb118b8e36c1fdb73b80634a",
+      "sha256": "de6a6d7944bc2a16f695a17fc18c5bd96a22df9fcd3f3f8565449685ecf897fe",
+      "bytes": 6709
+    },
+    {
+      "path": "experiments/placement_throughput/test_mlp_stage_analysis.py",
+      "git_blob_sha1": "72544146d88e354c04862d82e6724d109f1398f8",
+      "sha256": "f746e1bb4cec862d29e5a08133800a7b320c6a0a6c4a4a8e731b1524a2b2c3a9",
+      "bytes": 2142
+    },
+    {
+      "path": "experiments/placement_throughput/test_unseen_shapes.py",
+      "git_blob_sha1": "f707d2adfdae553a1d7637dbb541bd36793862ac",
+      "sha256": "4bbfa60bda6da3c10220ba1cac8758cdc782a36b69985049c48c103b91ed93e7",
+      "bytes": 2958
+    },
+    {
+      "path": "experiments/placement_throughput/tune_mlp.py",
+      "git_blob_sha1": "a70e53ac501b1280be0a99efcca6ccc5cf755fcc",
+      "sha256": "1d4c866ba3d13ba3c9029b92bc9aefcfd8240760a640468384f0bdf103df45fc",
+      "bytes": 13183
+    },
+    {
+      "path": "experiments/placement_throughput/unseen-shapes-v2-results.json",
+      "git_blob_sha1": "21e4159ea9cf9ab139887e9c79b15a6c2599db8c",
+      "sha256": "03a93fe201c67afd1f8782d3a719b0108119f5c5b89e988f2932c2ba72cb10da",
+      "bytes": 78927
+    },
+    {
+      "path": "experiments/placement_throughput/validate_real_mlp.py",
+      "git_blob_sha1": "342f6696af8d1f144b318e5d04fe41e9b12bf8b8",
+      "sha256": "fbbd750b69439034508cebd9a9b895ca08906ac74bad528314d5286cb2aa54b7",
+      "bytes": 11434
+    },
+    {
+      "path": "experiments/placement_throughput/validate_second_model.py",
+      "git_blob_sha1": "2777e55efec03e7af09c7c11453e0d767457373c",
+      "sha256": "ff8032f05117e8a00eb8c445f3f4eb6f4f9b68022d4351edaaa31b37022cabbd",
+      "bytes": 12280
+    },
+    {
+      "path": "experiments/placement_throughput/validate_unseen_shapes.py",
+      "git_blob_sha1": "1f8c823ede2023615cda0fad0d20f9e827f3d6e2",
+      "sha256": "db3b92e6a956b2324d317629a7884b2da9b23b7d36bcb159d3900ea78c05a8d8",
+      "bytes": 10760
+    },
+    {
+      "path": "experiments/placement_throughput/verify_mlp_contexts.py",
+      "git_blob_sha1": "f172dce8bac0fa257a6c62539056e787fd7e3238",
+      "sha256": "e50d40cd474a3c3eaede422262b031afc52c12c4884606fa793e47625da9b642",
+      "bytes": 9483
+    },
+    {
+      "path": "docs/data-placement/README.md",
+      "git_blob_sha1": "8da1508d0959f3a8193d7857de22eb97d8f79689",
+      "sha256": "c0cecf2a56fa8ea8ebac90236bb664aa954880f75abf75ee21b00d42d7c8d2ba",
+      "bytes": 13132
+    },
+    {
+      "path": "docs/data-placement/attention-core-layout-plan.md",
+      "git_blob_sha1": "768334176f029e65761af9a63f0bdc7d69d51173",
+      "sha256": "d666be2abec80421b8cb6ace78c9eaab12fba03c9d0906b88ee3209bc26c2480",
+      "bytes": 9357
+    },
+    {
+      "path": "docs/data-placement/block-selector-handoff.md",
+      "git_blob_sha1": "33f1e58fc8abb106f7441a1926ba365ffcf1ad53",
+      "sha256": "d88c9234ed0071e05a4b31d7c328df2601c2644640e8c7de6901f28289866b63",
+      "bytes": 12575
+    },
+    {
+      "path": "docs/data-placement/branch-update-summary.md",
+      "git_blob_sha1": "e70cc460cfe738cfef3e94a002af0f7a7e0168e1",
+      "sha256": "4c9f4eb0cecdcc79347c7b156989f658fc52da773209c802b5aebba24616fb61",
+      "bytes": 7350
+    },
+    {
+      "path": "docs/data-placement/experiment-summary.md",
+      "git_blob_sha1": "477f61ee2f7e7ca2f3587b2ff41a6ed11178b4b1",
+      "sha256": "3ce10b682678693bbaad3247f80f42cc47207ac3dfe41370a67d295856c31687",
+      "bytes": 23952
+    },
+    {
+      "path": "docs/data-placement/file-change-guide.md",
+      "git_blob_sha1": "114aeaa7733fe6254d4cf5379118a86920b2628f",
+      "sha256": "5e0c7ac4a56b0546fdd1fb9d7eaa7ff486bf506bc3656488308d91c4a3134096",
+      "bytes": 24014
+    },
+    {
+      "path": "docs/data-placement/granular-activation-plan.md",
+      "git_blob_sha1": "330444050c5a05f1d50a68850cd0db8d3e8b88bd",
+      "sha256": "2d5f6b032242513a7196747542a53e5141c1fa028196fada9f43fdb1806b3703",
+      "bytes": 9460
+    },
+    {
+      "path": "docs/data-placement/local-layout-plan.md",
+      "git_blob_sha1": "0bdfbd3cc6427fb2708c8d9efa05ba8c00e4cb55",
+      "sha256": "82e975dbd7b975289e0f8c58b7143b821e2ac60550b67da3324399ac7fe47964",
+      "bytes": 5164
+    },
+    {
+      "path": "docs/data-placement/long-term-plan.md",
+      "git_blob_sha1": "14a30e6a6846a5372254e58352093871b9d2e316",
+      "sha256": "b73b89f0ba405803c85ee96336f16092bde7fc4aea69a94ee0e4b00067e31e92",
+      "bytes": 4930
+    },
+    {
+      "path": "docs/data-placement/mlp-accuracy-refinement-plan.md",
+      "git_blob_sha1": "535e33255c2813050b2a39666f95c1e43722f7d1",
+      "sha256": "d3ec4287f7cde7d19ecb79ce341589ab435971a387b7e64e1142a547f723642c",
+      "bytes": 3876
+    },
+    {
+      "path": "docs/data-placement/mlp-bounded-refinement-plan.md",
+      "git_blob_sha1": "fd8bce6dcf0165974f369a4b58bde59aa4bb7731",
+      "sha256": "6d786cb9c7c7c4a762185b26bb52217dcb4fa0a4045b0659da80e17cd3a34cd3",
+      "bytes": 2137
+    },
+    {
+      "path": "docs/data-placement/mlp-context-calibration-plan.md",
+      "git_blob_sha1": "76a1ce9bae2c426772c29dfd0036fc508242626d",
+      "sha256": "7f1ca4845af9bbb2566f25a646f2ff71ff373c96d0ca0b5cf9ba709299168bd3",
+      "bytes": 4599
+    },
+    {
+      "path": "docs/data-placement/mlp-core-layout-plan.md",
+      "git_blob_sha1": "076dfeb75608f30130e32ddf15c7bb06d3e89729",
+      "sha256": "131fad5093e3f9a25d2549b95c220d72c8b621a60696de11a5ea21a13698a0b9",
+      "bytes": 8776
+    },
+    {
+      "path": "docs/data-placement/mlp-cost-model-plan.md",
+      "git_blob_sha1": "638a57ce95771070c8016ec5a17f80ccafb99469",
+      "sha256": "c1afff57bd15734db8d83eb17266802bd8ffcd10848677d03e903b4581bd6257",
+      "bytes": 4372
+    },
+    {
+      "path": "docs/data-placement/mlp-cost-model-v2-plan.md",
+      "git_blob_sha1": "b2032a85fc5280a7575051b9f500dd1a2b8201f7",
+      "sha256": "036a08d3c47c172f605dba7ed9b29ce81645e4bd53e48b427d901e1578c06ebb",
+      "bytes": 3191
+    },
+    {
+      "path": "docs/data-placement/mlp-stage-profiling-plan.md",
+      "git_blob_sha1": "0dfe728fb465855b96204c56ae50903f83cc273d",
+      "sha256": "3d89efe2d83e81ec71eaf7f0c35c79feaa2888375e552c5cd3b42e11901fd038",
+      "bytes": 3812
+    },
+    {
+      "path": "docs/data-placement/second-model-validation-plan.md",
+      "git_blob_sha1": "4572aa10fe9a4e5f055bfb3850907bd3b8920b78",
+      "sha256": "953bf4ab9d801f08751aa6555783a853fc8e6d37fe9630395e9cd1ed667b4b90",
+      "bytes": 3929
+    },
+    {
+      "path": "docs/data-placement/short-term-plan.md",
+      "git_blob_sha1": "8947bccc1da0da697bc47ea6de312bfbb795bcbf",
+      "sha256": "958ca8c77621c76240980810137ebfa3a0d6bea457aae3dbb7e4a63ff55801d9",
+      "bytes": 5894
+    },
+    {
+      "path": "docs/data-placement/tt-machine-agent-prompt.md",
+      "git_blob_sha1": "52df3fe9404368617b07416b02d9835e5d53fcfa",
+      "sha256": "939348764b84734ee664be9dbf23639b089cdaf156e0f2b745ded807493c81a2",
+      "bytes": 5422
+    },
+    {
+      "path": "docs/data-placement/unseen-shapes-validation-plan.md",
+      "git_blob_sha1": "3577d91975a6c3f2fb520d55cb00ed6475f9a807",
+      "sha256": "671f8bcb21db06ade9124cad91491fd318e27a8e8ef87ac8e7b94811e996b626",
+      "bytes": 3687
+    },
+    {
+      "path": "docs/data-placement/verification.md",
+      "git_blob_sha1": "f92e819a2e94b3bed1623bb7280d013555e206a0",
+      "sha256": "d784712a80d96fc0b85945de9e1ceaca956d7a6175f919049389ff36048d83bb",
+      "bytes": 10462
+    }
+  ]
+}

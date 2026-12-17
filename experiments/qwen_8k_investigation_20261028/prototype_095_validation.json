@@ -1,0 +1,15 @@
+{
+  "cpu_only": true,
+  "two_axis_scale": 0.95,
+  "long_context_winners": {
+    "short": "1x2",
+    "medium": "1x2",
+    "long": "2x2",
+    "very_long": "1x4",
+    "short_long_output": "1x2",
+    "long_short_output": "1x4",
+    "batch4": "1x2"
+  },
+  "dp_test_returncode": 0,
+  "warning": "Sensitivity feasibility only: coefficient chosen to satisfy measured winners, not calibrated from phase evidence. Requires hardware validation before adoption."
+}

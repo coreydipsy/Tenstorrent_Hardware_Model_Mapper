@@ -1,0 +1,22 @@
+{
+  "qwen25_14b": {
+    "eager_complete_decoder": "passed",
+    "nrmse": 1.6841978558116155,
+    "pcc": 0.13844558596611023,
+    "position": 128,
+    "probe": "passed",
+    "study": "qwen14-attention-wo-block2-4chip-20261104-08",
+    "trace": "rejected",
+    "trajectory": "passed"
+  },
+  "qwen25_7b": {
+    "eager_complete_decoder": "passed",
+    "nrmse": 1.1279282786601157,
+    "pcc": 0.19534698128700256,
+    "position": 128,
+    "probe": "passed",
+    "study": "qwen7-all-4chip-20261104-04",
+    "trace": "rejected",
+    "trajectory": "passed"
+  }
+}

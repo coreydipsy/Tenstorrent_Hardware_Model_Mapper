@@ -1,0 +1,19 @@
+{
+  "slide_count": 33,
+  "new_slides": 11,
+  "all_slide_layouts_visually_reviewed": true,
+  "canonical_data_checks_passed": true,
+  "original_content_preserved_except_cover": true,
+  "hidden_slide_positions": [
+    3,
+    4,
+    5,
+    15,
+    20,
+    21
+  ],
+  "visual_content_matches_rendered_copy": true,
+  "sha256": "7fa5ec7e7df247ce29f3d228ffb208ed1561b5fd6f7dcc9d6eb7f0d155e2a64e",
+  "drive_readback_sha256": "7fa5ec7e7df247ce29f3d228ffb208ed1561b5fd6f7dcc9d6eb7f0d155e2a64e",
+  "drive_readback_matches": true
+}

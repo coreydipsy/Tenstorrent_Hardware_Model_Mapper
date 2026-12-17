@@ -1,0 +1,23 @@
+{
+  "file": "/home/abhi/tt-metal/experiments/dp_combined_20261104/dp_llama_qwen.png",
+  "bytes": 509198,
+  "sha256": "90b1934a6528773edb382af57e506f5739b46c210124704e390401786961812e",
+  "source_hashes": {
+    "llama_auto": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a",
+    "llama_reference": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c",
+    "llama_plotted": "a48b88b2a4a067a0ac0bd0a22e5a3cfceb27ad073142b62dc9ea14a0e2d9d9d3",
+    "qwen": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8",
+    "qwen_summary": "865289cac2c6cb27bd2b02d0161f58e9ede3d19433545750a05e6d43a48fb534"
+  },
+  "sources_in_drive": [
+    "llama_dp.png",
+    "qwen_default_dp.png"
+  ],
+  "sampling": {
+    "llama": "host",
+    "qwen": "default"
+  },
+  "normalization": "Within each model and global batch; common 0\u2013100% color scale.",
+  "auto_mark": "Asterisk and green border",
+  "supported_cells": 84
+}

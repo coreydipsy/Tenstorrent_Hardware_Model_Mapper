@@ -1,0 +1,247 @@
+{
+  "models": [
+    {
+      "download": {
+        "repository": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+        "revision": "fe8a4ea1ffedaf415f4da2f062534de366a451e6"
+      },
+      "files": [
+        {
+          "bytes": 2200119864,
+          "name": "model.safetensors",
+          "sha256": "6e6001da2106d4757498752a021df6c2bdc332c650aae4bae6b0c004dcf14933",
+          "tensor_count": 201
+        }
+      ],
+      "geometry": {
+        "attention_bias": false,
+        "dim": 2048,
+        "head_dim": 64,
+        "heads": 32,
+        "kv_heads": 4,
+        "layers": 22,
+        "mlp_hidden": 5632
+      },
+      "hardware_status": "pending_shared_lock",
+      "name": "TinyLlama-1.1B-Chat-v1.0",
+      "plans": {
+        "2": {
+          "plan": {
+            "grid": [
+              2,
+              1
+            ],
+            "head_width": 2048,
+            "input_width": 2048,
+            "output_width": 2048,
+            "qkv_width": 2560,
+            "stages": [
+              [
+                "qkv",
+                218112
+              ],
+              [
+                "head_staging",
+                207360
+              ],
+              [
+                "output_projection",
+                200704
+              ],
+              [
+                "output_staging",
+                104448
+              ]
+            ],
+            "tensor_budget_bytes": 262144,
+            "tensor_peak_bytes_per_core": 218112,
+            "workspace_reserve_bytes": 1048576
+          },
+          "status": "geometry_eligible_only"
+        },
+        "4": {
+          "plan": {
+            "grid": [
+              4,
+              1
+            ],
+            "head_width": 2048,
+            "input_width": 2048,
+            "output_width": 2048,
+            "qkv_width": 2560,
+            "stages": [
+              [
+                "qkv",
+                109056
+              ],
+              [
+                "head_staging",
+                103680
+              ],
+              [
+                "output_projection",
+                100352
+              ],
+              [
+                "output_staging",
+                52224
+              ]
+            ],
+            "tensor_budget_bytes": 262144,
+            "tensor_peak_bytes_per_core": 109056,
+            "workspace_reserve_bytes": 1048576
+          },
+          "status": "geometry_eligible_only"
+        },
+        "8": {
+          "plan": {
+            "grid": [
+              8,
+              1
+            ],
+            "head_width": 2048,
+            "input_width": 2048,
+            "output_width": 2048,
+            "qkv_width": 2560,
+            "stages": [
+              [
+                "qkv",
+                54528
+              ],
+              [
+                "head_staging",
+                51840
+              ],
+              [
+                "output_projection",
+                50176
+              ],
+              [
+                "output_staging",
+                26112
+              ]
+            ],
+            "tensor_budget_bytes": 262144,
+            "tensor_peak_bytes_per_core": 54528,
+            "workspace_reserve_bytes": 1048576
+          },
+          "status": "geometry_eligible_only"
+        }
+      },
+      "tokenizer_class": "LlamaTokenizerFast"
+    },
+    {
+      "download": {
+        "repository": "mistralai/Mistral-7B-Instruct-v0.3",
+        "revision": "c170c708c41dac9275d15a8fff4eca08d52bab71"
+      },
+      "files": [
+        {
+          "bytes": 4949453792,
+          "name": "model-00001-of-00003.safetensors",
+          "sha256": "ce6fb6f6f4d0183f4813cbf4ece24109da629a08d4210da46f77e1d8b0bd5c19",
+          "tensor_count": 97
+        },
+        {
+          "bytes": 4999819336,
+          "name": "model-00002-of-00003.safetensors",
+          "sha256": "8c0e72f148366b6a3709e002a98706a33d31aec8515090c856c95b2044f92ae0",
+          "tensor_count": 106
+        },
+        {
+          "bytes": 4546807800,
+          "name": "model-00003-of-00003.safetensors",
+          "sha256": "905dd405363e43d95779c1c1155a2dbfd36155914ae95dbd934e12e490cfb4ca",
+          "tensor_count": 88
+        }
+      ],
+      "geometry": {
+        "attention_bias": false,
+        "dim": 4096,
+        "head_dim": 128,
+        "heads": 32,
+        "kv_heads": 8,
+        "layers": 32,
+        "mlp_hidden": 14336
+      },
+      "hardware_status": "pending_shared_lock",
+      "name": "Mistral-7B-Instruct-v0.3",
+      "plans": {
+        "2": {
+          "reason": "Attention tensor envelope 497664 bytes/core exceeds budget 262144",
+          "status": "geometry_rejected"
+        },
+        "4": {
+          "plan": {
+            "grid": [
+              4,
+              1
+            ],
+            "head_width": 4096,
+            "input_width": 4096,
+            "output_width": 4096,
+            "qkv_width": 6144,
+            "stages": [
+              [
+                "qkv",
+                235520
+              ],
+              [
+                "head_staging",
+                248832
+              ],
+              [
+                "output_projection",
+                200704
+              ],
+              [
+                "output_staging",
+                104448
+              ]
+            ],
+            "tensor_budget_bytes": 262144,
+            "tensor_peak_bytes_per_core": 248832,
+            "workspace_reserve_bytes": 1048576
+          },
+          "status": "geometry_eligible_only"
+        },
+        "8": {
+          "plan": {
+            "grid": [
+              8,
+              1
+            ],
+            "head_width": 4096,
+            "input_width": 4096,
+            "output_width": 4096,
+            "qkv_width": 6144,
+            "stages": [
+              [
+                "qkv",
+                117760
+              ],
+              [
+                "head_staging",
+                124416
+              ],
+              [
+                "output_projection",
+                100352
+              ],
+              [
+                "output_staging",
+                52224
+              ]
+            ],
+            "tensor_budget_bytes": 262144,
+            "tensor_peak_bytes_per_core": 124416,
+            "workspace_reserve_bytes": 1048576
+          },
+          "status": "geometry_eligible_only"
+        }
+      },
+      "tokenizer_class": "LlamaTokenizerFast"
+    }
+  ],
+  "scope": "Verified downloads, tokenizer and tensor headers; NOT accelerator measurements"
+}

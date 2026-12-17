@@ -1,0 +1,167 @@
+{
+  "attention": {
+    "intermediate_axis": null,
+    "model_axis": 1
+  },
+  "candidates": [
+    "r_dram__a_dram__m_dram",
+    "r_dram__a_dram__m_l1",
+    "r_dram__a_l1__m_dram",
+    "r_dram__a_l1__m_l1",
+    "r_l1__a_dram__m_dram",
+    "r_l1__a_dram__m_l1",
+    "r_l1__a_l1__m_dram",
+    "r_auto__a_dram__m_dram",
+    "r_auto__a_dram__m_l1",
+    "r_auto__a_l1__m_dram",
+    "r_auto__a_l1__m_l1"
+  ],
+  "checkpoint": "/home/corey/models/Qwen2.5-1.5B",
+  "dp": 1,
+  "jobs": [
+    [
+      1,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_auto__a_dram__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_auto__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      3,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_auto__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_auto__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_auto__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_auto__a_dram__m_dram"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_auto__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_auto__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_auto__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_auto__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_auto__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_auto__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_dram"
+    ]
+  ],
+  "mesh": [
+    1,
+    4
+  ],
+  "mlp": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "model": "Qwen2.5-1.5B",
+  "repetitions": 3,
+  "seed": 20261206,
+  "source_commit": "a8f26b6b3e8ef4a9c17ee02409867117c663c6e6"
+}

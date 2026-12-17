@@ -1,0 +1,11 @@
+{
+  "state": "paused",
+  "updated": "2026-10-26T22:07:54.136020+00:00",
+  "completed": 0,
+  "total": 33,
+  "successful": 0,
+  "failed": 0,
+  "dependency": "/home/abhi/tt-metal/experiments/gemma_followups_20261026/long_context/status.json",
+  "dependency_state": "halted",
+  "reason": "User requested skipping Gemma for now; resume only on explicit request"
+}

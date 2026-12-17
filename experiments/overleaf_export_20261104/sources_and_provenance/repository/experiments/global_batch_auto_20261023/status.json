@@ -1,0 +1,1 @@
+{"state": "complete_with_gaps", "completed": 70, "total": 72, "failed": ["qwen_g64_auto_r1"], "deferred": ["qwen_g64_auto_r2", "qwen_g64_auto_r3"]}

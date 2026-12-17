@@ -1,0 +1,6 @@
+{
+  "fit_enabled_for_runtime": false,
+  "profile_sha256": "f27204ba6c29be897e8f079f9e67d67962301414dd05435c42352d68fd2c7a79",
+  "runs": 80,
+  "status": "calibration_complete_unvalidated"
+}

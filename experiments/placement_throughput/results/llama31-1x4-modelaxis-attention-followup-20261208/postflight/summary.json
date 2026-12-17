@@ -1,0 +1,23 @@
+{
+  "timestamp_local": "2026-12-08 13:15:02 CET",
+  "commands": {
+    "tt_smi": {
+      "argv": [
+        "/usr/local/bin/tt-smi",
+        "-ls"
+      ],
+      "returncode": 0,
+      "output_file": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/postflight/tt_smi.txt"
+    },
+    "topology": {
+      "argv": [
+        "/home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/test_physical_discovery",
+        "--gtest_filter=PhysicalDiscovery.PrintHostTopology"
+      ],
+      "returncode": 0,
+      "output_file": "experiments/placement_throughput/results/llama31-1x4-modelaxis-attention-followup-20261208/postflight/topology.txt"
+    }
+  },
+  "lock": "acquired via idle_lock",
+  "status": "passed"
+}

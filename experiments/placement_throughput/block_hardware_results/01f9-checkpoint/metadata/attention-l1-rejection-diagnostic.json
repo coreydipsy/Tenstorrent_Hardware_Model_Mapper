@@ -1,0 +1,28 @@
+{
+  "note": "Diagnostic of rejected policy; no gate or eligibility changed",
+  "groups": {
+    "hidden": {
+      "count": 84,
+      "exact": 0,
+      "min_pcc": 0.7703925371170044,
+      "max_nrmse": 0.6518175906669437
+    },
+    "logits": {
+      "count": 3,
+      "exact": 0,
+      "min_pcc": 0.9239145517349243,
+      "max_nrmse": 2.0572803180385546
+    },
+    "cache": {
+      "count": 168,
+      "exact": 0,
+      "min_pcc": 0.2571309804916382,
+      "max_nrmse": 1.1323449413254694
+    }
+  },
+  "first_layer_128": {
+    "exact": false,
+    "pcc": 0.9556931853294373,
+    "nrmse": 0.30236478910196024
+  }
+}

@@ -1,0 +1,6 @@
+Original mesh selection comparison
+
+
+
+SPEAKER NOTES
+Each column represents one model/S/D/B workload, and each row represents a forced mesh. Cell values are median timed-phase cost divided by the smallest forced-mesh median in that column. All forced-mesh medians use three successful runs. AUTO is an annotation of the selected mesh, not another timing row. Consequently this directly evaluates selection and does not confound it with timing differences between separate AUTO and forced runs on the same mesh. 1.00x is fastest; 2.00x means twice as slow. All 42 selections chose the fastest measured mesh in their workload. Layer-placement optimality and the isolated contribution of the context-cost correction require different experiments.

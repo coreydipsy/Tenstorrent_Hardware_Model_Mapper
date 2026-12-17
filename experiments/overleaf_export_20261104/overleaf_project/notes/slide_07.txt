@@ -1,0 +1,6 @@
+KV cache populated tokens versus reserved capacity
+
+
+
+SPEAKER NOTES
+Each chip stores 2*layers*(KV_heads/head_shards)*head_dim*token_slots*1.0625 bytes. AUTO has four head shards in all executed logs. Llama: 32 layers, 8 KV heads, head_dim 128; Qwen: 28 layers, 4 KV heads, head_dim 128. BFLOAT8_B includes block exponent overhead at 1.0625 bytes/element. Populated payload is a conceptual token-occupancy size, not incremental physical allocation. The paged cache reserves batch*next_power_of_two(S+D) tokens upfront. Orange steps show this policy for D=128, and markers are the four actual prompt lengths. No hardware memory measurements or new hardware runs were performed for these plots.

@@ -1,0 +1,30 @@
+{
+  "active_stage": "historical-qwen15",
+  "ended": "2026-11-03T00:50:01.093124+00:00",
+  "error": "RuntimeError: Stage historical-qwen15 failed; no further hardware launched; inspect /home/corey/tt-metal-mapper-attention/experiments/placement_throughput/generated/attention-queue-20261103-02/stages/historical-qwen15/attempt-000/output.log",
+  "pid": 1314100,
+  "stages": [
+    {
+      "argv": [
+        "/home/abhi/miniforge3/envs/metalium/bin/python",
+        "/home/corey/tt-metal-mapper-hardware-baseline/experiments/placement_throughput/attention_stage_diagnostic.py",
+        "--study",
+        "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/block-hw-01f9-attempt4/qwen15-interleaved",
+        "--directory",
+        "/home/corey/tt-metal-mapper-attention/experiments/placement_throughput/generated/attention-queue-20261103-02/stages/historical-qwen15/attempt-000/capture"
+      ],
+      "attempt": 0,
+      "cwd": "/home/corey/tt-metal-mapper-hardware-baseline",
+      "ended": "2026-11-03T00:50:01.092959+00:00",
+      "exit_code": 1,
+      "kind": "diagnostic",
+      "name": "historical-qwen15",
+      "output": "/home/corey/tt-metal-mapper-attention/experiments/placement_throughput/generated/attention-queue-20261103-02/stages/historical-qwen15/attempt-000/capture",
+      "started": "2026-11-03T00:49:57.470217+00:00",
+      "status": "failed"
+    }
+  ],
+  "started": "2026-11-02T23:46:31.395401+00:00",
+  "status": "stopped",
+  "updated": "2026-11-03T00:49:57.470237+00:00"
+}

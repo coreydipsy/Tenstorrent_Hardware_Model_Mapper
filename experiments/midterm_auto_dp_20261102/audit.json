@@ -1,0 +1,90 @@
+{
+  "original_count": 4,
+  "output_count": 9,
+  "original_slides_and_notes_unchanged": true,
+  "plan": [
+    {
+      "slide_id": 260,
+      "role": "Auto-DP section divider",
+      "exemplar_id": 257,
+      "construction": "duplicate",
+      "slot_mapping": {
+        "title": "replace Auto-CCL with Auto-DP"
+      },
+      "slide_number": 5
+    },
+    {
+      "slide_id": 261,
+      "role": "High-level TP / DP explanation",
+      "exemplar_id": 258,
+      "construction": "duplicate",
+      "slot_mapping": {
+        "title": "replace",
+        "body": "replace with a concise definition and editable chip diagram"
+      },
+      "slide_number": 6
+    },
+    {
+      "slide_id": 262,
+      "role": "Simple explanation of selection",
+      "exemplar_id": 258,
+      "construction": "duplicate",
+      "slot_mapping": {
+        "title": "replace",
+        "body": "replace all seven styled paragraphs"
+      },
+      "slide_number": 7
+    },
+    {
+      "slide_id": 263,
+      "role": "Selected configurations and measured throughput",
+      "exemplar_id": 258,
+      "construction": "duplicate",
+      "slot_mapping": {
+        "title": "replace",
+        "body": "delete bullet frame; replace with native result table and captions"
+      },
+      "slide_number": 8
+    },
+    {
+      "slide_id": 264,
+      "role": "Qwen default-policy candidate results",
+      "exemplar_id": 258,
+      "construction": "duplicate",
+      "slot_mapping": {
+        "title": "replace",
+        "body": "delete bullet frame; replace with candidate chart and native captions"
+      },
+      "slide_number": 9
+    }
+  ],
+  "provenance": {
+    "host_auto": {
+      "source": "experiments/global_batch_auto_20261023/measurements.csv",
+      "sha256": "7f1092b895c373af930caf61dc5268b630e7f1fda5b9ebdab0e4e81b230b142a"
+    },
+    "host_reference": {
+      "source": "experiments/global_batch_reference_20261023/measurements.csv",
+      "sha256": "d5671282c8f784f4ac013647883edca17876174b5d470908339ef582c490893c"
+    },
+    "qwen_default": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv",
+      "sha256": "0901cab6ace4ac2ad1bfb56232c04f5cbbe127ffbf483e738b1a043242edd4f8"
+    },
+    "qwen_validation": {
+      "source": "experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json",
+      "sha256": "1e8e73c88dfa9e300b536ecb4b81fd5636a15406dee325f5e6f9c51fd69de16e"
+    }
+  },
+  "source_sha256": "c3544854575e28966ff01c1e752135a00aae6b42501bbe410c648971167b5495",
+  "output_sha256": "3b8ecde22d591ab70b74543c0d71c3ee3adf2d1cb7a49a5c33e2948c02250bd6",
+  "structural_issues": [],
+  "style": {
+    "canvas": "10 x 5.625 inches",
+    "font": "Arial",
+    "title": "source native title style (28 pt bold)",
+    "body": "source native 18 pt / 14 pt bullet hierarchy",
+    "section": "source 52 pt centered title",
+    "new_diagram_and_results": "adapt inspected title/body family; no diagram/chart exemplar exists"
+  }
+}

@@ -1,0 +1,4 @@
+status=aborted_before_completion
+reason=host_test_process_opened_devices_while_the_serial_runner_was_active
+detail=The runner completed 3 of 24 repetitions, then its next idle_lock check observed a transient device owner and exited with HardwareBusy. No placement invocation failed; the partial results are preserved.
+replacement=qwen7-1x4-residency-repeats-20261207-v2

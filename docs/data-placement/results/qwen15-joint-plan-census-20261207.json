@@ -1,0 +1,23 @@
+{
+  "model": "Qwen2.5-1.5B",
+  "workload": {
+    "batch": 1,
+    "max_seq_len": 4096,
+    "host_sampling": true,
+    "objective": "analytical",
+    "joint_selection": true
+  },
+  "source_commit": "a4cf95a03f",
+  "local_space": 27,
+  "meshes": [
+    {"mesh": [1, 1], "legal_weight_pairs": 1, "complete_plans": 27},
+    {"mesh": [1, 2], "legal_weight_pairs": 4, "complete_plans": 108},
+    {"mesh": [1, 4], "legal_weight_pairs": 2, "complete_plans": 45},
+    {"mesh": [2, 2], "legal_weight_pairs": 18, "complete_plans": 486}
+  ],
+  "notes": [
+    "Counts are host-side analytical enumeration, not hardware timing results.",
+    "Each complete plan includes one legal weight-sharding pair and one of the 27 local placement tuples.",
+    "The all-DRAM baseline remains represented by the analytical plan; local alternatives are profile-free structural candidates in joint mode."
+  ]
+}

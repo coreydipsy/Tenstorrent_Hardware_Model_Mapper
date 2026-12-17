@@ -1,0 +1,233 @@
+rc=1
+STDOUT
+Running main() from gmock_main.cc
+[==========] Running 2 tests from 2 test suites.
+[----------] Global test environment set-up.
+[----------] 1 test from Fabric2DFixture
+2026-12-07 04:33:37.526 | info     |            Test | Running fabric api tests with fast dispatch (fabric_fixture.hpp:87)
+2026-12-07 04:33:37.526 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:228)
+2026-12-07 04:33:37.526 | info     |             UMD | Cluster constructor started. (cluster.cpp:335)
+2026-12-07 04:33:37.526 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-07 04:33:37.526 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-07 04:33:37.527 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-07 04:33:37.553 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-07 04:33:37.701 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1}/[0, 1] and remote chip ids {2, 3} (cluster.cpp:168)
+2026-12-07 04:33:37.701 | info     |             UMD | IOMMU: disabled (cluster.cpp:142)
+2026-12-07 04:33:37.701 | info     |             UMD | KMD version: 2.4.1 (cluster.cpp:145)
+2026-12-07 04:33:37.701 | info     |             UMD | Cluster constructor completed. (cluster.cpp:507)
+2026-12-07 04:33:37.703 | info     |             UMD | Starting devices in cluster (cluster.cpp:999)
+2026-12-07 04:33:37.714 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1007)
+2026-12-07 04:33:37.746 | info     |            Test | Fabric Reliability Mode: STRICT_SYSTEM_HEALTH_SETUP_MODE (fabric_fixture.hpp:100)
+2026-12-07 04:33:37.747 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-07 04:33:37.747 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-07 04:33:37.747 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-07 04:33:37.807 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-07 04:33:37.811 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:362)
+2026-12-07 04:33:37.811 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:424)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D0) to (M0, D2) requires 6 channels, but physical edge from 9957416965 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D1) to (M0, D3) requires 6 channels, but physical edge from 9957417118 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D0) requires 6 channels, but physical edge from 14252384261 to 9957416965 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D3) requires 6 channels, but physical edge from 14252384261 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D1) requires 6 channels, but physical edge from 14252384414 to 9957417118 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D2) requires 6 channels, but physical edge from 14252384414 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.812 | info     |          Fabric | Mapping validation completed in relaxed mode: 6 warning(s) about channel count mismatches (topology_solver.tpp:3526)
+2026-12-07 04:33:37.812 | info     |          Fabric | Topology mapping search starting: target_graph_nodes=1, global_graph_nodes=1, target_degree_histogram={0:1}, global_degree_histogram={0:1} (topology_solver.tpp:2899)
+2026-12-07 04:33:37.812 | error    |          Fabric | Failed to find mapping: target graph with 1 nodes cannot be placed in global graph with 1 nodes under given constraints (topology_solver.tpp:3074)
+2026-12-07 04:33:37.812 | error    |          Fabric | Mapping validation failed: 1 target node(s) are not mapped to any global node: 0 (topology_solver.tpp:3426)
+2026-12-07 04:33:37.812 | error    |          Fabric | Mapping validation failed: 1 validation error(s) detected. First error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Saving partial mapping: 0 of 1 target nodes mapped (topology_solver.tpp:3659)
+2026-12-07 04:33:37.812 | info     |          Fabric | Multi-mesh mapping attempt 2 failed: Inter-mesh mapping failed (topology_mapper_utils.cpp:2359)
+2026-12-07 04:33:37.812 | critical |          Always | TT_FATAL: Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity. (assert.hpp:104)
+unknown file: Failure
+C++ exception with description "TT_FATAL @ /home/abhi/tt-metal/tt_metal/fabric/topology_mapper.cpp:518: mapping_result.success
+info:
+Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity.
+backtrace:
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(+0x4b9240) [0x7c55d42b9240]
+ --- tt::tt_fabric::TopologyMapper::build_mapping(tt::Cluster const&)
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric14TopologyMapperC1ERKNS_7ClusterERKNS_8tt_metal11distributed9multihost18DistributedContextERKNS0_9MeshGraphERKNS5_24PhysicalSystemDescriptorERKNS0_16LocalMeshBindingERKSt6vectorISt4pairINS0_12FabricNodeIdESK_ISL_IN4ttsl10StrongTypeIjNS5_9TrayIDTagEEENSO_IjNS5_15ASICLocationTagEEEESaIST_EEESaISW_EENSt6chrono8durationIfSt5ratioILl1ELl1EEEE+0x26d) [0x7c55d480711d]
+ --- tt::tt_fabric::ControlPlane::init_control_plane_auto_discovery()
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric12ControlPlaneC1ERKNS_7ClusterERKNS_4llrt14RunTimeOptionsERKNS_8tt_metal3HalERKNS9_11distributed9multihost18DistributedContextENS0_12FabricConfigENS0_21FabricReliabilityModeENS0_18FabricTensixConfigENS0_13FabricUDMModeENS0_18FabricRouterConfigENS0_17FabricManagerModeE+0x36c) [0x7c55d494110c]
+ --- tt::tt_metal::MetalEnvImpl::construct_control_plane()
+ --- tt::tt_metal::MetalEnvImpl::initialize_control_plane_impl()
+ --- tt::tt_metal::MetalEnvImpl::get_control_plane()
+ --- tt::tt_metal::distributed::MeshDeviceImpl::create_unit_meshes(ttsl::StrongType<int, tt::tt_metal::ContextIdTag>, std::vector<int, std::allocator<int> > const&, unsigned long, unsigned long, unsigned long, tt::tt_metal::DispatchCoreConfig const&, std::span<unsigned int const, 18446744073709551615ul>, unsigned long)
+ --- tt::tt_metal::distributed::MeshDevice::create_unit_meshes(std::vector<int, std::allocator<int> > const&, unsigned long, unsigned long, unsigned long, tt::tt_metal::DispatchCoreConfig const&, std::span<unsigned int const, 18446744073709551615ul>, unsigned long)
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(+0x3927e) [0x63337596627e]
+ --- void testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite, void>(testing::TestSuite*, void (testing::TestSuite::*)(), char const*)
+ --- testing::TestSuite::Run()
+ --- testing::internal::UnitTestImpl::RunAllTests()
+ --- bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*)
+ --- testing::UnitTest::Run()
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(main+0x3e) [0x63337597dfee]
+ --- /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7c55d3029d90]
+ --- /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7c55d3029e40]
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(_start+0x25) [0x63337595ba35]
+" thrown in SetUpTestSuite().
+[ RUN      ] Fabric2DFixture.TestUnicastConnAPI2DSmoke
+/home/abhi/tt-metal/tests/tt_metal/tt_fabric/fabric_data_movement/test_basic_fabric_smoke.cpp:175: Skipped
+
+[  SKIPPED ] Fabric2DFixture.TestUnicastConnAPI2DSmoke (0 ms)
+2026-12-07 04:33:37.816 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:362)
+2026-12-07 04:33:37.816 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:424)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.816 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D0) to (M0, D2) requires 6 channels, but physical edge from 9957416965 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D1) to (M0, D3) requires 6 channels, but physical edge from 9957417118 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D0) requires 6 channels, but physical edge from 14252384261 to 9957416965 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D3) requires 6 channels, but physical edge from 14252384261 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D1) requires 6 channels, but physical edge from 14252384414 to 9957417118 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D2) requires 6 channels, but physical edge from 14252384414 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.817 | info     |          Fabric | Mapping validation completed in relaxed mode: 6 warning(s) about channel count mismatches (topology_solver.tpp:3526)
+2026-12-07 04:33:37.817 | info     |          Fabric | Topology mapping search starting: target_graph_nodes=1, global_graph_nodes=1, target_degree_histogram={0:1}, global_degree_histogram={0:1} (topology_solver.tpp:2899)
+2026-12-07 04:33:37.817 | error    |          Fabric | Failed to find mapping: target graph with 1 nodes cannot be placed in global graph with 1 nodes under given constraints (topology_solver.tpp:3074)
+2026-12-07 04:33:37.817 | error    |          Fabric | Mapping validation failed: 1 target node(s) are not mapped to any global node: 0 (topology_solver.tpp:3426)
+2026-12-07 04:33:37.817 | error    |          Fabric | Mapping validation failed: 1 validation error(s) detected. First error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Saving partial mapping: 0 of 1 target nodes mapped (topology_solver.tpp:3659)
+2026-12-07 04:33:37.817 | info     |          Fabric | Multi-mesh mapping attempt 2 failed: Inter-mesh mapping failed (topology_mapper_utils.cpp:2359)
+2026-12-07 04:33:37.817 | critical |          Always | TT_FATAL: Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity. (assert.hpp:104)
+unknown file: Failure
+C++ exception with description "TT_FATAL @ /home/abhi/tt-metal/tt_metal/fabric/topology_mapper.cpp:518: mapping_result.success
+info:
+Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity.
+backtrace:
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(+0x4b9240) [0x7c55d42b9240]
+ --- tt::tt_fabric::TopologyMapper::build_mapping(tt::Cluster const&)
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric14TopologyMapperC1ERKNS_7ClusterERKNS_8tt_metal11distributed9multihost18DistributedContextERKNS0_9MeshGraphERKNS5_24PhysicalSystemDescriptorERKNS0_16LocalMeshBindingERKSt6vectorISt4pairINS0_12FabricNodeIdESK_ISL_IN4ttsl10StrongTypeIjNS5_9TrayIDTagEEENSO_IjNS5_15ASICLocationTagEEEESaIST_EEESaISW_EENSt6chrono8durationIfSt5ratioILl1ELl1EEEE+0x26d) [0x7c55d480711d]
+ --- tt::tt_fabric::ControlPlane::init_control_plane_auto_discovery()
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric12ControlPlaneC1ERKNS_7ClusterERKNS_4llrt14RunTimeOptionsERKNS_8tt_metal3HalERKNS9_11distributed9multihost18DistributedContextENS0_12FabricConfigENS0_21FabricReliabilityModeENS0_18FabricTensixConfigENS0_13FabricUDMModeENS0_18FabricRouterConfigENS0_17FabricManagerModeE+0x36c) [0x7c55d494110c]
+ --- tt::tt_metal::MetalEnvImpl::construct_control_plane()
+ --- tt::tt_metal::MetalEnvImpl::initialize_control_plane_impl()
+ --- tt::tt_metal::MetalEnvImpl::get_control_plane()
+ --- tt::tt_fabric::export_channel_trimming_capture(tt::tt_metal::MetalEnvImpl&)
+ --- tt::tt_metal::MetalEnvImpl::set_fabric_config(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- tt::tt_fabric::SetFabricConfig(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(+0x50f64) [0x63337597df64]
+ --- void testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite, void>(testing::TestSuite*, void (testing::TestSuite::*)(), char const*)
+ --- testing::TestSuite::Run()
+ --- testing::internal::UnitTestImpl::RunAllTests()
+ --- bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*)
+ --- testing::UnitTest::Run()
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(main+0x3e) [0x63337597dfee]
+ --- /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7c55d3029d90]
+ --- /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7c55d3029e40]
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(_start+0x25) [0x63337595ba35]
+" thrown in TearDownTestSuite().
+[----------] 1 test from Fabric2DFixture (0 ms total)
+
+[----------] 1 test from Fabric1DFixture
+2026-12-07 04:33:37.819 | info     |            Test | Running fabric api tests with fast dispatch (fabric_fixture.hpp:87)
+2026-12-07 04:33:37.819 | info     |            Test | Fabric Reliability Mode: STRICT_SYSTEM_HEALTH_SETUP_MODE (fabric_fixture.hpp:100)
+2026-12-07 04:33:37.819 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-07 04:33:37.819 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-07 04:33:37.819 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-07 04:33:37.879 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-07 04:33:37.882 | critical |          Always | TT_FATAL: Tried to override previous value of fabric config: FABRIC_2D, with: FABRIC_1D (assert.hpp:104)
+unknown file: Failure
+C++ exception with description "TT_FATAL @ /home/abhi/tt-metal/tt_metal/impl/context/metal_env.cpp:237: this->fabric_config_ == fabric_config
+info:
+Tried to override previous value of fabric config: FABRIC_2D, with: FABRIC_1D
+backtrace:
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(+0x695288) [0x7c55d4495288]
+ --- tt::tt_metal::MetalEnvImpl::set_fabric_config(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- tt::tt_fabric::SetFabricConfig(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(+0x39220) [0x633375966220]
+ --- void testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite, void>(testing::TestSuite*, void (testing::TestSuite::*)(), char const*)
+ --- testing::TestSuite::Run()
+ --- testing::internal::UnitTestImpl::RunAllTests()
+ --- bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*)
+ --- testing::UnitTest::Run()
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(main+0x3e) [0x63337597dfee]
+ --- /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7c55d3029d90]
+ --- /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7c55d3029e40]
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(_start+0x25) [0x63337595ba35]
+" thrown in SetUpTestSuite().
+[ RUN      ] Fabric1DFixture.TestUnicastConnAPI1DSmoke
+/home/abhi/tt-metal/tests/tt_metal/tt_fabric/fabric_data_movement/test_basic_fabric_smoke.cpp:176: Skipped
+
+[  SKIPPED ] Fabric1DFixture.TestUnicastConnAPI1DSmoke (0 ms)
+2026-12-07 04:33:37.883 | info     |     Distributed | Using auto discovery to generate mesh graph. (metal_env.cpp:362)
+2026-12-07 04:33:37.883 | info     |     Distributed | Constructing control plane using auto-discovery (no mesh graph descriptor). (metal_env.cpp:424)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=3 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.883 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=2 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.884 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=0 (bus_id=0x1) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.884 | warning  |          Always | Unknown motherboard 'ProArt X870E-CREATOR WIFI' for chip_id=1 (bus_id=0x3) — falling back to bus_id as tray_id. Add this motherboard and its bus IDs to mobo_to_bus_ids in physical_system_discovery.cpp. (physical_system_discovery.cpp:89)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D0) to (M0, D2) requires 6 channels, but physical edge from 9957416965 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D1) to (M0, D3) requires 6 channels, but physical edge from 9957417118 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D0) requires 6 channels, but physical edge from 14252384261 to 9957416965 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D2) to (M0, D3) requires 6 channels, but physical edge from 14252384261 to 14252384414 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D1) requires 6 channels, but physical edge from 14252384414 to 9957417118 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Relaxed mode: target graph edge from node (M0, D3) to (M0, D2) requires 6 channels, but physical edge from 14252384414 to 14252384261 only has 2 channels. Mapping will proceed but may have insufficient bandwidth. (topology_solver.tpp:3377)
+2026-12-07 04:33:37.884 | info     |          Fabric | Mapping validation completed in relaxed mode: 6 warning(s) about channel count mismatches (topology_solver.tpp:3526)
+2026-12-07 04:33:37.884 | info     |          Fabric | Topology mapping search starting: target_graph_nodes=1, global_graph_nodes=1, target_degree_histogram={0:1}, global_degree_histogram={0:1} (topology_solver.tpp:2899)
+2026-12-07 04:33:37.884 | error    |          Fabric | Failed to find mapping: target graph with 1 nodes cannot be placed in global graph with 1 nodes under given constraints (topology_solver.tpp:3074)
+2026-12-07 04:33:37.884 | error    |          Fabric | Mapping validation failed: 1 target node(s) are not mapped to any global node: 0 (topology_solver.tpp:3426)
+2026-12-07 04:33:37.884 | error    |          Fabric | Mapping validation failed: 1 validation error(s) detected. First error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Saving partial mapping: 0 of 1 target nodes mapped (topology_solver.tpp:3659)
+2026-12-07 04:33:37.884 | info     |          Fabric | Multi-mesh mapping attempt 2 failed: Inter-mesh mapping failed (topology_mapper_utils.cpp:2359)
+2026-12-07 04:33:37.884 | critical |          Always | TT_FATAL: Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity. (assert.hpp:104)
+unknown file: Failure
+C++ exception with description "TT_FATAL @ /home/abhi/tt-metal/tt_metal/fabric/topology_mapper.cpp:518: mapping_result.success
+info:
+Graph specified in MGD could not fit in the discovered physical topology. Inter-mesh mapping failed after 2 attempt(s). Logical meshes being mapped: [0] (1 total). Physical meshes available: [0] (1 total). Failed mesh pair configurations tried: 1 out of 1 possible combinations. Inter-mesh validation mode: STRICT. Solver error: Mapping validation failed: 1 target node(s) are not mapped to any global node: 0. Failed mesh pairs from previous attempts: [(logical=0, physical=0)].. Either relax pinnings or modify the MGD. If this is unexpected, run ./build/test/tt_metal/tt_fabric/test_system_health to check connectivity.
+backtrace:
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(+0x4b9240) [0x7c55d42b9240]
+ --- tt::tt_fabric::TopologyMapper::build_mapping(tt::Cluster const&)
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric14TopologyMapperC1ERKNS_7ClusterERKNS_8tt_metal11distributed9multihost18DistributedContextERKNS0_9MeshGraphERKNS5_24PhysicalSystemDescriptorERKNS0_16LocalMeshBindingERKSt6vectorISt4pairINS0_12FabricNodeIdESK_ISL_IN4ttsl10StrongTypeIjNS5_9TrayIDTagEEENSO_IjNS5_15ASICLocationTagEEEESaIST_EEESaISW_EENSt6chrono8durationIfSt5ratioILl1ELl1EEEE+0x26d) [0x7c55d480711d]
+ --- tt::tt_fabric::ControlPlane::init_control_plane_auto_discovery()
+ --- /home/abhi/tt-metal/build_Release/tt_metal/libtt_metal.so(_ZN2tt9tt_fabric12ControlPlaneC1ERKNS_7ClusterERKNS_4llrt14RunTimeOptionsERKNS_8tt_metal3HalERKNS9_11distributed9multihost18DistributedContextENS0_12FabricConfigENS0_21FabricReliabilityModeENS0_18FabricTensixConfigENS0_13FabricUDMModeENS0_18FabricRouterConfigENS0_17FabricManagerModeE+0x36c) [0x7c55d494110c]
+ --- tt::tt_metal::MetalEnvImpl::construct_control_plane()
+ --- tt::tt_metal::MetalEnvImpl::initialize_control_plane_impl()
+ --- tt::tt_metal::MetalEnvImpl::get_control_plane()
+ --- tt::tt_fabric::export_channel_trimming_capture(tt::tt_metal::MetalEnvImpl&)
+ --- tt::tt_metal::MetalEnvImpl::set_fabric_config(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- tt::tt_fabric::SetFabricConfig(tt::tt_fabric::FabricConfig, tt::tt_fabric::FabricReliabilityMode, std::optional<unsigned char>, tt::tt_fabric::FabricTensixConfig, tt::tt_fabric::FabricUDMMode, tt::tt_fabric::FabricManagerMode, tt::tt_fabric::FabricRouterConfig)
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(+0x50f64) [0x63337597df64]
+ --- void testing::internal::HandleExceptionsInMethodIfSupported<testing::TestSuite, void>(testing::TestSuite*, void (testing::TestSuite::*)(), char const*)
+ --- testing::TestSuite::Run()
+ --- testing::internal::UnitTestImpl::RunAllTests()
+ --- bool testing::internal::HandleExceptionsInMethodIfSupported<testing::internal::UnitTestImpl, bool>(testing::internal::UnitTestImpl*, bool (testing::internal::UnitTestImpl::*)(), char const*)
+ --- testing::UnitTest::Run()
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(main+0x3e) [0x63337597dfee]
+ --- /lib/x86_64-linux-gnu/libc.so.6(+0x29d90) [0x7c55d3029d90]
+ --- /lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80) [0x7c55d3029e40]
+ --- /home/abhi/tt-metal/build_Release/test/tt_metal/tt_fabric/fabric_smoke_tests(_start+0x25) [0x63337595ba35]
+" thrown in TearDownTestSuite().
+[----------] 1 test from Fabric1DFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 2 tests from 2 test suites ran. (360 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 2 tests, listed below:
+[  SKIPPED ] Fabric2DFixture.TestUnicastConnAPI2DSmoke
+[  SKIPPED ] Fabric1DFixture.TestUnicastConnAPI1DSmoke
+[  FAILED  ] 0 tests, listed below:
+
+ 0 FAILED TESTS
+[  FAILED  ] Fabric2DFixture: SetUpTestSuite or TearDownTestSuite
+[  FAILED  ] Fabric1DFixture: SetUpTestSuite or TearDownTestSuite
+
+ 2 FAILED TEST SUITES
+2026-12-07 04:33:37.886 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:512)
+2026-12-07 04:33:37.886 | info     |             UMD | Closing devices in cluster (cluster.cpp:1012)
+2026-12-07 04:33:37.900 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1021)
+2026-12-07 04:33:37.900 | info     |             UMD | Cluster destructor started. (cluster.cpp:729)
+2026-12-07 04:33:37.900 | info     |             UMD | Cluster destructor completed. (cluster.cpp:732)
+
+STDERR
+

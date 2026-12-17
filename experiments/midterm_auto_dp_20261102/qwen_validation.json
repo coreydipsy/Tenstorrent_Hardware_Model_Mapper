@@ -1,0 +1,5 @@
+{
+  "passed": true,
+  "failures": [],
+  "maximum_throughput_gap_fraction": 0.01
+}

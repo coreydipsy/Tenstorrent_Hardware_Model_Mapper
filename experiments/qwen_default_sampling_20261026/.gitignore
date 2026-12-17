@@ -1,0 +1,11 @@
+/logs/
+/auto/logs/
+/reference/logs/
+/auto/measurements.csv
+/reference/measurements.csv
+/status.json
+/deferred.json
+/runner.log
+/queue.lock
+/SUMMARY.md
+__pycache__/

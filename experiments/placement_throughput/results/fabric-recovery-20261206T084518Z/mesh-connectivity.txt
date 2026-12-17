@@ -1,0 +1,33 @@
+Running main() from gmock_main.cc
+Note: Google Test filter = Cluster.TestMeshFullConnectivity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Cluster
+[ RUN      ] Cluster.TestMeshFullConnectivity
+2026-12-06 09:46:31.039 | info     |          Device | Opening user mode device driver (tt_cluster.cpp:228)
+2026-12-06 09:46:31.039 | info     |             UMD | Cluster constructor started. (cluster.cpp:335)
+2026-12-06 09:46:31.039 | info     |             UMD | Creating TopologyDiscovery for architecture: wormhole_b0 (topology_discovery.cpp:91)
+2026-12-06 09:46:31.039 | info     |             UMD | Starting topology discovery. (topology_discovery.cpp:110)
+2026-12-06 09:46:31.039 | info     |             UMD | Established firmware bundle version: 19.5.0 (topology_discovery.cpp:567)
+2026-12-06 09:46:31.068 | info     |             UMD | Completed topology discovery. (topology_discovery.cpp:114)
+2026-12-06 09:46:31.216 | info     |             UMD | Opening local chip ids/PCIe ids: {0, 1}/[0, 1] and remote chip ids {2, 3} (cluster.cpp:168)
+2026-12-06 09:46:31.216 | info     |             UMD | IOMMU: disabled (cluster.cpp:142)
+2026-12-06 09:46:31.216 | info     |             UMD | KMD version: 2.4.1 (cluster.cpp:145)
+2026-12-06 09:46:31.216 | info     |             UMD | Cluster constructor completed. (cluster.cpp:507)
+2026-12-06 09:46:31.218 | info     |             UMD | Starting devices in cluster (cluster.cpp:999)
+2026-12-06 09:46:31.229 | info     |             UMD | Starting devices in cluster completed. (cluster.cpp:1007)
+/home/abhi/tt-metal/tests/tt_metal/tt_fabric/system_health/test_system_health.cpp:433: Skipped
+Mesh check not supported for system type N300_2x2
+[  SKIPPED ] Cluster.TestMeshFullConnectivity (421 ms)
+[----------] 1 test from Cluster (421 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (421 ms total)
+[  PASSED  ] 0 tests.
+[  SKIPPED ] 1 test, listed below:
+[  SKIPPED ] Cluster.TestMeshFullConnectivity
+2026-12-06 09:46:31.460 | info     |          Device | Closing user mode device drivers (tt_cluster.cpp:512)
+2026-12-06 09:46:31.460 | info     |             UMD | Closing devices in cluster (cluster.cpp:1012)
+2026-12-06 09:46:31.473 | info     |             UMD | Closing devices in cluster completed. (cluster.cpp:1021)
+2026-12-06 09:46:31.474 | info     |             UMD | Cluster destructor started. (cluster.cpp:729)
+2026-12-06 09:46:31.474 | info     |             UMD | Cluster destructor completed. (cluster.cpp:732)

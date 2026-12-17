@@ -1,0 +1,105 @@
+{
+  "admission_artifact": "experiments/placement_throughput/results/llama32-1x4-attention-s-p128-admission-20261208/admission.json",
+  "attention_weight_placement": [
+    null,
+    1
+  ],
+  "dp": 1,
+  "frozen_prediction_file": "docs/data-placement/results/llama32-1x4-attention-s-predictions-20261208.json",
+  "frozen_prediction_sha256": "2d5bd4dabe5543675907bd95137d096691b29c109cfbdf7af41f41ddead841f3",
+  "frozen_source_commit": "9e4e321215c14aaaa366ac08fe0b16a54b55f6b2",
+  "frozen_source_set_sha256": "67bddc754230b2871d0a30e126949c803133704b953c58ad7ce7be6845272ae2",
+  "measurement_cli_candidates": [
+    "r_dram__a_dram__m_dram",
+    "r_l1__a_l1__m_l1",
+    "r_l1__a_auto__m_l1"
+  ],
+  "measurement_order": [
+    [
+      "DDD",
+      "III",
+      "I-S-I"
+    ],
+    [
+      "III",
+      "I-S-I",
+      "DDD"
+    ],
+    [
+      "I-S-I",
+      "DDD",
+      "III"
+    ]
+  ],
+  "mesh": [
+    1,
+    4
+  ],
+  "mlp_weight_placement": [
+    null,
+    1
+  ],
+  "model": "Llama-3.2-1B",
+  "numerical_status": "strict comparator pass on the P128 capability run; numerical-quality claims against independent reference not established",
+  "prediction_cases": {
+    "DDD": {
+      "candidate_name": "r_dram__a_dram__m_dram",
+      "predicted_total_decode_ms": 1736.765207225651,
+      "predicted_tpot_ms": 13.675316592327961,
+      "resolved_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      }
+    },
+    "I-S-I": {
+      "candidate_name": "r_l1__a_auto__m_l1",
+      "predicted_total_decode_ms": 1733.6448924707638,
+      "predicted_tpot_ms": 13.650747184809164,
+      "resolved_execution_mapping": {
+        "attention": {
+          "active_cores": 16,
+          "compute_grid": [
+            4,
+            4
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": -1.2843578947368415e-06,
+          "estimated_noc_seconds_delta": -5.320308771929823e-06,
+          "program_config": {
+            "out_subblock_w": 1,
+            "output_block_w": 4,
+            "qkv_block_w": 1
+          },
+          "required_layout_conversions": 2,
+          "storage_grid": [
+            4,
+            4
+          ],
+          "width_shard_reference_seconds": 2.0002e-05,
+          "width_shard_seconds": 1.3397333333333335e-05
+        },
+        "mlp": null,
+        "residual": null
+      }
+    },
+    "III": {
+      "candidate_name": "r_l1__a_l1__m_l1",
+      "predicted_total_decode_ms": 1735.0341998993351,
+      "predicted_tpot_ms": 13.661686613380592,
+      "resolved_execution_mapping": null
+    }
+  },
+  "prediction_status": "frozen before timing; no coefficient fit planned",
+  "prompt_path": "experiments/placement_throughput/results/llama32-1x4-attention-s-timing-20261208/prompt-128.json",
+  "prompt_sha256": "0c9e76faf63a4d80fea3a73062617c69c36ab0905dadcef0b666de59065e34da",
+  "schema": "secondary_s_policy_timing_plan_v1",
+  "tp": 4,
+  "workload": {
+    "batch": 1,
+    "max_seq_len": 1024,
+    "prompt_length": 128,
+    "requested_generation_length": 128,
+    "timed_decode_steps": 127
+  }
+}

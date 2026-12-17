@@ -1,0 +1,27 @@
+{
+  "completed_by_model": {
+    "Llama-3.1-8B": 15,
+    "Llama-3.2-1B": 15,
+    "Phi-3.5-mini-instruct": 13
+  },
+  "completed_candidate_rows": 43,
+  "do_not_resume_this_exhaustive_queue": true,
+  "finalizer_completed": true,
+  "finalizer_log": "experiments/placement_throughput/results/unified-27way-current-s-five-model-20261208/finalizer-lowio.log",
+  "frozen_prediction_sha256": "7947b0c8f57a1eb07ed733c345dd422670fd1948df988e1df8d3fa4304079ee1",
+  "partial_json": "docs/data-placement/results/unified-27way-single-chip-evaluation-20261208.json",
+  "partial_report": "docs/data-placement/results/unified-27way-single-chip-evaluation-20261208.md",
+  "planned_candidate_rows": 82,
+  "queue_log": "experiments/placement_throughput/results/unified-27way-current-s-five-model-20261208/queue.log",
+  "queue_state": "experiments/placement_throughput/results/unified-27way-current-s-five-model-20261208/queue-state.json",
+  "queue_state_caveat": "The large queue-state JSON is preserved byte-for-byte; it still labels the queue running because SIGINT arrived during its atomic state write. This pause record plus the completed finalizer output are authoritative.",
+  "reason": "User redirected effort from exhaustive single-chip sweeps to targeted inter-chip weight-sharding versus D/I/S placement study.",
+  "remaining_at_pause": {
+    "Phi-3.5-mini-instruct": 6,
+    "Qwen2.5-1.5B": 14,
+    "Qwen2.5-7B": 19
+  },
+  "runner_status": "intentionally_stopped; no run_unified_27way_missing.py, block_placement_python.py, or finalizer process remains active",
+  "schema": "unified_27way_sweep_pause_v1",
+  "timestamp_local": "2026-12-08T11:52:00+01:00"
+}

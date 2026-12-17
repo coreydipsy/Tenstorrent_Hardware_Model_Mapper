@@ -1,0 +1,95 @@
+Qwen AUTO stays within 0.19% of the best
+
+Qwen AUTO stays within 0.19% of the best
+
+Default-policy DP complete · 126/126 successful runs · all 42 plans have 3/3 repeats
+
+AUTO: 1×2 / DP1 at G1–32; 1×2 / DP2 at G64; 1×1 / DP4 at G128. Validation passed.
+
+* / green border = AUTO. Grey = unsupported. G32 / 1×2 / DP2 retry: 909.09 tok/s; new median: 887.66 tok/s (92.1%).
+Source: qwen_sampling_ranking_20261026/generated/dp/results.csv. G128 has only one supported candidate.
+
+SPEAKER NOTES
+Qwen2.5-7B revised-ranking DP under default sampling: FORCE_HOST_SAMPLING unset in ranking and execution. Normal vocabulary/mesh constraints permit host fallback; not device-only sampling. 42 supported plans, 8 global batches, 3 successful repetitions per plan, 126/126 total. The previously failed G32 1x2/DP2 r1 succeeded on retry on 2026-10-27 at 16:53 UTC with 909.09 aggregate decode tok/s. Its other repeats are 879.09 and 887.66, so the new median is 887.66 tok/s, 92.1239% of the G32 best 963.55 tok/s. The other 125 successful observations are unchanged. All retry attempts remain in the audit logs; retries are not extra independent samples. Validation now passes complete coverage and AUTO within 1% of the fastest median decode throughput at every batch. AUTO maximum gap is 0.1884% at G16. G128 has only one supported candidate. DP uses short question prompts, performance precision, trace, 1024 cache limit, 200 generation steps. Ranking uses actual prompt lengths 71–109 instead of the earlier 824-token proxy. The 3 ms per-extra-replica host-path constant was calibrated from repetition 1 of the earlier default-policy DP sweep; it is a lumped synchronization/readback residual, not an isolated CPU argmax measurement. Repeats 2/3 of that earlier sweep are retrospective checks. This is not pooled with the earlier sweep or forced-host data. Sources: experiments/qwen_sampling_ranking_20261026/generated/dp/results.csv; experiments/qwen_sampling_ranking_20261026/generated/dp/validation.json.
+[
+  {
+    "batch": 1,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 33.87,
+    "best_complete_tok_s": 33.87,
+    "auto_pct_best": 100.0,
+    "complete_plans": 4,
+    "total_plans": 4
+  },
+  {
+    "batch": 2,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 67.61,
+    "best_complete_tok_s": 67.61,
+    "auto_pct_best": 100.0,
+    "complete_plans": 6,
+    "total_plans": 6
+  },
+  {
+    "batch": 4,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 134.4,
+    "best_complete_tok_s": 134.4,
+    "auto_pct_best": 100.0,
+    "complete_plans": 7,
+    "total_plans": 7
+  },
+  {
+    "batch": 8,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 267.18,
+    "best_complete_tok_s": 267.18,
+    "auto_pct_best": 100.0,
+    "complete_plans": 7,
+    "total_plans": 7
+  },
+  {
+    "batch": 16,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 519.25,
+    "best_complete_tok_s": 520.23,
+    "auto_pct_best": 99.81162178267304,
+    "complete_plans": 7,
+    "total_plans": 7
+  },
+  {
+    "batch": 32,
+    "auto_shape": "1x2",
+    "auto_dp": 1,
+    "auto_tok_s": 963.55,
+    "best_complete_tok_s": 963.55,
+    "auto_pct_best": 100.0,
+    "complete_plans": 7,
+    "total_plans": 7
+  },
+  {
+    "batch": 64,
+    "auto_shape": "1x2",
+    "auto_dp": 2,
+    "auto_tok_s": 1504.85,
+    "best_complete_tok_s": 1504.85,
+    "auto_pct_best": 100.0,
+    "complete_plans": 3,
+    "total_plans": 3
+  },
+  {
+    "batch": 128,
+    "auto_shape": "1x1",
+    "auto_dp": 4,
+    "auto_tok_s": 1830.96,
+    "best_complete_tok_s": 1830.96,
+    "auto_pct_best": 100.0,
+    "complete_plans": 1,
+    "total_plans": 1
+  }
+]

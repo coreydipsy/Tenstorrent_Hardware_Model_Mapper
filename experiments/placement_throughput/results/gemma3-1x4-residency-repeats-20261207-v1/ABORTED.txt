@@ -1,0 +1,4 @@
+status=aborted_pre_device
+reason=missing_strict_profile_entry
+detail=Gemma 1x4 basic residency candidates had passed the historical hardware admission, but the profile-free selector did not expose them. The second candidate was rejected before device/model construction. No placement kernel ran.
+replacement=gemma3-1x4-residency-repeats-20261207-v2

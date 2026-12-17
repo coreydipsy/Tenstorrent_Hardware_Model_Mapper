@@ -1,0 +1,17 @@
+% Suggested IEEE double-column figure captions for CS 252A Final Project Report
+
+% Figure 1 (Double-Column: \begin{figure*}[t] ... \includegraphics[width=\textwidth]{figures/fig1_local_placement_selection.pdf})
+\caption{Normalized single-chip ($1\times 1$, $B=1$, $P=128$, $G=128$) decode latency across all 27 \texttt{D}/\texttt{I}/\texttt{S} local placement policies for (a) \texttt{Qwen2.5-1.5B} and (b) \texttt{Llama-3.1-8B}, normalized to each workload's fastest valid configuration. Across both workloads, the analytical model's \texttt{III} selection remains within $2.66\%$ (\texttt{Qwen2.5-1.5B}) and $0.20\%$ (\texttt{Llama-3.1-8B}) of the fastest valid policy while outperforming the \texttt{DDD} baseline.}
+\label{fig:local-placement-selection}
+
+% Figure 2 (Single-Column: \begin{figure}[t] ... \includegraphics[width=\columnwidth]{figures/fig2_performance_improvement.pdf})
+\caption{Normalized decode latency of the analytically selected intra-chip placement relative to same-mesh \texttt{DDD} across six models ($B=1$, $\text{DP}=1$, mean reduction $3.2\%$).}
+\label{fig:performance-improvement}
+
+% Figure 3 (Double-Column: \begin{figure*}[t] ... \includegraphics[width=\textwidth]{figures/fig3_joint_optimization.pdf})
+\caption{Measured decode latency of \texttt{DDD} versus the analytically selected local placement across all 27 feasible (\textit{mesh}, \textit{attention}, \textit{MLP}) configurations for \texttt{Llama-3.1-8B} ($B=1$, $\text{DP}=1$, $P=128$, $G=128$), grouped by mesh shape. Local placement reduces latency on 24 of 27 configurations (up to $-8.24\%$ on $1\times 2$ \texttt{IDI}). Both sequential and joint AutoShard select the same global optimum: $1\times 4$ $[1,\text{null}]/[1,\text{null}]$ \texttt{IDI} ($28.09\,\text{ms/token}$, $-3.30\%$ vs.\ \texttt{DDD}).}
+\label{fig:joint-optimization}
+
+% Figure 4 (Double-Column: \begin{figure*}[t] ... \includegraphics[width=\textwidth]{figures/fig4_width_sharding_impact.pdf})
+\caption{Impact of MLP weight sharding on width-sharded (\texttt{S}) vs.\ interleaved (\texttt{I}) local placement for \texttt{Llama-3.1-8B} on a $1\times 4$ mesh ($P=128$, $G=128$). (a) Hardware measurements (bars: median; error bars/circles: min--max across $n=3$--$5$ repetitions) show \texttt{IDI} winning under intermediate-axis sharding ($28.09$ vs.\ $29.78\,\text{ms/token}$) and \texttt{IDS} winning under model-axis sharding ($34.63$ vs.\ $35.26\,\text{ms/token}$). (b) Unfitted analytical cost deltas (\texttt{IDS} minus \texttt{IDI}) attribute the crossover to the \texttt{S}-NoC collective term ($+0.45$ vs.\ $-1.28\,\text{ms/token}$) outweighing extra dispatch ($+0.38$ vs.\ $+0.58\,\text{ms/token}$) under model-axis sharding.}
+\label{fig:width-sharding-impact}

@@ -1,0 +1,20 @@
+{
+  "rendered_slides": 31,
+  "inspected_contact_sheets": 3,
+  "individually_inspected_slides": [
+    10,
+    11,
+    12,
+    21,
+    27
+  ],
+  "structural_issues": [],
+  "original_slide_count": 29,
+  "output_slide_count": 31,
+  "protected_dp_data_unchanged": true,
+  "observed_lc_exact_winners": 6,
+  "observed_lc_within_one_percent": 7,
+  "followups_successful": 63,
+  "no_gemma_updates": true,
+  "user_deleted_slides_not_restored": true
+}

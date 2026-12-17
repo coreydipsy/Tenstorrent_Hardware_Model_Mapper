@@ -1,0 +1,102 @@
+{
+  "attention": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "candidates": [
+    "r_dram__a_l1__m_dram",
+    "r_dram__a_l1__m_l1",
+    "r_l1__a_dram__m_dram",
+    "r_l1__a_dram__m_l1",
+    "r_l1__a_l1__m_dram",
+    "r_l1__a_l1__m_l1"
+  ],
+  "checkpoint": "/home/corey/models/Llama-3.1-8B-Instruct",
+  "dp": 1,
+  "jobs": [
+    [
+      1,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_l1"
+    ],
+    [
+      1,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_l1"
+    ],
+    [
+      2,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_l1__m_l1"
+    ],
+    [
+      3,
+      "r_dram__a_l1__m_dram"
+    ],
+    [
+      3,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_l1__a_l1__m_dram"
+    ],
+    [
+      2,
+      "r_l1__a_dram__m_dram"
+    ],
+    [
+      1,
+      "r_l1__a_dram__m_dram"
+    ]
+  ],
+  "mesh": [
+    1,
+    4
+  ],
+  "mlp": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "model": "Llama-3.1-8B-Instruct",
+  "repetitions": 3,
+  "seed": 20261206,
+  "source_commit": "beb0243d78121094623f5bc56846f0ce3848799c"
+}

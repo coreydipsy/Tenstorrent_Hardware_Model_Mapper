@@ -1,0 +1,11 @@
+{
+  "python": "3.11.15 | packaged by conda-forge | (main, Jun 11 2026, 03:34:02) [GCC 14.3.0]",
+  "python_path": "/home/abhi/miniforge3/envs/metalium/bin/python",
+  "ttnn_module": "/home/abhi/tt-metal/ttnn/ttnn/__init__.py",
+  "ttnn_version": "0.1.dev27837",
+  "binary_path": "/home/abhi/tt-metal/ttnn/ttnn/_ttnn.so",
+  "binary_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b",
+  "torch_version": "2.11.0+cpu",
+  "transformers_version": "4.53.0",
+  "device_opened": false
+}

@@ -1,0 +1,11 @@
+{
+  "active_stage": "historical-qwen15",
+  "ended": "2026-11-02T23:44:55.861913+00:00",
+  "error": "KeyboardInterrupt: Queue cancelled by SIGTERM",
+  "pid": 1307721,
+  "reason": "[Errno 11] Resource temporarily unavailable",
+  "stages": [],
+  "started": "2026-11-02T23:36:41.120121+00:00",
+  "status": "stopped",
+  "updated": "2026-11-02T23:44:48.901244+00:00"
+}

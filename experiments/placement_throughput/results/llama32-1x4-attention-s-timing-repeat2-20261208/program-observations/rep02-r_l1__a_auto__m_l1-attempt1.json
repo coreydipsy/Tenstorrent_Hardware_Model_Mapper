@@ -1,0 +1,530 @@
+[
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126025618915216,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990443216,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990360528,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990348688,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990348368,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990478480,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990417680,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017989978448,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990051536,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990478416,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990055056,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990056592,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990059536,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990061008,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990063568,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  },
+  {
+    "active_compute_cores": 16,
+    "actual_compute_grid": [
+      4,
+      4
+    ],
+    "actual_mapping": "explicit_program_config",
+    "explicit_program_count": 2,
+    "fallback_count": 0,
+    "fallback_reasons": [],
+    "layer_index": null,
+    "module": "attention",
+    "module_instance_id": 126017990065552,
+    "requested_grid": [
+      4,
+      4
+    ],
+    "requested_program_config": {
+      "compute_with_storage_grid_size": [
+        4,
+        4
+      ],
+      "gather_in0": false,
+      "in0_block_w": 4,
+      "mcast_in0": true,
+      "out_subblock_h": 1,
+      "out_subblock_w": 1,
+      "per_core_M": 1,
+      "per_core_N": 1
+    },
+    "stage": "output_projection",
+    "storage_core_count": 16
+  }
+]

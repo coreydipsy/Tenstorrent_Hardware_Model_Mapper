@@ -1,0 +1,24 @@
+--- /tmp/tt-metal-memory-first/models/tt_transformers/tt/auto_shard/cost_model/workload_config.py	2026-10-23 09:35:39.953582436 +0200
++++ /tmp/tt-metal-gemma-memory-first/models/tt_transformers/tt/auto_shard/cost_model/workload_config.py	2026-10-26 08:24:20.382217589 +0100
+@@ -3,7 +3,7 @@
+ 
+ """Read execution metadata from an already constructed host ModelArgs; never open devices."""
+ 
+-from types import SimpleNamespace
++from copy import copy
+ 
+ from .workload import AttentionLayer
+ 
+@@ -40,9 +40,9 @@
+     names = {1: "P150", 2: "P300", 4: "P150x4"} if blackhole else {1: "N150", 2: "N300", 4: "N150x4"}
+     limits = []
+     for devices, name in names.items():
+-        description = SimpleNamespace(
+-            base_model_name=configuration.base_model_name, model_name=configuration.model_name, device_name=name
+-        )
++        # Preserve subclass identity: Gemma overrides this method and calls super().
++        description = copy(configuration)
++        description.device_name = name
+         try:
+             limit = resolver(description)
+         except AssertionError:

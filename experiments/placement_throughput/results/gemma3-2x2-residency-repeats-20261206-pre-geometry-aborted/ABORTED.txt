@@ -1,0 +1,3 @@
+aborted_reason=local cost-model source changed during run
+source_change_commit=d14f678670
+completed_runs_before_abort=4

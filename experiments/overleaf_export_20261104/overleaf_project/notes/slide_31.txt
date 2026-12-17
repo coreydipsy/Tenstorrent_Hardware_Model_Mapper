@@ -1,0 +1,46 @@
+Early result: L1 interleaved helps Qwen7B
+
+Early result: L1 interleaved helps Qwen7B
+
+TT-METAL MAPPER  /  DATA PLACEMENT
+
+07
+
+Decode throughput (tokens/sec)  ·  higher is better
+
+DRAM interleaved
+
+26.05
+
+baseline
+
+L1 interleaved · all roles
+
+26.89
+
++3.22%
+
+L1 interleaved · MLP only
+
+26.68
+
++2.42%
+
+MLP width-sharded L1
+
+16.26
+
+−37.58%
+
+MLP + residual sharded
+
+16.18
+
+−37.89%
+
+Qwen2.5-7B  ·  1 Wormhole chip (N150)  ·  batch 1  ·  128 prompt / 128 decode tokens
+
+Median of 3 fresh runs/configuration; compilation and first decode iteration excluded.
+
+SPEAKER NOTES
+Experiments/placement_throughput/QWEN_RESULTS.md: all 15 fresh-process 28-layer Qwen2.5-7B hardware runs passed, with 3 repeats each. Medians DRAM interleaved 26.05 tok/s; full L1 interleaved 26.89 (+3.22%); only MLP L1 interleaved 26.68 (+2.42%); width-sharded MLP 8x2 16.26 (-37.58%); MLP plus residual sharded 16.18 (-37.89%). One chip N150, batch1, 128 input/128 generated tokens, excludes compilation and first decode step. Do not treat results as controlled per-operation timing, multi-chip or a general speedup.Source branch: https://github.com/coreydipsy/tt-metal-mapper/tree/data-placement

@@ -1,0 +1,6 @@
+{
+  "status": "rejected",
+  "stage": "baseline trajectory/model load",
+  "candidate_execution_started": false,
+  "reason": "RuntimeError: TT_FATAL @ /home/abhi/tt-metal/tt_metal/impl/allocator/bank_manager.cpp:462: false\ninfo:\nOut of Memory: Not enough space to allocate 38993920 B DRAM buffer across 12 banks, where each bank needs to store 3249856 B, but bank size is 1020773184 B (allocated: 1017906112 B, free: 2867072 B, largest free block: 2866240 B)"
+}

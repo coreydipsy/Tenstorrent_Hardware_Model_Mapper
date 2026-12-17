@@ -1,0 +1,195 @@
+{
+  "analytical_source_commit": "a03d5c19dd930c4f2d47a684be417b3a053d3dfb",
+  "analytical_source_set_sha256": "ba7f8f3db44c42f2083a523b4fde4248fedcfcc9a462219125eadf8d730b819a",
+  "attention_weight_placement": {
+    "intermediate_axis": 1,
+    "model_axis": null
+  },
+  "batch": 1,
+  "checkpoint": "/home/corey/models/Llama-3.1-8B-Instruct",
+  "dp": 1,
+  "job_order": [
+    {
+      "case_id": "model_axis-IDI",
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      },
+      "job_id": "rep04-model_axis-IDI",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 4,
+      "target": {
+        "attention": {
+          "intermediate_axis": 1,
+          "model_axis": null
+        },
+        "dp": 1,
+        "local": "r_l1__a_dram__m_l1",
+        "mesh": [
+          1,
+          4
+        ],
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        }
+      },
+      "weight_case": "model_axis"
+    },
+    {
+      "case_id": "model_axis-IDS",
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      },
+      "job_id": "rep04-model_axis-IDS",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 4,
+      "target": {
+        "attention": {
+          "intermediate_axis": 1,
+          "model_axis": null
+        },
+        "dp": 1,
+        "local": "r_l1__a_dram__m_auto",
+        "mesh": [
+          1,
+          4
+        ],
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        }
+      },
+      "weight_case": "model_axis"
+    },
+    {
+      "case_id": "model_axis-IDS",
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": {
+          "active_cores": 32,
+          "compute_grid": [
+            4,
+            8
+          ],
+          "conversion_bytes": 0.0,
+          "estimated_compute_seconds_delta": 0.0,
+          "estimated_noc_seconds_delta": -4.0116425730994166e-05,
+          "program_config": {
+            "down_block_w": 7,
+            "gate_block_w": 1,
+            "out_subblock_w": 1
+          },
+          "required_layout_conversions": 6,
+          "storage_grid": [
+            4,
+            8
+          ],
+          "width_shard_reference_seconds": 0.0002883382596491228,
+          "width_shard_seconds": 0.00024822183391812864
+        },
+        "residual": null
+      },
+      "job_id": "rep05-model_axis-IDS",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 5,
+      "target": {
+        "attention": {
+          "intermediate_axis": 1,
+          "model_axis": null
+        },
+        "dp": 1,
+        "local": "r_l1__a_dram__m_auto",
+        "mesh": [
+          1,
+          4
+        ],
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        }
+      },
+      "weight_case": "model_axis"
+    },
+    {
+      "case_id": "model_axis-IDI",
+      "expected_execution_mapping": {
+        "attention": null,
+        "mlp": null,
+        "residual": null
+      },
+      "job_id": "rep05-model_axis-IDI",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 5,
+      "target": {
+        "attention": {
+          "intermediate_axis": 1,
+          "model_axis": null
+        },
+        "dp": 1,
+        "local": "r_l1__a_dram__m_l1",
+        "mesh": [
+          1,
+          4
+        ],
+        "mlp": {
+          "intermediate_axis": null,
+          "model_axis": 1
+        }
+      },
+      "weight_case": "model_axis"
+    }
+  ],
+  "max_seq_len": 1024,
+  "mesh": [
+    1,
+    4
+  ],
+  "model": "Llama-3.1-8B",
+  "numerical_status": "separate; no numerical metrics are inferred from a performance-only pass",
+  "page_params": {
+    "page_block_size": 64,
+    "page_max_num_blocks_per_dp": 16
+  },
+  "parent_queue_identity_sha256": "fd31096d99fcf4d3c89efdb55181f0848ebbce2dedb0c42a185ca10ba8959c05",
+  "prediction_path": "/home/corey/tt-metal-mapper/docs/data-placement/results/llama31-1x4-weight-placement-interaction-predictions-20261208.json",
+  "prediction_sha256": "42db2c7b695e99805fb539adb735a871a75ef0591cad9248ff2c9e2aeda7d8ea",
+  "prior_measurement_reuse": "none; archived 1x4 repeats used 200 decode steps or a different weight placement",
+  "prompt_path": "/home/corey/tt-metal-mapper/experiments/placement_throughput/block_hardware_results/llama31-1x4-27way-20261207-postreset-v2/prompts/128.json",
+  "prompt_sha256": "0c9e76faf63a4d80fea3a73062617c69c36ab0905dadcef0b666de59065e34da",
+  "queue_identity_sha256": "4e5f920dd2dbaa75988797a9a23c4151fcb5744435378accced08f73f16cdb78",
+  "requested_generation_length": 128,
+  "runner_script_sha256": "b0853ab08a8ee199101fb5f3e5887bf3f7eeb82cce68cb28924ac55d2ef42013",
+  "runner_sha256": "350c1d996fbc64cbbff0acfdcdae9768c60dab491c22693d6900f06038997b6f",
+  "stop_at_eos": false,
+  "study_type": "counterbalanced-model-axis-IDI-vs-IDS-followup",
+  "timed_decode_steps": 127
+}

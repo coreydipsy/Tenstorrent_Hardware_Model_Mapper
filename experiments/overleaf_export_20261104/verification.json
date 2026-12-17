@@ -1,0 +1,13 @@
+{
+  "slides": 46,
+  "standalone_figure_pdfs": 40,
+  "original_vector_plots": 27,
+  "data_files": 38,
+  "source_files": 317,
+  "overleaf_compile": "passed",
+  "overleaf_pages": 46,
+  "portable_replot": "passed",
+  "all_index_paths_exist": true,
+  "project_zip_bytes": 29805523,
+  "sources_zip_bytes": 4307495
+}

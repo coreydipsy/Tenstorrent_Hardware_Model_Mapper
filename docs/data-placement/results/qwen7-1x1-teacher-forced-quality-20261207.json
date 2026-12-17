@@ -1,0 +1,36 @@
+{
+  "model": "Qwen2.5-7B",
+  "mesh": [1, 1],
+  "target_count": 100,
+  "reference": {
+    "kind": "huggingface-causal-lm-fp32",
+    "average_nll": 1.2301078874789528,
+    "perplexity": 3.4215986640310354
+  },
+  "candidates": {
+    "dram_interleaved": {
+      "average_nll": 0.30073397034895605,
+      "perplexity": 1.3508499275979011,
+      "status": "passed"
+    },
+    "l1_interleaved": {
+      "average_nll": 0.3201587202772498,
+      "perplexity": 1.377346359783827,
+      "status": "passed"
+    },
+    "l1_shape_driven_width_sharded": {
+      "average_nll": 0.3077770233550109,
+      "perplexity": 1.360397618219353,
+      "status": "passed"
+    }
+  },
+  "comparison": {
+    "l1_interleaved_relative_nll": 0.0645957845551215,
+    "l1_interleaved_relative_perplexity": 0.0196137759153914,
+    "width_sharded_relative_nll": 0.0234227243270024,
+    "width_sharded_relative_perplexity": 0.007066464326912,
+    "dram_is_ground_truth": false
+  },
+  "prompt_file": "experiments/placement_throughput/generated/teacher-forced-qwen15-20261110/prompt.json",
+  "target_file": "experiments/placement_throughput/generated/teacher-forced-qwen15-20261110/tokens.json"
+}

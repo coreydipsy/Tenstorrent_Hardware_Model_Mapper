@@ -1,0 +1,45 @@
+{
+  "original_count": 32,
+  "output_count": 34,
+  "new_slides": [
+    {
+      "slide_id": 288,
+      "title": "Memory-first versus AUTO: mesh choices across all models",
+      "after_original_slide_id": 275,
+      "exemplar_id": 287,
+      "slide_number": 22
+    },
+    {
+      "slide_id": 289,
+      "title": "Max-TP versus AUTO: mesh choices across all models",
+      "after_original_slide_id": 281,
+      "exemplar_id": 287,
+      "slide_number": 29
+    }
+  ],
+  "original_slides_and_notes_unchanged": true,
+  "provenance": {
+    "memory": {
+      "source": "experiments/memory_first_20261025/generated/results.jsonl",
+      "sha256": "b1f805b0c79419c4b31878211873b5d7c1da61afda71e99394f37404485efc4a"
+    },
+    "max_tp": {
+      "source": "experiments/max_tp_20261026/generated/results.csv",
+      "sha256": "e7f657d400484dc207a7109c5a09256fca09f617497695fbf09de67ef77a96cc"
+    },
+    "llama1b": {
+      "source": "experiments/max_tp_20261026/llama1b/generated/results.csv",
+      "sha256": "b61a2a6e5f44fce65aa6b6c618f39510f46c5b66368ce5d26b427b4416211f08"
+    },
+    "followups": {
+      "source": "experiments/heuristic_followups_20261028/generated/results.csv",
+      "sha256": "529a6417ce78e6a4f675d2480c2478d11d73b542c97ba5b6521b7c8814ab1d14"
+    },
+    "qwen_auto": {
+      "source": "experiments/qwen_phase_calibrated_20261028/generated/long_context/results.csv",
+      "sha256": "8a34476d028056758aef4cb9a6a99853adcce62ba0de505d5144c9a8e7db229b"
+    }
+  },
+  "source_sha256": "577eef26e3c3a6a6fc94d34a22e41f8b134fcb22c9c974a5a4a2a5f20072a8ec",
+  "output_sha256": "e614fa9edf75888acbea4636413cc8cf211044b2ce0e44fa4cbb757170205d6f"
+}

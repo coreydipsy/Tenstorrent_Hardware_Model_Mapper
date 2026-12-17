@@ -1,0 +1,78 @@
+{
+  "baseline": {
+    "max_ms": 13.391937007874018,
+    "median_ms": 13.296047244094483,
+    "min_ms": 12.780992125984255,
+    "repetitions": 3,
+    "strict_numerical_eligible": true
+  },
+  "l1_interleaved": {
+    "max_ms": 12.770173228346456,
+    "median_ms": 12.699385826771653,
+    "min_ms": 12.683551181102363,
+    "repetitions": 3,
+    "strict_numerical_eligible": true
+  },
+  "largest_grid": [
+    8,
+    8
+  ],
+  "mesh": [
+    1,
+    1
+  ],
+  "model": "Llama-3.2-1B",
+  "prediction_grid": [
+    8,
+    8
+  ],
+  "role": "residual",
+  "rows": {
+    "s-1x1": {
+      "grid": [
+        1,
+        1
+      ],
+      "measured_tpot_ms": 13.102314960629913,
+      "predicted_cost_us": 57.344,
+      "repetitions": 3,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 13.257944881889767,
+      "timing_min_ms": 13.083259842519684
+    },
+    "s-1x8": {
+      "grid": [
+        1,
+        8
+      ],
+      "measured_tpot_ms": 12.917488188976376,
+      "predicted_cost_us": 13.864634920634922,
+      "repetitions": 3,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 12.979960629921258,
+      "timing_min_ms": 12.886582677165347
+    },
+    "s-8x8": {
+      "grid": [
+        8,
+        8
+      ],
+      "measured_tpot_ms": 12.771228346456695,
+      "predicted_cost_us": 1.7330793650793652,
+      "repetitions": 3,
+      "strict_numerical_eligible": true,
+      "timing_max_ms": 12.848401574803157,
+      "timing_min_ms": 12.652133858267721
+    }
+  },
+  "schema": "width_shard_residual_measurements_compact_v1",
+  "source_commit": "d924d9e6e09795f25e2297fce0afa6ce07e03cae",
+  "source_raw_sha256": "af04ba2d3a4cbc870fe941557e35d88e71c6a16c2505d692c6301c6da0a86107",
+  "timing_identity": {
+    "prompt_length": 128,
+    "repetitions": 3,
+    "runner_versions": [
+      "d75339f063f8dfc35218e43a028ea774902ec133e242cad94790e08dccfbec94"
+    ]
+  }
+}

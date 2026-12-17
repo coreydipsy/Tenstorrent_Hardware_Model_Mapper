@@ -1,0 +1,420 @@
+{
+  "batch": 1,
+  "case_summaries": {
+    "intermediate_axis": {
+      "DDD": {
+        "measured_values_ms": [
+          29.71,
+          28.67,
+          29.05
+        ],
+        "median_tpot_ms": 29.05,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 27.799539615534332,
+        "range_ms": 1.0399999999999991,
+        "sample_stdev_ms": 0.5262445565830899,
+        "successful_repetitions": 3
+      },
+      "IDI": {
+        "measured_values_ms": [
+          28.01,
+          28.09,
+          28.15
+        ],
+        "median_tpot_ms": 28.09,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 27.394088836586967,
+        "range_ms": 0.13999999999999702,
+        "sample_stdev_ms": 0.07023769168568343,
+        "successful_repetitions": 3
+      },
+      "IDS": {
+        "measured_values_ms": [
+          29.75,
+          30.69,
+          29.78
+        ],
+        "median_tpot_ms": 29.78,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 28.695439257973767,
+        "range_ms": 0.9400000000000013,
+        "sample_stdev_ms": 0.5342596122984908,
+        "successful_repetitions": 3
+      }
+    },
+    "model_axis": {
+      "DDD": {
+        "measured_values_ms": [
+          36.31,
+          36.79,
+          36.04
+        ],
+        "median_tpot_ms": 36.31,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 29.651497851722876,
+        "range_ms": 0.75,
+        "sample_stdev_ms": 0.3798683982644513,
+        "successful_repetitions": 3
+      },
+      "IDI": {
+        "measured_values_ms": [
+          35.73,
+          35.26,
+          35.22,
+          36.35,
+          34.66
+        ],
+        "median_tpot_ms": 35.26,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 29.256320083301823,
+        "range_ms": 1.6900000000000048,
+        "sample_stdev_ms": 0.6327163661546948,
+        "successful_repetitions": 5
+      },
+      "IDS": {
+        "measured_values_ms": [
+          34.69,
+          35.24,
+          34.63,
+          34.52,
+          34.48
+        ],
+        "median_tpot_ms": 34.63,
+        "numerical_status": "separate-validation-pending",
+        "predicted_tpot_ms": 28.8696753487989,
+        "range_ms": 0.7600000000000051,
+        "sample_stdev_ms": 0.3068713085317696,
+        "successful_repetitions": 5
+      }
+    }
+  },
+  "dp": 1,
+  "frozen_prediction_sha256": "42db2c7b695e99805fb539adb735a871a75ef0591cad9248ff2c9e2aeda7d8ea",
+  "measurements": [
+    {
+      "job_id": "rep01-intermediate_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-intermediate_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 29.71,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 27.799539615534332,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep01-intermediate_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-intermediate_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 28.01,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 27.394088836586967,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep01-intermediate_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-intermediate_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 29.75,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.695439257973767,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep01-model_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-model_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 36.31,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 29.651497851722876,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep01-model_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-model_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 35.73,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep01-model_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep01-model_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 34.69,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 1,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep02-intermediate_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-intermediate_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 28.67,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 27.799539615534332,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep02-intermediate_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-intermediate_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 28.09,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 27.394088836586967,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep02-intermediate_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-intermediate_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 30.69,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.695439257973767,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep02-model_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-model_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 36.79,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 29.651497851722876,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep02-model_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-model_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 35.26,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep02-model_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep02-model_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 35.24,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 2,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep03-intermediate_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-intermediate_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 29.05,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 27.799539615534332,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep03-intermediate_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-intermediate_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 28.15,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 27.394088836586967,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep03-intermediate_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-intermediate_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 29.78,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.695439257973767,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "intermediate_axis"
+    },
+    {
+      "job_id": "rep03-model_axis-DDD",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-model_axis-DDD/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 36.04,
+      "numerical_status": "separate-validation-pending",
+      "policy": "DDD",
+      "predicted_tpot_ms": 29.651497851722876,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep03-model_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-model_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 35.22,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep03-model_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-interaction-20261208/runs/rep03-model_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 34.63,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 3,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep04-model_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-modelaxis-followup-20261208/runs/rep04-model_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 36.35,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 4,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep04-model_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-modelaxis-followup-20261208/runs/rep04-model_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 34.52,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 4,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep05-model_axis-IDI",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-modelaxis-followup-20261208/runs/rep05-model_axis-IDI/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-record-matches; no S program required",
+      "measured_tpot_ms": 34.66,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDI",
+      "predicted_tpot_ms": 29.256320083301823,
+      "repetition": 5,
+      "status": "passed",
+      "weight_case": "model_axis"
+    },
+    {
+      "job_id": "rep05-model_axis-IDS",
+      "log": "experiments/placement_throughput/results/llama31-1x4-weight-placement-modelaxis-followup-20261208/runs/rep05-model_axis-IDS/attempt-01/queue-runner.log",
+      "mapping_status": "pinned-plan-and-actual-MLP-S-grid-match",
+      "measured_tpot_ms": 34.48,
+      "numerical_status": "separate-validation-pending",
+      "policy": "IDS",
+      "predicted_tpot_ms": 28.8696753487989,
+      "repetition": 5,
+      "status": "passed",
+      "weight_case": "model_axis"
+    }
+  ],
+  "mesh": [
+    1,
+    4
+  ],
+  "model": "Llama-3.1-8B",
+  "numerical_status": "performance-only evidence; separate correctness validation is pending",
+  "original_queue_identity_sha256": "fd31096d99fcf4d3c89efdb55181f0848ebbce2dedb0c42a185ca10ba8959c05",
+  "paired_IDS_minus_IDI": {
+    "intermediate_axis": {
+      "mean_IDS_minus_IDI_ms": 1.9900000000000009,
+      "median_IDS_minus_IDI_ms": 1.7399999999999984,
+      "n_paired_repetitions": 3,
+      "per_repetition": [
+        {
+          "IDS_minus_IDI_ms": 1.7399999999999984,
+          "repetition": 1
+        },
+        {
+          "IDS_minus_IDI_ms": 2.6000000000000014,
+          "repetition": 2
+        },
+        {
+          "IDS_minus_IDI_ms": 1.6300000000000026,
+          "repetition": 3
+        }
+      ]
+    },
+    "model_axis": {
+      "mean_IDS_minus_IDI_ms": -0.7319999999999979,
+      "median_IDS_minus_IDI_ms": -0.5899999999999963,
+      "n_paired_repetitions": 5,
+      "per_repetition": [
+        {
+          "IDS_minus_IDI_ms": -1.0399999999999991,
+          "repetition": 1
+        },
+        {
+          "IDS_minus_IDI_ms": -0.01999999999999602,
+          "repetition": 2
+        },
+        {
+          "IDS_minus_IDI_ms": -0.5899999999999963,
+          "repetition": 3
+        },
+        {
+          "IDS_minus_IDI_ms": -1.8299999999999983,
+          "repetition": 4
+        },
+        {
+          "IDS_minus_IDI_ms": -0.17999999999999972,
+          "repetition": 5
+        }
+      ]
+    }
+  },
+  "precision_note": "Frozen traffic model assumes BF8_B, while logs show BFLOAT4_B gate/up weights and BFLOAT8_B down/attention weights.",
+  "prompt_length": 128,
+  "requested_generation_length": 128,
+  "schema": "llama31_weight_shard_interaction_combined_summary_v1",
+  "supplement_queue_identity_sha256": "4e5f920dd2dbaa75988797a9a23c4151fcb5744435378accced08f73f16cdb78",
+  "timed_decode_steps": 127
+}

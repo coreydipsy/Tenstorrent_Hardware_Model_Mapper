@@ -1,0 +1,265 @@
+{
+  "candidates": [
+    {
+      "actual_residual_layer_observations": null,
+      "actual_residual_memory_configs": [],
+      "candidate": "dram",
+      "eager_passed": null,
+      "execution_passed": true,
+      "grid": null,
+      "max_tpot_ms": 17.13909448818898,
+      "median_tpot_ms": 17.077070866141728,
+      "min_tpot_ms": 16.803157480314965,
+      "numerical_metric_count": null,
+      "predicted_role_cost_us": null,
+      "repetitions": 5,
+      "strict_nrmse_max": null,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": null,
+      "timing_tpot_ms": [
+        17.077070866141728,
+        17.10727559055118,
+        16.969889763779527,
+        17.13909448818898,
+        16.803157480314965
+      ],
+      "trace_exact": null,
+      "trace_passed": null
+    },
+    {
+      "actual_residual_layer_observations": 3584,
+      "actual_residual_memory_configs": [
+        "MemoryConfig(memory_layout=TensorMemoryLayout::INTERLEAVED,buffer_type=BufferType::L1,shard_spec=std::nullopt,nd_shard_spec=std::nullopt,created_with_nd_shard_spec=0)"
+      ],
+      "candidate": "l1-interleaved",
+      "eager_passed": true,
+      "execution_passed": true,
+      "grid": null,
+      "max_tpot_ms": 17.043511811023617,
+      "median_tpot_ms": 16.92035433070866,
+      "min_tpot_ms": 16.74233070866142,
+      "numerical_metric_count": 255,
+      "predicted_role_cost_us": null,
+      "repetitions": 5,
+      "strict_nrmse_max": 0.0,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": 1.0,
+      "timing_tpot_ms": [
+        16.74233070866142,
+        16.746944881889764,
+        16.92035433070866,
+        17.0160157480315,
+        17.043511811023617
+      ],
+      "trace_exact": true,
+      "trace_passed": true
+    },
+    {
+      "actual_residual_layer_observations": 3584,
+      "actual_residual_memory_configs": [
+        "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":0,\"y\":0}], shape=[32, 1536], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 1536],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":0,\"y\":0}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)"
+      ],
+      "candidate": "s-1x1",
+      "eager_passed": true,
+      "execution_passed": true,
+      "grid": [
+        1,
+        1
+      ],
+      "max_tpot_ms": 18.212251968503928,
+      "median_tpot_ms": 17.863755905511816,
+      "min_tpot_ms": 17.495905511811017,
+      "numerical_metric_count": 255,
+      "predicted_role_cost_us": 43.007999999999996,
+      "repetitions": 5,
+      "strict_nrmse_max": 0.0,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": 1.0,
+      "timing_tpot_ms": [
+        17.863755905511816,
+        18.075527559055114,
+        17.854133858267723,
+        18.212251968503928,
+        17.495905511811017
+      ],
+      "trace_exact": true,
+      "trace_passed": true
+    },
+    {
+      "actual_residual_layer_observations": 3584,
+      "actual_residual_memory_configs": [
+        "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":3,\"y\":1}], shape=[32, 192], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 192],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":3,\"y\":1}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)"
+      ],
+      "candidate": "s-4x2",
+      "eager_passed": true,
+      "execution_passed": true,
+      "grid": [
+        4,
+        2
+      ],
+      "max_tpot_ms": 18.425346456692914,
+      "median_tpot_ms": 17.175251968503936,
+      "min_tpot_ms": 16.978700787401568,
+      "numerical_metric_count": 255,
+      "predicted_role_cost_us": 6.351238095238096,
+      "repetitions": 5,
+      "strict_nrmse_max": 0.0,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": 1.0,
+      "timing_tpot_ms": [
+        17.070055118110236,
+        16.978700787401568,
+        17.256409448818896,
+        17.175251968503936,
+        18.425346456692914
+      ],
+      "trace_exact": true,
+      "trace_passed": true
+    },
+    {
+      "actual_residual_layer_observations": 3584,
+      "actual_residual_memory_configs": [
+        "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":5,\"y\":7}], shape=[32, 32], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 32],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":5,\"y\":7}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)"
+      ],
+      "candidate": "s-6x8",
+      "eager_passed": true,
+      "execution_passed": true,
+      "grid": [
+        6,
+        8
+      ],
+      "max_tpot_ms": 17.44454330708662,
+      "median_tpot_ms": 16.93925196850394,
+      "min_tpot_ms": 16.87912598425197,
+      "numerical_metric_count": 255,
+      "predicted_role_cost_us": 1.7330793650793652,
+      "repetitions": 5,
+      "strict_nrmse_max": 0.0,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": 1.0,
+      "timing_tpot_ms": [
+        16.87912598425197,
+        16.925897637795277,
+        17.44454330708662,
+        16.93925196850394,
+        17.184409448818897
+      ],
+      "trace_exact": true,
+      "trace_passed": true
+    },
+    {
+      "actual_residual_layer_observations": 3584,
+      "actual_residual_memory_configs": [
+        "MemoryConfig(memory_layout=TensorMemoryLayout::WIDTH_SHARDED,buffer_type=BufferType::L1,shard_spec=ShardSpec{grid=[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":7,\"y\":5}], shape=[32, 32], orientation=ShardOrientation::ROW_MAJOR},nd_shard_spec={\"shard_shape\":[32, 32],\"grid\":[{\"start\":{\"x\":0,\"y\":0},\"end\":{\"x\":7,\"y\":5}}],\"orientation\":\"ShardOrientation::ROW_MAJOR\",\"shard_distribution_strategy\":\"ShardDistributionStrategy::ROUND_ROBIN_1D\"},created_with_nd_shard_spec=0)"
+      ],
+      "candidate": "s-8x6",
+      "eager_passed": true,
+      "execution_passed": true,
+      "grid": [
+        8,
+        6
+      ],
+      "max_tpot_ms": 17.069614173228345,
+      "median_tpot_ms": 16.879661417322833,
+      "min_tpot_ms": 16.79805511811023,
+      "numerical_metric_count": 255,
+      "predicted_role_cost_us": 1.7330793650793652,
+      "repetitions": 5,
+      "strict_nrmse_max": 0.0,
+      "strict_numerical_passed": true,
+      "strict_pcc_min": 1.0,
+      "timing_tpot_ms": [
+        16.82666929133859,
+        16.79805511811023,
+        17.069614173228345,
+        16.9270157480315,
+        16.879661417322833
+      ],
+      "trace_exact": true,
+      "trace_passed": true
+    }
+  ],
+  "comparison": {
+    "deterministic_top1_exact_match": false,
+    "fastest_timing_range_ms": 0.2715590551181144,
+    "fastest_timing_range_percent_of_median": 1.6087944444159623,
+    "fastest_to_slowest_s_spread_percent": 5.830060591020225,
+    "measured_s_winner": "s-8x6",
+    "predicted_top_tie_includes_measured_winner": true,
+    "selected_regret_percent": 0.35303167349050035,
+    "selected_timing_range_ms": 0.565417322834648,
+    "selected_timing_range_percent_of_median": 3.3379119921349463,
+    "selected_vs_dram_latency_change_percent": -0.8070406143891984,
+    "selected_vs_l1_interleaved_latency_change_percent": 0.1116858277665278,
+    "selected_vs_largest_regression_percent": 0.35303167349050035,
+    "selection_within_5_percent": true,
+    "spearman_prediction_vs_measured": 0.9486832980505138,
+    "strict_numerical_eligible_s_grid_count": 4
+  },
+  "hardware": {
+    "arch": "wormhole_b0",
+    "device_ids": [
+      0
+    ],
+    "l1_capacity_bytes_per_core": 1465568,
+    "worker_grid": [
+      8,
+      8
+    ]
+  },
+  "interpretation": "All four measured S grids passed the unchanged strict gate. The analytical selected 6x8 grid is within 5% of the measured eligible winner and is effectively tied with the 8x6 largest grid at this workload. The selector does not beat the largest-grid heuristic here; the S candidate space is useful but this result alone is not evidence that S beats L1 interleaved. No coefficients were fit or adjusted.",
+  "mesh": [
+    1,
+    1
+  ],
+  "model": "Qwen2.5-1.5B",
+  "prediction": {
+    "analytical_selected_grid": [
+      6,
+      8
+    ],
+    "largest_predicted_role_cost_us": 1.7330793650793652,
+    "prediction_changed_after_measurement": false,
+    "previous_largest_grid": [
+      8,
+      6
+    ],
+    "selected_predicted_role_cost_us": 1.7330793650793652,
+    "top_cost_tie": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        6
+      ]
+    ]
+  },
+  "reproduction": {
+    "note": "The existing S prediction artifact was frozen before the study; resume is safe because completed run identities are validated and skipped.",
+    "probe": "TT_MESH_GRAPH_DESC_PATH=/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n150_mesh_graph_descriptor.textproto PYTHONPATH=/home/corey/tt-metal-mapper:/home/abhi/tt-metal /home/abhi/miniforge3/envs/metalium/bin/python experiments/placement_throughput/block_placement.py probe --directory experiments/placement_throughput/block_hardware_results/qwen15-1x1-s-analytical-grid-20261208-v2 --checkpoint /home/corey/models/Qwen2.5-1.5B --python /home/abhi/miniforge3/envs/metalium/bin/python --runtime-root /home/abhi/tt-metal --cache-dir /home/corey/.cache/tt-metal-s-selector-qwen15-20261208-v2 --mesh-device N150 --objective analytical --include-shape-driven --timeout 1800",
+    "study": "PYTHONPATH=/home/corey/tt-metal-mapper:/home/abhi/tt-metal /home/abhi/miniforge3/envs/metalium/bin/python experiments/placement_throughput/width_shard_core_study.py --directory experiments/placement_throughput/block_hardware_results/qwen15-1x1-s-analytical-grid-20261208-v2 --role residual --prompt-length 128 --repetitions 5"
+  },
+  "role": "residual",
+  "schema": "width_shard_analytical_selected_grid_measurement_v1",
+  "source": {
+    "analysis_commit": "c01c91b2f6b8cce74efe2669c46ac4b78fc0cc9d",
+    "full_raw_report_sha256": "8913370107afc9694d6d6796e165e5abd5586d248cadee5e8bc965363821c234",
+    "prediction_freeze_file": "docs/data-placement/results/qwen15-1x1-width-core-predictions-v3-20261208.json",
+    "prediction_freeze_sha256": "d50b77fef3b4bc3b2d0a92f8d68b530560a29716204ddbcd641a4cd3439bbfba",
+    "probe_sha256": "19a910a9553e73c9f8e199f58a2ac8ef6f941e937a273aa4a4f472cd3db23e48",
+    "raw_archive_path": "docs/data-placement/results/qwen15-1x1-residual-analytical-grid-raw-20261208.tar.gz",
+    "raw_report_local_path": "experiments/placement_throughput/block_hardware_results/qwen15-1x1-s-analytical-grid-20261208-v2/core-grid-residual.json",
+    "study_commit": "c01c91b2f6b8cce74efe2669c46ac4b78fc0cc9d",
+    "study_manifest_sha256": "e97546c2b0735f670ccfeae8a5c41f832c790724e0b1045cf5421be74c424ae2",
+    "study_runner_sha256": "d75339f063f8dfc35218e43a028ea774902ec133e242cad94790e08dccfbec94"
+  },
+  "workload": {
+    "batch": 1,
+    "generated_tokens": 128,
+    "prompt_tokens": 128,
+    "recorded_trajectory": true,
+    "trace": true
+  }
+}

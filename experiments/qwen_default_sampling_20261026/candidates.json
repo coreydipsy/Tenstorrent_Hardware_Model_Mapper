@@ -1,0 +1,1484 @@
+[
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "rank": 1,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6177.3320944596035,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "rank": 2,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6257.752401916194,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "rank": 3,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 7541.425001644705,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 1,
+    "rank": 4,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 1,
+    "predicted_completion_ms": 8179.128932538693,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 1,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6246.840452327031,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 2,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 1,
+    "predicted_completion_ms": 6257.752401916194,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6361.763325205299,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 1,
+    "predicted_completion_ms": 7541.425001644705,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 7747.710736582439,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 2,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 2,
+    "predicted_completion_ms": 8246.325371037447,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 2,
+    "predicted_completion_ms": 6361.763325205299,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6385.857168061887,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6569.785171783511,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 1,
+    "predicted_completion_ms": 7541.425001644705,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 1
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 2,
+    "predicted_completion_ms": 7747.710736582439,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 6,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8160.282206457904,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 4,
+    "rank": 7,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8380.71824803495,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 4,
+    "predicted_completion_ms": 6569.785171783511,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 6663.890599531597,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 6985.828864939937,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 2,
+    "predicted_completion_ms": 7747.710736582439,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 2
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8160.282206457904,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8649.504002029955,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 8,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8985.425146208832,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 8,
+    "predicted_completion_ms": 6985.828864939937,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 7219.957462471019,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 3,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 7817.916251252786,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 4,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 4,
+    "predicted_completion_ms": 8160.282206457904,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 4
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 5,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8985.425146208832,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 6,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 9187.075510019966,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 16,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 16,
+    "predicted_completion_ms": 10635.711025710694,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 16,
+    "predicted_completion_ms": 7817.916251252786,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 2,
+    "shape": "2x2",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 8332.091188349863,
+    "plan": {
+      "shape": [
+        2,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 0,
+        "model_axis": 1
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 3,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 8,
+    "predicted_completion_ms": 8985.425146208832,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 8
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 4,
+    "shape": "1x2",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 9482.091023878485,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 5,
+    "shape": "1x4",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 10262.21852599999,
+    "plan": {
+      "shape": [
+        1,
+        4
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 6,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 16,
+    "predicted_completion_ms": 10635.711025710694,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 32,
+    "rank": 7,
+    "shape": "1x1",
+    "dp": 1,
+    "micro_batch": 32,
+    "predicted_completion_ms": 13936.282784714416,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        1
+      ],
+      "max_split": 1,
+      "dp_source": null,
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "rank": 1,
+    "shape": "1x2",
+    "dp": 2,
+    "micro_batch": 32,
+    "predicted_completion_ms": 9482.091023878485,
+    "plan": {
+      "shape": [
+        1,
+        2
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 2,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": 1,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "rank": 2,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 16,
+    "predicted_completion_ms": 10635.711025710694,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 16
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 64,
+    "rank": 3,
+    "shape": "1x1",
+    "dp": 2,
+    "micro_batch": 32,
+    "predicted_completion_ms": 13936.282784714416,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": [
+        2,
+        2
+      ],
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_mesh_graph_descriptor.textproto",
+      "submesh": [
+        1,
+        2
+      ],
+      "max_split": 2,
+      "dp_source": [
+        1,
+        2
+      ],
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  },
+  {
+    "model": "qwen",
+    "global_batch": 128,
+    "rank": 1,
+    "shape": "1x1",
+    "dp": 4,
+    "micro_batch": 32,
+    "predicted_completion_ms": 13936.282784714416,
+    "plan": {
+      "shape": [
+        1,
+        1
+      ],
+      "open_shape": 4,
+      "descriptor": "/home/abhi/tt-metal/tt_metal/fabric/mesh_graph_descriptors/n300_2x2_count2_mesh_graph_descriptor.textproto",
+      "submesh": null,
+      "max_split": 4,
+      "dp_source": [
+        1,
+        4
+      ],
+      "micro_batch": 32
+    },
+    "placements": {
+      "attn": {
+        "intermediate_axis": null,
+        "model_axis": null
+      },
+      "mlp": {
+        "intermediate_axis": null,
+        "model_axis": null
+      }
+    }
+  }
+]

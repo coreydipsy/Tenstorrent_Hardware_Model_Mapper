@@ -1,0 +1,9 @@
+{
+  "state": "halted",
+  "updated": "2026-10-26T20:11:49.287888+00:00",
+  "completed": 13,
+  "total": 57,
+  "successful": 9,
+  "failed": 4,
+  "reason": "setup/recovery failure or two consecutive exhausted hardware runs"
+}

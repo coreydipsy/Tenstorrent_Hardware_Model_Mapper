@@ -1,0 +1,85 @@
+{
+  "created": "2026-10-26T06:03:00.462775+00:00",
+  "sources": {
+    "results.jsonl": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/results.jsonl",
+      "snapshot": "data/results.jsonl",
+      "sha256": "eaa6c4c0affe45ddac121b5b34d097cd4e8c6ed5f31943d24d4336109c7df06a"
+    },
+    "results.csv": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/results.csv",
+      "snapshot": "data/results.csv",
+      "sha256": "419337a506f46a215305f776debdedb83ad82182775bba80ee33440352c33ffe"
+    },
+    "manifest.json": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/manifest.json",
+      "snapshot": "data/manifest.json",
+      "sha256": "08a48f451ae6991585bccd14e9558f6a21f34577336ac1eac2eb0c8334739772"
+    },
+    "attempts.jsonl": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/attempts.jsonl",
+      "snapshot": "data/attempts.jsonl",
+      "sha256": "a747f9dd2131049f14e3291ffba62cc1404d38aa482bca8b03d4760cc6938e3f"
+    },
+    "status.json": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/status.json",
+      "snapshot": "data/status.json",
+      "sha256": "4e2845b417d2351b04ff0a6dafb8671f962250b3bd724dab6bb015364cbce20b"
+    },
+    "execution.json": {
+      "source": "/tmp/tt-metal-long-context-runs/experiments/no_dp_workloads/generated/execution.json",
+      "snapshot": "data/execution.json",
+      "sha256": "25cf062da03957e6aa6e0a761304a39a020ae547e3bb9917021c529abc867bb3"
+    }
+  },
+  "deck": {
+    "status": "figures_only"
+  },
+  "figures": [
+    {
+      "name": "07_long_context_timed_phase",
+      "description": "Long-context runs: prefill + decode time. Two panels compare AUTO and four forced meshes for Llama and Qwen at 128, 2048, 8192 and 16384 prompt tokens. Median and observed min\u2013max of three successful runs per point.",
+      "notes": "Metric: timed_s. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck."
+    },
+    {
+      "name": "08_long_context_prefill",
+      "description": "Prefill time rises with prompt length. Two panels compare AUTO and four forced meshes for Llama and Qwen at 128, 2048, 8192 and 16384 prompt tokens. Median and observed min\u2013max of three successful runs per point.",
+      "notes": "Metric: prefill_s. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck."
+    },
+    {
+      "name": "09_long_context_decode",
+      "description": "Decode latency across longer prompt histories. Two panels compare AUTO and four forced meshes for Llama and Qwen at 128, 2048, 8192 and 16384 prompt tokens. Median and observed min\u2013max of three successful runs per point.",
+      "notes": "Metric: decode_ms. Batch 1, D=128. All forced configurations use auto-shard and cost-model-selected layer placements. Cache capacity is the next power of two covering S+D, shared within each workload. No data parallelism. Performance precision, full layers, trace enabled, host sampling, EOS disabled. Timings exclude warmup/compilation and the first decode iteration. Whiskers are observed ranges, not confidence intervals. Standalone PNG/PDF/SVG and exact statistics accompany the deck."
+    },
+    {
+      "name": "10_mesh_selection_comparison",
+      "description": "Measured forced-mesh times relative to the best mesh in each workload. Every column has a 1.00x winner. Green borders and AUTO labels show that all 42 selections chose the measured winner, 1x4.",
+      "notes": "Each column represents one model/S/D/B workload, and each row represents a forced mesh. Cell values are median timed-phase cost divided by the smallest forced-mesh median in that column. All forced-mesh medians use three successful runs. AUTO is an annotation of the selected mesh, not another timing row. Consequently this directly evaluates selection and does not confound it with timing differences between separate AUTO and forced runs on the same mesh. 1.00x is fastest; 2.00x means twice as slow. All 42 selections chose the fastest measured mesh in their workload. Layer-placement optimality and the isolated contribution of the context-cost correction require different experiments."
+    },
+    {
+      "name": "11_decode_and_batch_controls",
+      "description": "Two controlled experiments: 128 versus 512 decode steps at 128 prompt tokens and batch 1; batch 1 versus batch 4 at 2048 prompt tokens and 128 decode steps. All five mesh configurations are compared.",
+      "notes": "The timing metric excludes compilation and the first decode iteration. The batch experiment keeps DP=1, so global batch equals per-replica batch. Each forced/AUTO comparison uses identical batch size and request count. Different batch sizes represent different total work, not matched request counts across bars. Medians of sums are computed per run, not by summing component medians."
+    },
+    {
+      "name": "12_kv_content_and_capacity",
+      "description": "Analytic KV-cache populated payload and reserved tensor capacity per chip on AUTO's 1x4 mesh. At 16K prompt plus 128 decode steps, Llama has 274 MiB of populated payload in 544 MiB reserved; Qwen has 120 MiB of populated payload in 238 MiB reserved.",
+      "notes": "Each chip stores 2*layers*(KV_heads/head_shards)*head_dim*token_slots*1.0625 bytes. AUTO has four head shards in all executed logs. Llama: 32 layers, 8 KV heads, head_dim 128; Qwen: 28 layers, 4 KV heads, head_dim 128. BFLOAT8_B includes block exponent overhead at 1.0625 bytes/element. Populated payload is a conceptual token-occupancy size, not incremental physical allocation. The paged cache reserves batch*next_power_of_two(S+D) tokens upfront. Orange steps show this policy for D=128, and markers are the four actual prompt lengths. No hardware memory measurements or new hardware runs were performed for these plots."
+    },
+    {
+      "name": "13_kv_sharding_impact",
+      "description": "Per-chip reserved KV tensor sizes for one, two or four head shards. The 2x2 mesh has the same local KV head count as 1x2, with an extra replicated axis. At the 16K workload's 32K capacity, Llama reserves 2176, 1088 and 544 MiB per chip; Qwen reserves 952, 476 and 238 MiB.",
+      "notes": "The attention implementation creates two tensors of shape [page_blocks, local_KV_heads, page_block_size, head_dim] per layer and replicates each local-sized tensor to the mesh. Executed placements split heads over one axis only: one shard for 1x1, two for 1x2 and 2x2, four for 1x4 and AUTO. Thus the 2x2 mesh uses two copies of each head partition across its unused axis; aggregate KV storage is twice the unique payload there, while per-chip memory equals 1x2. B=4 scales memory by four at the same capacity. These are tensor-size calculations derived from the actual page parameters, model configs and execution layouts, not hardware profiling."
+    }
+  ],
+  "completed_runs": 210,
+  "unsuccessful_attempts": 8,
+  "final_failures": 0,
+  "repetitions_per_configuration": 3,
+  "data_parallel": 1,
+  "method": "Median and observed min\u2013max from three successful fresh-process runs; ranges are not confidence intervals.",
+  "baseline": "Minimum forced-mesh median among 1x1, 1x2, 2x2 and 1x4 at identical model/S/D/B; each forced configuration uses cost-model-selected layer placements.",
+  "metric": "Per-run timed-phase proxy in ms = batch \u00d7 printed TTFT_ms + (decode_steps\u22121) \u00d7 printed average decode_ms; excludes compilation and the first decode iteration; printed values are rounded.",
+  "cache_policy": "Seven earlier successful runs retained; subsequent attempts clear model tensor caches. HF weights and compiled kernels preserved. No warmup/compilation time is included in plotted metrics.",
+  "kv_method": "Analytic K/V tensor sizes from checkpoint dimensions, BFLOAT8_B tile size, manifest page allocation and attention head-sharding placements in execution logs. Reserved memory is allocated upfront; populated payload is conceptual token occupancy. Excludes weights, page tables and allocator alignment. No memory profiler measurements or new hardware runs."
+}

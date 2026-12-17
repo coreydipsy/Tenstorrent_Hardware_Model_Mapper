@@ -1,0 +1,1318 @@
+[
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.1766022736842105,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_auto__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1_bf16__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 6.69534539991579,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1_qkv_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1_qkv_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 6.69534539991579,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1w2__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_l1w2__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_wo_w4__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_dram__a_wo_w8__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.2649034105263158,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_auto__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_auto__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_auto__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": -0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_auto",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": -0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_l1__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w2__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w4__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_dram__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_dram",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.17660227368421053,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_l1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.0,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_sharded_2_b1",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_sharded_2_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_sharded_4_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  },
+  {
+    "decode_steps": 1,
+    "hidden_size": 4096,
+    "layers": 32,
+    "local_candidate": "r_w8__a_l1__m_sharded_8_b2",
+    "mesh": [
+      1,
+      1
+    ],
+    "model": "Llama-3.1-8B",
+    "predicted_tpot_ms_over_timed_iterations": 0.08830113684210526,
+    "prediction_kind": "profile_free_local_delta",
+    "qkv_size": 4096
+  }
+]

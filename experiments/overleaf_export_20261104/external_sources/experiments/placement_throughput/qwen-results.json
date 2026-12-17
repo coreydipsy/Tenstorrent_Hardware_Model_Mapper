@@ -1,0 +1,422 @@
+{
+  "status": "passed",
+  "manifest": {
+    "checkpoint": "/home/corey/models/Qwen2.5-7B",
+    "model_config": {
+      "architectures": [
+        "Qwen2ForCausalLM"
+      ],
+      "attention_dropout": 0.0,
+      "bos_token_id": 151643,
+      "eos_token_id": 151643,
+      "hidden_act": "silu",
+      "hidden_size": 3584,
+      "initializer_range": 0.02,
+      "intermediate_size": 18944,
+      "max_position_embeddings": 131072,
+      "max_window_layers": 28,
+      "model_type": "qwen2",
+      "num_attention_heads": 28,
+      "num_hidden_layers": 28,
+      "num_key_value_heads": 4,
+      "rms_norm_eps": 1e-06,
+      "rope_theta": 1000000.0,
+      "sliding_window": 131072,
+      "tie_word_embeddings": false,
+      "torch_dtype": "bfloat16",
+      "transformers_version": "4.40.1",
+      "use_cache": true,
+      "use_mrope": false,
+      "use_sliding_window": false,
+      "vocab_size": 152064
+    },
+    "checkpoint_provenance": {
+      "repo": "Qwen/Qwen2.5-7B",
+      "revision": "d149729398750b98c0af14eb82c78cfe92750796",
+      "bytes": 15242788009,
+      "files": [
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ]
+    },
+    "source_commit": "744764d20186bd972b13305d6af27a6cc0efb066",
+    "source_sha256": {
+      "experiments/placement_throughput/run.py": "e5c71c49a2caf6d9ae25dbd63cf26fef842ed2dd3d4a6f5e00343da0a0b091b1",
+      "models/tt_transformers/demo/simple_text_demo_auto_shard.py": "1a76ba32d93bb647808ee5535cd3231745f10c027ab463b0e35f170e34aa9e09",
+      "models/tt_transformers/tt/auto_shard/act_layout.py": "5b33525bee1d5bbfc6a4c3e74d56f9cb48cffc3ce23b98ff568fb4e48db49a12",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard.py": "919e2ac1ea3959800dbb9a6b6d93c582cd04d6aaa11c1a59d99ddd7f9988829a",
+      "models/tt_transformers/tt/auto_shard/attention_auto_shard_optimized.py": "662916afe182216d2172a9dc79239b9fa759a960f35ab24186173d5f8028025e",
+      "models/tt_transformers/tt/auto_shard/ccl_auto_shard.py": "e389ee0511ad43a5c27aa4dc3bb09af8d0a899cd3f998200e904b2c4903f70de",
+      "models/tt_transformers/tt/auto_shard/decoder_auto_shard.py": "d5d0bb94c0929ebf3cc38d94ea8c9e990e7d7380e9f06ed71ffd22239c2c79f1",
+      "models/tt_transformers/tt/auto_shard/decoder_gemma_auto_shard.py": "934e8399831c78642304a7c3b60f00b28b0a5f6228d68b0e8c8b7c80ea2e694a",
+      "models/tt_transformers/tt/auto_shard/link_lut.py": "4b57e0884e89e6e810d5f156a07906074fcb12d433b0110c671a0773c9268ee3",
+      "models/tt_transformers/tt/auto_shard/lm_head_auto_shard.py": "7f3dc8f63ea47549c40b1ab9013e7e0bbd13af86310ba4bb4736c65a3ae1753c",
+      "models/tt_transformers/tt/auto_shard/local_layout.py": "4ded98b480162828c7a3e43f4740b081bbeb671d1609f15e56c26dd9c59e4bc0",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard.py": "1977c864a3697414ba07e6f6bf2bf3f87a4704b6253705e660e80058d42451dc",
+      "models/tt_transformers/tt/auto_shard/mlp_auto_shard_optimized.py": "e9a7decde499366b382bf0b7c566ef6f84e2fb431b3b268eda56bbb864098efd",
+      "models/tt_transformers/tt/auto_shard/mlp_local_layout.py": "2ed3ab912b71473f72fa08bed4ce7abbef628a8c37c36662152c9d92edb7f5bf",
+      "models/tt_transformers/tt/auto_shard/model_auto_shard.py": "b741591d5d6d17ca0d19da2082f19b35ec6cc0c42b6d4dde57a04994b2bd1450",
+      "models/tt_transformers/tt/auto_shard/model_gemma_auto_shard.py": "4f96d5c530f50996cca35af502949f8002eaf29eacb174d68e8e79e4f26c8dc4",
+      "models/tt_transformers/tt/auto_shard/rmsnorm_auto_shard.py": "fdb468d5beb4f4eb384cb2095c2c0c9581009de320e6952ba42e6282fc4dbfa3",
+      "models/tt_transformers/tt/auto_shard/utils.py": "76bf7e2ac8ffcf79664d29640624419df7131d421de1cbc37799eac91a7713cc"
+    },
+    "prompt_sha256": "4db52171b64d47e4d795c6d69585b07a73fc859824716b2eed9b54e8059cb8ff",
+    "command": [
+      "/home/abhi/miniforge3/envs/metalium/bin/python",
+      "-m",
+      "pytest",
+      "models/tt_transformers/demo/simple_text_demo_auto_shard.py",
+      "-k",
+      "performance and batch-1 and not ci",
+      "-q",
+      "-s",
+      "--color=no",
+      "--timeout=900",
+      "--batch_size",
+      "1",
+      "--max_seq_len",
+      "256",
+      "--max_generated_tokens",
+      "128",
+      "--data_parallel",
+      "1",
+      "--repeat_batches",
+      "1",
+      "--stop_at_eos",
+      "0",
+      "--enable_trace",
+      "--input_prompts",
+      "/home/corey/tt-metal-mapper/experiments/placement_throughput/generated/qwen-fixtures/prompts/qwen/128.json",
+      "--instruct",
+      "0",
+      "--mode",
+      "full",
+      "--page_params",
+      "{\"page_block_size\": 64, \"page_max_num_blocks_per_dp\": 4}"
+    ],
+    "variants": {
+      "dram": {
+        "AUTO_SHARD_ACT_MEM": "dram"
+      },
+      "l1_interleaved": {
+        "AUTO_SHARD_ACT_MEM": "l1"
+      },
+      "mlp_l1": {
+        "AUTO_SHARD_ACT_MEM": "dram",
+        "AUTO_SHARD_MLP_MEM": "l1"
+      },
+      "mlp_sharded": {
+        "AUTO_SHARD_ACT_MEM": "dram",
+        "AUTO_SHARD_MLP_MEM": "l1",
+        "AUTO_SHARD_MLP_LAYOUT": "width_sharded",
+        "AUTO_SHARD_MLP_CORE_GRID": "8x2"
+      },
+      "mlp_residual_sharded": {
+        "AUTO_SHARD_ACT_MEM": "dram",
+        "AUTO_SHARD_MLP_MEM": "l1",
+        "AUTO_SHARD_MLP_LAYOUT": "width_sharded",
+        "AUTO_SHARD_MLP_CORE_GRID": "8x2",
+        "AUTO_SHARD_RESIDUAL_MEM": "l1",
+        "AUTO_SHARD_RESIDUAL_LAYOUT": "width_sharded",
+        "AUTO_SHARD_RESIDUAL_CORE_GRID": "8x1"
+      }
+    },
+    "repeats": 3,
+    "decode_steps": 128,
+    "fixed_environment": {
+      "MESH_DEVICE": "N150",
+      "AUTO_DP": "0",
+      "AUTO_SHARD_OBJECTIVE": "memory_first",
+      "AUTO_SHARD_OPTIMIZED": "0",
+      "FORCE_HOST_SAMPLING": "1",
+      "TT_CACHE_PATH": "/home/corey/.cache/tt-placement-throughput/Qwen2.5-7B"
+    },
+    "backend": "reference",
+    "instruct": 0,
+    "expected_prompt_tokens": 128,
+    "scope": "full checkpoint model, all layers, single chip, batch1, trace, fixed prompt, performance precision; compile and first decode step excluded by demo"
+  },
+  "runtime_identity": {
+    "python": "/home/abhi/miniforge3/envs/metalium/bin/python",
+    "ttnn_binary": "/home/abhi/tt-metal/ttnn/ttnn/_ttnn.so",
+    "ttnn_sha256": "5342c4a4e608982ae201db6ad0f5002106d3af32f9dc52b7903f27327373bb8b"
+  },
+  "existing_suite": {
+    "prompt_generator": "experiments/no_dp_workloads/plan.py:prepare_prompts",
+    "prompt_generator_sha256": "c19149c5090f3dda23d4a27f80931541b71d035eeebc3aa1654a3f2289f3eea8",
+    "prompt_fixture": [
+      {
+        "prompt": "The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully recorded the results. The engineer checked the measurements and carefully"
+      }
+    ],
+    "case": "short: 128 prompt tokens, 128 decode tokens"
+  },
+  "audit": {
+    "passed_runs": 15,
+    "reference_layers_per_run": 28,
+    "exact_prompt_tokens": 128,
+    "decode_steps": 128,
+    "source_and_log_hashes_verified": true,
+    "decode_trace_capture_verified": true,
+    "placement_logs": {
+      "dram": "dram",
+      "l1_interleaved": "l1",
+      "mlp_l1": "residual=dram,attention=dram,mlp=l1",
+      "mlp_sharded": "residual=dram,attention=dram,mlp=l1,mlp_layout=width_sharded,mlp_core_grid=(8, 2),mlp_l1_tensor_budget_bytes=262144",
+      "mlp_residual_sharded": "residual=l1,attention=dram,mlp=l1,residual_layout=width_sharded,residual_core_grid=(8, 1),mlp_layout=width_sharded,mlp_core_grid=(8, 2),mlp_l1_tensor_budget_bytes=262144"
+    }
+  },
+  "runs": [
+    {
+      "variant": "dram",
+      "repetition": 1,
+      "status": "passed",
+      "log": "dram-rep1.log",
+      "exit_code": 0,
+      "elapsed_seconds": 84.62190315616317,
+      "tpot_ms": 38.34,
+      "tokens_per_second_per_user": 26.08,
+      "tokens_per_second": 26.08,
+      "log_sha256": "72df52af806de8c389a21f2a1a430a8a78dd1d7eae0cd191c578b73a19cc46c9",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/dram-rep1.log"
+    },
+    {
+      "variant": "l1_interleaved",
+      "repetition": 1,
+      "status": "passed",
+      "log": "l1_interleaved-rep1.log",
+      "exit_code": 0,
+      "elapsed_seconds": 14.751110715093091,
+      "tpot_ms": 37.55,
+      "tokens_per_second_per_user": 26.63,
+      "tokens_per_second": 26.63,
+      "log_sha256": "7dff17ed0ca47b24ebdc92978b4a80d8916913a42d9899ed74420b23a6e3b4ef",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/l1_interleaved-rep1.log"
+    },
+    {
+      "variant": "mlp_l1",
+      "repetition": 1,
+      "status": "passed",
+      "log": "mlp_l1-rep1.log",
+      "exit_code": 0,
+      "elapsed_seconds": 13.103235997026786,
+      "tpot_ms": 37.46,
+      "tokens_per_second_per_user": 26.69,
+      "tokens_per_second": 26.69,
+      "log_sha256": "984b603e658b5ca2b8347f4c92e1e7c4c9b74ff2e6338665a164e57a861be3ea",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_l1-rep1.log"
+    },
+    {
+      "variant": "mlp_sharded",
+      "repetition": 1,
+      "status": "passed",
+      "log": "mlp_sharded-rep1.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.850694591877982,
+      "tpot_ms": 61.35,
+      "tokens_per_second_per_user": 16.3,
+      "tokens_per_second": 16.3,
+      "log_sha256": "34091a4d675d513182b7c465236392e38be5964d567367a2bb6a03a9a161c033",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_sharded-rep1.log"
+    },
+    {
+      "variant": "mlp_residual_sharded",
+      "repetition": 1,
+      "status": "passed",
+      "log": "mlp_residual_sharded-rep1.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.4510234920308,
+      "tpot_ms": 61.39,
+      "tokens_per_second_per_user": 16.29,
+      "tokens_per_second": 16.29,
+      "log_sha256": "a862e18d542eeb2232f3c3bc62370bb7aca02dd9e4a0b4bdc550ac58f11afc43",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_residual_sharded-rep1.log"
+    },
+    {
+      "variant": "mlp_residual_sharded",
+      "repetition": 2,
+      "status": "passed",
+      "log": "mlp_residual_sharded-rep2.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.099863191135228,
+      "tpot_ms": 61.79,
+      "tokens_per_second_per_user": 16.18,
+      "tokens_per_second": 16.18,
+      "log_sha256": "d7a2a28197ca3667c434bbfae04f52af8a3effa46b0d6eb67886a95ef913f76f",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_residual_sharded-rep2.log"
+    },
+    {
+      "variant": "mlp_sharded",
+      "repetition": 2,
+      "status": "passed",
+      "log": "mlp_sharded-rep2.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.20215118606575,
+      "tpot_ms": 61.58,
+      "tokens_per_second_per_user": 16.24,
+      "tokens_per_second": 16.24,
+      "log_sha256": "0722a33a32e7ccd7926bfa5c51f6336312a3d7a2c494811eef0241b4a581bfea",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_sharded-rep2.log"
+    },
+    {
+      "variant": "mlp_l1",
+      "repetition": 2,
+      "status": "passed",
+      "log": "mlp_l1-rep2.log",
+      "exit_code": 0,
+      "elapsed_seconds": 12.99711500108242,
+      "tpot_ms": 37.49,
+      "tokens_per_second_per_user": 26.68,
+      "tokens_per_second": 26.68,
+      "log_sha256": "146f4da631ddce652e493bec3090c2c113df97ec08730734fc492c69d60a727b",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_l1-rep2.log"
+    },
+    {
+      "variant": "l1_interleaved",
+      "repetition": 2,
+      "status": "passed",
+      "log": "l1_interleaved-rep2.log",
+      "exit_code": 0,
+      "elapsed_seconds": 13.042677998077124,
+      "tpot_ms": 37.18,
+      "tokens_per_second_per_user": 26.89,
+      "tokens_per_second": 26.89,
+      "log_sha256": "ed634b8e3c3338cc14cecaaa7d7eb88a61e1fc321c7428d4afe43835df8f0a8f",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/l1_interleaved-rep2.log"
+    },
+    {
+      "variant": "dram",
+      "repetition": 2,
+      "status": "passed",
+      "log": "dram-rep2.log",
+      "exit_code": 0,
+      "elapsed_seconds": 13.145256801974028,
+      "tpot_ms": 38.46,
+      "tokens_per_second_per_user": 26.0,
+      "tokens_per_second": 26.0,
+      "log_sha256": "0a71b230cd23109e8bc309ecd09cd5e44cf93ff509853a51cc78fb46cd8b7bb2",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/dram-rep2.log"
+    },
+    {
+      "variant": "dram",
+      "repetition": 3,
+      "status": "passed",
+      "log": "dram-rep3.log",
+      "exit_code": 0,
+      "elapsed_seconds": 13.096698601031676,
+      "tpot_ms": 38.38,
+      "tokens_per_second_per_user": 26.05,
+      "tokens_per_second": 26.05,
+      "log_sha256": "87cd36a9ea938d4f2360804f517356c4371eb10a09f847e6f6d0d12f5ef7021f",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/dram-rep3.log"
+    },
+    {
+      "variant": "l1_interleaved",
+      "repetition": 3,
+      "status": "passed",
+      "log": "l1_interleaved-rep3.log",
+      "exit_code": 0,
+      "elapsed_seconds": 12.895538760116324,
+      "tpot_ms": 37.1,
+      "tokens_per_second_per_user": 26.95,
+      "tokens_per_second": 26.95,
+      "log_sha256": "19bd7cc6c22f50f1c54f5c6c430a434329337da8dbdc38e8857882486476cd7a",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/l1_interleaved-rep3.log"
+    },
+    {
+      "variant": "mlp_l1",
+      "repetition": 3,
+      "status": "passed",
+      "log": "mlp_l1-rep3.log",
+      "exit_code": 0,
+      "elapsed_seconds": 12.997478930978104,
+      "tpot_ms": 37.5,
+      "tokens_per_second_per_user": 26.67,
+      "tokens_per_second": 26.67,
+      "log_sha256": "4e932bdb715a0c7cda8ef113dc6606ffd2e48a268929ed95d72aaaf57c348c4e",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_l1-rep3.log"
+    },
+    {
+      "variant": "mlp_sharded",
+      "repetition": 3,
+      "status": "passed",
+      "log": "mlp_sharded-rep3.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.200862518977374,
+      "tpot_ms": 61.48,
+      "tokens_per_second_per_user": 16.26,
+      "tokens_per_second": 16.26,
+      "log_sha256": "c26f011f99ed683b51ad6ce2d402bc4d15fd7d73c42c244dedf6ee781c922e4f",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_sharded-rep3.log"
+    },
+    {
+      "variant": "mlp_residual_sharded",
+      "repetition": 3,
+      "status": "passed",
+      "log": "mlp_residual_sharded-rep3.log",
+      "exit_code": 0,
+      "elapsed_seconds": 16.099853537976742,
+      "tpot_ms": 61.79,
+      "tokens_per_second_per_user": 16.18,
+      "tokens_per_second": 16.18,
+      "log_sha256": "8e870caa166bd6ece90698e7996cfae13ebfea1c5e88162c9f50b18fa0be3667",
+      "raw_log": "experiments/placement_throughput/generated/qwen-reference-attempt1/mlp_residual_sharded-rep3.log"
+    }
+  ],
+  "summary": [
+    {
+      "variant": "dram",
+      "runs": 3,
+      "median_tokens_per_second": 26.05,
+      "min_tokens_per_second": 26.0,
+      "max_tokens_per_second": 26.08,
+      "speedup_vs_dram": 1.0,
+      "sample_standard_deviation_tokens_per_second": 0.04041451884327309
+    },
+    {
+      "variant": "l1_interleaved",
+      "runs": 3,
+      "median_tokens_per_second": 26.89,
+      "min_tokens_per_second": 26.63,
+      "max_tokens_per_second": 26.95,
+      "speedup_vs_dram": 1.0322456813819578,
+      "sample_standard_deviation_tokens_per_second": 0.17009801096230806
+    },
+    {
+      "variant": "mlp_l1",
+      "runs": 3,
+      "median_tokens_per_second": 26.68,
+      "min_tokens_per_second": 26.67,
+      "max_tokens_per_second": 26.69,
+      "speedup_vs_dram": 1.0241842610364682,
+      "sample_standard_deviation_tokens_per_second": 0.009999999999999787
+    },
+    {
+      "variant": "mlp_sharded",
+      "runs": 3,
+      "median_tokens_per_second": 16.26,
+      "min_tokens_per_second": 16.24,
+      "max_tokens_per_second": 16.3,
+      "speedup_vs_dram": 0.6241842610364684,
+      "sample_standard_deviation_tokens_per_second": 0.03055050463303983
+    },
+    {
+      "variant": "mlp_residual_sharded",
+      "runs": 3,
+      "median_tokens_per_second": 16.18,
+      "min_tokens_per_second": 16.18,
+      "max_tokens_per_second": 16.29,
+      "speedup_vs_dram": 0.6211132437619962,
+      "sample_standard_deviation_tokens_per_second": 0.06350852961085851
+    }
+  ]
+}

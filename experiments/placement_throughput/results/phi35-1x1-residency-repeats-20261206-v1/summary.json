@@ -1,0 +1,216 @@
+{
+  "analytical_predictions_preserved": true,
+  "candidate_repetitions": {
+    "r_dram__a_dram__m_dram": 3,
+    "r_dram__a_dram__m_l1": 3,
+    "r_dram__a_l1__m_dram": 3,
+    "r_dram__a_l1__m_l1": 3,
+    "r_l1__a_dram__m_dram": 3,
+    "r_l1__a_dram__m_l1": 3,
+    "r_l1__a_l1__m_dram": 3,
+    "r_l1__a_l1__m_l1": 3
+  },
+  "completed_runs": 24,
+  "measured_winner": "r_l1__a_l1__m_l1",
+  "median_decode_ms": {
+    "r_dram__a_dram__m_dram": 28.26,
+    "r_dram__a_dram__m_l1": 27.76,
+    "r_dram__a_l1__m_dram": 28.33,
+    "r_dram__a_l1__m_l1": 27.86,
+    "r_l1__a_dram__m_dram": 28.12,
+    "r_l1__a_dram__m_l1": 27.56,
+    "r_l1__a_l1__m_dram": 28.12,
+    "r_l1__a_l1__m_l1": 27.48
+  },
+  "min_median_decode_ms": 27.48,
+  "prediction_source": "ranked predictions artifact (analytical cost model, unchanged)",
+  "ranking_metrics": {
+    "all_dram_baseline_candidate": "r_dram__a_dram__m_dram",
+    "all_dram_baseline_median_ms": 28.26,
+    "improvement_vs_all_dram": {
+      "r_dram__a_dram__m_dram": 0.0,
+      "r_dram__a_dram__m_l1": 0.017692852087756547,
+      "r_dram__a_l1__m_dram": -0.0024769992922858007,
+      "r_dram__a_l1__m_l1": 0.014154281670205313,
+      "r_l1__a_dram__m_dram": 0.004953998584571853,
+      "r_l1__a_dram__m_l1": 0.024769992922859266,
+      "r_l1__a_l1__m_dram": 0.004953998584571853,
+      "r_l1__a_l1__m_l1": 0.02760084925690025
+    },
+    "measured_ranked_candidates": [
+      "r_l1__a_l1__m_l1",
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_l1",
+      "r_dram__a_l1__m_l1",
+      "r_l1__a_dram__m_dram",
+      "r_l1__a_l1__m_dram",
+      "r_dram__a_dram__m_dram",
+      "r_dram__a_l1__m_dram"
+    ],
+    "measured_top1": "r_l1__a_l1__m_l1",
+    "measured_top3": [
+      "r_l1__a_l1__m_l1",
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_l1"
+    ],
+    "performance_spread_fraction": 0.03093158660844253,
+    "performance_spread_ms": 0.8499999999999979,
+    "predicted_ranked_candidates": [
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_dram",
+      "r_dram__a_dram__m_l1",
+      "r_l1__a_dram__m_dram",
+      "r_auto__a_dram__m_auto",
+      "r_auto__a_dram__m_dram",
+      "r_dram__a_dram__m_auto",
+      "r_l1__a_l1__m_l1",
+      "r_dram__a_l1__m_l1",
+      "r_l1__a_l1__m_dram",
+      "r_auto__a_auto__m_auto",
+      "r_dram__a_l1__m_dram",
+      "r_auto__a_auto__m_dram",
+      "r_dram__a_auto__m_auto",
+      "r_dram__a_auto__m_dram",
+      "r_dram__a_auto_qkv_l1__m_dram"
+    ],
+    "predicted_top1": "r_l1__a_dram__m_l1",
+    "predicted_top3": [
+      "r_l1__a_dram__m_l1",
+      "r_dram__a_dram__m_dram",
+      "r_dram__a_dram__m_l1"
+    ],
+    "predicted_tpot_ms": {
+      "r_auto__a_auto__m_auto": 25.22688228595339,
+      "r_auto__a_auto__m_dram": 25.293440931814278,
+      "r_auto__a_dram__m_auto": 25.027206348370747,
+      "r_auto__a_dram__m_dram": 25.027206348370747,
+      "r_dram__a_auto__m_auto": 25.293440931814278,
+      "r_dram__a_auto__m_dram": 25.293440931814278,
+      "r_dram__a_auto_qkv_l1__m_dram": 36.41565688975133,
+      "r_dram__a_dram__m_auto": 25.027206348370747,
+      "r_dram__a_dram__m_dram": 24.96064770250986,
+      "r_dram__a_dram__m_l1": 24.96064770250986,
+      "r_dram__a_l1__m_dram": 25.22688228595339,
+      "r_dram__a_l1__m_l1": 25.16032364009251,
+      "r_l1__a_dram__m_dram": 24.96064770250986,
+      "r_l1__a_dram__m_l1": 24.894089056648976,
+      "r_l1__a_l1__m_dram": 25.16032364009251,
+      "r_l1__a_l1__m_l1": 25.027206348370747
+    },
+    "spearman_rank_correlation": 0.4260558209963217,
+    "top1_selection_accuracy": false,
+    "top3_overlap_count": 2,
+    "top3_selection_accuracy": true
+  },
+  "ranking_status": "complete",
+  "regret_vs_measured_winner": {
+    "r_dram__a_dram__m_dram": 0.028384279475982543,
+    "r_dram__a_dram__m_l1": 0.010189228529839944,
+    "r_dram__a_l1__m_dram": 0.03093158660844253,
+    "r_dram__a_l1__m_l1": 0.013828238719068464,
+    "r_l1__a_dram__m_dram": 0.02328966521106257,
+    "r_l1__a_dram__m_l1": 0.0029112081513826826,
+    "r_l1__a_l1__m_dram": 0.02328966521106257,
+    "r_l1__a_l1__m_l1": 0.0
+  },
+  "study": "experiments/placement_throughput/results/phi35-1x1-residency-repeats-20261206-v1",
+  "timing_source": "last Average speed line per completed decoder invocation",
+  "timing_variability": {
+    "r_dram__a_dram__m_dram": {
+      "coefficient_of_variation": 0.0015914518772244886,
+      "max_ms": 28.31,
+      "mean_ms": 28.256666666666668,
+      "min_ms": 28.2,
+      "stdev_ms": 0.0449691252107733,
+      "values_ms": [
+        28.31,
+        28.2,
+        28.26
+      ]
+    },
+    "r_dram__a_dram__m_l1": {
+      "coefficient_of_variation": 0.0021701286160177853,
+      "max_ms": 27.79,
+      "mean_ms": 27.733333333333334,
+      "min_ms": 27.65,
+      "stdev_ms": 0.06018490028422658,
+      "values_ms": [
+        27.79,
+        27.65,
+        27.76
+      ]
+    },
+    "r_dram__a_l1__m_dram": {
+      "coefficient_of_variation": 0.0023442934598425762,
+      "max_ms": 28.46,
+      "mean_ms": 28.366666666666667,
+      "min_ms": 28.31,
+      "stdev_ms": 0.06649979114420108,
+      "values_ms": [
+        28.46,
+        28.33,
+        28.31
+      ]
+    },
+    "r_dram__a_l1__m_l1": {
+      "coefficient_of_variation": 0.002883312556905675,
+      "max_ms": 28.0,
+      "mean_ms": 27.89,
+      "min_ms": 27.81,
+      "stdev_ms": 0.08041558721209928,
+      "values_ms": [
+        28.0,
+        27.86,
+        27.81
+      ]
+    },
+    "r_l1__a_dram__m_dram": {
+      "coefficient_of_variation": 0.00109863979332966,
+      "max_ms": 28.18,
+      "mean_ms": 28.136666666666667,
+      "min_ms": 28.11,
+      "stdev_ms": 0.0309120616516522,
+      "values_ms": [
+        28.18,
+        28.12,
+        28.11
+      ]
+    },
+    "r_l1__a_dram__m_l1": {
+      "coefficient_of_variation": 0.0009518868319646679,
+      "max_ms": 27.61,
+      "mean_ms": 27.573333333333334,
+      "min_ms": 27.55,
+      "stdev_ms": 0.026246692913372446,
+      "values_ms": [
+        27.61,
+        27.56,
+        27.55
+      ]
+    },
+    "r_l1__a_l1__m_dram": {
+      "coefficient_of_variation": 0.0013094678147228512,
+      "max_ms": 28.16,
+      "mean_ms": 28.116666666666667,
+      "min_ms": 28.07,
+      "stdev_ms": 0.036817870057290834,
+      "values_ms": [
+        28.07,
+        28.16,
+        28.12
+      ]
+    },
+    "r_l1__a_l1__m_l1": {
+      "coefficient_of_variation": 0.0016549182983843951,
+      "max_ms": 27.52,
+      "mean_ms": 27.47,
+      "min_ms": 27.41,
+      "stdev_ms": 0.04546060565661933,
+      "values_ms": [
+        27.48,
+        27.41,
+        27.52
+      ]
+    }
+  }
+}
